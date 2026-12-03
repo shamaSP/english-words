@@ -1,0 +1,20 @@
+{
+  "reason": "Власник 02.12.2026 21:23 («прав план і приступай… даю дозвіл… публікувати»); 03.12 08:36 «продовжуй роботу»: переклади службових слів (план 2.7, перший прохід; потребує підтвердження вчителем)",
+  "items": [
+    "ew:stage1-batch-005:a.determiner.general",
+    "ew:stage1-batch-005:an.determiner.general",
+    "ew:stage1-batch-005:few.determiner.general",
+    "ew:stage1-batch-005:its.determiner.general",
+    "ew:stage1-batch-005:some.determiner.general",
+    "ew:stage1-batch-005:their.determiner.general",
+    "ew:stage1-batch-005:your.determiner.general",
+    "ew:stage1-batch-005:at.preposition.general",
+    "ew:stage1-batch-005:yours.pronoun.general",
+    "ew:stage1-batch-005:you.pronoun.general",
+    "ew:stage1-batch-005:because.conjunction.general",
+    "ew:stage1-batch-005:can.modal_verb.general",
+    "ew:stage1-batch-005:could.modal_verb.general",
+    "ew:stage1-batch-005:should.modal_verb.general",
+    "ew:stage1-batch-005:good_morning.interjection.general"
+  ]
+}

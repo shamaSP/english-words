@@ -62,9 +62,9 @@ sense; інші українські відповіді — лише еквів�
 
 | EN | Значення | Інші відповіді UA | Інші відповіді EN | Пояснення | Група | Зобр. | Скл. | CEFR | Позначки |
 |---|---|---|---|---|---|---|---|---|---|
-| **a** | артикль |  |  | артикль | grammar-a | none | 1 | A1 | ⚠ uk_meaning_collision: «артикль»: a, an |
-| **an** | артикль |  |  | артикль | grammar-a | none | 1 | A1 | ⚠ uk_meaning_collision: «артикль»: a, an |
-| **the** | означений артикль |  |  | означений артикль | grammar-t | none | 1 | A1 |  |
+| **a** | неозначений артикль |  |  | неозначений артикль: a cat — (якийсь) кіт | grammar-a | none | 1 | A1 | ⚠ uk_meaning_collision: «неозначений артикль»: a, an |
+| **an** | неозначений артикль |  |  | неозначений артикль перед голосним звуком: an apple — (якесь) яблуко | grammar-a | none | 1 | A1 | ⚠ uk_meaning_collision: «неозначений артикль»: a, an |
+| **the** | означений артикль |  |  | означений артикль: the cat — (цей, той самий) кіт | grammar-t | none | 1 | A1 |  |
 | **all** | усі |  |  | усі | grammar-a | none | 2 | A2 | ⚠ uk_meaning_collision: «усі»: all, everybody |
 | **another** | ще один |  |  | ще один | grammar-a | none | 1 | A1 |  |
 | **any** | будь-який |  |  | будь-який | grammar-a | none | 1 | A1 |  |
@@ -72,11 +72,11 @@ sense; інші українські відповіді — лише еквів�
 | **each** | кожний |  |  | кожний | grammar-e | none | 1 | A1 |  |
 | **enough** | достатньо |  |  | достатньо | grammar-e | none | 2 | A2 |  |
 | **every** | кожен |  |  | кожен | grammar-e | none | 1 | A1 | ⚠ uk_meaning_collision: «кожен»: every, everyone |
-| **few** | кілька |  |  | кілька | grammar-f | none | 2 | A2 | ⚠ uk_meaning_collision: «кілька»: few, several |
+| **few** | мало |  |  | мало (a few — кілька): few people — мало людей | grammar-f | none | 2 | A2 |  |
 | **half** | половина |  |  | половина | grammar-h | none | 2 | A2 |  |
 | **her** | її |  |  | її | grammar-h | none | 1 | A1 | ⚠ uk_meaning_collision: «її»: her, hers |
 | **his** | його |  |  | його | grammar-h | none | 1 | A1 | ⚠ uk_meaning_collision: «його»: his, him |
-| **its** | його (про предмет) |  |  | його (про предмет) | grammar-i | none | 1 | A1 |  |
+| **its** | його (про предмет) | її |  | його, її (про предмет чи тварину): its tail — його хвіст | grammar-i | none | 1 | A1 |  |
 | **last** | останній |  |  | останній | grammar-l | none | 2 | A2 |  |
 | **least** | найменше |  |  | найменше | grammar-l | none | 2 | A2 |  |
 | **less** | менше |  |  | менше | grammar-l | none | 2 | A2 |  |
@@ -90,11 +90,11 @@ sense; інші українські відповіді — лише еквів�
 | **one** | один |  |  | один | grammar-o | none | 1 | A1 |  |
 | **other** | інший |  |  | інший | grammar-o | none | 1 | A1 |  |
 | **our** | наш |  |  | наш | grammar-o | none | 1 | A1 | ⚠ uk_meaning_collision: «наш»: our, ours |
-| **several** | кілька |  |  | кілька | grammar-s | none | 2 | A2 | ⚠ uk_meaning_collision: «кілька»: few, several |
-| **some** | деякий |  |  | деякий | grammar-s | none | 1 | A1 |  |
+| **several** | кілька |  |  | кілька | grammar-s | none | 2 | A2 |  |
+| **some** | трохи, деякі |  |  | трохи, деякі: some water — трохи води | grammar-s | none | 1 | A1 |  |
 | **such** | такий |  |  | такий | grammar-s | none | 2 | A2 |  |
 | **that** | той |  |  | той | grammar-t | none | 1 | A1 |  |
-| **their** | їх |  |  | їх | grammar-t | none | 1 | A1 | ⚠ uk_meaning_collision: «їх»: their, them |
+| **their** | їхній | їх |  | їхній: their house — їхній будинок | grammar-t | none | 1 | A1 | ⚠ uk_meaning_collision: «їхній»: their, theirs; ⚠ uk_answer_overlap: «їх»: their, them |
 | **these** | ці |  |  | ці | grammar-t | none | 1 | A1 |  |
 | **this** | цей |  |  | цей | grammar-t | none | 1 | A1 |  |
 | **those** | ті |  |  | ті | grammar-t | none | 1 | A1 |  |
@@ -102,7 +102,7 @@ sense; інші українські відповіді — лише еквів�
 | **whatever** | що завгодно |  |  | що завгодно | grammar-w | none | 2 | A2 |  |
 | **which** | який |  |  | який | grammar-w | none | 1 | A1 |  |
 | **whose** | чий |  |  | чий | grammar-w | none | 1 | A1 |  |
-| **your** | ваш |  |  | ваш | grammar-y | none | 1 | A1 | ⚠ uk_meaning_collision: «ваш»: your, yours |
+| **your** | твій | ваш |  | твій, ваш: your book — твоя книжка | grammar-y | none | 1 | A1 | ⚠ uk_meaning_collision: «твій»: your, yours; ⚠ uk_answer_overlap: «ваш»: your, yours |
 | **about** | про |  |  | про | grammar-a | none | 1 | A1 |  |
 | **abroad** | за кордоном |  |  | за кордоном | grammar-a | none | 2 | A2 |  |
 | **actually** | насправді |  |  | насправді | grammar-a | none | 2 | A2 |  |
@@ -228,10 +228,10 @@ sense; інші українські відповіді — лише еквів�
 | **against** | проти |  |  | проти | grammar-a | none | 2 | A2 |  |
 | **among** | серед |  |  | серед | grammar-a | none | 2 | A2 |  |
 | **as** | як |  |  | як | grammar-a | none | 2 | A2 | ⚠ uk_meaning_collision: «як»: how, as |
-| **at** | біля |  |  | біля | grammar-a | none | 1 | A1 | ⚠ uk_meaning_collision: «біля»: at, by |
+| **at** | на, у (місце) |  |  | на, у: at school — у школі, at home — вдома | grammar-a | none | 1 | A1 |  |
 | **beside** | поруч | поруч із |  | поруч із (beside me — поруч зі мною) | grammar-b | none | 1 | A1 |  |
 | **beyond** | за межами |  |  | за межами | grammar-b | none | 2 | A2 |  |
-| **by** | біля |  |  | біля | grammar-b | none | 1 | A1 | ⚠ uk_meaning_collision: «біля»: at, by |
+| **by** | біля |  |  | біля; by bus — автобусом | grammar-b | none | 1 | A1 |  |
 | **during** | під час |  |  | під час | grammar-d | none | 2 | A2 |  |
 | **except** | крім |  |  | крім | grammar-e | none | 2 | A2 |  |
 | **for** | для |  |  | для | grammar-f | none | 2 | A2 |  |
@@ -275,20 +275,20 @@ sense; інші українські відповіді — лише еквів�
 | **somebody** | хтось |  |  | хтось | grammar-s | none | 2 | A2 | ⚠ uk_meaning_collision: «хтось»: somebody, someone |
 | **someone** | хтось |  |  | хтось | grammar-s | none | 1 | A1 | ⚠ uk_meaning_collision: «хтось»: somebody, someone |
 | **something** | щось |  |  | щось | grammar-s | none | 1 | A1 |  |
-| **theirs** | їхній |  |  | їхній | grammar-t | none | 2 | A2 |  |
-| **them** | їх |  |  | їх | grammar-t | none | 1 | A1 | ⚠ uk_meaning_collision: «їх»: their, them |
+| **theirs** | їхній |  |  | їхній | grammar-t | none | 2 | A2 | ⚠ uk_meaning_collision: «їхній»: their, theirs |
+| **them** | їх |  |  | їх | grammar-t | none | 1 | A1 | ⚠ uk_answer_overlap: «їх»: their, them |
 | **themselves** | себе |  |  | себе | grammar-t | none | 2 | A2 | ⚠ uk_meaning_collision: «себе»: herself, himself, itself, myself, themselves, yourself |
 | **they** | вони |  |  | вони | grammar-t | none | 1 | A1 |  |
 | **us** | нас |  |  | нас | grammar-u | none | 1 | A1 |  |
 | **we** | ми |  |  | ми | grammar-w | none | 1 | A1 |  |
 | **who** | хто |  |  | хто | grammar-w | none | 1 | A1 |  |
 | **whom** | кого |  |  | кого | grammar-w | none | 2 | A2 |  |
-| **yours** | ваш |  |  | ваш | grammar-y | none | 1 | A1 | ⚠ uk_meaning_collision: «ваш»: your, yours |
+| **yours** | твій | ваш |  | твій, ваш (без іменника): This is yours — Це твоє | grammar-y | none | 1 | A1 | ⚠ uk_meaning_collision: «твій»: your, yours; ⚠ uk_answer_overlap: «ваш»: your, yours |
 | **yourself** | себе |  |  | себе | grammar-y | none | 1 | A1 | ⚠ uk_meaning_collision: «себе»: herself, himself, itself, myself, themselves, yourself |
-| **you** | ти |  |  | ти | grammar-y | none | 1 | A1 |  |
+| **you** | ти | ви |  | ти, ви | grammar-y | none | 1 | A1 |  |
 | **although** | хоча |  |  | хоча | grammar-a | none | 2 | A2 |  |
 | **and** | і |  |  | і | grammar-a | none | 1 | A1 |  |
-| **because** | бо |  |  | бо | grammar-b | none | 1 | A1 |  |
+| **because** | тому що | бо |  | тому що, бо | grammar-b | none | 1 | A1 |  |
 | **but** | але |  |  | але | grammar-b | none | 1 | A1 |  |
 | **if** | якщо |  |  | якщо | grammar-i | none | 1 | A1 |  |
 | **or** | або |  |  | або | grammar-o | none | 1 | A1 | ⚠ uk_meaning_collision: «або»: either, or |
@@ -301,13 +301,13 @@ sense; інші українські відповіді — лише еквів�
 | **is** | є |  |  | є | grammar-i | none | 1 | A1 |  |
 | **was** | був |  |  | був | grammar-w | none | 1 | A1 | ⚠ uk_meaning_collision: «був»: been, was |
 | **were** | були |  |  | були | grammar-w | none | 1 | A1 |  |
-| **can** | могти |  |  | могти | grammar-c | none | 1 | A1 |  |
-| **could** | міг би |  |  | міг би | grammar-c | none | 1 | A1 |  |
+| **can** | могти | вміти |  | могти, вміти: I can swim — Я вмію плавати | grammar-c | none | 1 | A1 |  |
+| **could** | міг | могла, міг би |  | міг (минулий час від can); міг би | grammar-c | none | 1 | A1 |  |
 | **have to** | бути змушеним |  |  | бути змушеним, мусити (I have to go — Я мушу йти) | grammar-h | none | 1 | A1 |  |
 | **might** | може (бути) |  |  | може бути, можливо (It might rain — Може піти дощ) | grammar-m | none | 2 | A2 |  |
 | **must** | мусити |  |  | мусити | grammar-m | none | 1 | A1 |  |
 | **shall** | чи (мені / нам) …? (пропозиція) |  |  | у пропозиціях: Shall we go? — Ходімо? Shall I help? — Мені допомогти? | grammar-s | none | 2 | A2 |  |
-| **should** | слід |  |  | слід | grammar-s | none | 1 | A1 |  |
+| **should** | слід | варто |  | слід, варто: You should rest — Тобі варто відпочити | grammar-s | none | 1 | A1 |  |
 | **will** | буде (майбутній час) |  |  | майбутній час: I will go — Я піду; It will rain — Буде дощ | grammar-w | none | 1 | A1 |  |
 | **would** | би |  |  | би: I would like… — Я хотів би… | grammar-w | none | 1 | A1 |  |
 | **did** | зробив |  |  | зробив | grammar-d | none | 1 | A1 |  |
@@ -316,7 +316,7 @@ sense; інші українські відповіді — лише еквів�
 | **doing** | роблячи |  |  | роблячи | grammar-d | none | 1 | A1 |  |
 | **done** | зроблено |  |  | зроблено | grammar-d | none | 2 | A2 |  |
 | **good afternoon** | добрий день |  |  | добрий день | grammar-g | none | 1 | A1 |  |
-| **good morning** | добрий ранок |  |  | добрий ранок | grammar-g | none | 1 | A1 |  |
+| **good morning** | добрий ранок | доброго ранку |  | добрий ранок, доброго ранку | grammar-g | none | 1 | A1 |  |
 | **good night** | на добраніч |  |  | на добраніч | grammar-g | none | 1 | A1 |  |
 | **hey** | гей |  |  | гей | grammar-h | none | 2 | A2 |  |
 | **hi** | привіт |  |  | привіт | grammar-h | none | 1 | A1 |  |

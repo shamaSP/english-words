@@ -140,6 +140,7 @@
   },
   "issues_by_code": {
     "WARN:missing_source_record": 1,
-    "WARN:uk_meaning_collision": 73
+    "WARN:uk_answer_overlap": 4,
+    "WARN:uk_meaning_collision": 69
   }
 }
