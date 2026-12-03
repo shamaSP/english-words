@@ -12,3 +12,18 @@ body {
   padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom)
     env(safe-area-inset-left);
 }
+
+/* План 2.1: екран «Щось зламалося» (AppErrorBoundary). */
+.app-crash {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: var(--space-4);
+}
+.app-crash > * {
+  width: 100%;
+  max-width: 420px;
+  display: grid;
+  gap: var(--space-3);
+  padding: var(--space-5);
+}

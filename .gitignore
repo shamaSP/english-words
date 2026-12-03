@@ -12,3 +12,7 @@ apps/student-web/.generated/
 ops/spikes/spike-a/wrangler.edge.gen.jsonc
 content/enrichment/**/*.media-review.html
 __pycache__/
+
+# Playwright (e2e /demo)
+apps/student-web/test-results/
+apps/student-web/playwright-report/

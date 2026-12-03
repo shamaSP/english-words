@@ -16,7 +16,7 @@ jobs:
   check:
     name: verify · lint · typecheck · test · build
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
 
@@ -45,3 +45,15 @@ jobs:
         run: pnpm --filter @ew/api-worker smoke
       - name: Розмір бандла Worker (dry-run, без доступу до Cloudflare)
         run: pnpm --filter @ew/api-worker deploy:dry
+      # План 2.2 (оцінка 02.12): шлях нового учня в /demo — від профілю до результату перевірки + axe.
+      - name: Браузер для e2e
+        run: pnpm --filter @ew/student-web exec playwright install --with-deps chromium
+      - name: E2E /demo (Playwright + axe)
+        run: pnpm --filter @ew/student-web e2e
+      - name: Звіт e2e при падінні
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: e2e-results
+          path: apps/student-web/test-results/
+          retention-days: 7
