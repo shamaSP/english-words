@@ -129,6 +129,8 @@ export default defineConfig({
     environment: 'jsdom',
     globals: true,
     setupFiles: './src/setupTests.ts',
+    // e2e/ — Playwright (`pnpm e2e`), не Vitest.
+    include: ['src/**/*.test.{ts,tsx}'],
     // DS-08 (D-38): рукописний штрих важчий у jsdom; повні потоки LEARN на CI йдуть ~4 с при ліміті 5 с.
     testTimeout: 10000,
   },
