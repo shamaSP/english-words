@@ -292,8 +292,11 @@ export function QuestionCard({
   picked,
   verdict,
   onAnswer,
+  counter,
 }: {
   q: Omit<FormalQuestion, 'test_cycle_id'>;
+  /** План 2.3: «Питання N з M» — щоб перевірка не здавалась нескінченною. */
+  counter?: { n: number; of: number };
   picked: string | null;
   verdict: TestStepResult['answer']['correctness'] | null;
   onAnswer: (a: { selected_option_id?: string; typed_text?: string; timeout?: boolean }) => void;
@@ -360,7 +363,10 @@ export function QuestionCard({
 
   return (
     <Card className="st-asmt st-asmt__question" seed={700 + (q.question_token.charCodeAt(0) % 50)}>
-      <Text tone="muted">{TITLES[q.exercise_type]}</Text>
+      <Text tone="muted">
+        {counter ? `Питання ${counter.n} з ${counter.of} · ` : ''}
+        {TITLES[q.exercise_type]}
+      </Text>
       {q.time_limit_ms !== null && (
         <ProgressMarker
           value={left}
