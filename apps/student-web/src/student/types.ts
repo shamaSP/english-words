@@ -10,6 +10,8 @@ export interface HomeData {
   greenLeaves: number;
   /** D-45: зіграні слова, що чекають перевірки (READY_FOR_TEST) — лічильник на «Перевірити», не листки. */
   awaitingCheck?: number;
+  /** D-52: обов'язкову десятку дня зараховано (перевірка ≥ 7 з 10). План 2.4: видно й на телефоні. */
+  dayDone?: boolean;
   /** Лише в класному контексті; у Self вивіски немає (DS v1.4 §2.4). */
   classInfo?: { name: string; teacherName: string } | null;
 }
