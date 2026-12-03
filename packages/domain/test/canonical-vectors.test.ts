@@ -176,18 +176,25 @@ describe('ТЗ v1.2 §20.20 canonical test vectors — domain', () => {
   });
 
   // TV-08, TV-18, TV-19, TV-26 (PRACTICE) — packages/application/test/answer-practice.test.ts
-  it.todo('TV-09, TV-25: STATE_VERSION_CONFLICT — application (optimistic state_version)');
+  // TV-09 — @ew/application test/answer-practice.test.ts («TV-09: stale expected_state_version…»), також learning,
+  //   test-cycle, assessment, classroom (ротація посилання зі старою версією) — 409 STATE_VERSION_CONFLICT без мутації.
+  it.todo(
+    'TV-25: approve JoinRequest зі старою версією — режиму вступу з підтвердженням ще немає (N-41)',
+  );
   // TV-10 (за ERRATA E-15), TV-14 — test/assessment.test.ts і @ew/application test/assessment.test.ts (ADR-0010)
   // TV-11 — test/stage-unlock.test.ts
   // TV-12, TV-13 — test/session-scheduler.test.ts
-  it.todo(
-    'TV-15, TV-20: одне Active membership — db partial UNIQUE (доведено в @ew/db) + application 409',
-  );
-  it.todo('TV-16: published content immutable — content versioning');
+  // TV-15, TV-20 — @ew/db test/baseline-ddl.test.ts (partial UNIQUE) + @ew/application test/classroom.test.ts
+  //   «one active class membership»: другий клас → 409 DUPLICATE_ACTIVE_MEMBERSHIP, одночасні вступи → одне Active.
+  // TV-16 — @ew/content-tools test/revise.test.ts: виправлення опублікованого слова = нова версія, стара `deprecated`
+  //   і незмінна, історія не зачеплена (службова ревізія, D-22; черга Draft → review у редакторі — ще немає).
   // TV-17 — test/memory.test.ts (FSRS, ts-fsrs 5.4.2 pinned)
-  it.todo('TV-21: OpenAPI drift блокує CI — contracts');
-  it.todo('TV-22, TV-23, TV-27: event replay / restore drill / outbox — ops + worker');
-  it.todo('TV-24: rotation join credential — application + db');
+  // TV-21 — @ew/contracts test/openapi.test.ts: закомічений docs/api/openapi.json має збігатися з контрактами (CI).
+  it.todo(
+    'TV-22, TV-23, TV-27: event replay / outbox — споживача outbox ще немає; restore drill — workflow штабу',
+  );
+  // TV-24 — @ew/application test/classroom.test.ts «rotation…»: старе посилання → JOIN_CREDENTIAL_REVOKED, нове — той
+  //   самий class_id, членства не змінюються.
   // TV-28 — test/literacy.test.ts
-  it.todo('TV-29: Stage 5 validator FAIL — domain/validators (§25)');
+  it.todo('TV-29: Stage 5 validator FAIL — Stage 5 ще не побудовано (§25)');
 });

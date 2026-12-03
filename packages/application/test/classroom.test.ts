@@ -371,3 +371,64 @@ describe('joinClass (ТЗ §4.3, §5)', () => {
     });
   });
 });
+
+// ТЗ v1.2 §20.20 TV-15, TV-20: в учня не більше одного Active членства в реальному класі (ТЗ §4.4).
+describe('one active class membership (TV-15, TV-20)', () => {
+  async function tokens() {
+    const r = await listTeacherClasses(deps, teacher);
+    if (!r.ok) throw new Error(r.code);
+    const by = (name: string) => r.body.find((c) => c.name === name)!;
+    return {
+      d21: { id: by('Д-21').class_id, token: by('Д-21').join_credential!.join_token },
+      d11: { id: by('Д-11').class_id, token: by('Д-11').join_credential!.join_token },
+    };
+  }
+  const active = async (subject: string) =>
+    (
+      await pg.query<{ class_id: string }>(
+        `SELECT m.class_id FROM class_memberships m JOIN user_profiles u ON u.user_id = m.student_id
+          WHERE u.auth_subject = $1 AND m.state = 'active'`,
+        [subject],
+      )
+    ).rows.map((r) => r.class_id);
+
+  it('a student of Д-21 cannot silently join Д-11: 409, still one active membership', async () => {
+    const t = await tokens();
+    const s = await profile('student', 'one_class_1');
+    expect(
+      await joinClass(deps, {
+        authSubject: s,
+        idempotencyKey: 'one-1a',
+        body: { join_token: t.d21.token },
+      }),
+    ).toMatchObject({ ok: true });
+    expect(
+      await joinClass(deps, {
+        authSubject: s,
+        idempotencyKey: 'one-1b',
+        body: { join_token: t.d11.token },
+      }),
+    ).toMatchObject({ ok: false, code: 'DUPLICATE_ACTIVE_MEMBERSHIP' });
+    expect(await active(s)).toEqual([t.d21.id]);
+  });
+
+  it('two simultaneous joins to different classes: exactly one wins, the other gets a conflict', async () => {
+    const t = await tokens();
+    const s = await profile('student', 'one_class_2');
+    const results = await Promise.all([
+      joinClass(deps, {
+        authSubject: s,
+        idempotencyKey: 'one-2a',
+        body: { join_token: t.d21.token },
+      }),
+      joinClass(deps, {
+        authSubject: s,
+        idempotencyKey: 'one-2b',
+        body: { join_token: t.d11.token },
+      }),
+    ]);
+    expect(results.filter((r) => r.ok)).toHaveLength(1);
+    expect(results.find((r) => !r.ok)).toMatchObject({ ok: false });
+    expect(await active(s)).toHaveLength(1);
+  });
+});
