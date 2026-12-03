@@ -16,6 +16,13 @@ describe('HomeScreen', () => {
     expect(nav.getByRole('link', { name: /Сьогодні 10 нових слів/ })).toBeInTheDocument();
   });
 
+  it('shows the day status as a badge, visible on phones too (plan 2.4, D-52)', () => {
+    const { rerender } = render(<HomeScreen data={fx.home} go={() => {}} />);
+    expect(screen.getByText('Сьогодні 10 нових слів')).toHaveClass('ew-navcard__badge');
+    rerender(<HomeScreen data={{ ...fx.home, dayDone: true }} go={() => {}} />);
+    expect(screen.getByText('День зараховано — можна вчити ще')).toHaveClass('ew-navcard__badge');
+  });
+
   it('shows the class sign only in a class context (DS v1.4 §2.4)', () => {
     const { rerender } = render(<HomeScreen data={fx.home} go={() => {}} />);
     expect(screen.getByText('9-А')).toBeInTheDocument();
