@@ -1,0 +1,15 @@
+{
+  "appId": "app.englishwords.student",
+  "appName": "Вивчення слів",
+  "webDir": "www",
+  "server": {
+    "url": "https://english-words.sshamap.workers.dev",
+    "errorPath": "offline.html",
+    "allowNavigation": ["english-words.sshamap.workers.dev", "*.clerk.accounts.dev"]
+  },
+  "android": {
+    "appendUserAgent": "EnglishWordsAndroid/0.1.0",
+    "allowMixedContent": false,
+    "webContentsDebuggingEnabled": false
+  }
+}

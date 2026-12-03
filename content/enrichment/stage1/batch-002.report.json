@@ -1,0 +1,96 @@
+{
+  "batch_id": "stage1-batch-002",
+  "taxonomy_version": "categories-v1",
+  "items_total": 63,
+  "needs_review": 63,
+  "blocked": 0,
+  "publish_ready": 0,
+  "missing_pictogram": 63,
+  "missing_audio": 63,
+  "missing_translation": 0,
+  "missing_source": 0,
+  "duplicate_candidates": 0,
+  "answer_collisions": {
+    "en": 0,
+    "uk": 0
+  },
+  "coverage": {
+    "by_cefr": {
+      "A1": 25,
+      "A2": 38
+    },
+    "by_difficulty": {
+      "2": 38,
+      "3": 24,
+      "4": 1
+    },
+    "by_image_mode": {
+      "direct": 63
+    },
+    "by_category": {
+      "animals": {
+        "items": 3,
+        "semantic_groups": 3,
+        "max_new_blocks": 0,
+        "launchable": false
+      },
+      "food": {
+        "items": 13,
+        "semantic_groups": 5,
+        "max_new_blocks": 1,
+        "launchable": false
+      },
+      "clothes": {
+        "items": 7,
+        "semantic_groups": 3,
+        "max_new_blocks": 0,
+        "launchable": false
+      },
+      "body": {
+        "items": 7,
+        "semantic_groups": 6,
+        "max_new_blocks": 1,
+        "launchable": false
+      },
+      "home": {
+        "items": 9,
+        "semantic_groups": 5,
+        "max_new_blocks": 1,
+        "launchable": false
+      },
+      "school": {
+        "items": 3,
+        "semantic_groups": 2,
+        "max_new_blocks": 0,
+        "launchable": false
+      },
+      "nature": {
+        "items": 6,
+        "semantic_groups": 5,
+        "max_new_blocks": 1,
+        "launchable": false
+      },
+      "transport": {
+        "items": 4,
+        "semantic_groups": 2,
+        "max_new_blocks": 0,
+        "launchable": false
+      },
+      "play": {
+        "items": 5,
+        "semantic_groups": 4,
+        "max_new_blocks": 0,
+        "launchable": false
+      },
+      "people": {
+        "items": 6,
+        "semantic_groups": 2,
+        "max_new_blocks": 0,
+        "launchable": false
+      }
+    }
+  },
+  "issues_by_code": {
+    "WARN:source_variant_candidates": 1
+  }
+}

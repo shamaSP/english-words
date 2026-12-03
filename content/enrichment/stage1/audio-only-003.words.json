@@ -1,0 +1,2733 @@
+{
+  "batch_id": "audio-only-003",
+  "note": "Абстрактні іменники A1/A2 без зображення: лише озвучка, без публікації й БД. Наголоси в uk — U+0301.",
+  "items": [
+    {
+      "en": "ability",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "зді́бність",
+      "head": "ability",
+      "ipa": "/əˈbɪləti/"
+    },
+    {
+      "en": "accident",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "ава́рія",
+      "head": "accident",
+      "ipa": "/ˈæksɪdənt/"
+    },
+    {
+      "en": "account",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "раху́нок",
+      "head": "account",
+      "ipa": "/əˈkaʊnt/"
+    },
+    {
+      "en": "act",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "вчи́нок",
+      "head": "act",
+      "ipa": "/ækt/"
+    },
+    {
+      "en": "action",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "дія́",
+      "head": "action",
+      "ipa": "/ˈækʃn/"
+    },
+    {
+      "en": "activity",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "за́няття",
+      "head": "activity",
+      "ipa": "/ækˈtɪvəti/"
+    },
+    {
+      "en": "addition",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "додава́ння",
+      "head": "addition",
+      "ipa": "/əˈdɪʃn/"
+    },
+    {
+      "en": "address",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "а́дреса",
+      "head": "address",
+      "ipa": "/əˈdres/"
+    },
+    {
+      "en": "adjective",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "прикме́тник",
+      "head": "adjective",
+      "ipa": "/ˈædʒɪktɪv/"
+    },
+    {
+      "en": "advantage",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "перева́га",
+      "head": "advantage",
+      "ipa": "/ədˈvɑːntɪdʒ/"
+    },
+    {
+      "en": "adventure",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "при́года",
+      "head": "adventure",
+      "ipa": "/ədˈventʃə/"
+    },
+    {
+      "en": "advertisement",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "рекла́ма",
+      "head": "advertisement",
+      "ipa": "/ədˈvɜːtɪsmənt/"
+    },
+    {
+      "en": "advertising",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "рекла́мування",
+      "head": "advertising",
+      "ipa": "/ˈædvətaɪzɪŋ/"
+    },
+    {
+      "en": "advice",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "пора́да",
+      "head": "advice",
+      "ipa": "/ədˈvaɪs/"
+    },
+    {
+      "en": "affair",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "спра́ва",
+      "head": "affair",
+      "ipa": "/əˈfeə/"
+    },
+    {
+      "en": "age",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "ві́к",
+      "head": "age",
+      "ipa": "/eɪdʒ/"
+    },
+    {
+      "en": "agency",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "аге́нтство",
+      "head": "agency",
+      "ipa": "/ˈeɪdʒənsi/"
+    },
+    {
+      "en": "agent",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "аге́нт",
+      "head": "agent",
+      "ipa": "/ˈeɪdʒənt/"
+    },
+    {
+      "en": "air",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "пові́тря",
+      "head": "air",
+      "ipa": "/eə/"
+    },
+    {
+      "en": "aisle",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "прохі́д",
+      "head": "aisle",
+      "ipa": "/aɪl/"
+    },
+    {
+      "en": "alarm",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "трево́га",
+      "head": "alarm",
+      "ipa": "/əˈlɑːm/"
+    },
+    {
+      "en": "ambition",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "амбі́ція",
+      "head": "ambition",
+      "ipa": "/æmˈbɪʃn/"
+    },
+    {
+      "en": "amusement",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "розва́га",
+      "head": "amusement",
+      "ipa": "/əˈmjuːzmənt/"
+    },
+    {
+      "en": "ancestor",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "пре́док",
+      "head": "ancestor",
+      "ipa": "/ˈænsestə/"
+    },
+    {
+      "en": "anniversary",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "рі́чниця",
+      "head": "anniversary",
+      "ipa": "/ˌænɪˈvɜːsəri/"
+    },
+    {
+      "en": "answer",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "відпові́дь",
+      "head": "answer",
+      "ipa": "/ˈɑːnsə/"
+    },
+    {
+      "en": "appearance",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "зо́внішність",
+      "head": "appearance",
+      "ipa": "/əˈpɪərəns/"
+    },
+    {
+      "en": "appointment",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "зу́стріч",
+      "head": "appointment",
+      "ipa": "/əˈpɔɪntmənt/"
+    },
+    {
+      "en": "architecture",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "архітекту́ра",
+      "head": "architecture",
+      "ipa": "/ˈɑːkɪtektʃə/"
+    },
+    {
+      "en": "area",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "ді́лянка",
+      "head": "area",
+      "ipa": "/ˈeəriə/"
+    },
+    {
+      "en": "argument",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "супере́чка",
+      "head": "argument",
+      "ipa": "/ˈɑːɡjumənt/"
+    },
+    {
+      "en": "art",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "мисте́цтво",
+      "head": "art",
+      "ipa": "/ɑːt/"
+    },
+    {
+      "en": "article",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "стат́тя",
+      "head": "article",
+      "ipa": "/ˈɑːtɪkl/"
+    },
+    {
+      "en": "association",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "асоціа́ція",
+      "head": "association",
+      "ipa": "/əˌsəʊsiˈeɪʃn/"
+    },
+    {
+      "en": "atom",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "а́том",
+      "head": "atom",
+      "ipa": "/ˈætəm/"
+    },
+    {
+      "en": "attack",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "на́пад",
+      "head": "attack",
+      "ipa": "/əˈtæk/"
+    },
+    {
+      "en": "attempt",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "спро́ба",
+      "head": "attempt",
+      "ipa": "/əˈtempt/"
+    },
+    {
+      "en": "attention",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "ува́га",
+      "head": "attention",
+      "ipa": "/əˈtenʃn/"
+    },
+    {
+      "en": "attitude",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "став́лення",
+      "head": "attitude",
+      "ipa": "/ˈætɪtjuːd/"
+    },
+    {
+      "en": "audience",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "гля́дачі",
+      "head": "audience",
+      "ipa": "/ˈɔːdiəns/"
+    },
+    {
+      "en": "average",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "сере́днє",
+      "head": "average",
+      "ipa": "/ˈævərɪdʒ/"
+    },
+    {
+      "en": "award",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "нагоро́да",
+      "head": "award",
+      "ipa": "/əˈwɔːd/"
+    },
+    {
+      "en": "back",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "спина́",
+      "head": "back",
+      "ipa": "/bæk/"
+    },
+    {
+      "en": "background",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "тло",
+      "head": "background",
+      "ipa": "/ˈbækɡraʊnd/"
+    },
+    {
+      "en": "badminton",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "бадмі́нтон",
+      "head": "badminton",
+      "ipa": "/ˈbædmɪntən/"
+    },
+    {
+      "en": "band",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "гурт",
+      "head": "band",
+      "ipa": "/bænd/"
+    },
+    {
+      "en": "banking",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "ба́нківська спра́ва",
+      "head": "banking",
+      "ipa": "/ˈbæŋkɪŋ/"
+    },
+    {
+      "en": "bargain",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "вигі́дна ку́півля",
+      "head": "bargain",
+      "ipa": "/ˈbɑːɡən/"
+    },
+    {
+      "en": "base",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "осно́ва",
+      "head": "base",
+      "ipa": "/beɪs/"
+    },
+    {
+      "en": "batch",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "па́ртія",
+      "head": "batch",
+      "ipa": "/bætʃ/"
+    },
+    {
+      "en": "beauty",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "красота́",
+      "head": "beauty",
+      "ipa": "/ˈbjuːti/"
+    },
+    {
+      "en": "beer",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "пи́во",
+      "head": "beer",
+      "ipa": "/bɪə/"
+    },
+    {
+      "en": "beginner",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "поча́тківець",
+      "head": "beginner",
+      "ipa": "/bɪˈɡɪnə/"
+    },
+    {
+      "en": "beginning",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "поча́ток",
+      "head": "beginning",
+      "ipa": "/bɪˈɡɪnɪŋ/"
+    },
+    {
+      "en": "behaviour",
+      "us": ["behavior"],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "пово́дка",
+      "head": "behaviour",
+      "ipa": "/bɪˈheɪvjə/"
+    },
+    {
+      "en": "being",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "істо́та",
+      "head": "being",
+      "ipa": "/ˈbiːɪŋ/"
+    },
+    {
+      "en": "bill",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "раху́нок",
+      "head": "bill",
+      "ipa": "/bɪl/"
+    },
+    {
+      "en": "birth",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "наро́дження",
+      "head": "birth",
+      "ipa": "/bɜːθ/"
+    },
+    {
+      "en": "bit",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "шматоче́к",
+      "head": "bit",
+      "ipa": "/bɪt/"
+    },
+    {
+      "en": "bloom",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "цвіт",
+      "head": "bloom",
+      "ipa": "/bluːm/"
+    },
+    {
+      "en": "blow",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "уда́р",
+      "head": "blow",
+      "ipa": "/bləʊ/"
+    },
+    {
+      "en": "bonus",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "бо́нус",
+      "head": "bonus",
+      "ipa": "/ˈbəʊnəs/"
+    },
+    {
+      "en": "bottom",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "низ",
+      "head": "bottom",
+      "ipa": "/ˈbɒtəm/"
+    },
+    {
+      "en": "brainstorm",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "моза́ковий штурм",
+      "head": "brainstorm",
+      "ipa": "/ˈbreɪnstɔːm/"
+    },
+    {
+      "en": "brand",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "ма́рка",
+      "head": "brand",
+      "ipa": "/brænd/"
+    },
+    {
+      "en": "break",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "перери́в",
+      "head": "break",
+      "ipa": "/breɪk/"
+    },
+    {
+      "en": "budget",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "бюдже́т",
+      "head": "budget",
+      "ipa": "/ˈbʌdʒɪt/"
+    },
+    {
+      "en": "business",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "бі́знес",
+      "head": "business",
+      "ipa": "/ˈbɪznəs/"
+    },
+    {
+      "en": "bye",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "бува́й",
+      "head": "bye",
+      "ipa": "/baɪ/"
+    },
+    {
+      "en": "call",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "дзвіно́к",
+      "head": "call",
+      "ipa": "/kɔːl/"
+    },
+    {
+      "en": "campus",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "ка́мпус",
+      "head": "campus",
+      "ipa": "/ˈkæmpəs/"
+    },
+    {
+      "en": "capital",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "столи́ця",
+      "head": "capital",
+      "ipa": "/ˈkæpɪtl/"
+    },
+    {
+      "en": "capital letter",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "вели́ка лі́тера",
+      "head": "capital letter",
+      "ipa": "/ˌkæpɪtl ˈletə/"
+    },
+    {
+      "en": "care",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "турбо́та",
+      "head": "care",
+      "ipa": "/keə/"
+    },
+    {
+      "en": "case",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "ви́падок",
+      "head": "case",
+      "ipa": "/keɪs/"
+    },
+    {
+      "en": "celebration",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "святкува́ння",
+      "head": "celebration",
+      "ipa": "/ˌselɪˈbreɪʃn/"
+    },
+    {
+      "en": "centre",
+      "us": ["center"],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "це́нтр",
+      "head": "centre",
+      "ipa": "/ˈsentə/"
+    },
+    {
+      "en": "century",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "століття́",
+      "head": "century",
+      "ipa": "/ˈsentʃəri/"
+    },
+    {
+      "en": "chairman",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "голова́",
+      "head": "chairman",
+      "ipa": "/ˈtʃeəmən/"
+    },
+    {
+      "en": "challenge",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "ви́клик",
+      "head": "challenge",
+      "ipa": "/ˈtʃælɪndʒ/"
+    },
+    {
+      "en": "champagne",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "шампа́нське",
+      "head": "champagne",
+      "ipa": "/ʃæmˈpeɪn/"
+    },
+    {
+      "en": "championship",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "чемпіона́т",
+      "head": "championship",
+      "ipa": "/ˈtʃæmpiənʃɪp/"
+    },
+    {
+      "en": "chance",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "шанс",
+      "head": "chance",
+      "ipa": "/tʃɑːns/"
+    },
+    {
+      "en": "change",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "змі́на",
+      "head": "change",
+      "ipa": "/tʃeɪndʒ/"
+    },
+    {
+      "en": "chapter",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "розді́л",
+      "head": "chapter",
+      "ipa": "/ˈtʃæptə/"
+    },
+    {
+      "en": "character",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "персона́ж",
+      "head": "character",
+      "ipa": "/ˈkærəktə/"
+    },
+    {
+      "en": "chart",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "діагра́ма",
+      "head": "chart",
+      "ipa": "/tʃɑːt/"
+    },
+    {
+      "en": "check",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "перевірка́",
+      "head": "check",
+      "ipa": "/tʃek/"
+    },
+    {
+      "en": "cheque",
+      "us": ["check"],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "чек",
+      "head": "cheque",
+      "ipa": "/tʃek/"
+    },
+    {
+      "en": "childhood",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "дитинство́",
+      "head": "childhood",
+      "ipa": "/ˈtʃaɪldhʊd/"
+    },
+    {
+      "en": "chirp",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "цвіркоті́ння",
+      "head": "chirp",
+      "ipa": "/tʃɜːp/"
+    },
+    {
+      "en": "choice",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "ви́бір",
+      "head": "choice",
+      "ipa": "/tʃɔɪs/"
+    },
+    {
+      "en": "cigarette",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "цига́рка",
+      "head": "cigarette",
+      "ipa": "/ˌsɪɡəˈret/"
+    },
+    {
+      "en": "classical music",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "класи́чна му́зика",
+      "head": "classical music",
+      "ipa": "/ˌklæsɪkl ˈmjuːzɪk/"
+    },
+    {
+      "en": "club",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "клу́б",
+      "head": "club",
+      "ipa": "/klʌb/"
+    },
+    {
+      "en": "clue",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "підка́зка",
+      "head": "clue",
+      "ipa": "/kluː/"
+    },
+    {
+      "en": "code",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "код",
+      "head": "code",
+      "ipa": "/kəʊd/"
+    },
+    {
+      "en": "cold",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "застуда́",
+      "head": "cold",
+      "ipa": "/kəʊld/"
+    },
+    {
+      "en": "collection",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "колекці́я",
+      "head": "collection",
+      "ipa": "/kəˈlekʃn/"
+    },
+    {
+      "en": "colour",
+      "us": ["color"],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "ко́лір",
+      "head": "colour",
+      "ipa": "/ˈkʌlə/"
+    },
+    {
+      "en": "column",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "сто́впчик",
+      "head": "column",
+      "ipa": "/ˈkɒləm/"
+    },
+    {
+      "en": "commitment",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "зобов'я́зання",
+      "head": "commitment",
+      "ipa": "/kəˈmɪtmənt/"
+    },
+    {
+      "en": "committee",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "коміте́т",
+      "head": "committee",
+      "ipa": "/kəˈmɪti/"
+    },
+    {
+      "en": "communication",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "спілкува́ння",
+      "head": "communication",
+      "ipa": "/kəˌmjuːnɪˈkeɪʃn/"
+    },
+    {
+      "en": "company",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "компа́нія",
+      "head": "company",
+      "ipa": "/ˈkʌmpəni/"
+    },
+    {
+      "en": "comparative",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "порівня́льний сту́пінь",
+      "head": "comparative",
+      "ipa": "/kəmˈpærətɪv/"
+    },
+    {
+      "en": "competition",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "змага́ння",
+      "head": "competition",
+      "ipa": "/ˌkɒmpəˈtɪʃn/"
+    },
+    {
+      "en": "complaint",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "ска́рга",
+      "head": "complaint",
+      "ipa": "/kəmˈpleɪnt/"
+    },
+    {
+      "en": "concern",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "турбо́та",
+      "head": "concern",
+      "ipa": "/kənˈsɜːn/"
+    },
+    {
+      "en": "condition",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "умо́ва",
+      "head": "condition",
+      "ipa": "/kənˈdɪʃn/"
+    },
+    {
+      "en": "consequence",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "на́слідок",
+      "head": "consequence",
+      "ipa": "/ˈkɒnsɪkwəns/"
+    },
+    {
+      "en": "contact",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "конта́кт",
+      "head": "contact",
+      "ipa": "/ˈkɒntækt/"
+    },
+    {
+      "en": "context",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "конте́кст",
+      "head": "context",
+      "ipa": "/ˈkɒntekst/"
+    },
+    {
+      "en": "continent",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "матери́к",
+      "head": "continent",
+      "ipa": "/ˈkɒntɪnənt/"
+    },
+    {
+      "en": "contrast",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "контра́ст",
+      "head": "contrast",
+      "ipa": "/ˈkɒntrɑːst/"
+    },
+    {
+      "en": "control",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "контро́ль",
+      "head": "control",
+      "ipa": "/kənˈtrəʊl/"
+    },
+    {
+      "en": "convenience",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "зру́чність",
+      "head": "convenience",
+      "ipa": "/kənˈviːniəns/"
+    },
+    {
+      "en": "conversation",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "розмо́ва",
+      "head": "conversation",
+      "ipa": "/ˌkɒnvəˈseɪʃn/"
+    },
+    {
+      "en": "copy",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "ко́пія",
+      "head": "copy",
+      "ipa": "/ˈkɒpi/"
+    },
+    {
+      "en": "corner",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "ку́ток",
+      "head": "corner",
+      "ipa": "/ˈkɔːnə/"
+    },
+    {
+      "en": "cost",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "вартість́",
+      "head": "cost",
+      "ipa": "/kɒst/"
+    },
+    {
+      "en": "country",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "краї́на",
+      "head": "country",
+      "ipa": "/ˈkʌntri/"
+    },
+    {
+      "en": "course",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "курс",
+      "head": "course",
+      "ipa": "/kɔːs/"
+    },
+    {
+      "en": "cover",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "обкла́динка",
+      "head": "cover",
+      "ipa": "/ˈkʌvə/"
+    },
+    {
+      "en": "creativity",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "твори́сть",
+      "head": "creativity",
+      "ipa": "/ˌkriːeɪˈtɪvəti/"
+    },
+    {
+      "en": "creature",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "істо́та",
+      "head": "creature",
+      "ipa": "/ˈkriːtʃə/"
+    },
+    {
+      "en": "credit",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "креди́т",
+      "head": "credit",
+      "ipa": "/ˈkredɪt/"
+    },
+    {
+      "en": "crisp",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "чи́пси",
+      "head": "crisp",
+      "ipa": "/krɪsp/"
+    },
+    {
+      "en": "cross",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "хрест",
+      "head": "cross",
+      "ipa": "/krɒs/"
+    },
+    {
+      "en": "culture",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "культу́ра",
+      "head": "culture",
+      "ipa": "/ˈkʌltʃə/"
+    },
+    {
+      "en": "curse",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "прокля́ття",
+      "head": "curse",
+      "ipa": "/kɜːs/"
+    },
+    {
+      "en": "custom",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "зви́чай",
+      "head": "custom",
+      "ipa": "/ˈkʌstəm/"
+    },
+    {
+      "en": "danger",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "небезпе́ка",
+      "head": "danger",
+      "ipa": "/ˈdeɪndʒə/"
+    },
+    {
+      "en": "date",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "да́та",
+      "head": "date",
+      "ipa": "/deɪt/"
+    },
+    {
+      "en": "day",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "день",
+      "head": "day",
+      "ipa": "/deɪ/"
+    },
+    {
+      "en": "deal",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "уго́да",
+      "head": "deal",
+      "ipa": "/diːl/"
+    },
+    {
+      "en": "death",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "смерть",
+      "head": "death",
+      "ipa": "/deθ/"
+    },
+    {
+      "en": "debate",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "деба́ти",
+      "head": "debate",
+      "ipa": "/dɪˈbeɪt/"
+    },
+    {
+      "en": "degree",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "сту́пінь",
+      "head": "degree",
+      "ipa": "/dɪˈɡriː/"
+    },
+    {
+      "en": "delay",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "затри́мка",
+      "head": "delay",
+      "ipa": "/dɪˈleɪ/"
+    },
+    {
+      "en": "description",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "опи́с",
+      "head": "description",
+      "ipa": "/dɪˈskrɪpʃn/"
+    },
+    {
+      "en": "design",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "диза́йн",
+      "head": "design",
+      "ipa": "/dɪˈzaɪn/"
+    },
+    {
+      "en": "detail",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "дета́ль",
+      "head": "detail",
+      "ipa": "/ˈdiːteɪl/"
+    },
+    {
+      "en": "diet",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "дієта́",
+      "head": "diet",
+      "ipa": "/ˈdaɪət/"
+    },
+    {
+      "en": "difference",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "ві́дмінність",
+      "head": "difference",
+      "ipa": "/ˈdɪfrəns/"
+    },
+    {
+      "en": "difficulty",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "тру́днощі",
+      "head": "difficulty",
+      "ipa": "/ˈdɪfɪkəlti/"
+    },
+    {
+      "en": "dig",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "копа́ння",
+      "head": "dig",
+      "ipa": "/dɪɡ/"
+    },
+    {
+      "en": "direction",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "напря́мок",
+      "head": "direction",
+      "ipa": "/dəˈrekʃn/"
+    },
+    {
+      "en": "disadvantage",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "недолі́к",
+      "head": "disadvantage",
+      "ipa": "/ˌdɪsədˈvɑːntɪdʒ/"
+    },
+    {
+      "en": "disco",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "диско́тека",
+      "head": "disco",
+      "ipa": "/ˈdɪskəʊ/"
+    },
+    {
+      "en": "discussion",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "обгово́рення",
+      "head": "discussion",
+      "ipa": "/dɪˈskʌʃn/"
+    },
+    {
+      "en": "dislike",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "неприє́мність",
+      "head": "dislike",
+      "ipa": "/dɪsˈlaɪk/"
+    },
+    {
+      "en": "doubt",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "сумні́в",
+      "head": "doubt",
+      "ipa": "/daʊt/"
+    },
+    {
+      "en": "drama",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "дра́ма",
+      "head": "drama",
+      "ipa": "/ˈdrɑːmə/"
+    },
+    {
+      "en": "draw",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "нічия́",
+      "head": "draw",
+      "ipa": "/drɔː/"
+    },
+    {
+      "en": "drink",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "напі́й",
+      "head": "drink",
+      "ipa": "/drɪŋk/"
+    },
+    {
+      "en": "driving licence",
+      "us": ["driver license"],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "водії́вські права́",
+      "head": "driving licence",
+      "ipa": "/ˈdraɪvɪŋ ˌlaɪsns/"
+    },
+    {
+      "en": "drug",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "ліки́",
+      "head": "drug",
+      "ipa": "/drʌɡ/"
+    },
+    {
+      "en": "earth",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "Земля́",
+      "head": "earth",
+      "ipa": "/ɜːθ/"
+    },
+    {
+      "en": "east",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "схід",
+      "head": "east",
+      "ipa": "/iːst/"
+    },
+    {
+      "en": "education",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "осві́та",
+      "head": "education",
+      "ipa": "/ˌedʒuˈkeɪʃn/"
+    },
+    {
+      "en": "effect",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "ефе́кт",
+      "head": "effect",
+      "ipa": "/ɪˈfekt/"
+    },
+    {
+      "en": "effort",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "зу́силля",
+      "head": "effort",
+      "ipa": "/ˈefət/"
+    },
+    {
+      "en": "email",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "електро́нна по́шта",
+      "head": "email",
+      "ipa": "/ˈiːmeɪl/"
+    },
+    {
+      "en": "emergency",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "надзвича́йна ситуа́ція",
+      "head": "emergency",
+      "ipa": "/ɪˈmɜːdʒənsi/"
+    },
+    {
+      "en": "end",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "кіне́ць",
+      "head": "end",
+      "ipa": "/end/"
+    },
+    {
+      "en": "ending",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "закі́нчення",
+      "head": "ending",
+      "ipa": "/ˈendɪŋ/"
+    },
+    {
+      "en": "entertainment",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "розва́га",
+      "head": "entertainment",
+      "ipa": "/ˌentəˈteɪnmənt/"
+    },
+    {
+      "en": "entrance",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "вхід",
+      "head": "entrance",
+      "ipa": "/ˈentrəns/"
+    },
+    {
+      "en": "envy",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "за́здрість",
+      "head": "envy",
+      "ipa": "/ˈenvi/"
+    },
+    {
+      "en": "episode",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "се́рія",
+      "head": "episode",
+      "ipa": "/ˈepɪsəʊd/"
+    },
+    {
+      "en": "error",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "поми́лка",
+      "head": "error",
+      "ipa": "/ˈerə/"
+    },
+    {
+      "en": "escape",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "втеча́",
+      "head": "escape",
+      "ipa": "/ɪˈskeɪp/"
+    },
+    {
+      "en": "essay",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "есе́",
+      "head": "essay",
+      "ipa": "/ˈeseɪ/"
+    },
+    {
+      "en": "event",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "поді́я",
+      "head": "event",
+      "ipa": "/ɪˈvent/"
+    },
+    {
+      "en": "evidence",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "дока́з",
+      "head": "evidence",
+      "ipa": "/ˈevɪdəns/"
+    },
+    {
+      "en": "exam",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "іспи́т",
+      "head": "exam",
+      "ipa": "/ɪɡˈzæm/"
+    },
+    {
+      "en": "example",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "прикла́д",
+      "head": "example",
+      "ipa": "/ɪɡˈzɑːmpl/"
+    },
+    {
+      "en": "exchange",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "обмі́н",
+      "head": "exchange",
+      "ipa": "/ɪksˈtʃeɪndʒ/"
+    },
+    {
+      "en": "excuse",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "виправдання́",
+      "head": "excuse",
+      "ipa": "/ɪkˈskjuːs/"
+    },
+    {
+      "en": "exhibition",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "виста́вка",
+      "head": "exhibition",
+      "ipa": "/ˌeksɪˈbɪʃn/"
+    },
+    {
+      "en": "experience",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "до́свід",
+      "head": "experience",
+      "ipa": "/ɪkˈspɪəriəns/"
+    },
+    {
+      "en": "expert",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "екс́перт",
+      "head": "expert",
+      "ipa": "/ˈekspɜːt/"
+    },
+    {
+      "en": "explanation",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "поя́снення",
+      "head": "explanation",
+      "ipa": "/ˌekspləˈneɪʃn/"
+    },
+    {
+      "en": "express",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "екс́прес",
+      "head": "express",
+      "ipa": "/ɪkˈspres/"
+    },
+    {
+      "en": "expression",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "вира́з",
+      "head": "expression",
+      "ipa": "/ɪkˈspreʃn/"
+    },
+    {
+      "en": "fact",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "факт",
+      "head": "fact",
+      "ipa": "/fækt/"
+    },
+    {
+      "en": "fan",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "шану́вальник",
+      "head": "fan",
+      "ipa": "/fæn/"
+    },
+    {
+      "en": "fare",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "вартість́ проїзду",
+      "head": "fare",
+      "ipa": "/feə/"
+    },
+    {
+      "en": "fashion",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "мо́да",
+      "head": "fashion",
+      "ipa": "/ˈfæʃn/"
+    },
+    {
+      "en": "fault",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "ви́на",
+      "head": "fault",
+      "ipa": "/fɔːlt/"
+    },
+    {
+      "en": "favour",
+      "us": ["favor"],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "прохання́",
+      "head": "favour",
+      "ipa": "/ˈfeɪvə/"
+    },
+    {
+      "en": "favourite",
+      "us": ["favorite"],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "улю́бленець",
+      "head": "favourite",
+      "ipa": "/ˈfeɪvərɪt/"
+    },
+    {
+      "en": "fear",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "страх",
+      "head": "fear",
+      "ipa": "/fɪə/"
+    },
+    {
+      "en": "feature",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "ри́са",
+      "head": "feature",
+      "ipa": "/ˈfiːtʃə/"
+    },
+    {
+      "en": "fee",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "пла́та",
+      "head": "fee",
+      "ipa": "/fiː/"
+    },
+    {
+      "en": "feed",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "годува́ння",
+      "head": "feed",
+      "ipa": "/fiːd/"
+    },
+    {
+      "en": "feel",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "відчуття́",
+      "head": "feel",
+      "ipa": "/fiːl/"
+    },
+    {
+      "en": "feeling",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "почуття́",
+      "head": "feeling",
+      "ipa": "/ˈfiːlɪŋ/"
+    },
+    {
+      "en": "fever",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "гаря́чка",
+      "head": "fever",
+      "ipa": "/ˈfiːvə/"
+    },
+    {
+      "en": "fiction",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "вигаданий твір",
+      "head": "fiction",
+      "ipa": "/ˈfɪkʃn/"
+    },
+    {
+      "en": "fighter",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "бо́єць",
+      "head": "fighter",
+      "ipa": "/ˈfaɪtə/"
+    },
+    {
+      "en": "figure",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "фігу́ра",
+      "head": "figure",
+      "ipa": "/ˈfɪɡə/"
+    },
+    {
+      "en": "file",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "файл",
+      "head": "file",
+      "ipa": "/faɪl/"
+    },
+    {
+      "en": "final",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "фіна́л",
+      "head": "final",
+      "ipa": "/ˈfaɪnl/"
+    },
+    {
+      "en": "finish",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "фі́ніш",
+      "head": "finish",
+      "ipa": "/ˈfɪnɪʃ/"
+    },
+    {
+      "en": "first name",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "і́м'я",
+      "head": "first name",
+      "ipa": "/ˈfɜːst neɪm/"
+    },
+    {
+      "en": "fix",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "скрутне стано́вище",
+      "head": "fix",
+      "ipa": "/fɪks/"
+    },
+    {
+      "en": "flight",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "переліт",
+      "head": "flight",
+      "ipa": "/flaɪt/"
+    },
+    {
+      "en": "float",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "поплаво́к",
+      "head": "float",
+      "ipa": "/fləʊt/"
+    },
+    {
+      "en": "fly",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "му́ха",
+      "head": "fly",
+      "ipa": "/flaɪ/"
+    },
+    {
+      "en": "fool",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "ду́рень",
+      "head": "fool",
+      "ipa": "/fuːl/"
+    },
+    {
+      "en": "force",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "си́ла",
+      "head": "force",
+      "ipa": "/fɔːs/"
+    },
+    {
+      "en": "form",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "фо́рма",
+      "head": "form",
+      "ipa": "/fɔːm/"
+    },
+    {
+      "en": "fortune",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "до́ля",
+      "head": "fortune",
+      "ipa": "/ˈfɔːtʃuːn/"
+    },
+    {
+      "en": "freedom",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "свобо́да",
+      "head": "freedom",
+      "ipa": "/ˈfriːdəm/"
+    },
+    {
+      "en": "friendship",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "дру́жба",
+      "head": "friendship",
+      "ipa": "/ˈfrendʃɪp/"
+    },
+    {
+      "en": "front",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "пере́д",
+      "head": "front",
+      "ipa": "/frʌnt/"
+    },
+    {
+      "en": "fry",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "смажена́ стра́ва",
+      "head": "fry",
+      "ipa": "/fraɪ/"
+    },
+    {
+      "en": "fun",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "заба́ва",
+      "head": "fun",
+      "ipa": "/fʌn/"
+    },
+    {
+      "en": "future",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "майбу́тнє",
+      "head": "future",
+      "ipa": "/ˈfjuːtʃə/"
+    },
+    {
+      "en": "gallery",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "гале́рея",
+      "head": "gallery",
+      "ipa": "/ˈɡæləri/"
+    },
+    {
+      "en": "gas",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "газ",
+      "head": "gas",
+      "ipa": "/ɡæs/"
+    },
+    {
+      "en": "gender",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "стать",
+      "head": "gender",
+      "ipa": "/ˈdʒendə/"
+    },
+    {
+      "en": "generation",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "поколі́ння",
+      "head": "generation",
+      "ipa": "/ˌdʒenəˈreɪʃn/"
+    },
+    {
+      "en": "goal",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "мета́",
+      "head": "goal",
+      "ipa": "/ɡəʊl/"
+    },
+    {
+      "en": "government",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "уря́д",
+      "head": "government",
+      "ipa": "/ˈɡʌvənmənt/"
+    },
+    {
+      "en": "grace",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "гра́ція",
+      "head": "grace",
+      "ipa": "/ɡreɪs/"
+    },
+    {
+      "en": "grade",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "оці́нка",
+      "head": "grade",
+      "ipa": "/ɡreɪd/"
+    },
+    {
+      "en": "grammar",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "грама́тика",
+      "head": "grammar",
+      "ipa": "/ˈɡræmə/"
+    },
+    {
+      "en": "group",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "гру́па",
+      "head": "group",
+      "ipa": "/ɡruːp/"
+    },
+    {
+      "en": "guidebook",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "путівни́к",
+      "head": "guidebook",
+      "ipa": "/ˈɡaɪdbʊk/"
+    },
+    {
+      "en": "gun",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "пістоле́т",
+      "head": "gun",
+      "ipa": "/ɡʌn/"
+    },
+    {
+      "en": "habit",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "зви́чка",
+      "head": "habit",
+      "ipa": "/ˈhæbɪt/"
+    },
+    {
+      "en": "half",
+      "us": [],
+      "pos": "determiner",
+      "cefr": "A2",
+      "uk": "полови́на",
+      "head": "half",
+      "ipa": "/hɑːf/"
+    },
+    {
+      "en": "happiness",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "щастя́",
+      "head": "happiness",
+      "ipa": "/ˈhæpinəs/"
+    },
+    {
+      "en": "harmony",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "гармо́нія",
+      "head": "harmony",
+      "ipa": "/ˈhɑːməni/"
+    },
+    {
+      "en": "harvest",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "врожа́й",
+      "head": "harvest",
+      "ipa": "/ˈhɑːvɪst/"
+    },
+    {
+      "en": "health",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "здоро́в'я",
+      "head": "health",
+      "ipa": "/helθ/"
+    },
+    {
+      "en": "heating",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "опа́лення",
+      "head": "heating",
+      "ipa": "/ˈhiːtɪŋ/"
+    },
+    {
+      "en": "hello",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "вітання́",
+      "head": "hello",
+      "ipa": "/həˈləʊ/"
+    },
+    {
+      "en": "help",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "допомо́га",
+      "head": "help",
+      "ipa": "/help/"
+    },
+    {
+      "en": "hero",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "геро́й",
+      "head": "hero",
+      "ipa": "/ˈhɪərəʊ/"
+    },
+    {
+      "en": "high school",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "ста́рша шко́ла",
+      "head": "high school",
+      "ipa": "/ˈhaɪ skuːl/"
+    },
+    {
+      "en": "hip hop",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "хіп-хо́п",
+      "head": "hip hop",
+      "ipa": "/ˈhɪp hɒp/"
+    },
+    {
+      "en": "history",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "істо́рія",
+      "head": "history",
+      "ipa": "/ˈhɪstri/"
+    },
+    {
+      "en": "hobby",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "хо́бі",
+      "head": "hobby",
+      "ipa": "/ˈhɒbi/"
+    },
+    {
+      "en": "hold",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "захо́плення",
+      "head": "hold",
+      "ipa": "/həʊld/"
+    },
+    {
+      "en": "home",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "дім",
+      "head": "home",
+      "ipa": "/həʊm/"
+    },
+    {
+      "en": "hometown",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "рі́дне мі́сто",
+      "head": "hometown",
+      "ipa": "/ˈhəʊmtaʊn/"
+    },
+    {
+      "en": "honour",
+      "us": ["honor"],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "честь",
+      "head": "honour",
+      "ipa": "/ˈɒnə/"
+    },
+    {
+      "en": "hope",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "надія́",
+      "head": "hope",
+      "ipa": "/həʊp/"
+    },
+    {
+      "en": "horror",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "жах",
+      "head": "horror",
+      "ipa": "/ˈhɒrə/"
+    },
+    {
+      "en": "host",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "госпо́дар",
+      "head": "host",
+      "ipa": "/həʊst/"
+    },
+    {
+      "en": "hurry",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "по́спіх",
+      "head": "hurry",
+      "ipa": "/ˈhʌri/"
+    },
+    {
+      "en": "ID",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "посві́дчення осо́би",
+      "head": "ID",
+      "ipa": "/ˌaɪ ˈdiː/"
+    },
+    {
+      "en": "ID card",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "посві́дчення осо́би",
+      "head": "ID card",
+      "ipa": "/ˌaɪ ˈdiː kɑːd/"
+    },
+    {
+      "en": "idea",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "іде́я",
+      "head": "idea",
+      "ipa": "/aɪˈdɪə/"
+    },
+    {
+      "en": "image",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "зобра́ження",
+      "head": "image",
+      "ipa": "/ˈɪmɪdʒ/"
+    },
+    {
+      "en": "imagination",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "уя́ва",
+      "head": "imagination",
+      "ipa": "/ɪˌmædʒɪˈneɪʃn/"
+    },
+    {
+      "en": "impact",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "вплив",
+      "head": "impact",
+      "ipa": "/ˈɪmpækt/"
+    },
+    {
+      "en": "importance",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "ва́жливість",
+      "head": "importance",
+      "ipa": "/ɪmˈpɔːtns/"
+    },
+    {
+      "en": "independence",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "незале́жність",
+      "head": "independence",
+      "ipa": "/ˌɪndɪˈpendəns/"
+    },
+    {
+      "en": "influence",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "вплив",
+      "head": "influence",
+      "ipa": "/ˈɪnfluəns/"
+    },
+    {
+      "en": "information",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "інформа́ція",
+      "head": "information",
+      "ipa": "/ˌɪnfəˈmeɪʃn/"
+    },
+    {
+      "en": "inspiration",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "натхне́ння",
+      "head": "inspiration",
+      "ipa": "/ˌɪnspəˈreɪʃn/"
+    },
+    {
+      "en": "intelligence",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "інтеле́кт",
+      "head": "intelligence",
+      "ipa": "/ɪnˈtelɪdʒəns/"
+    },
+    {
+      "en": "interest",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "інтере́с",
+      "head": "interest",
+      "ipa": "/ˈɪntrəst/"
+    },
+    {
+      "en": "internet",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "інтерне́т",
+      "head": "internet",
+      "ipa": "/ˈɪntənet/"
+    },
+    {
+      "en": "interviewer",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "інтерв'ю́ер",
+      "head": "interviewer",
+      "ipa": "/ˈɪntəvjuːə/"
+    },
+    {
+      "en": "invention",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "винахі́д",
+      "head": "invention",
+      "ipa": "/ɪnˈvenʃn/"
+    },
+    {
+      "en": "issue",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "пита́ння",
+      "head": "issue",
+      "ipa": "/ˈɪʃuː/"
+    },
+    {
+      "en": "IT",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "інформаці́йні техноло́гії",
+      "head": "IT",
+      "ipa": "/ˌaɪ ˈtiː/"
+    },
+    {
+      "en": "item",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "пре́дмет",
+      "head": "item",
+      "ipa": "/ˈaɪtəm/"
+    },
+    {
+      "en": "job",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "робо́та",
+      "head": "job",
+      "ipa": "/dʒɒb/"
+    },
+    {
+      "en": "joke",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "жарт",
+      "head": "joke",
+      "ipa": "/dʒəʊk/"
+    },
+    {
+      "en": "journey",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "подорож́",
+      "head": "journey",
+      "ipa": "/ˈdʒɜːni/"
+    },
+    {
+      "en": "joy",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "радість́",
+      "head": "joy",
+      "ipa": "/dʒɔɪ/"
+    },
+    {
+      "en": "junk",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "мотло́х",
+      "head": "junk",
+      "ipa": "/dʒʌŋk/"
+    },
+    {
+      "en": "killer",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "уби́вця",
+      "head": "killer",
+      "ipa": "/ˈkɪlə/"
+    },
+    {
+      "en": "kind",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "вид",
+      "head": "kind",
+      "ipa": "/kaɪnd/"
+    },
+    {
+      "en": "knock",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "сту́к",
+      "head": "knock",
+      "ipa": "/nɒk/"
+    },
+    {
+      "en": "knowledge",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "зна́ння",
+      "head": "knowledge",
+      "ipa": "/ˈnɒlɪdʒ/"
+    },
+    {
+      "en": "labour",
+      "us": ["labor"],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "пра́ця",
+      "head": "labour",
+      "ipa": "/ˈleɪbə/"
+    },
+    {
+      "en": "lack",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "нестача́",
+      "head": "lack",
+      "ipa": "/læk/"
+    },
+    {
+      "en": "language",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "мо́ва",
+      "head": "language",
+      "ipa": "/ˈlæŋɡwɪdʒ/"
+    },
+    {
+      "en": "last name",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "прі́звище",
+      "head": "last name",
+      "ipa": "/ˈlɑːst neɪm/"
+    },
+    {
+      "en": "law",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "зако́н",
+      "head": "law",
+      "ipa": "/lɔː/"
+    },
+    {
+      "en": "laziness",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "лі́нощі",
+      "head": "laziness",
+      "ipa": "/ˈleɪzinəs/"
+    },
+    {
+      "en": "lead",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "прові́д",
+      "head": "lead",
+      "ipa": "/liːd/"
+    },
+    {
+      "en": "learner",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "учень",
+      "head": "learner",
+      "ipa": "/ˈlɜːnə/"
+    },
+    {
+      "en": "leather",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "шкіра́",
+      "head": "leather",
+      "ipa": "/ˈleðə/"
+    },
+    {
+      "en": "left",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "лі́вий бік",
+      "head": "left",
+      "ipa": "/left/"
+    },
+    {
+      "en": "leisure",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "дозві́лля",
+      "head": "leisure",
+      "ipa": "/ˈleʒə/"
+    },
+    {
+      "en": "letter",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "лист",
+      "head": "letter",
+      "ipa": "/ˈletə/"
+    },
+    {
+      "en": "level",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "рі́вень",
+      "head": "level",
+      "ipa": "/ˈlevl/"
+    },
+    {
+      "en": "liberty",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "свобо́да",
+      "head": "liberty",
+      "ipa": "/ˈlɪbəti/"
+    },
+    {
+      "en": "life",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "життя́",
+      "head": "life",
+      "ipa": "/laɪf/"
+    },
+    {
+      "en": "lifestyle",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "спосіб жи́ття",
+      "head": "lifestyle",
+      "ipa": "/ˈlaɪfstaɪl/"
+    },
+    {
+      "en": "line",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "лі́нія",
+      "head": "line",
+      "ipa": "/laɪn/"
+    },
+    {
+      "en": "list",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "спи́сок",
+      "head": "list",
+      "ipa": "/lɪst/"
+    },
+    {
+      "en": "load",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A2",
+      "uk": "ванта́ж",
+      "head": "load",
+      "ipa": "/ləʊd/"
+    },
+    {
+      "en": "look",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "по́гляд",
+      "head": "look",
+      "ipa": "/lʊk/"
+    }
+  ]
+}

@@ -1,0 +1,565 @@
+{
+  "schema": "media-approvals-v1",
+  "batch_id": "class-design-002",
+  "reviewer": "власник (Шама Сергій)",
+  "statement": "26.11.2026 20:57: «Безкоштовним тоді голосом. Тільки англійські слова»; 21:12: голос «5» (Piper alan)",
+  "decided_at": "2026-11-26T19:19:25.577Z",
+  "scope": "Усі запропоновані піктограми та все згенероване аудіо пакета на момент рішення (sha256 нижче).",
+  "assets": [
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/04447c10c7860ddc.mp3",
+      "sha256": "f6d6d6dec015ac9dcfd00de0e9f41224ed869a4cf71609e6aebf308554b2c3f6"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/d99d4703f6c7cb1f.mp3",
+      "sha256": "d0de50d3c906e375d1fea2a5c0d6d91c8a292d94856bcfab1c936adec861e6e4"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/035557934fcd2d12.mp3",
+      "sha256": "53556953f10c1f573af93b7f01e4780289d0e3ae9ac115539c1d8e1f190262fb"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/ef345b025d9a736f.mp3",
+      "sha256": "d16674c8eb0803cf3123a39ea680021ec9dfc74a73f9870cafe336f380b4825c"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/bd350b6ab72c273a.mp3",
+      "sha256": "d6b368814d593cd5656b2d1f203b84e832e33535a3b46eabd513614c79f68174"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/c7d7a2f832b12e8d.mp3",
+      "sha256": "c8bc67b11326709a45017e5d310b9577be66225a6f1f2e6a556ac6df1fb66920"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/d5e9a9f2ca0a7327.mp3",
+      "sha256": "60afa1c79f44be13d9f104ab5edc71ec27636bbffac5533c1627c5428ec11192"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/7f2a07ef5a846188.mp3",
+      "sha256": "e10ef3dfe19d99d039fd71dc0b5c48b1878a07fbd8362eb92402921a4f33361a"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/00ba9cef92b0a79f.mp3",
+      "sha256": "969068484748b34292c381f54e84b1b2deab6108e6c93d145f7b9c6e6b4ddbe3"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/077bacdebeb879f6.mp3",
+      "sha256": "80b61f5d33a6efd3008844935b9537313aa5fc5ab4fcee19bb9bc16cce23a920"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/427c840a9f5a082b.mp3",
+      "sha256": "4a300e87735c6120cbe2d885208e7ab878158e20e494f099c0e9df571b55563a"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/b541eae0686066a7.mp3",
+      "sha256": "4d23c3fa5ee9121826ed755704e0de80c82c079a8a5400730785fe9685701308"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/49a7ca7810a65f94.mp3",
+      "sha256": "22ac9f39f5ab095298cc28f6e548db6849011c952e32b9e03e68a2a47ad5acb3"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/0b550468f075ec6c.mp3",
+      "sha256": "3f9624a37b50cc1879cf7d27afcff013567f0a21871a05bb3cdf711fdaf8184d"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/6c5c9b38171427b8.mp3",
+      "sha256": "1d294739479e7cdda4045959396fc3e26aeba4e96134e53ccc8e6a271cb8d55d"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/23cd5ae494d050b2.mp3",
+      "sha256": "79411055d8dc77dc2ca7fe44b1cdc7765d79c9815a7955b66c67a96a750e69c1"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/ae1575313604f6a2.mp3",
+      "sha256": "0631631b6cf05d31844595efeb27eb3c96dc6a295b68872a7600c95ca087e4a4"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/3d7fd3ad377ce0ab.mp3",
+      "sha256": "2391df203c9cdf28d01540f14c145df44749655336ca0a34cd33ccec16d95f1d"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/2634d8bd97c82a1a.mp3",
+      "sha256": "1019f6156c61924ef0fd98e675056e3f0cafa9cb98cccbf10006173cddfe4dee"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/a2e6ed7fc810620b.mp3",
+      "sha256": "e836694171ef2651017b73ed89be93a89ffb9da41646ac16af36df15b5bc9614"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/1c70fcc30a1901bc.mp3",
+      "sha256": "a4dc56d228fa197a1213c7a7af07fcc21d7e6f1b52b5068eab2b74a33be28719"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/194222997b6d2be0.mp3",
+      "sha256": "ebe1f17c1bd3122f4b3e69d7114658c30dd93a008b8416e6bbf0083a1fab5bee"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/abf5772e18babefa.mp3",
+      "sha256": "5733f9da16d696807ed67f3f6201ccf232284075db7f8c9a8535026a896a9071"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/aa0d6dc19c5a3f69.mp3",
+      "sha256": "f6099f72d09a600bfb1f3f091f07045bad86ac0d29fd30c8dc55fabf701dac82"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/748c38c16ef67669.mp3",
+      "sha256": "e78de10786f7115858b2ff29a102c0fa2f8f7b67419fce52766f73dbe680f56e"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/9359ec9cacaea9a6.mp3",
+      "sha256": "925fc1ff76a606abb6a67a3b4cff28da0d22f0cb7b70f8cf4df7b9daa8c494b2"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/092d23533948c00e.mp3",
+      "sha256": "ec5d3207368cc81def440d21ac2fb233b4778ab9ec5ba4a812b927ecac41b446"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/097cfd3a0370eccf.mp3",
+      "sha256": "a4c846a37060b0783ce897913812c1516eeda0b4a6e665f3eff6257b7c616346"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/3ec4054e7ea78ac7.mp3",
+      "sha256": "65b10c53efb2b4a55aea0c37031aaf073d3a5d626290bdf4ca5d78d304137429"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/5ecb195c1fd2fa8f.mp3",
+      "sha256": "459d70af2ab815bf59587bdb00fedf1afe535590769ae33746a0ec37baa607ae"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/0af0a2f499cdf5bb.mp3",
+      "sha256": "d8ecac444a2f70dad8354f30929f02735022d0d4c248c4f749a4dd24c3cda6ea"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/fb6cb4743a09c9c2.mp3",
+      "sha256": "712a508cde8506b8528eb37e38560808c29b6720009234c76235fb046e093d10"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/fc1f9edfcc75ca52.mp3",
+      "sha256": "9e921454421f5b9879c1768b53578bb9baaef5241e0c87031a1057dc8282a096"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/ef01a53e75f68491.mp3",
+      "sha256": "4b816b3294726954d25c2afc4c8f26f66a8c3d79c35b3ce7a4513c951677f1e1"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/68d46fbd7fcb31a3.mp3",
+      "sha256": "e7f3ebf61e516a1e69dfc3546c891a20acb9b12eb4bc054f5050dc9947dd9220"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/1e0de60d8e373b8a.mp3",
+      "sha256": "dd9c74a32a9c4f94e39af86731691e969dafda6766ee2c801d81d327c3311240"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/dc9a6871a04abaee.mp3",
+      "sha256": "2a20b6d3482ba4264e24e2b074dfd48d7c8b89c1f957fe0bde7b0c3c16104832"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/f1d22c9b02923054.mp3",
+      "sha256": "7e5d8a93a27c1b3a05a9d0357dfccc90170ac4acf57bf6c4481c1ed2fea4f884"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/29f87ea4c456cb30.mp3",
+      "sha256": "00adcbd81076a08747668ecc1b24ad41f1f9e5113df136e4dbf0b44d27780f32"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/49f9d46693eab38f.mp3",
+      "sha256": "bcdc68800838b5766fb78eb84789e44f007eeca1d568c8f1bfc2da1f26eb16fb"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/934cdd2174f5c9c7.mp3",
+      "sha256": "2a69ac6cd4c13fae6134e392de828c087c812f5cb7e58b6d9cde4e2627f42f20"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/1177b08cb1d4f149.mp3",
+      "sha256": "35b43efe609268cc3341377618ad4068fa3137aad9784ee613ec6e8d9e89479e"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/9dfad7ce64f98752.mp3",
+      "sha256": "dfd51abb79f6061054883b451bdc2b33a1a661ef14d046fbd2e07da9f4509f12"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/84561cb52e267d05.mp3",
+      "sha256": "8bb64b9871cde85228c1b61fb2b06a3679e690f1ac0bb8d0c670502e3358a3da"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/84cf1313eddea5dd.mp3",
+      "sha256": "ce519c4f9759c7dac01076013e06b352ddcc30384d9ebd6c7fdad6155e6b2b79"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/6f0e05f9738b3683.mp3",
+      "sha256": "c7ad1d1dbba83ae9067ec1eb64246b4f7484803dd2525ab68d680f9ec5ca214a"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/a9a7d6159d159e3f.mp3",
+      "sha256": "b3ee3a35a7d014d7603a4d1e0550bc1b7955f449fe6a89d065b567b86458b797"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/286d582464a588f8.mp3",
+      "sha256": "00c5c2edf67cc7ebe509789ef4688ced44565d6a77c7bb9f3e2b047aa892b28a"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/eb70d9e5aff1a346.mp3",
+      "sha256": "d440196be396d14f1facd5025f5cd081c5f141bee08b020da4d8f0fcbe3f255d"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/da85afc1ac9c0b94.mp3",
+      "sha256": "bb3ee5c045c24c78bb8fa84861ad0e25346045fa01ccc84db53538a9943bab45"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/8f93bf0bd44558c9.mp3",
+      "sha256": "985ca46a658d0b4d2554d96344ba402cb111da79a6b46a0cdb82c9c850d422ac"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/b79b8ef82f8435da.mp3",
+      "sha256": "14265208f51080a877a2448cd8f9cde841916b956be51f1c81b45fcae9e62423"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/f7ffdb3ebe84acbe.mp3",
+      "sha256": "cf70120889779bda199b2dfb712d9c1c75486e70573b5c4c4692208db5a66a94"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/d1640edf690cbe76.mp3",
+      "sha256": "547623987fe79241965215487982a8ade6af79d41af4dbbcb931a9a1a0a84ac4"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/84d4f84ce43b090d.mp3",
+      "sha256": "effcff6d1a7173668850912a2f3b5603f33a74aa77eb4f07bb231cca91b7c652"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/e6eb00bcbf68eca1.mp3",
+      "sha256": "c2565c073d9b3baa309e85cbc739d4ca8b4cdaa8ba2677a7b5b6b5580290c8c9"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/902a9fd0e3f72c05.mp3",
+      "sha256": "6625e00a16d2636b5e0e26ebfc39c69964a5da4f3f13ba0e55f5e12dc900ac21"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/fca9cca26c1e0672.mp3",
+      "sha256": "1f6cc9a81e5d75b3009b82694d01b777ffcb9260801542cf779bd395dec4fc09"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/b02776fca3e9aa69.mp3",
+      "sha256": "da5d4655d6327897ab72e9c275a688d17e681371aa43c87b692ff44060990de5"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/b06821bde66444ab.mp3",
+      "sha256": "484fb70324a0ac18b7738cc7529847f397755b9304f9a470af019c63bc0d0480"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/35fa349858841442.mp3",
+      "sha256": "12bcbf850df82bd099393d333203bb931bb09782eb7d61b68fbe6d42d6f6a8a0"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/3600174aab958b7e.mp3",
+      "sha256": "17e3a6bb75478b5e1a2cf3dfb3c39ebbb47753f4bf5a477c6c1ca337d2d69494"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/777abeab11f8f107.mp3",
+      "sha256": "5eb1762ad6f2308ae6067ba7117e79b09611cee2860bb8b195cfeb71c817e0ff"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/6c78b44dcf57e615.mp3",
+      "sha256": "3c26a90093e7fabcdd84cf4679d636b6ed3273e4a0fda3920e783f06f655ec86"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/94d09404c676eef5.mp3",
+      "sha256": "897854ab6296cd76d748a31f921c8f24905c06d5216fff68556db80c998cd626"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/e67fc06f48f9ac72.mp3",
+      "sha256": "88acfbfff8c24d494c518b564adfcbed42e873d171cdd0258a0b06054b90a0c3"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/a3b0bebac688cc7e.mp3",
+      "sha256": "bfa18b09281c7ae2d94b7809169c39e98b757b012950f0d6a1b7a0cdc3559bb9"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/d29a623a7abe44be.mp3",
+      "sha256": "c1577928ee7c9305fb82f3f08e3b39d5085532191e32334f4c469540db474971"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/ecd772ba3af57dd4.mp3",
+      "sha256": "4107523bfe8f30d4723bc7a8fbb8baaccdafd049d68ec1900b6b89a33b54115e"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/e68e96c9a61d312a.mp3",
+      "sha256": "06c38c50fbe39702254643593beb95c141d38d1730c7f0739845951789bec937"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/f4543e3b8480cd2b.mp3",
+      "sha256": "817095d1dfbe9f85be2200d232160efe3d9f958133027675936cb5f9bf37d67d"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/97d7b66318b122ad.mp3",
+      "sha256": "5f9e0b8ea66595cdaddf6fe079f318b6f4866d34cf3bbf1bb0a4a4f03b61fc6a"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/76a4d112ebe3d8e8.mp3",
+      "sha256": "49c1db31136f4aaba1eac738eed307b647fbdd843d2adc66c6806d235b4fadae"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/d7d2e2fb8c7c6f96.mp3",
+      "sha256": "37db37892085f17ea275528115d136d1b193719b8feccbc11787353e7296c56b"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/e677547ddc3f5688.mp3",
+      "sha256": "b406b617a85674ae9de80c8a7404ecd19e90c1eb5149d6e5b62afed58e61c557"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/f5c1c0cda7584d59.mp3",
+      "sha256": "767c7130a8ede5d47a7edba845925e64f88c184fb91eefda93f0e44ddd6e5bc0"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/49f84b9ab34ad7c4.mp3",
+      "sha256": "3aac8dab5b01be243cd306c308734f84a98604b55ca75f398e102995d29fe3f6"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/b001c116b1b5a535.mp3",
+      "sha256": "63883aeffcda02a964cb034b88a59e04b44149c5ff2ea4e3975a054484b27a59"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/e352e507a4a88f65.mp3",
+      "sha256": "3920314d2cc1f4170e9aa29ab922a37673e95387b16838876978a8407cd65fa1"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/8d8e16ace390c0de.mp3",
+      "sha256": "4f2f50ef17b59a0fb2c53cc86714922cff51f777e0dd173c8ce7841e9d5ebedb"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/d524fa642a1fea57.mp3",
+      "sha256": "a65e28f260defb8f16da4addf540dc74de84c02cbcf4fdb8059e670a7575eb2b"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/f96cceb25abc79b9.mp3",
+      "sha256": "4dde15e6fdb425134d2de007d86da3a2944dac82b29054e50e276aa8183e1491"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/89595d503cb8030e.mp3",
+      "sha256": "dfe30433a6b7f5e74a97dac10dd0a35f19a8ef1ec6c947f6288437632998958c"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/8bc166715b606c6c.mp3",
+      "sha256": "0e5389646853b772189e6be0f5e4588e4b81aded1bf28bd6b20c5233264a23f9"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/f8aaf52c4d6676f9.mp3",
+      "sha256": "5be0fed795fbe7091a288987ced02d888d28b30dc4fb9eb5807fad0e791bac7e"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/a0e5be78aa26e561.mp3",
+      "sha256": "bd988e7ba4db62944b966453f45d18c22bc0b985eb1b07f1e49e8cd32ff4fc98"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/5dddd3318c80247e.mp3",
+      "sha256": "e75ccc881b45c60d2d3c6bc950cd6ad41b77066da5d92031cbe401e38622b3b9"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/3e430250e9281c3f.mp3",
+      "sha256": "ec2e182a544414e4704f53dcd705c83801241ee0889224f54f01f7560356e716"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/885b9c5909113457.mp3",
+      "sha256": "6ddb10e453412bb110912445f75c7088dbaed25c8789b704cc45461f1ebcaa62"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/6a402702f80cbf10.mp3",
+      "sha256": "92d4f29bd801a608dceae7d1d1b294696c2fbd815c2065ca96c6d8dd65fc41fe"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/df4912b3ce5075fb.mp3",
+      "sha256": "a5066ccca546639cf066819f2e48af649e72647db1305c2aff1c5e94b2055e9b"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/6ba59b3c7ab46a22.mp3",
+      "sha256": "b49f77722a7ab5f5d0cf944c312bf8dec21746fe6c7c3b6c72052c7fa434a95b"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/25e737f3c71e2a79.mp3",
+      "sha256": "9cf95d92237edb8db8badc1467944272c0b026096621008d45132c2b899e4301"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/7b4643cc754e9644.mp3",
+      "sha256": "7c02a2264289258ff34ec8e1766b9e020d4a09ab457f5149a70ee903496b0d1f"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/b31475bea16788f5.mp3",
+      "sha256": "f0475e4237c6d0007057cae65e9327799c864a96a4c5737a7d484b2532b06104"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/db7b099672ee002c.mp3",
+      "sha256": "ae44a8364c91612dcda1d9e83ffb2f97faf25f493c168c46dc86290c5fe9dcfe"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/0bc53a8ac234135e.mp3",
+      "sha256": "c740eeeb8b3d04e85190aa1ffdb9dfb42885046f997bd0a7c02733b00b4cb907"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/ea0b31b146f83652.mp3",
+      "sha256": "b354e095cac45821050f58f0bf5c0130936be26c2d5f93572efdcd6c0bc97bad"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/fd9d3770d0f79304.mp3",
+      "sha256": "ff4e4ea380870592a61c287edd46d86235821dbd8448762b0169ff835a65a6c7"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/4481d4179f3068dd.mp3",
+      "sha256": "db14430867b408a7d753389e6281989c937acf8fa929569fbc009ca3447deb8c"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/b2fae829609e9ef5.mp3",
+      "sha256": "18c382009d312878f45684383907c48b3ba15527e9e66a9ec97a03c8d690b5f9"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/8b24fa313422319a.mp3",
+      "sha256": "bf9c1529b4a18a5750e692e07323b6e80ca82008a507cda741fc135965bba94a"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/270f4637cd6e77c9.mp3",
+      "sha256": "c4d9a8e037b96656d2d37bc82ab8be46ba6d18c08be8c0d30906a0da42e234ec"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/f6c5081f9678e6dd.mp3",
+      "sha256": "84bd47adf6a96d78de4f09c1031d8afb20798857d49d9267a31749b6c562f1ff"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/a7921f79b525bdff.mp3",
+      "sha256": "cb1bc22331df07b0750694ba18dad14d7808e4347775f70b565cec4b836f7b4d"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/4765e5433e762fc0.mp3",
+      "sha256": "0d1c08f1e6e4c5792bfba07e62409952a46768597955f7f4777df38363e45c47"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/54043fead4e2e12a.mp3",
+      "sha256": "6a37e58e555531f077af30cee61b3461ddd8918f306aafa108b6f330ff28b1e8"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/1a0137429d70cd31.mp3",
+      "sha256": "a8f9f39153fbe1452ee26c4ba990717ec9ca18636a43754837eecde0e07361dd"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/3568e0c8450fab42.mp3",
+      "sha256": "d5946f9dc489403f4cd748f112bf4fe7aabe485c062cbd75ed93aee1a2786ef7"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/27ad62316cf701b5.mp3",
+      "sha256": "175a3b195bce24e6e5d722f88e7a0e9cfe68b13a9a5e70be0474f3d9eb881780"
+    },
+    {
+      "asset_type": "audio",
+      "path": "media/audio/en-GB/d70162d3c4228f43.mp3",
+      "sha256": "b93c0057e93f7de4f75b589232d5dd728891ea303df2480f4bb840989afddaae"
+    }
+  ]
+}

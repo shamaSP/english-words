@@ -1,0 +1,3742 @@
+[
+  {
+    "text_hash": "013ef36dba5fcee5230cfeb87b21af5ca45a59a866a1c63c119da2b0aa4419b5",
+    "object_key": "media/audio/en-GB/013ef36dba5fcee5.mp3",
+    "sha256": "a980cfbbadfb3b3d1425ab8ad83368f3bb530fcb3444c6b6f7ed11f01c38cc27",
+    "bytes": 13869,
+    "duration_ms": 1704,
+    "speech_span_ms": 840,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "0208f4a14684df7601404cb3b94d8808f7b585ae44a656450481611cb253a7c7",
+    "object_key": "media/audio/en-GB/0208f4a14684df76.mp3",
+    "sha256": "de8a2235d816110f81cedcf6a3aea79d6b5b496b1eaa872f5df3ca2e377eca6b",
+    "bytes": 16173,
+    "duration_ms": 1992,
+    "speech_span_ms": 1140,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "02b71bf1fa77d99e7ffca27d9a2a93690239d27b7bbfa20667f3ae1d4444b3b1",
+    "object_key": "media/audio/en-GB/02b71bf1fa77d99e.mp3",
+    "sha256": "82470daf25f8a90db90fcfc92805dff70a5638d68648d736a06272ec305e3a6a",
+    "bytes": 13101,
+    "duration_ms": 1608,
+    "speech_span_ms": 750,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "04ce5afd7d8480338a1417c82b516fe78c5f44d084245baaef6a562a5bc58c32",
+    "object_key": "media/audio/en-GB/04ce5afd7d848033.mp3",
+    "sha256": "bdbd37cda1b863fe981541d5f2113d6392210c693a51f334f21b0a3e406386bd",
+    "bytes": 13485,
+    "duration_ms": 1656,
+    "speech_span_ms": 790,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "078953fc850d7df1d91152846c5c7509f2b2d6d127ebc7edf6d6039c3698514c",
+    "object_key": "media/audio/en-GB/078953fc850d7df1.mp3",
+    "sha256": "ff56b934ad4d942462754ee663b176f7e89fa8db2ec0e0af1e5f9ba1c1737102",
+    "bytes": 14829,
+    "duration_ms": 1824,
+    "speech_span_ms": 960,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "08efb45e73c8105a785439014018af2cfddf57cdbbe232d2db4aac71f22133a5",
+    "object_key": "media/audio/en-GB/08efb45e73c8105a.mp3",
+    "sha256": "363fbd27afdb691c3a7c9ce50578b2e45c50ba164ec17958c001b455dac1f3f5",
+    "bytes": 13485,
+    "duration_ms": 1656,
+    "speech_span_ms": 800,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "0ca30d0ad6d24c6bebb09da835951d7129886bec3177f334644006ffd926ad7e",
+    "object_key": "media/audio/en-GB/0ca30d0ad6d24c6b.mp3",
+    "sha256": "2de87c915eccaba949e59e7f53322063c84d9c8133c1c287c03d843140caaaf7",
+    "bytes": 15981,
+    "duration_ms": 1968,
+    "speech_span_ms": 1100,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "110d67d5c3c2f181fce8514d4dd93c51dfe943c28004837a282f2cb75ef58187",
+    "object_key": "media/audio/en-GB/110d67d5c3c2f181.mp3",
+    "sha256": "f940c7b8babbc5248b6f5113b301eb5b724b79a5db7cd57e4a81286621c677c4",
+    "bytes": 15021,
+    "duration_ms": 1848,
+    "speech_span_ms": 990,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "12c68daedc83bab00af5cc2430760f58051749da0f9b7bbdeef1542bb023731a",
+    "object_key": "media/audio/en-GB/12c68daedc83bab0.mp3",
+    "sha256": "557f771cd334e07e4de0624dd03005c026f8646055dfc1a05166c8a424997323",
+    "bytes": 13677,
+    "duration_ms": 1680,
+    "speech_span_ms": 830,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "138b000ba9d5063d1a13f6d3f8f5290eeb6ba84da666e53cc98aba84a6b17819",
+    "object_key": "media/audio/en-GB/138b000ba9d5063d.mp3",
+    "sha256": "1ab8c708a4fc0c7d17721f53df28e6246c92d684a3e9f565d13447c149ecc3c8",
+    "bytes": 14829,
+    "duration_ms": 1824,
+    "speech_span_ms": 970,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "143271ae7cb8b046a327ce038ae28dd8ac8b7e904e47d729c75b90396a37a9d5",
+    "object_key": "media/audio/en-GB/143271ae7cb8b046.mp3",
+    "sha256": "5db855ce59cd1b79fec5b4c5fd8f2648a1ef630eef38e4679ef459cab542fddf",
+    "bytes": 15597,
+    "duration_ms": 1920,
+    "speech_span_ms": 1060,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "150bf5b3bf4cb923e086266e9b64ca1cc46778e3e13c10205a2a129902e89ac3",
+    "object_key": "media/audio/en-GB/150bf5b3bf4cb923.mp3",
+    "sha256": "16b44202d1ba890bfe1025170267a3720d1da52661d0a1c22dd79b0596abb2d0",
+    "bytes": 12525,
+    "duration_ms": 1536,
+    "speech_span_ms": 680,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "1802e9e5cc88c2fe7372f4b6816c0152bbb24f5929c68da7985be56a0c529ee6",
+    "object_key": "media/audio/en-GB/1802e9e5cc88c2fe.mp3",
+    "sha256": "9aa5fc81033f980491c278f977c1fceb87d547cd64f27a47c980cf655f5b8f67",
+    "bytes": 13677,
+    "duration_ms": 1680,
+    "speech_span_ms": 820,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "1cfc195d286261702985160a0b097df0699bb05b08735a78a3d62e7c4f48e9c9",
+    "object_key": "media/audio/en-GB/1cfc195d28626170.mp3",
+    "sha256": "5c8838ffaf91f447603d54a59d9fd20abd49c632fb0d8cdab3bd92b48682900f",
+    "bytes": 13485,
+    "duration_ms": 1656,
+    "speech_span_ms": 800,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "1d15ccedda7e22afcee003f53284b454713129d1a1e6198b43eef474ff61f2c1",
+    "object_key": "media/audio/en-GB/1d15ccedda7e22af.mp3",
+    "sha256": "fd107e2ee3b7c64ce3831d6bee53f3b3887f0d701236cf206855df224660fdd3",
+    "bytes": 13293,
+    "duration_ms": 1632,
+    "speech_span_ms": 770,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "1d5059df8632fba9262d53f0075c3d531c4160bba9a9df1fca7ae8ad2f6e3bde",
+    "object_key": "media/audio/en-GB/1d5059df8632fba9.mp3",
+    "sha256": "29bdf43812f279f7afbb5b09b35205042cc7b665c30d0c5a65b333189eab14e5",
+    "bytes": 15789,
+    "duration_ms": 1944,
+    "speech_span_ms": 1080,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "1dec3d9bae839ff552e143a6ec2ac5e6f2266f1031f94567dca4c995a64251e2",
+    "object_key": "media/audio/en-GB/1dec3d9bae839ff5.mp3",
+    "sha256": "cf8b442ada7f2b2ec2bdee1eff54977295db296da334e5cf9d0e693dab478727",
+    "bytes": 15981,
+    "duration_ms": 1968,
+    "speech_span_ms": 1100,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "2064bf263f2eb0283d85bae57484cb97236266b952fcadf1268800f71d57661d",
+    "object_key": "media/audio/en-GB/2064bf263f2eb028.mp3",
+    "sha256": "94b4b32677d7e931519bc3e1517e68459cb387bc217c339cc1c73f042f8ffa6f",
+    "bytes": 16557,
+    "duration_ms": 2040,
+    "speech_span_ms": 1180,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "23cbeb619f8000ceee8af4ed128de8cec10a0995395bd50848b2f66f1722c18b",
+    "object_key": "media/audio/en-GB/23cbeb619f8000ce.mp3",
+    "sha256": "d72b6d165506c5c7be6450c2347e1bd6b5cea52a869d6b926ab91daeabe13c4c",
+    "bytes": 15021,
+    "duration_ms": 1848,
+    "speech_span_ms": 990,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "24318a1876ad685285bc335a29a909211ef9ede1f88bdc518a330eef3d08f9d4",
+    "object_key": "media/audio/en-GB/24318a1876ad6852.mp3",
+    "sha256": "2f5dd792d14cf1103deafb7f7109be7daa3ffdb2ab7db679c84a3bd0ff30dd8a",
+    "bytes": 14253,
+    "duration_ms": 1752,
+    "speech_span_ms": 900,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "2445d54650464bf370344f07dccb390f897c0fb854bb11a74c4f61898e634d73",
+    "object_key": "media/audio/en-GB/2445d54650464bf3.mp3",
+    "sha256": "82aae0598d0979370c4bec70bce21a809097eb7e57f5e742621a231357b3c2aa",
+    "bytes": 15597,
+    "duration_ms": 1920,
+    "speech_span_ms": 1060,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "248817996719c9e7b6c15e948349190e69129471aa34c9b6c329c3872e850263",
+    "object_key": "media/audio/en-GB/248817996719c9e7.mp3",
+    "sha256": "1bb34df9af1bf7d9de8babcbaa181c0d5c43844f3e1d469d4dfa3d30a4939fdd",
+    "bytes": 16365,
+    "duration_ms": 2016,
+    "speech_span_ms": 1150,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "2c2fa0f6d1da03cfba0e49feb604bd3d490aa3e8c9467264eeca32cc10dfc62d",
+    "object_key": "media/audio/en-GB/2c2fa0f6d1da03cf.mp3",
+    "sha256": "d6c29cfc8e7c0891571f7261ac09cf2802542d7eb140aaee0aa068574ae695c0",
+    "bytes": 15597,
+    "duration_ms": 1920,
+    "speech_span_ms": 1060,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "2d5cc010b34701822748a8926a09ff57be570251f183f0ebb328a87da9d38487",
+    "object_key": "media/audio/en-GB/2d5cc010b3470182.mp3",
+    "sha256": "089607851064af05e5ce52748abfe16f61285d8af460f1c1f4b89f38f262ac5e",
+    "bytes": 15405,
+    "duration_ms": 1896,
+    "speech_span_ms": 1030,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "2d5eb968d6ef7a0325aff22f99d4923134e99c8b871f18302a36594bbc0ae223",
+    "object_key": "media/audio/en-GB/2d5eb968d6ef7a03.mp3",
+    "sha256": "bfcfd45b402fe5d768a41933417bdc026308be16c33286b3f0f90b0278243b10",
+    "bytes": 15597,
+    "duration_ms": 1920,
+    "speech_span_ms": 1070,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "2f5535761ba19b417488795f685fed545b706f88f54f469350552cabf44fa731",
+    "object_key": "media/audio/en-GB/2f5535761ba19b41.mp3",
+    "sha256": "cea73e4c53e6c70fe8ccb34145dca0287b9d918712ae77245d8f3d3034370723",
+    "bytes": 15981,
+    "duration_ms": 1968,
+    "speech_span_ms": 1100,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "2fdbbf54b44289ed5636a0d43b9db7263fdf8867b59716451cf1a489ce2bc625",
+    "object_key": "media/audio/en-GB/2fdbbf54b44289ed.mp3",
+    "sha256": "6fdb738a59d7ccee8df6917df67585ea69b6957d7602b89ffcf18d110310b60a",
+    "bytes": 18093,
+    "duration_ms": 2232,
+    "speech_span_ms": 1370,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "3132f3833f7736bf39ef906cc704b6bab6dd433de868c89a5955ee731dda9690",
+    "object_key": "media/audio/en-GB/3132f3833f7736bf.mp3",
+    "sha256": "db6887b8d1f4aed003c9bfd6f8d45d7e7bf5b75a31b32c7c81edff01a21189ee",
+    "bytes": 14061,
+    "duration_ms": 1728,
+    "speech_span_ms": 860,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "317c5cc2df00b584ce202e7a127f9a91d979c8496812aa7c0113cdd0bff36073",
+    "object_key": "media/audio/en-GB/317c5cc2df00b584.mp3",
+    "sha256": "0ddf5c5ac966ceee1a511e163c5c1b19ea533ba51661a50ba006f5648e987ce2",
+    "bytes": 13869,
+    "duration_ms": 1704,
+    "speech_span_ms": 850,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "322a83990f50cf1bb1c3d14022e326069412bcf136bf999ea1c3568ccc6f0ffd",
+    "object_key": "media/audio/en-GB/322a83990f50cf1b.mp3",
+    "sha256": "da8e45f1ed974c9ce505737781eeb46cd3c28b0e5279f36fe3a34955b3cd8711",
+    "bytes": 15213,
+    "duration_ms": 1872,
+    "speech_span_ms": 1010,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "33e29b8f9d50e3b6695523a9d20983135fd15507bf6371508123e9a0c6ee3ae6",
+    "object_key": "media/audio/en-GB/33e29b8f9d50e3b6.mp3",
+    "sha256": "07c62432cba3be4401b2a196e1ec92a6a882c7a1d9d321b0e7392c009ed1c8eb",
+    "bytes": 14253,
+    "duration_ms": 1752,
+    "speech_span_ms": 890,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "360d45affb8aa595bbdcdea30ef4dbe18f2c83000af577119a448bbd337b44bd",
+    "object_key": "media/audio/en-GB/360d45affb8aa595.mp3",
+    "sha256": "e6aed32fb2330d6b71641c5f5e26194e9ab05710218338ee0897bdda2f638577",
+    "bytes": 15213,
+    "duration_ms": 1872,
+    "speech_span_ms": 1010,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "3715d6c4c1f80f1d3558c9c838c8bb6326ab59bb1e364e76d401d66638ca7e3c",
+    "object_key": "media/audio/en-GB/3715d6c4c1f80f1d.mp3",
+    "sha256": "892e99b7aec29dfcad4674b8e59ecc591ac98c0ccd1940bc92384152df8f9f9a",
+    "bytes": 14445,
+    "duration_ms": 1776,
+    "speech_span_ms": 920,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "37cdd1b7cfc5213a9e23f141ab7e95764241bb4e98c14743287659dbcb2eeecc",
+    "object_key": "media/audio/en-GB/37cdd1b7cfc5213a.mp3",
+    "sha256": "5967a5091f6fcd70c986480e32d2ed09678de14dd294e541dd94c10fe5ddba02",
+    "bytes": 14253,
+    "duration_ms": 1752,
+    "speech_span_ms": 890,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "39580ddbb223aebc1dc44a9526aa8e64af42f342f83f55425331325aa77546e0",
+    "object_key": "media/audio/en-GB/39580ddbb223aebc.mp3",
+    "sha256": "6b964635a497fe9abb7b857a80814c47aa3522e2a81ccab59afce6788bb257fc",
+    "bytes": 13869,
+    "duration_ms": 1704,
+    "speech_span_ms": 850,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "3c1de34d91c23ded4171e0d1180d953c06b75c16159dd076f775cb68a56e40fc",
+    "object_key": "media/audio/en-GB/3c1de34d91c23ded.mp3",
+    "sha256": "d230d30145ddddb1c5e34e4105c384696e9ba0aeb3a2448e3b295908b8634177",
+    "bytes": 13677,
+    "duration_ms": 1680,
+    "speech_span_ms": 810,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "3d25a934754c1d95c7d08bb89aceb355adf34573630f8c6d592ea657fd50c918",
+    "object_key": "media/audio/en-GB/3d25a934754c1d95.mp3",
+    "sha256": "9f0d5364eb0fc9ffa8e860a357a5221d49f2f9fc5582a59208324946e1d91146",
+    "bytes": 12717,
+    "duration_ms": 1560,
+    "speech_span_ms": 700,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "436bef4afeecc406ab15ce82de76d3b2f98f8cf73a7de1c7a5a113ae7fff4931",
+    "object_key": "media/audio/en-GB/436bef4afeecc406.mp3",
+    "sha256": "8be765e65e0d9ee4f2441a9b8b4824277d244b82f346c671c0d5d8fa785020a7",
+    "bytes": 14445,
+    "duration_ms": 1776,
+    "speech_span_ms": 920,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "44be4e95f0d5ec11a529e27f74183187953d4e7da88a648bfd97cdc4f9190a68",
+    "object_key": "media/audio/en-GB/44be4e95f0d5ec11.mp3",
+    "sha256": "5566e7131293161ad0c6c5a9e392c83ff492993320fe0dd35a6bf13e35cf492a",
+    "bytes": 14637,
+    "duration_ms": 1800,
+    "speech_span_ms": 940,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "45784c8c3d1f6135ffd55866a9d1d2bdab2cf377204f1357bc0d8b11e33ce43e",
+    "object_key": "media/audio/en-GB/45784c8c3d1f6135.mp3",
+    "sha256": "d594e3e19f3196ba98c2d4370e0cf0d6c38704823e6de6e113376cbc083fb1fd",
+    "bytes": 14637,
+    "duration_ms": 1800,
+    "speech_span_ms": 940,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "45d97107ef2a8a540b6bbee2040968aab5b28d18c72d2620e3bcba5cc6f450a8",
+    "object_key": "media/audio/en-GB/45d97107ef2a8a54.mp3",
+    "sha256": "5e923b2c73f006895691c6ea571623a3447d25ffb2f0327ffd9a847ab63b2483",
+    "bytes": 14061,
+    "duration_ms": 1728,
+    "speech_span_ms": 860,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "47f919e6f1002dbccc2a13c9148bf245f4be05a6f003cc0b0a2b450953a5d706",
+    "object_key": "media/audio/en-GB/47f919e6f1002dbc.mp3",
+    "sha256": "90ed173ed44fc50debe9846674715bb9086935f2b684451100021554d7a45d97",
+    "bytes": 14061,
+    "duration_ms": 1728,
+    "speech_span_ms": 870,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "4842feb81408416281d87a8c7d6be7ca5b95079ecbac2617cd4387a5dcb113f7",
+    "object_key": "media/audio/en-GB/4842feb814084162.mp3",
+    "sha256": "adfb32c21ffcae488b04e31c40ca5f747a26310e6c521dc8aee91851e83adc13",
+    "bytes": 15981,
+    "duration_ms": 1968,
+    "speech_span_ms": 1100,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "49062cc7c85cd64f936c62c3268601e318f22d3ac480ef612631afde95ca195f",
+    "object_key": "media/audio/en-GB/49062cc7c85cd64f.mp3",
+    "sha256": "8344a704da2096cab848ba57968409d9ed0d3552d90be968c0c50bf873a9550d",
+    "bytes": 14829,
+    "duration_ms": 1824,
+    "speech_span_ms": 970,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "49fafa58e9200d81f40c029ae94c987d33748c22ece4d34ad14d75aa53486a95",
+    "object_key": "media/audio/en-GB/49fafa58e9200d81.mp3",
+    "sha256": "5d1241e5a9f1b3f10c3794d963d17b3235157b56806003c7726e5e05ddf9527f",
+    "bytes": 13869,
+    "duration_ms": 1704,
+    "speech_span_ms": 850,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "4b8b7ed7796c9e7648140e5ddaf2e82f800c110980bb2fa793c6d8758b310e21",
+    "object_key": "media/audio/en-GB/4b8b7ed7796c9e76.mp3",
+    "sha256": "bd7d7200bb4bf1ce84137ba470ba9c8e12132bcde26c5ecb49de28b1d9c891d3",
+    "bytes": 16173,
+    "duration_ms": 1992,
+    "speech_span_ms": 1130,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "4c125c87a92629657abc6dd6176e670c7af2d2538be785731bf9b5027b05a3ea",
+    "object_key": "media/audio/en-GB/4c125c87a9262965.mp3",
+    "sha256": "688aa2612fca469a68f0df2eeffe2dec5f2d105b38da947ea3eb36c10aad8d13",
+    "bytes": 14061,
+    "duration_ms": 1728,
+    "speech_span_ms": 860,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "4d5ac720d4c761f1e2c31c1dd288719ac7341536a476b2b87a45f17e6188a330",
+    "object_key": "media/audio/en-GB/4d5ac720d4c761f1.mp3",
+    "sha256": "34d82191275be897dea06f17e6313861daf57d852b5123dcb1c03087f0496697",
+    "bytes": 16365,
+    "duration_ms": 2016,
+    "speech_span_ms": 1160,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "4dbc96e3028c764404127f7d6fe395c5aaa40ebcce00d461cfd77f1ccc1c1147",
+    "object_key": "media/audio/en-GB/4dbc96e3028c7644.mp3",
+    "sha256": "9326a1d474e7fc544aa78667096e0bab9acc1737b7a114d14c3109b5ce14534e",
+    "bytes": 14061,
+    "duration_ms": 1728,
+    "speech_span_ms": 880,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "529ef29aec79281a76c6aa9d4309a8d1f60243ff6a7517430b293a9fabc3456e",
+    "object_key": "media/audio/en-GB/529ef29aec79281a.mp3",
+    "sha256": "2b4a5710f2e059e691d21f944e657b2359e177775d528f275b8c309c7e3e8c61",
+    "bytes": 13101,
+    "duration_ms": 1608,
+    "speech_span_ms": 750,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "553659a159a843d6e2a5af6b8df2379c593ec417ce9cf6ec90cd1634576d8a74",
+    "object_key": "media/audio/en-GB/553659a159a843d6.mp3",
+    "sha256": "0bb2a12d06fb762b8a8b2c2dd109c1b3eb8214eca1d1ebf39fb62be2e44bbd4d",
+    "bytes": 15597,
+    "duration_ms": 1920,
+    "speech_span_ms": 1060,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "55f18f2c94df97cbecec8988eeefb3486a1601a2f665452e55acf5f6523993de",
+    "object_key": "media/audio/en-GB/55f18f2c94df97cb.mp3",
+    "sha256": "7de2cfc7032b52caf36128fb9afe4e5e6b024f48b6814f9b52ca486cf0615b1c",
+    "bytes": 14829,
+    "duration_ms": 1824,
+    "speech_span_ms": 970,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "5b57d2e34123848af0aa069bd8a59739ba217578908841f76d11aebaa454f749",
+    "object_key": "media/audio/en-GB/5b57d2e34123848a.mp3",
+    "sha256": "e420bb14814850535c0937e2995d1cfdfb876739b496ca986fc88354278a1f6a",
+    "bytes": 13677,
+    "duration_ms": 1680,
+    "speech_span_ms": 810,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "5b5a79308fd8c43e2a46e1128fccbca7c847318cad7c5fb8ec50d22ee9982706",
+    "object_key": "media/audio/en-GB/5b5a79308fd8c43e.mp3",
+    "sha256": "791f3f82d4e106819d2a548affd9c3cf278239436d487b517fbab5b9de3a60b0",
+    "bytes": 12717,
+    "duration_ms": 1560,
+    "speech_span_ms": 710,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "5c0d53df0d5032ed2fe3c40480dbc9cbcdbd93675f35df516fcd0380f8e426e4",
+    "object_key": "media/audio/en-GB/5c0d53df0d5032ed.mp3",
+    "sha256": "16cb0cf80284426baa6839ad000d78db009bac941f4e32151de7af84bbe9346a",
+    "bytes": 15789,
+    "duration_ms": 1944,
+    "speech_span_ms": 1080,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "5ce083c96cee001829f70ec41fc7d508235062e799ad8475fa58724b17094ddb",
+    "object_key": "media/audio/en-GB/5ce083c96cee0018.mp3",
+    "sha256": "c783e7406ed5538be68c82515aca63df90b1390cdc3c2ef6a5401eb4f60a0a27",
+    "bytes": 15981,
+    "duration_ms": 1968,
+    "speech_span_ms": 1100,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "5f91a26fd78b6102c0041021e5568776cfb535a7785e027975ad7fab48fd3e7a",
+    "object_key": "media/audio/en-GB/5f91a26fd78b6102.mp3",
+    "sha256": "15692c0d9b2ccef2e106df263cb8f8c9ca9e9c3670354d60ac93fa8425516280",
+    "bytes": 15405,
+    "duration_ms": 1896,
+    "speech_span_ms": 1040,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "5f9fdd665fb60e1944c235364f1c9212059bbe1f98abb23ce3b5a09a412c74f3",
+    "object_key": "media/audio/en-GB/5f9fdd665fb60e19.mp3",
+    "sha256": "4f3b15c5009b7dfd336fdad6b7f81bcaae02ae8c972bf605390158fdeec9e813",
+    "bytes": 15213,
+    "duration_ms": 1872,
+    "speech_span_ms": 1020,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "61f5a1ab68e9fc87e97ce649b9a939c186488a58fe165d516d942f418b14359b",
+    "object_key": "media/audio/en-GB/61f5a1ab68e9fc87.mp3",
+    "sha256": "45e16a9f4d021cdc9dc8d8b054cadf8737cd537175beafee49b73399cf30c987",
+    "bytes": 13677,
+    "duration_ms": 1680,
+    "speech_span_ms": 810,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "62e71cb55e5519f7926dad14cf69e6062114b48f6322effdd172f7c952328fbe",
+    "object_key": "media/audio/en-GB/62e71cb55e5519f7.mp3",
+    "sha256": "af43c260ff97a9c7da50dc1898a97c1d2803b9e317897308f737c83121ef637e",
+    "bytes": 15021,
+    "duration_ms": 1848,
+    "speech_span_ms": 990,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "652baec269ab921eec5f660729de6f39c8030f8aabe26a9f6786fa388027a9d5",
+    "object_key": "media/audio/en-GB/652baec269ab921e.mp3",
+    "sha256": "b0f4a69ee44bebd11c5e947ad824c5e734e7022237176ac24752ce5e2537bec4",
+    "bytes": 14253,
+    "duration_ms": 1752,
+    "speech_span_ms": 900,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "6581bb3f941cac433e5027ea3536be0b2f4e9aa8eaba1fbe53f7c9b6b5159ef2",
+    "object_key": "media/audio/en-GB/6581bb3f941cac43.mp3",
+    "sha256": "eb92f8511d8f35da768b406fad28a3c0629663d637a8c130dd6db2c92b22a2f3",
+    "bytes": 15597,
+    "duration_ms": 1920,
+    "speech_span_ms": 1060,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "66cbb8373ef76614159491750ed573c2421d4cfac89e4e758f1b5384c11ff14d",
+    "object_key": "media/audio/en-GB/66cbb8373ef76614.mp3",
+    "sha256": "5a5e9a0d09f59b17b4c9211ab9bc862a0c310a5370f2efd68121a8f71165ebc9",
+    "bytes": 14061,
+    "duration_ms": 1728,
+    "speech_span_ms": 860,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "6bbca5dafff552d7b43d722956c5fdc532614a74090519fe5b5b42c4abd6fc88",
+    "object_key": "media/audio/en-GB/6bbca5dafff552d7.mp3",
+    "sha256": "d7bdaa2aa5bcfa86e2e0854f73330ecf28d11ff96a32c9be83ac0cdf5b0cb88d",
+    "bytes": 13101,
+    "duration_ms": 1608,
+    "speech_span_ms": 760,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "6cfd64d3d966e94401ff0d2b89ddea3a229dc89e66be993dafb5644637fb0087",
+    "object_key": "media/audio/en-GB/6cfd64d3d966e944.mp3",
+    "sha256": "0fdc19dc6c7fbb35c870cd8f11b73281c9b9487491204a79406ee11d905f62e5",
+    "bytes": 13677,
+    "duration_ms": 1680,
+    "speech_span_ms": 820,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "6ec9bc8f70945e8d1839605387739dd7976ee487be3c6d8e548b6d69a9c1a47f",
+    "object_key": "media/audio/en-GB/6ec9bc8f70945e8d.mp3",
+    "sha256": "45b6533547d5a4dfbcdc0142d7adf36141782c54ad97d434f8f9befcda48ec6c",
+    "bytes": 18093,
+    "duration_ms": 2232,
+    "speech_span_ms": 1380,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "6f779755636fa4311b67ebbb44f5e58f027b7a8dc2a7e47f743eb653981ec218",
+    "object_key": "media/audio/en-GB/6f779755636fa431.mp3",
+    "sha256": "4fe77151698997950f050e831f754f386d12ff6801b7052b45c7db7507cee348",
+    "bytes": 16173,
+    "duration_ms": 1992,
+    "speech_span_ms": 1130,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "6fb51e98bf982224395c2f29a63fbfd416a6e3941974e23c73ff703a50c83e28",
+    "object_key": "media/audio/en-GB/6fb51e98bf982224.mp3",
+    "sha256": "f0bf4aac93c4b8f2f3c555d89dd796792cdae4ba89341891324c710db7d8cd8f",
+    "bytes": 16749,
+    "duration_ms": 2064,
+    "speech_span_ms": 1210,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "707b81d198b8ae4548dba034965e3de2cdf55b840151f949883004b3812c0a35",
+    "object_key": "media/audio/en-GB/707b81d198b8ae45.mp3",
+    "sha256": "1cd134316ce0e8ab0e71c073570900c9a49d0a7d97947de593c04a9669f2a00c",
+    "bytes": 15597,
+    "duration_ms": 1920,
+    "speech_span_ms": 1060,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "70f9556c1146016100d48aac3c3495293d8bc07a2be6555b94eb3209b3c486f9",
+    "object_key": "media/audio/en-GB/70f9556c11460161.mp3",
+    "sha256": "1e3697d8cfde20ef407119d5afcc660d432aefef30392261f06e852f8a203c6e",
+    "bytes": 15597,
+    "duration_ms": 1920,
+    "speech_span_ms": 1070,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "716333d38a296c9b6683b25135c219d10f612606544c446d0e08b76957da42f1",
+    "object_key": "media/audio/en-GB/716333d38a296c9b.mp3",
+    "sha256": "2e23e92e1decdd4ed8dd7da145d3e49da80d6b34c2b97249f549336619e35375",
+    "bytes": 14829,
+    "duration_ms": 1824,
+    "speech_span_ms": 970,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "7465c42d57c6d6c62804c566ef067175cb2a2abd468ff608a9a4b69430024b16",
+    "object_key": "media/audio/en-GB/7465c42d57c6d6c6.mp3",
+    "sha256": "bfa2051da49940bf6faae6533b5f9379d35802b83dd8b3a21f1bd1f0ac74aad6",
+    "bytes": 13677,
+    "duration_ms": 1680,
+    "speech_span_ms": 830,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "7773ddb9b10a3813f93eb65c07595880731133964bc4d7ec6d757ce7828c444e",
+    "object_key": "media/audio/en-GB/7773ddb9b10a3813.mp3",
+    "sha256": "30ebdb9b974f661ed1c7d6f4a7ca28092f5a3acd03306558ae0907941a2a2fd7",
+    "bytes": 13869,
+    "duration_ms": 1704,
+    "speech_span_ms": 840,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "77d2fdee3c688d45ecdbec4024b70ba0b700672cfb752e3adb085426a58dee32",
+    "object_key": "media/audio/en-GB/77d2fdee3c688d45.mp3",
+    "sha256": "a972ab6c065c39d3ba7d0ab83d2847f5e1a6c9e405c84cdf37ce96a17e3367a7",
+    "bytes": 13677,
+    "duration_ms": 1680,
+    "speech_span_ms": 820,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "7888029d289bd9370d383d564060c1fcf607d56195c8666d73a4b400c6b03d5c",
+    "object_key": "media/audio/en-GB/7888029d289bd937.mp3",
+    "sha256": "b94ef70f73913d9ac74bfb85319b35b8b05a934096d6b68ccc0698fac18b0f97",
+    "bytes": 14829,
+    "duration_ms": 1824,
+    "speech_span_ms": 960,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "789badbfb4ad70382085a3364ac3ca2fda191ece513bbd14c394128e74a1101d",
+    "object_key": "media/audio/en-GB/789badbfb4ad7038.mp3",
+    "sha256": "2e031555e21a6e718b46556b67705abe21f920afaf0950fe9065a71e8b628d71",
+    "bytes": 14445,
+    "duration_ms": 1776,
+    "speech_span_ms": 910,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "7927e1a5a8bb2b8d56b904f45fa90ab895f2aa215bec7c3f4385eafc166c049d",
+    "object_key": "media/audio/en-GB/7927e1a5a8bb2b8d.mp3",
+    "sha256": "d50329b9b55b4d5308706b59e5ad18c270576cecdf07df3f86f581e013c87d73",
+    "bytes": 13101,
+    "duration_ms": 1608,
+    "speech_span_ms": 740,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "7a266887a618593f6c11b44ace9ff73bd5a410d0fc1413b5ccbd3107b31f8b31",
+    "object_key": "media/audio/en-GB/7a266887a618593f.mp3",
+    "sha256": "e6ccc82109d61e86cdaf80a4b7ae400c2e3fcf185a574c135cd0476769a292c0",
+    "bytes": 15021,
+    "duration_ms": 1848,
+    "speech_span_ms": 980,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "7aa405522d958ebd23b57c3dc6132fdb753476e470d44d5fc7a5459962c4e17a",
+    "object_key": "media/audio/en-GB/7aa405522d958ebd.mp3",
+    "sha256": "58e14d40f14a14cea274750246a9a57cf7aadabe19b50ff1739e9dbdf9a50799",
+    "bytes": 14061,
+    "duration_ms": 1728,
+    "speech_span_ms": 880,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "7c4545439376e63bbe7345fc206f06b027870e4997856f4f2f485822f102551d",
+    "object_key": "media/audio/en-GB/7c4545439376e63b.mp3",
+    "sha256": "0fce572cc3b358ba98d18c3072620e31165fba69ecb9ff412a1e3a00221daa1f",
+    "bytes": 14253,
+    "duration_ms": 1752,
+    "speech_span_ms": 900,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "7e3f10ae40209605bce858030785ac1c8bfa466bab77aff5e563de1ef1b30a2d",
+    "object_key": "media/audio/en-GB/7e3f10ae40209605.mp3",
+    "sha256": "8881ca66681c0279403c2aa47de5e61dee32f6c9a9d3e6d4561d9f476751837d",
+    "bytes": 14637,
+    "duration_ms": 1800,
+    "speech_span_ms": 950,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "7e733cd42eb8cf524208fedf18008d9b3044b4d7b95aec028b9c125401ac5fd9",
+    "object_key": "media/audio/en-GB/7e733cd42eb8cf52.mp3",
+    "sha256": "6426f4a1bc437536711c3f9e9d31c88ea97d791540f4be02c81b1e5a5aac1b0a",
+    "bytes": 14445,
+    "duration_ms": 1776,
+    "speech_span_ms": 910,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "801798713a6a4a3f2d3fa2feedd2999d8cb7ca5496c3e0cc61c3eaa910d5c1dd",
+    "object_key": "media/audio/en-GB/801798713a6a4a3f.mp3",
+    "sha256": "78698fbf94b2996f2fef0ca24666ed2712839b29951d454d65b2a60e24e7307b",
+    "bytes": 17133,
+    "duration_ms": 2112,
+    "speech_span_ms": 1250,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "8130320d850af71e41254bbd8ef70ab90607e5536b8cdb8d53d97400371a2d1f",
+    "object_key": "media/audio/en-GB/8130320d850af71e.mp3",
+    "sha256": "b062d4109ce6d57f6c44978665881a6c29e218376c71dd287c4ff1b08da61de6",
+    "bytes": 14253,
+    "duration_ms": 1752,
+    "speech_span_ms": 890,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "819837ad4f7bd8927f40cf83c46583482e0d8126c0f3b954f7166fb439b31c87",
+    "object_key": "media/audio/en-GB/819837ad4f7bd892.mp3",
+    "sha256": "4493b723aa755e4056722c3eb9c6ebe8dbc9ae0651974c7bf22adda9dcfa22d7",
+    "bytes": 15021,
+    "duration_ms": 1848,
+    "speech_span_ms": 990,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "8307bf168cc89a1417d43640a871faf2b48f4a7408352c1f6ac732e81add18d2",
+    "object_key": "media/audio/en-GB/8307bf168cc89a14.mp3",
+    "sha256": "4ffde03519153bdc461062133697cd84b52920ffb4d7ce930c8a0e9be3afe2df",
+    "bytes": 15597,
+    "duration_ms": 1920,
+    "speech_span_ms": 1050,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "83138eefdb6c14846dd50e0399e1c97cb91919af2755dbb534553218475f1c3c",
+    "object_key": "media/audio/en-GB/83138eefdb6c1484.mp3",
+    "sha256": "e4a76d0c56a8690379801be6da7cfd144f2d812342a91dafc258b9b0881f62e0",
+    "bytes": 15021,
+    "duration_ms": 1848,
+    "speech_span_ms": 980,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "85a632493c49eb3900383ef5a696189c814cc2142aa82b187fd6cb1790a20097",
+    "object_key": "media/audio/en-GB/85a632493c49eb39.mp3",
+    "sha256": "908ac6c421ed838a9f1781eb8e388218224fe73c5a1c2bb33735db707ba933b2",
+    "bytes": 14637,
+    "duration_ms": 1800,
+    "speech_span_ms": 940,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "86217caf2dfbeb4558e881fef17d40637706187ec59f767aac6fa38f985bc5f0",
+    "object_key": "media/audio/en-GB/86217caf2dfbeb45.mp3",
+    "sha256": "087b57a677aa8bbd9a17b1011bd4b21583532b2f56d8b362487c88ef9f3c9b1e",
+    "bytes": 14061,
+    "duration_ms": 1728,
+    "speech_span_ms": 860,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "8873668abfb4a21772d68d27faa8bf7a0a7bff192ac588021b14cb0b45dcac10",
+    "object_key": "media/audio/en-GB/8873668abfb4a217.mp3",
+    "sha256": "3deba5b0cac3fe6c45466401bf63030414c5881949ed4bc02515c405f79f6cd5",
+    "bytes": 15789,
+    "duration_ms": 1944,
+    "speech_span_ms": 1080,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "8895345ce37b79c6826c709886f99b96a080fd2788fb0c3326f4ff271c541ae8",
+    "object_key": "media/audio/en-GB/8895345ce37b79c6.mp3",
+    "sha256": "da139d04f61d228600f39108ef20282f37a0c5d87f73aff07441fde9f2b1d341",
+    "bytes": 14061,
+    "duration_ms": 1728,
+    "speech_span_ms": 860,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "8b243612fc146242d1bb78f31a812c593d87047662c010da7689f9a5f0325172",
+    "object_key": "media/audio/en-GB/8b243612fc146242.mp3",
+    "sha256": "cc100c2b83eb8ce403af15852a920d08ab784d61e645c265351d5cb216b8234a",
+    "bytes": 15213,
+    "duration_ms": 1872,
+    "speech_span_ms": 1010,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "8bf6136f4b2d0be77b2accbef8fd470a6f4ee2129911cd7b114161d5192ddc0e",
+    "object_key": "media/audio/en-GB/8bf6136f4b2d0be7.mp3",
+    "sha256": "bd9bee2c290b37285b14bde6c3ac10f247d0f33be8bc573ae0207369dadca8bd",
+    "bytes": 15597,
+    "duration_ms": 1920,
+    "speech_span_ms": 1070,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "8c699c8655ea63b23c8500db324791a66d57bebac65cb3295829b3e714b7cac8",
+    "object_key": "media/audio/en-GB/8c699c8655ea63b2.mp3",
+    "sha256": "d117651a8264daf96be421fc4f3408f0f344b7714c240cffbd64bd9abb208004",
+    "bytes": 13485,
+    "duration_ms": 1656,
+    "speech_span_ms": 790,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "8ca44f73a26e5ac92162005314227047ae6404cb6550b4dbf80cd65de9d8e047",
+    "object_key": "media/audio/en-GB/8ca44f73a26e5ac9.mp3",
+    "sha256": "0b827ac4c8b322c878bb13b536c94be950168f6a46f0baf1d81578f9fa154c35",
+    "bytes": 15981,
+    "duration_ms": 1968,
+    "speech_span_ms": 1120,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "8db0a0373e5e3249d18b07f6d08ffd18e2bf11d97d30ef6d7121446621a16fc1",
+    "object_key": "media/audio/en-GB/8db0a0373e5e3249.mp3",
+    "sha256": "7f369c6a13604b34e802c9298bbdd6d9d16ceb0a0bdf9372a372994a2f4770aa",
+    "bytes": 16557,
+    "duration_ms": 2040,
+    "speech_span_ms": 1190,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "8f48aaed5238ec18bffb250e0a07ca62083443e1d011cf8392f3febe00674095",
+    "object_key": "media/audio/en-GB/8f48aaed5238ec18.mp3",
+    "sha256": "481408727f06078ad40fad47354cdd1611a4a04f91baa26021c3f8a1f2c8c9b5",
+    "bytes": 11565,
+    "duration_ms": 1416,
+    "speech_span_ms": 550,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "9001ff3044d5e286a9c1ef73bdde1930e9f3d361c599bccfbe6ce2f8c1c3321c",
+    "object_key": "media/audio/en-GB/9001ff3044d5e286.mp3",
+    "sha256": "ebabb3909d143ea648b7d38e9357e0ac771f640d61c9df7ca6ca0acbdd610069",
+    "bytes": 14637,
+    "duration_ms": 1800,
+    "speech_span_ms": 940,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "907610faeb9ffcb0ac03d24b49811a4191947d7eaac80021a5161446b0a4475a",
+    "object_key": "media/audio/en-GB/907610faeb9ffcb0.mp3",
+    "sha256": "ea35d2acdf4c4929df01731cc5b50c30d6f5aae8cb7dc5bfc13929a87bcfdfa3",
+    "bytes": 14061,
+    "duration_ms": 1728,
+    "speech_span_ms": 860,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "94089d52a2cb88ac736efab07ac2e048d1afcb6d48d359d1d19b745afcaf54a4",
+    "object_key": "media/audio/en-GB/94089d52a2cb88ac.mp3",
+    "sha256": "0fd52dae873eba3d307bdbc8b4361f08668c98a6122f0bcdb395c750c07e0ce8",
+    "bytes": 17517,
+    "duration_ms": 2160,
+    "speech_span_ms": 1290,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "945abb3c18efbc8351ce481af8ef5181c8b67635e154ebf965c04c6a516347c8",
+    "object_key": "media/audio/en-GB/945abb3c18efbc83.mp3",
+    "sha256": "569c38a08df5f10dea43020a74012bc7ee0da598154d7076b1446c0112f940d2",
+    "bytes": 13677,
+    "duration_ms": 1680,
+    "speech_span_ms": 820,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "9543670d20474e2e4d7754de49ff109ff9467dc41d7333e443a60b4aff748458",
+    "object_key": "media/audio/en-GB/9543670d20474e2e.mp3",
+    "sha256": "967f8385486a426c1f154551fab37e19cefdc7212b7148d80f0c58d70e56c792",
+    "bytes": 15981,
+    "duration_ms": 1968,
+    "speech_span_ms": 1120,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "973915cffdc4aac27e1f2a42f2e129869c1fea682e69bde6d73ff01fc4380605",
+    "object_key": "media/audio/en-GB/973915cffdc4aac2.mp3",
+    "sha256": "acc2a396f7ec85a7016dfe736fc6fb955bc6196e37acfb3ce6717b1ccdf2d20e",
+    "bytes": 14061,
+    "duration_ms": 1728,
+    "speech_span_ms": 880,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "97d65c3fe61c1d2716d5d216d680d2013083d4a14d6571ef9abc2aad0bd0bfaa",
+    "object_key": "media/audio/en-GB/97d65c3fe61c1d27.mp3",
+    "sha256": "362cb5ed2272b78e390f0c674c67e5b57cafb375f2eefa194a7549b4f3f2ba23",
+    "bytes": 15597,
+    "duration_ms": 1920,
+    "speech_span_ms": 1060,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "99bf7aa2ebe509f419937ca9c01b81b6ea0193c3b4003190db4a73536211fe55",
+    "object_key": "media/audio/en-GB/99bf7aa2ebe509f4.mp3",
+    "sha256": "f2e72c8ec7f01f7596c004166fbeab93aa62f930b44afabe428a2a6825388e72",
+    "bytes": 16557,
+    "duration_ms": 2040,
+    "speech_span_ms": 1180,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "9b26b8af3d0d7b193cdaee66c42af9bf038e53770091649638467f305d7b8634",
+    "object_key": "media/audio/en-GB/9b26b8af3d0d7b19.mp3",
+    "sha256": "cb8825f00feec0e3e14e4d9861566d2effb373bd365fd4cf909d823d28b3427d",
+    "bytes": 15405,
+    "duration_ms": 1896,
+    "speech_span_ms": 1040,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "9c6315b27535e219eec004c33e8efa03215f00b6476bb6189fa82511e5cd6537",
+    "object_key": "media/audio/en-GB/9c6315b27535e219.mp3",
+    "sha256": "fef3f5b5be69af2000f9efc8bac4289defa6ad9fa598688d2f84b73f28d71cae",
+    "bytes": 16173,
+    "duration_ms": 1992,
+    "speech_span_ms": 1130,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "9d35cd737c7fbe407bd07836fc8c6b102d1c8e311648283e0c07ac5bc95f996f",
+    "object_key": "media/audio/en-GB/9d35cd737c7fbe40.mp3",
+    "sha256": "0d5687a720816be176c2306532d3dbb1c4fdbfa550f6232947901c08fab2dea9",
+    "bytes": 14253,
+    "duration_ms": 1752,
+    "speech_span_ms": 900,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "a0f73e6b527502524eeb6fc50019a90d5f66db59fa5995aa2dd9a1b61ac22f77",
+    "object_key": "media/audio/en-GB/a0f73e6b52750252.mp3",
+    "sha256": "f540ac42a00bbcd86143710dc7abed57e0b79425f4b95c11e1255f433d968da9",
+    "bytes": 14829,
+    "duration_ms": 1824,
+    "speech_span_ms": 960,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "a1ad5232152565db3b54bb1eccdc213a1fa149901a8c5954446860f7c4cfcd8b",
+    "object_key": "media/audio/en-GB/a1ad5232152565db.mp3",
+    "sha256": "9140e7fede580ab88f4602630f1ddeb089cbe11700984d7c0039ce8e38408ea2",
+    "bytes": 13101,
+    "duration_ms": 1608,
+    "speech_span_ms": 760,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "a28b10922be8cf0640599fbf8c43558c77f34f1c3a687164b06d119249e5d554",
+    "object_key": "media/audio/en-GB/a28b10922be8cf06.mp3",
+    "sha256": "04a173e9d4bb61e705b9ddb60bbea57d43ebf44080e0fd3c1761d92b6b80a83a",
+    "bytes": 14061,
+    "duration_ms": 1728,
+    "speech_span_ms": 870,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "a2d661e378419fc91ed70751cd1bfd412f6d41bf0718570440747e10ccb88f73",
+    "object_key": "media/audio/en-GB/a2d661e378419fc9.mp3",
+    "sha256": "a686173cb6bc6f603bf4fdfa19a3e15feec20f4c920508c949a7b4306219d7d7",
+    "bytes": 15981,
+    "duration_ms": 1968,
+    "speech_span_ms": 1110,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "a3bd859cd1ed511034e47a53832fc5fcf751d112084ed3143448a7af99ad7625",
+    "object_key": "media/audio/en-GB/a3bd859cd1ed5110.mp3",
+    "sha256": "b046b25a4836f740baa3dfcacbd49403b95fe717e74cefd77aec4e2e108df188",
+    "bytes": 16749,
+    "duration_ms": 2064,
+    "speech_span_ms": 1210,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "a4c7c524f2e06e4a9a7b2bbad4e8befd2a31d285ee870f829c30a133a7ec5ae9",
+    "object_key": "media/audio/en-GB/a4c7c524f2e06e4a.mp3",
+    "sha256": "780680ad1cf327306e9985b0bb447d8d69d8116c704734a9e79a53829578a49d",
+    "bytes": 15213,
+    "duration_ms": 1872,
+    "speech_span_ms": 1010,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "a52d3d8899a86f0bffb7e206d16b2539f4b279c1be501a5e4f91a461bcbf3726",
+    "object_key": "media/audio/en-GB/a52d3d8899a86f0b.mp3",
+    "sha256": "d7c9923712d84391587566ae342a36c94760b2e626b8fae11f60bb2701ced079",
+    "bytes": 14829,
+    "duration_ms": 1824,
+    "speech_span_ms": 970,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "a58459ced09d6bd4c8fc0e4214a06974520f48963e3e9c38659c50fd206ef120",
+    "object_key": "media/audio/en-GB/a58459ced09d6bd4.mp3",
+    "sha256": "54ada6f17c132f4446c877469506a9b92741f95ed46b9156c3055dfa9db2785a",
+    "bytes": 15021,
+    "duration_ms": 1848,
+    "speech_span_ms": 990,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "a78f9d0c7ed6ddafc40d8d45bcf5d2beb1aa6c8b7924124b53bc24a751dd9584",
+    "object_key": "media/audio/en-GB/a78f9d0c7ed6ddaf.mp3",
+    "sha256": "accd54e34df7f284051e874dfb05a239410c1051db99aec9f248804b33fcd390",
+    "bytes": 15021,
+    "duration_ms": 1848,
+    "speech_span_ms": 1000,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "a7f50253c90bae3257049862fb5ff025f4e73d6dbde68c1612b4aa2807267689",
+    "object_key": "media/audio/en-GB/a7f50253c90bae32.mp3",
+    "sha256": "d959d84c56c41ef98820335d75ebc012e914f04b89370709abb3308e5a024afb",
+    "bytes": 16941,
+    "duration_ms": 2088,
+    "speech_span_ms": 1220,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "a92551a5f20ce2460d72e328739392ebfd684f68c5631e1285b310e094998021",
+    "object_key": "media/audio/en-GB/a92551a5f20ce246.mp3",
+    "sha256": "0119867ff61f9f45fb73bdce0d44f58e728334c9d4ed424fd7acc254629f74b6",
+    "bytes": 16365,
+    "duration_ms": 2016,
+    "speech_span_ms": 1160,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "acea30f4e9d9e8efe0dda498695b41569f97f6ecb742b9c9f55d822947dd5829",
+    "object_key": "media/audio/en-GB/acea30f4e9d9e8ef.mp3",
+    "sha256": "ecb5a241ec330717a7b5e451fa4e313472f2b0a2cb4ab119d9ed343bfc9e60fa",
+    "bytes": 14253,
+    "duration_ms": 1752,
+    "speech_span_ms": 890,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "b15d3b24f44725a4a1cda9f9de53c3c1d9856ad16c93be93425aa1aeae568633",
+    "object_key": "media/audio/en-GB/b15d3b24f44725a4.mp3",
+    "sha256": "029431fe364f9a11b6737fdffa7a1ac5ee2451c1e8c9e5ebb31adfc2851b8d94",
+    "bytes": 15981,
+    "duration_ms": 1968,
+    "speech_span_ms": 1100,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "b290937f1a9ba46b8efeb6eba92d6083ee398712dd9c6286f77d002cd3881199",
+    "object_key": "media/audio/en-GB/b290937f1a9ba46b.mp3",
+    "sha256": "5f85d430b7e7f8f305cca1d01b0a6df4300e5fcf9bb3e25077d8cf372b3a0793",
+    "bytes": 14637,
+    "duration_ms": 1800,
+    "speech_span_ms": 950,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "b42951fb8707be70c6c0e7513ddbd9b3e4fb6b3183bea6d1a9bc58b35ea42e59",
+    "object_key": "media/audio/en-GB/b42951fb8707be70.mp3",
+    "sha256": "3bac14f63c7d1ab16a2fbd39f4501ef2a2d25fdd58c942c381d99b7dd63bb5bc",
+    "bytes": 14061,
+    "duration_ms": 1728,
+    "speech_span_ms": 860,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "b48de6ce252deecba67c3aa6e2c2ad4680e4b37a591b2c5cca843642191dbbb7",
+    "object_key": "media/audio/en-GB/b48de6ce252deecb.mp3",
+    "sha256": "18e185ec056b03a2cb4477b65e9f887c8df7ed3dce925eea1ad4d8d8e055bfab",
+    "bytes": 14637,
+    "duration_ms": 1800,
+    "speech_span_ms": 950,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "b7d413cd0e35e55f4d2e2785e3ae6599e4926b61b847f0e4b30768dd45de4a66",
+    "object_key": "media/audio/en-GB/b7d413cd0e35e55f.mp3",
+    "sha256": "7acea9b8d0999fc12471ae2475ab07dd5f70bb6f90fc9c0965e3d1aeaa2313e3",
+    "bytes": 13869,
+    "duration_ms": 1704,
+    "speech_span_ms": 840,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "b9d9ecd7768ca32c64a9edbb7e6dd157f162f3ec627c2c5d29e092da7625add3",
+    "object_key": "media/audio/en-GB/b9d9ecd7768ca32c.mp3",
+    "sha256": "ac1285faaec32472fa7c7ad407c07ccf9bf7229e8cfbdd23d412b31dc5c36328",
+    "bytes": 15981,
+    "duration_ms": 1968,
+    "speech_span_ms": 1110,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "bb8f382ab5347a7a15a34dcfd290cf522d73bdd47eb89e46e9d10ea23b751319",
+    "object_key": "media/audio/en-GB/bb8f382ab5347a7a.mp3",
+    "sha256": "d8083186dec9cfaf96c9aecbc0e35b48019a2c1661b1c6bf1135bbca3badfe83",
+    "bytes": 13677,
+    "duration_ms": 1680,
+    "speech_span_ms": 830,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "bc8daa818d0bf785bc87d9d492b01b09472293bebe9a2c011e9f066117532db5",
+    "object_key": "media/audio/en-GB/bc8daa818d0bf785.mp3",
+    "sha256": "aeb3140d3dcf4d257c562cf3cc46cb0c98bd245a54384c884a577e7388ccf101",
+    "bytes": 12717,
+    "duration_ms": 1560,
+    "speech_span_ms": 690,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "bcdbbdcefa03e834b6a5057e97054a098d63674f895df9d6f583de04d67c08eb",
+    "object_key": "media/audio/en-GB/bcdbbdcefa03e834.mp3",
+    "sha256": "c9b88f9be19e73db1eafdb777b93181cc5af41432d9169f2620b0e6974a756df",
+    "bytes": 14253,
+    "duration_ms": 1752,
+    "speech_span_ms": 900,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "bd56c1c98672a1a97f5907f2995f0e4a093843905c2d9769349525d1eddfc222",
+    "object_key": "media/audio/en-GB/bd56c1c98672a1a9.mp3",
+    "sha256": "e0b10577a0a99ea927df93b866a7737f83a1b5d42c8dc3690df94582fa622cff",
+    "bytes": 15789,
+    "duration_ms": 1944,
+    "speech_span_ms": 1080,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "bda92b27ee10c794a0d6aafdebdfcc1203d353eba367d067b936bb7a9b0afc03",
+    "object_key": "media/audio/en-GB/bda92b27ee10c794.mp3",
+    "sha256": "e6985a5eea5517aaf23ddfe7c5a5a5fc33c5df8f9ea3446757e20f53771790bf",
+    "bytes": 13101,
+    "duration_ms": 1608,
+    "speech_span_ms": 740,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "beb5bb7aba2954d5c00d83599795bc7a85895cd3a50133cacc15cc2454bab392",
+    "object_key": "media/audio/en-GB/beb5bb7aba2954d5.mp3",
+    "sha256": "658909bf7055704808c7013bd51ff7531b25ea8f7f998c697effffda8ce709b5",
+    "bytes": 13677,
+    "duration_ms": 1680,
+    "speech_span_ms": 810,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "bec1127ef10584767eb4f9460406c687664fa67c40a783aba8a4e5bc3bd13ebe",
+    "object_key": "media/audio/en-GB/bec1127ef1058476.mp3",
+    "sha256": "c8c74b511365f6823fabcbcd1112809621a1413a8e905cad0a090274d72a4d3a",
+    "bytes": 15789,
+    "duration_ms": 1944,
+    "speech_span_ms": 1080,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "bf358e710b385f7e2c7d69e1a83ceb4c88fa40956f8fb281c61c2d5ff08f5351",
+    "object_key": "media/audio/en-GB/bf358e710b385f7e.mp3",
+    "sha256": "0c411b3a87d1e9fef793735cef048e3ac58f452e6e1fb65cbba189e4bfd3593b",
+    "bytes": 14445,
+    "duration_ms": 1776,
+    "speech_span_ms": 910,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "c058f259a01c57962468be08779eaa1953c47c6fa94203949b95de75dd7d0634",
+    "object_key": "media/audio/en-GB/c058f259a01c5796.mp3",
+    "sha256": "6e062ac41787180838f2a0889b31704d81c17803e2ff29a1013380c8bebfa748",
+    "bytes": 14445,
+    "duration_ms": 1776,
+    "speech_span_ms": 920,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "c0c47b951eec2a2de24fb812ac16fb43f07156040d058eb83b7c90586c5a66a5",
+    "object_key": "media/audio/en-GB/c0c47b951eec2a2d.mp3",
+    "sha256": "3d9e59ebb72d310ccd4c01a6b06dda44c476edbb2ec4b7354f9c4d75d73697c1",
+    "bytes": 13485,
+    "duration_ms": 1656,
+    "speech_span_ms": 800,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "c262234ca65459a62883bd85849ab7b26659bc9f4edc238c945a8ec3c2de9948",
+    "object_key": "media/audio/en-GB/c262234ca65459a6.mp3",
+    "sha256": "65956cfa9aff6cea875c92502e78b21ee6abf9e352bd0d80eace6b8561f6df5a",
+    "bytes": 15021,
+    "duration_ms": 1848,
+    "speech_span_ms": 990,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "c526545c4e472f4d32eaf533582d106758c0fb9bc0d37e6051f5458a8fe38c2c",
+    "object_key": "media/audio/en-GB/c526545c4e472f4d.mp3",
+    "sha256": "0d9d948f62f1b9e046d9c242037cf99eb8c74ac98cfe407fb450e272f1e6b7c5",
+    "bytes": 14445,
+    "duration_ms": 1776,
+    "speech_span_ms": 910,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "c7bda184f4a0aa0256fb6387ce42146a76bcf8b37c636fddaff6f2028c5272a3",
+    "object_key": "media/audio/en-GB/c7bda184f4a0aa02.mp3",
+    "sha256": "d908bcbbe9ba1be6b02958097341c1f20b155c19a1a76b7acfbf2a5f91b716f8",
+    "bytes": 14061,
+    "duration_ms": 1728,
+    "speech_span_ms": 860,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "c890857d9c5e97cf2bc06dcc19e4075f354a722d6c2869404b9a867b417227f0",
+    "object_key": "media/audio/en-GB/c890857d9c5e97cf.mp3",
+    "sha256": "bb417863b597aba76d8dbbb38580420baba8b0c64c9e464fcacabe099972d5b9",
+    "bytes": 13485,
+    "duration_ms": 1656,
+    "speech_span_ms": 790,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "c8d2d29ea1585870b5124a9bab85180fff6a71a844da7c0412341f8cdf8db084",
+    "object_key": "media/audio/en-GB/c8d2d29ea1585870.mp3",
+    "sha256": "98e512f60e58d8cf4004b80f2b9ca04ea60b627ca9dac4939879285b0dfbc791",
+    "bytes": 14253,
+    "duration_ms": 1752,
+    "speech_span_ms": 890,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "caa8ba509456a7e2e91fe7b43c764a8000bff7654f56c2ffb8088e19670a7cc9",
+    "object_key": "media/audio/en-GB/caa8ba509456a7e2.mp3",
+    "sha256": "fb6ee237185e92dc0c21f0b1061f5d1a2493caada8b97fbf81ffacbf5fa6d4f2",
+    "bytes": 16365,
+    "duration_ms": 2016,
+    "speech_span_ms": 1160,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "ccaca3f165c512a083bf10f4b03af9f544f3f1bd32b4d8232571cda35d4f4d92",
+    "object_key": "media/audio/en-GB/ccaca3f165c512a0.mp3",
+    "sha256": "53bdd0543d12c5c537e0e21ddda37de7e93f188e77bd4500c2ccfcef979e6bd1",
+    "bytes": 14637,
+    "duration_ms": 1800,
+    "speech_span_ms": 940,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "d06c045752d93df44cc8154a79a18d8f651470f05e9bd70b5c39fd18cfc9e708",
+    "object_key": "media/audio/en-GB/d06c045752d93df4.mp3",
+    "sha256": "ef1879a55b5f6fa4d02a2377550008beb15b621a6f0faa9ac888b3eb5420c00e",
+    "bytes": 14061,
+    "duration_ms": 1728,
+    "speech_span_ms": 860,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "d26e7fe3be7ce30b1a6fbe1270128ebe2bc667e423d43e9cb903680ae00dd546",
+    "object_key": "media/audio/en-GB/d26e7fe3be7ce30b.mp3",
+    "sha256": "80a387937f963e3613c7342f681f73f81f99ebb1d5d82c366f90ee30174ee9fc",
+    "bytes": 16557,
+    "duration_ms": 2040,
+    "speech_span_ms": 1180,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "d4dae664c34dac87b214e37952f7493b749e05367ab73036397423bd45e59065",
+    "object_key": "media/audio/en-GB/d4dae664c34dac87.mp3",
+    "sha256": "94bd4d4d206f4611625eadc8f6c0dbbf77da9801cdc2f8c3a84917ef7c9b25e4",
+    "bytes": 15597,
+    "duration_ms": 1920,
+    "speech_span_ms": 1050,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "d4de42b6038e380210ccb75dbb7a63d475405f52da5b104743c50c212424cbf7",
+    "object_key": "media/audio/en-GB/d4de42b6038e3802.mp3",
+    "sha256": "28ea5601c014c65502b2112ec9205379f482be30a2b3cf41d65c56ffbc6d28ca",
+    "bytes": 14445,
+    "duration_ms": 1776,
+    "speech_span_ms": 920,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "d4fcde9889d9608a98e6f4e9637a1d39d10c0b2540134f1e706586cf73627435",
+    "object_key": "media/audio/en-GB/d4fcde9889d9608a.mp3",
+    "sha256": "bedbd30453f8eff2173266fbda814f5732dd92fc4efde7a4c4b64d998e7d2249",
+    "bytes": 14829,
+    "duration_ms": 1824,
+    "speech_span_ms": 960,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "d5d00569b738baa4731bf7f0312e0cfffbe4f3f5cdf9db99665a322b537d82c6",
+    "object_key": "media/audio/en-GB/d5d00569b738baa4.mp3",
+    "sha256": "c8947d44b4c266cbc05b89f8bd396c8a4f04d2eb54d799d1f68b28f403e2845e",
+    "bytes": 14637,
+    "duration_ms": 1800,
+    "speech_span_ms": 930,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "d750f4895d3aa3cd3f437b842ec574f6faf89ae0db4ca7c0eeae686b1c8fc24b",
+    "object_key": "media/audio/en-GB/d750f4895d3aa3cd.mp3",
+    "sha256": "7b1effb257a7b6367c770571c859a73735d5249df86ac0d15081936b16fccb99",
+    "bytes": 16557,
+    "duration_ms": 2040,
+    "speech_span_ms": 1180,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "d7f75c6e558c6087cf7dda3b48a6f51510c515343a73e9aa80957624f2a8656b",
+    "object_key": "media/audio/en-GB/d7f75c6e558c6087.mp3",
+    "sha256": "addda5a1d65662a7601a979b932e1e3ad721a9f5692da78d38c6ad7031362250",
+    "bytes": 16941,
+    "duration_ms": 2088,
+    "speech_span_ms": 1230,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "d9a150d3185970755f9451d1e86d312a7ee132390c13b59c26b4d2255be08f3b",
+    "object_key": "media/audio/en-GB/d9a150d318597075.mp3",
+    "sha256": "218016e7f38c449e0a7e5b4a3512114f4e8392950d30bad698f35560b0246bb1",
+    "bytes": 13677,
+    "duration_ms": 1680,
+    "speech_span_ms": 820,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "d9ae981f39d07eab055da516c690ae63d383df1591323cd8a4c42c5a48b331ae",
+    "object_key": "media/audio/en-GB/d9ae981f39d07eab.mp3",
+    "sha256": "a1a18d609a1365085c92110cb550df97a17b9b4877c931698f919bc15b8d3d0d",
+    "bytes": 15021,
+    "duration_ms": 1848,
+    "speech_span_ms": 1000,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "ddbbf7b4500c06747abb45690a4553a57fbd7c17bffccaccc709365f47cf4ea6",
+    "object_key": "media/audio/en-GB/ddbbf7b4500c0674.mp3",
+    "sha256": "02c16b23bffbd3b46d7163661a4261b047754a1f4c20b8edb2ec4c1cb144228f",
+    "bytes": 14061,
+    "duration_ms": 1728,
+    "speech_span_ms": 870,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "de597cd1c5aa3b2bc0f3c1dcc896147d168a53750e50170e3b9e6ce3ff4406ed",
+    "object_key": "media/audio/en-GB/de597cd1c5aa3b2b.mp3",
+    "sha256": "5b9867b381473894ecf1b37ff09161e9155683501968924b1a4de4b548766e9b",
+    "bytes": 14829,
+    "duration_ms": 1824,
+    "speech_span_ms": 960,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "de7520590aff53308edbaa5f8d1049a701da25eadfb4a4992415aac42fbd7c1c",
+    "object_key": "media/audio/en-GB/de7520590aff5330.mp3",
+    "sha256": "e231c20f0fca71766d113a8c1f08b01457bb816edfa0bd4bbd7badb28c72ac2b",
+    "bytes": 15981,
+    "duration_ms": 1968,
+    "speech_span_ms": 1110,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "dee2cd8b4d84f9d4201eac6c201a8c6d248c72d83260c3ac347930985725c36f",
+    "object_key": "media/audio/en-GB/dee2cd8b4d84f9d4.mp3",
+    "sha256": "c7f2ddd824f008484678da1124cc220d19115a28502ea1ce863d940cd1a38372",
+    "bytes": 15597,
+    "duration_ms": 1920,
+    "speech_span_ms": 1060,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "df4a1ebd920d9020df4d6527508704118e7311c3a14c2b9e941f7709158ce953",
+    "object_key": "media/audio/en-GB/df4a1ebd920d9020.mp3",
+    "sha256": "3eba2eeab043c73991cb51ed0ea984324973b5b2a8b1c2da2f3f284b3c713c13",
+    "bytes": 14061,
+    "duration_ms": 1728,
+    "speech_span_ms": 870,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "e08413244130f6a8cd026a3e7195d5d5c917a064130c73a4a9622d7da0ebc191",
+    "object_key": "media/audio/en-GB/e08413244130f6a8.mp3",
+    "sha256": "e90e49d9446c18411a7c133954acad78d53a508b6315764197f001b8366fd092",
+    "bytes": 15021,
+    "duration_ms": 1848,
+    "speech_span_ms": 980,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "e17fba768b601dd0d15fd27dbff631df27705c35556786e71554744b539fb04d",
+    "object_key": "media/audio/en-GB/e17fba768b601dd0.mp3",
+    "sha256": "aa9c46578363e2be7b9bc93239877a20e7d125608d7c424875d4c733f7453963",
+    "bytes": 14637,
+    "duration_ms": 1800,
+    "speech_span_ms": 930,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "e21aad757a997d7f259cdcf17f85bd8b855b9fe6b184fcfff536449eb29b3ec4",
+    "object_key": "media/audio/en-GB/e21aad757a997d7f.mp3",
+    "sha256": "643842bed05b2beddbbadbbd85a99ad62eef1530cb6acc44c239dae6ecf9c524",
+    "bytes": 13101,
+    "duration_ms": 1608,
+    "speech_span_ms": 740,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "e22a98af1dfa2835fcd7af9d564c9cc9034c18005251eff7a83e3d113edfcd8b",
+    "object_key": "media/audio/en-GB/e22a98af1dfa2835.mp3",
+    "sha256": "b1728b668fd182af77b8b09477321dcf848e1d436969063ed3a2e0d3e8bd4dd7",
+    "bytes": 14637,
+    "duration_ms": 1800,
+    "speech_span_ms": 930,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "e3708456124261afb9cc45cd3822cde4d52896247cc59b3481aae4ff864d8107",
+    "object_key": "media/audio/en-GB/e3708456124261af.mp3",
+    "sha256": "1409b3942763a899fcb4789ffaa01f52bb90408b4951223350e3660091193c39",
+    "bytes": 14253,
+    "duration_ms": 1752,
+    "speech_span_ms": 890,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "e3a5f5e7dc610954c85b2bc1f3288365a11816c5464a22725ec540fce98aab35",
+    "object_key": "media/audio/en-GB/e3a5f5e7dc610954.mp3",
+    "sha256": "5613bee8db6e3aa103517b05c095e38fbe68f39d7a99ef1614826a9bde095330",
+    "bytes": 12909,
+    "duration_ms": 1584,
+    "speech_span_ms": 730,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "e5dd5b5dbc1b375f23283d3ba332e2ff28ff705a86f39d455981e42ab359176b",
+    "object_key": "media/audio/en-GB/e5dd5b5dbc1b375f.mp3",
+    "sha256": "7779cba544e9245a9ad20e7ff23360b39721cacc526da24aee29f5d9daed4acb",
+    "bytes": 14061,
+    "duration_ms": 1728,
+    "speech_span_ms": 870,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "e79e908cd24ae6112897ecd4baf4459b008a9cb3882b45c124d76482b63345e5",
+    "object_key": "media/audio/en-GB/e79e908cd24ae611.mp3",
+    "sha256": "fcaa312aac36f6acfdf68f1c8e1b066f9187b04164ede174b5623898ef4f7bfc",
+    "bytes": 14253,
+    "duration_ms": 1752,
+    "speech_span_ms": 900,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "e885146fbb4187f18e5381361cc36c24a7809f09c4ff312d1ec7d544d95faa51",
+    "object_key": "media/audio/en-GB/e885146fbb4187f1.mp3",
+    "sha256": "edab034dc5b6eeabbba3a7e4f79ac16818c2272952406b5bb4d435e3429c9b8b",
+    "bytes": 15021,
+    "duration_ms": 1848,
+    "speech_span_ms": 980,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "ea28524abba047969d7dca5c1dfa4e41a093fd48ca8386a4e7265bfa2cece606",
+    "object_key": "media/audio/en-GB/ea28524abba04796.mp3",
+    "sha256": "1a774ed652b027011a5c7cf1f3d43ff149e84b1c5921b96002d9f729b0dfa72e",
+    "bytes": 12909,
+    "duration_ms": 1584,
+    "speech_span_ms": 730,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "ec952d8782d4a5c687cd513f420e2a3d427f32f36090e38d974d5c992e1b7082",
+    "object_key": "media/audio/en-GB/ec952d8782d4a5c6.mp3",
+    "sha256": "782edcd222f3c9c3355d75728bdecd1547edd101d2d6312a356d64c91e290274",
+    "bytes": 16749,
+    "duration_ms": 2064,
+    "speech_span_ms": 1200,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "ed97a13c3b7ad67c53f78363e36367743a7dfef37394152e9d3eb0af911a0016",
+    "object_key": "media/audio/en-GB/ed97a13c3b7ad67c.mp3",
+    "sha256": "6272ea41a796ca6219d899351ba74fc6475f8f091dc1ce13cd4c5db47a63489a",
+    "bytes": 14061,
+    "duration_ms": 1728,
+    "speech_span_ms": 880,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "edb9e5ea743566ae88e4013d8a33aaddb6cbb99c736a5e767470f76568abb27a",
+    "object_key": "media/audio/en-GB/edb9e5ea743566ae.mp3",
+    "sha256": "de4ced519d803e1e287ba6484f503f377a42a9fe0021cb8925301f9d6f4b72b2",
+    "bytes": 14637,
+    "duration_ms": 1800,
+    "speech_span_ms": 930,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "ef8430264901e141572f73f5f3cd7f14d5771e0e50a390ca3bf49b5d31cc9464",
+    "object_key": "media/audio/en-GB/ef8430264901e141.mp3",
+    "sha256": "a39f1219a290f117eec34e553a1de1a5a8e47cdd1b5779638992bb17ea0f4a89",
+    "bytes": 14061,
+    "duration_ms": 1728,
+    "speech_span_ms": 860,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "f18bfc8361871e5f946f26d4530ace8af5e87ebb53883e3b7cb316cd1ff3dbfe",
+    "object_key": "media/audio/en-GB/f18bfc8361871e5f.mp3",
+    "sha256": "5f6ce5af4b7aa88b391029314cde58d4842af180183cea29b02c568e869e5be3",
+    "bytes": 15213,
+    "duration_ms": 1872,
+    "speech_span_ms": 1020,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "f30ce64c68d1d84910c06a2adcde6df32a75b7d7de06c1725666dccffc4cd5ee",
+    "object_key": "media/audio/en-GB/f30ce64c68d1d849.mp3",
+    "sha256": "33c7a6f59dbaae5bf058f58deb5c2445aabd1ca36bd5f570d1289f0759241c73",
+    "bytes": 13485,
+    "duration_ms": 1656,
+    "speech_span_ms": 800,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "f4bee66611d425df552cdd984ca97e5c7d71d51574cc9aebcf12df785e3bf152",
+    "object_key": "media/audio/en-GB/f4bee66611d425df.mp3",
+    "sha256": "aae3755aec60db10a6d87dfe121d750ab803c635d88776f510423b45539b53f2",
+    "bytes": 15213,
+    "duration_ms": 1872,
+    "speech_span_ms": 1010,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "f61745589affc170364035e6070c21a0645904303b99139be024c4fb42ec8098",
+    "object_key": "media/audio/en-GB/f61745589affc170.mp3",
+    "sha256": "1a76e4b7390f17c3a391fb6eb83b13c127f6ee37a9828399e0e0dc5222f81328",
+    "bytes": 14637,
+    "duration_ms": 1800,
+    "speech_span_ms": 940,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "f762a65a222f51381e1741dbede5683d0680188c856a88068385b8323ea362e3",
+    "object_key": "media/audio/en-GB/f762a65a222f5138.mp3",
+    "sha256": "c8932f663bc246b29be5b4186bd2a51049f0241ade62dda10e07d0c8d0309280",
+    "bytes": 17517,
+    "duration_ms": 2160,
+    "speech_span_ms": 1290,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "f863f09ec8a02ecd06057a333e5e75f48ba0240f77c95512632c7c38e2ad5729",
+    "object_key": "media/audio/en-GB/f863f09ec8a02ecd.mp3",
+    "sha256": "36f1aef50c7f520872648d9cc33eaaffaf4c4f3459fe44a42de4ba021fe12867",
+    "bytes": 15021,
+    "duration_ms": 1848,
+    "speech_span_ms": 990,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "f9576d143fd51584679eb21c5e43b1b125f2c0809388d779b55e22e43b5b7c39",
+    "object_key": "media/audio/en-GB/f9576d143fd51584.mp3",
+    "sha256": "a7b731fef6af86467b56fee40291f77379fd351b1493ebf650b8ffc2c2e968e5",
+    "bytes": 14445,
+    "duration_ms": 1776,
+    "speech_span_ms": 920,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "f99d966e5f6cae2dd2aa79befa58743e0a1227012f040d62d48eebf40a47cbad",
+    "object_key": "media/audio/en-GB/f99d966e5f6cae2d.mp3",
+    "sha256": "3d53be91476e778f5dea502e7cfd6203ffa0f9fa2261a482463c981c74254617",
+    "bytes": 15021,
+    "duration_ms": 1848,
+    "speech_span_ms": 1000,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "fa53fac3af519731f1b0be4525076fea1ac7dc4a2f4bc2330a4d8d558724eaae",
+    "object_key": "media/audio/en-GB/fa53fac3af519731.mp3",
+    "sha256": "ac71cf5223ff4b23169a0bd23986f4e6e6dc2e6d079775498de5752194716af6",
+    "bytes": 14637,
+    "duration_ms": 1800,
+    "speech_span_ms": 950,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "fdbe75854aa218ef3409d096697940d91cc0d9425f748b785099b84749d93653",
+    "object_key": "media/audio/en-GB/fdbe75854aa218ef.mp3",
+    "sha256": "99483aca7130584a15f2d9b21efd0ecfb286fd0b43ee35838d6752cfa4c2568d",
+    "bytes": 15597,
+    "duration_ms": 1920,
+    "speech_span_ms": 1070,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "fdf3c3fb3f800b8a13ca3889fb779ea51189fd5f875bdfdd3245a361a91ba935",
+    "object_key": "media/audio/en-GB/fdf3c3fb3f800b8a.mp3",
+    "sha256": "c9ae8b1333c6b43c5feacc8ea270a1eeacdebd6f2acea5531f5f373c046dd8e0",
+    "bytes": 18861,
+    "duration_ms": 2328,
+    "speech_span_ms": 1460,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "fe927a27448718547be86408b7d60b002b3b7b05b9a00d1bcd47d41368e8132f",
+    "object_key": "media/audio/en-GB/fe927a2744871854.mp3",
+    "sha256": "b725d5407a719e8b334357c33df720bc110eb0394ca5de375fc21b37152d300b",
+    "bytes": 16749,
+    "duration_ms": 2064,
+    "speech_span_ms": 1210,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "ff5f9359299343de21c33217c7e2cf2346c2958f1ca637a5be340537aa348f2e",
+    "object_key": "media/audio/en-GB/ff5f9359299343de.mp3",
+    "sha256": "225456dd7c88ccbfd80000e93ebed1cf67ef17abf16a766a5a4e90322ec6fb4f",
+    "bytes": 14445,
+    "duration_ms": 1776,
+    "speech_span_ms": 920,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "1c8db4ae47d9a6a9ca705f633c92356f9002b87e199af23313d19685af95a121",
+    "object_key": "media/audio/en-US/1c8db4ae47d9a6a9.mp3",
+    "sha256": "8a53f71b6c869c2f16bf464e97717edcaa81f0411df980b179ee5172a3f35eca",
+    "bytes": 14637,
+    "duration_ms": 1800,
+    "speech_span_ms": 940,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "22e74b4eb611617076cc4d01f3f3d605d78a78460b43329de5d7adc3a1b934fb",
+    "object_key": "media/audio/en-US/22e74b4eb6116170.mp3",
+    "sha256": "d3391f7f7b3c53e51a4b754220069c3cbf310e82c552b152f13dac9e520eb9ea",
+    "bytes": 15213,
+    "duration_ms": 1872,
+    "speech_span_ms": 1020,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "338bf24baa584c6f04dec62a4f75c45f009908d2f369347415f5f09e99ef19f0",
+    "object_key": "media/audio/en-US/338bf24baa584c6f.mp3",
+    "sha256": "3f5e55c889a588728bde65075b45d821f317daf8e6d6a8fb7792055207a41f2c",
+    "bytes": 14061,
+    "duration_ms": 1728,
+    "speech_span_ms": 880,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "fc6814e9d4c424fb6dfc06258c386fb2c1f873915621ce2e5a29000de8f87ae3",
+    "object_key": "media/audio/en-US/fc6814e9d4c424fb.mp3",
+    "sha256": "d0913b96a7ea972347e7e95d31f6620ac1c36aaedfeb3c7475c77b79f8aa9ec8",
+    "bytes": 16173,
+    "duration_ms": 1992,
+    "speech_span_ms": 1130,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "009c6a1cd5bf1baec9215a223b7b10dcc1ff7b57eae3eb568632cb89f4f15ea8",
+    "object_key": "media/audio/uk-UA/009c6a1cd5bf1bae.mp3",
+    "sha256": "b0f0a5b881711a59c3b79cd16a24771e90ad87c9a4f57cd66bc59a88ae650b39",
+    "bytes": 17901,
+    "duration_ms": 2208,
+    "speech_span_ms": 1350,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "025b1c87d9576c53308c40d1bed446e4de82b76e9140e4dcdde93f480700c833",
+    "object_key": "media/audio/uk-UA/025b1c87d9576c53.mp3",
+    "sha256": "3a8de8a9e4342a767852321651b7f75b39519a3e9b3993faa7a2657407405136",
+    "bytes": 17133,
+    "duration_ms": 2112,
+    "speech_span_ms": 1260,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "07ad83d287d8ca1c21ca3357fc185edad74707f008a6e8082708e6f0cf8ed9f3",
+    "object_key": "media/audio/uk-UA/07ad83d287d8ca1c.mp3",
+    "sha256": "87fdf4b6e60b7e299065a1752bc9fc6002154bf795c5916d3e0c904cbbf66240",
+    "bytes": 17517,
+    "duration_ms": 2160,
+    "speech_span_ms": 1310,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "08562aadd1359484195e51beb6f91af7942157a1730928e788bd7a24e6d91f67",
+    "object_key": "media/audio/uk-UA/08562aadd1359484.mp3",
+    "sha256": "596f75dc9f5d75bd3957138e2e5b18a46277afe1ece9a0975bf37158c0217e55",
+    "bytes": 15789,
+    "duration_ms": 1944,
+    "speech_span_ms": 1080,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "0aaac47de018303f6dd01e262e248582f2dc309ab0ef5d9b24f79e39ecd6ef5c",
+    "object_key": "media/audio/uk-UA/0aaac47de018303f.mp3",
+    "sha256": "56f3b7c8b2094bb80a64aeeb2973dcc2cbc27378b76b7b3b7229d73233b5f01f",
+    "bytes": 18093,
+    "duration_ms": 2232,
+    "speech_span_ms": 1370,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "0d6b0babce0f60a034b7e4c6b667f62e175c73ab5d4e33e33c3ed313919263ad",
+    "object_key": "media/audio/uk-UA/0d6b0babce0f60a0.mp3",
+    "sha256": "1c05bbe8eda6a04b534b27f5c0d2f3d099a1c4ae72063881c1f191ead755388c",
+    "bytes": 14061,
+    "duration_ms": 1728,
+    "speech_span_ms": 860,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "0edf6fb28edd5fbbf99bc7e512b9e5e6141191980dfd7a4f88ecfd5369dbae07",
+    "object_key": "media/audio/uk-UA/0edf6fb28edd5fbb.mp3",
+    "sha256": "ba44319d8702fb3c5d9497a3b62e1a2c18582baabdab43333dbb26d9598e0e42",
+    "bytes": 12717,
+    "duration_ms": 1560,
+    "speech_span_ms": 710,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "116f0933330dca00017f73115ee18998bc7db0cd829f3533c5f14f6b3627a19f",
+    "object_key": "media/audio/uk-UA/116f0933330dca00.mp3",
+    "sha256": "a977566ac69f2d3bb08ff0930d58e0231cf16bddd1e01300da9da3a170589c10",
+    "bytes": 15213,
+    "duration_ms": 1872,
+    "speech_span_ms": 1020,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "123a8735dc358d897a4c2460520f08edabd89bc322e1e439e380ef29b661837c",
+    "object_key": "media/audio/uk-UA/123a8735dc358d89.mp3",
+    "sha256": "a6dbda3e2101e49b0cb9293f167e414b67589c071d1000389dd074083775b412",
+    "bytes": 16557,
+    "duration_ms": 2040,
+    "speech_span_ms": 1180,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "14132ad304d39e656f8637338dcc9080c88bbaa1935ab9643b6a996afb47b899",
+    "object_key": "media/audio/uk-UA/14132ad304d39e65.mp3",
+    "sha256": "addb75c00ebe162b0cbe3efe3be180e120da353411a71b27aa12bd52f62981ca",
+    "bytes": 16365,
+    "duration_ms": 2016,
+    "speech_span_ms": 1160,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "15bd4d9306ef96b2edf224881b594792553c2038543dbced32105ad184c86dc7",
+    "object_key": "media/audio/uk-UA/15bd4d9306ef96b2.mp3",
+    "sha256": "1c6ee0247a4346560dac5c1640ebf9777ecf8c5623f6d376f450b9973e39ccc1",
+    "bytes": 14637,
+    "duration_ms": 1800,
+    "speech_span_ms": 930,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "169902b2cfe9ece7602b76a29654d30049b44aa31f66d603b8cff14dcdac72e5",
+    "object_key": "media/audio/uk-UA/169902b2cfe9ece7.mp3",
+    "sha256": "2c6c9d8d3ac8afdb6596e98be60711ab6c055addd6f10bc71ec74f21d47c4527",
+    "bytes": 15597,
+    "duration_ms": 1920,
+    "speech_span_ms": 1050,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "1d5a8bb96c86cff41d8a0c2dcde27f098d1a6e69e66a3d09cde01f52752e9abc",
+    "object_key": "media/audio/uk-UA/1d5a8bb96c86cff4.mp3",
+    "sha256": "2e1221bf2885d9a22284ab49909aad3d979c11875c32a1a2a695bf475fe2fda7",
+    "bytes": 16365,
+    "duration_ms": 2016,
+    "speech_span_ms": 1160,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "1f99df4103b945c62a50d59c71176daf85c5f00f724aaf70c6ae07f3a9649468",
+    "object_key": "media/audio/uk-UA/1f99df4103b945c6.mp3",
+    "sha256": "896d9db31842d73c58e4ccdc84cb33f6246c21936036dd59cdc12115f4d99165",
+    "bytes": 15789,
+    "duration_ms": 1944,
+    "speech_span_ms": 1090,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "211e1d18fbb13b6295c9b2861d20cc0c9b7a5bb449169486bfdfcd2a81944e2d",
+    "object_key": "media/audio/uk-UA/211e1d18fbb13b62.mp3",
+    "sha256": "9d61b0743729becb47819a1457498cf1bba52ef412ee75570d2162996c049360",
+    "bytes": 15789,
+    "duration_ms": 1944,
+    "speech_span_ms": 1080,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "22134098dd75257933a7bbf47f79c31c22c13b0cc642f049565fcc83a358dd7b",
+    "object_key": "media/audio/uk-UA/22134098dd752579.mp3",
+    "sha256": "b7438d75390a670231f646a9b56c2960e90b3afef186ba590cfc9210a8e7d8e0",
+    "bytes": 17517,
+    "duration_ms": 2160,
+    "speech_span_ms": 1290,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "22a95837891b51d560b35e0c09f2bde89c10507e50aec1ce9b4c6fbcd6a31515",
+    "object_key": "media/audio/uk-UA/22a95837891b51d5.mp3",
+    "sha256": "3be99890c356aa15bcae3af4f71d5db01462fbc7c0eb5ad3281bbb4f1a267ea2",
+    "bytes": 15981,
+    "duration_ms": 1968,
+    "speech_span_ms": 1100,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "24d0b96ab07cc3038d695013c0d525afbb97202a1525c765acf0ae7f452857c5",
+    "object_key": "media/audio/uk-UA/24d0b96ab07cc303.mp3",
+    "sha256": "914a3cc41cabb9189183833b2510f0d13be2c595d7b6f2f3e93bf2bb6369fb38",
+    "bytes": 14637,
+    "duration_ms": 1800,
+    "speech_span_ms": 940,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "2663c85069b16b67e6368ad91f86e57c0e154cee480d0aef69420b18898fb98b",
+    "object_key": "media/audio/uk-UA/2663c85069b16b67.mp3",
+    "sha256": "ef43c87916f4e41d92efa69a2674605cb8e6214ae2ad9fa7a195e8022c9479b9",
+    "bytes": 18093,
+    "duration_ms": 2232,
+    "speech_span_ms": 1370,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "292091875d22e951c812d1dab1f2ae0f425d6f4f5a9a6cd239ddb94360a9f504",
+    "object_key": "media/audio/uk-UA/292091875d22e951.mp3",
+    "sha256": "a9eb7c81d45aa198d7f19b0da291bc1519cf1df484688e01653a373e0f9d47c5",
+    "bytes": 15981,
+    "duration_ms": 1968,
+    "speech_span_ms": 1120,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "29bd13aa7a8972841deb835a608c542774ba5628c36ea8dabaf0041f1d08d66b",
+    "object_key": "media/audio/uk-UA/29bd13aa7a897284.mp3",
+    "sha256": "6bb2a74f7c80f45fc0337440330e3db11e7e99c0dfe9291b06da56e8e89d96e6",
+    "bytes": 16557,
+    "duration_ms": 2040,
+    "speech_span_ms": 1180,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "29bdb6fd472e6fefe7e6c43d33d85cb278259dcea85eaba154963ddae34999fa",
+    "object_key": "media/audio/uk-UA/29bdb6fd472e6fef.mp3",
+    "sha256": "44ba1a02b11e4331c5c461a71502392622698933f129c23c8371f44d47a70cf9",
+    "bytes": 15597,
+    "duration_ms": 1920,
+    "speech_span_ms": 1060,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "2c094bf81835cf3b4c0afc57cb2814f112caaac0980b58f287f29c58360f70f5",
+    "object_key": "media/audio/uk-UA/2c094bf81835cf3b.mp3",
+    "sha256": "12a350e32cc4ea43dfb79083d8fb79456d173dd712f14b485f9944d55c9d5d8a",
+    "bytes": 14253,
+    "duration_ms": 1752,
+    "speech_span_ms": 900,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "2c1d97186ccf125574955f121e8b132cd1b1f2a41889f653bc130b7e30b8c8b3",
+    "object_key": "media/audio/uk-UA/2c1d97186ccf1255.mp3",
+    "sha256": "64edea1b1b2ba60ca3808c8a5685bec6ff54a959e36c4b2366f3e660d019169e",
+    "bytes": 15981,
+    "duration_ms": 1968,
+    "speech_span_ms": 1120,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "2ed3f97907b359d5668428d34315e0df8373595a438f79f52fb2ffb99bb96b37",
+    "object_key": "media/audio/uk-UA/2ed3f97907b359d5.mp3",
+    "sha256": "d37b7f24651c3d9e94a499c197c5eab0d1e2bf522fb7179afbf3ecf256d1d178",
+    "bytes": 15021,
+    "duration_ms": 1848,
+    "speech_span_ms": 980,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "2fed3c957479925c2a5eeeae1acbf9c04d0b129e13079e45c7d992a108cac8f3",
+    "object_key": "media/audio/uk-UA/2fed3c957479925c.mp3",
+    "sha256": "c599ec7cd521e1c2edf23183897dddc56ba66b5ca8f030be2d369f111bd44bd4",
+    "bytes": 14829,
+    "duration_ms": 1824,
+    "speech_span_ms": 960,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "2ff5be2c115e2ebf1e1bac665d173b11e031501c4b42b608feafc417ab97fbaf",
+    "object_key": "media/audio/uk-UA/2ff5be2c115e2ebf.mp3",
+    "sha256": "4872f7c4b958fa7130d652e09d6ba8ed5d8a249c3a63a0e5039a30f6ecdf3673",
+    "bytes": 15981,
+    "duration_ms": 1968,
+    "speech_span_ms": 1110,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "31ae74264d383753a7a2520d30c9f81f06e60b9bcebfaae04726118c1b29bbe0",
+    "object_key": "media/audio/uk-UA/31ae74264d383753.mp3",
+    "sha256": "e9eb8a614c8ac1f60207ae615a487bc868f8c9571002f19f318c487d4164ebee",
+    "bytes": 15981,
+    "duration_ms": 1968,
+    "speech_span_ms": 1120,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "333f3abba6bbaf4d0ecf23d57c40ecd10ebc83370d26a75ccb0330deee463565",
+    "object_key": "media/audio/uk-UA/333f3abba6bbaf4d.mp3",
+    "sha256": "a2172f50201c6c55a0ad14f191e0a9a8ab6cc120c0f3f7997397f4815017be45",
+    "bytes": 15597,
+    "duration_ms": 1920,
+    "speech_span_ms": 1050,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "33ea70b47583a61410a6eb632cc0657ae2f65abe2de9d4488aae10f8b21a4321",
+    "object_key": "media/audio/uk-UA/33ea70b47583a614.mp3",
+    "sha256": "d531e5100520e7288eaa086b235fce13464116a6260e62592838c9f22447ff73",
+    "bytes": 15405,
+    "duration_ms": 1896,
+    "speech_span_ms": 1040,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "350a8ba6601780e6e2987b79273c90d355e2b7e8823d8cec0bf588e03dc67698",
+    "object_key": "media/audio/uk-UA/350a8ba6601780e6.mp3",
+    "sha256": "d776615aa95ef3036d8e423ff432a9114c8086fd4234aefc475dfe8aa4ffc973",
+    "bytes": 18669,
+    "duration_ms": 2304,
+    "speech_span_ms": 1440,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "360829befdf54a97f959e5172d3cf0e449ac42a8f6a6217cc6a5c42d8aa96ce5",
+    "object_key": "media/audio/uk-UA/360829befdf54a97.mp3",
+    "sha256": "1770c4d5a721462facb4b8ab8dc4e5a62d04dffef0700e1dbee61b56b7c88287",
+    "bytes": 15981,
+    "duration_ms": 1968,
+    "speech_span_ms": 1120,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "3690c39c8513d4e09ebcd025b99efbff599a12aa5c1dc855e0a311ff3b080f07",
+    "object_key": "media/audio/uk-UA/3690c39c8513d4e0.mp3",
+    "sha256": "ba99bc5b06380a0bdc2ab1e551355c12e30592ef13e0368cc52138d90ac2f4cc",
+    "bytes": 17901,
+    "duration_ms": 2208,
+    "speech_span_ms": 1360,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "383d21c86e99962918210957657f3114e5925e168afe0630a928fe436118ce60",
+    "object_key": "media/audio/uk-UA/383d21c86e999629.mp3",
+    "sha256": "9168985545c0b1b0bef1ff14080eac4cb084b27dc3e23a327aba9ffe93f7ff1f",
+    "bytes": 15789,
+    "duration_ms": 1944,
+    "speech_span_ms": 1080,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "3a84fae253b2cc2caff7b3d6f6a5359f50631d090dd1cbb4bccd20b99ef5bd87",
+    "object_key": "media/audio/uk-UA/3a84fae253b2cc2c.mp3",
+    "sha256": "fffd09f704c650e66a1cf12be5650767359dc7a822872fd852f9168608dd7e55",
+    "bytes": 16941,
+    "duration_ms": 2088,
+    "speech_span_ms": 1240,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "3bb22aeda5838e16051a0c5b30f67a9f7c8d40aafb8cc8ad86e3e5a0b21b3e48",
+    "object_key": "media/audio/uk-UA/3bb22aeda5838e16.mp3",
+    "sha256": "679da78db2e7248114202a28304fe501697be93364c5c40cfa55719fc65a2084",
+    "bytes": 17901,
+    "duration_ms": 2208,
+    "speech_span_ms": 1360,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "3c484107152290ceed862c39ac9b51f856d09b652b286b15daf8e8fd3efd2349",
+    "object_key": "media/audio/uk-UA/3c484107152290ce.mp3",
+    "sha256": "4a29507f235ed1c85070bae8ed6770950a5a91c21374374caac5b899365db533",
+    "bytes": 15789,
+    "duration_ms": 1944,
+    "speech_span_ms": 1080,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "3ccf8c4df924141a9180f652805357c5d639b15e9710311c30be5336cfec62df",
+    "object_key": "media/audio/uk-UA/3ccf8c4df924141a.mp3",
+    "sha256": "42375be7fe26da779be7adc008be5fd5201b7af66f834afc13987cdb3d5431c2",
+    "bytes": 15213,
+    "duration_ms": 1872,
+    "speech_span_ms": 1010,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "3dc025b2e6efc8676d780f5cd9448cff7c940e4662917b6be3ce25f776d9deb6",
+    "object_key": "media/audio/uk-UA/3dc025b2e6efc867.mp3",
+    "sha256": "c300adaf96b95122a279f9b00bafb497c6676e2cdea405ebcc8005caa98a1a28",
+    "bytes": 18477,
+    "duration_ms": 2280,
+    "speech_span_ms": 1430,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "3df45d3295d4f6d74c3d2b3080f74e79b1e9d59f7eec20d3ee2648cc815faa01",
+    "object_key": "media/audio/uk-UA/3df45d3295d4f6d7.mp3",
+    "sha256": "68d342ef4f0ea562631dd1759313c93a887cc4e46af6ac6d1b9ea4b5f2a251ed",
+    "bytes": 14253,
+    "duration_ms": 1752,
+    "speech_span_ms": 900,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "3e20334fe8cbf64b93a18ced1bfe5610970f409da2ca327de370efb02e49c9e8",
+    "object_key": "media/audio/uk-UA/3e20334fe8cbf64b.mp3",
+    "sha256": "28fee43048940c0bb824f418031528af88feeb6bc3638d400221729ac52cbbe2",
+    "bytes": 14445,
+    "duration_ms": 1776,
+    "speech_span_ms": 910,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "3f1e676a1b0d0096fe72d9e723c5f1fa644560b58d7045ba4a89ad9dcefed93a",
+    "object_key": "media/audio/uk-UA/3f1e676a1b0d0096.mp3",
+    "sha256": "ff4540b47f152be4a559b841368ca2fb7a364e225c1555d1d4c4efaa1c99027f",
+    "bytes": 18669,
+    "duration_ms": 2304,
+    "speech_span_ms": 1440,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "400ca07010ef98760ce84c3b133ecc1b79ce5ba997aa536c0c399b4eccfab6b5",
+    "object_key": "media/audio/uk-UA/400ca07010ef9876.mp3",
+    "sha256": "453b310122a949ef1cc07ff505e3a6c0c1837e045587104f12d86a0846e81b53",
+    "bytes": 16749,
+    "duration_ms": 2064,
+    "speech_span_ms": 1210,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "4117148273023a1d2151e689c60ce2a39f97926b3d8308be0d74e7aa34841234",
+    "object_key": "media/audio/uk-UA/4117148273023a1d.mp3",
+    "sha256": "760e21b384b386cb3924daadfb88161e76ff72da9eef0259b660b0b003943659",
+    "bytes": 16365,
+    "duration_ms": 2016,
+    "speech_span_ms": 1160,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "43b6218afa026c39d00a1a3c3b7e6b7dad46c81da24f6f2c5a84cc01adc1414c",
+    "object_key": "media/audio/uk-UA/43b6218afa026c39.mp3",
+    "sha256": "1099f573fd36c95fc5edef6f203bce73e7eab477c7d2fb108d0e7d680f95019b",
+    "bytes": 15789,
+    "duration_ms": 1944,
+    "speech_span_ms": 1090,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "4406d0cbd9c3a7c6a3bf7b1d0128b84c898fe66aeda60b0921bd3b94a9dd1813",
+    "object_key": "media/audio/uk-UA/4406d0cbd9c3a7c6.mp3",
+    "sha256": "8e1748280ea824734e4c3a64a579dfe3563a141cabaf6226b1c780fe650e175c",
+    "bytes": 14637,
+    "duration_ms": 1800,
+    "speech_span_ms": 950,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "47397b18282d6afad685679977397aa4b54f89fa28bad8ddb939b3cee9e90b16",
+    "object_key": "media/audio/uk-UA/47397b18282d6afa.mp3",
+    "sha256": "c64230ea7b5ff18b2e0c6e427942e3076fb24d49a4e99a60906f65d432b832a4",
+    "bytes": 20397,
+    "duration_ms": 2520,
+    "speech_span_ms": 1650,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "47fa278ab1c1836908d337ccd661092a15f412c422cb5809330330c512ee5db1",
+    "object_key": "media/audio/uk-UA/47fa278ab1c18369.mp3",
+    "sha256": "d6b4cbbd2d04278fcd2af8822435f20dcb392d1f1e9109dc3d7011fa67c30789",
+    "bytes": 25965,
+    "duration_ms": 3216,
+    "speech_span_ms": 2350,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "489ef7b33388ecb625c173a57fa0d9a27700605a5a40bbc4e3293f053fbd6f40",
+    "object_key": "media/audio/uk-UA/489ef7b33388ecb6.mp3",
+    "sha256": "112716844e1bc31a8603fad22ed0ae2a8ddbc1042f1147fbcfdf6f357e6d13fa",
+    "bytes": 16173,
+    "duration_ms": 1992,
+    "speech_span_ms": 1140,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "48c1395b6cefaea5b59dd8c4a3460b3184cb66286abd0c032e1084feec43dd59",
+    "object_key": "media/audio/uk-UA/48c1395b6cefaea5.mp3",
+    "sha256": "1da40fe56b883c667990460a6ce2e96b1eca85619d7b40b9211ab55b96b6731e",
+    "bytes": 14829,
+    "duration_ms": 1824,
+    "speech_span_ms": 970,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "4abec80e1b9e25c2c7ad974c27f2fb5ac06cfa610a529a1783a1c2dfb25f4a48",
+    "object_key": "media/audio/uk-UA/4abec80e1b9e25c2.mp3",
+    "sha256": "1c8ae91580cf239e1dfec5ac8969f7e918baea9cf357693ba1c6cd8c0cd0a4e9",
+    "bytes": 16557,
+    "duration_ms": 2040,
+    "speech_span_ms": 1190,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "4c442bd4eea0bc071263ac0a71bc3e9caefef99903d2310a156077f61ef44aa8",
+    "object_key": "media/audio/uk-UA/4c442bd4eea0bc07.mp3",
+    "sha256": "a3bce9104157238fc50ff21a24d5861a9f11e240cf36ab0a9a126ab03b9d6f55",
+    "bytes": 16173,
+    "duration_ms": 1992,
+    "speech_span_ms": 1130,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "4cf12c9553543a07d1ececebf4955cb6534c41205bb0a6b86ced6cf11106e15a",
+    "object_key": "media/audio/uk-UA/4cf12c9553543a07.mp3",
+    "sha256": "a91f3f747a32501b5dc4492935b75785a6827237e2b84340168e34c15a5bcf0a",
+    "bytes": 16173,
+    "duration_ms": 1992,
+    "speech_span_ms": 1140,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "4dc7ed30c69406369bed73cab934c26bb8ea7f8a8508ffd6cec55c6913384632",
+    "object_key": "media/audio/uk-UA/4dc7ed30c6940636.mp3",
+    "sha256": "ea0b7eeef473f31ef615c911d293a11ccd8e510b564cc104f8332f1eb37d4176",
+    "bytes": 19053,
+    "duration_ms": 2352,
+    "speech_span_ms": 1500,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "4e44b46a4680fd08dbded5543d699f54250448f1e20f4cf37a9a5620be607207",
+    "object_key": "media/audio/uk-UA/4e44b46a4680fd08.mp3",
+    "sha256": "d566177e1f6d3d2ecf10a5af5d52f3e88eb125b672a6a24709d116d61d9de769",
+    "bytes": 15981,
+    "duration_ms": 1968,
+    "speech_span_ms": 1110,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "4e560e90ffc629e03a205e1824a1002291c1e7cf4cf503e78fa42145746ddea5",
+    "object_key": "media/audio/uk-UA/4e560e90ffc629e0.mp3",
+    "sha256": "c378a559a4c1b82efcb00df82be2e6a5a40ae077b14805bdd8267214ac5f7dcb",
+    "bytes": 14637,
+    "duration_ms": 1800,
+    "speech_span_ms": 940,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "4ea80e9976d9f33d990be1994b3afb82a62e5e9f73d883d70a42659d30d10f26",
+    "object_key": "media/audio/uk-UA/4ea80e9976d9f33d.mp3",
+    "sha256": "b44b1834ee82a56f6bc125c9af59de5de1338e97fb6c507174040be4d8a77591",
+    "bytes": 17709,
+    "duration_ms": 2184,
+    "speech_span_ms": 1320,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "4eb06234113d76f2cbfbc6c26c2bc6370c0d50f0f0e95e03eb76331b26ea623c",
+    "object_key": "media/audio/uk-UA/4eb06234113d76f2.mp3",
+    "sha256": "796b584817a7a3675a5b65a621a3d4d2e0ff418ecceaa56a0d7a57a5209e2bb0",
+    "bytes": 15789,
+    "duration_ms": 1944,
+    "speech_span_ms": 1080,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "4ed6df8ec8b3f42a0396f936c0a09bad1084c55165fb0bf894efa12ef1a68fc5",
+    "object_key": "media/audio/uk-UA/4ed6df8ec8b3f42a.mp3",
+    "sha256": "6b6b5fa1a1bfdd02e0cfaee564258718cc66177154d4b218130f586da0193d8d",
+    "bytes": 17517,
+    "duration_ms": 2160,
+    "speech_span_ms": 1300,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "50a184f6aa6d5e84fd29f8fb705dfb1575c9ca2779b3cce8b8a84bc936a54a07",
+    "object_key": "media/audio/uk-UA/50a184f6aa6d5e84.mp3",
+    "sha256": "cb03a955662f3e2a9b17c99aef3091a34225114954399792a11de456d5292764",
+    "bytes": 15981,
+    "duration_ms": 1968,
+    "speech_span_ms": 1110,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "5140841406748049684046370642458657e07c9b8c2363497b4bc75961445a49",
+    "object_key": "media/audio/uk-UA/5140841406748049.mp3",
+    "sha256": "d6d3434d5f8c19391170d812818a73f11537079a6a856425c6028577bfd4a2ee",
+    "bytes": 17901,
+    "duration_ms": 2208,
+    "speech_span_ms": 1360,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "527b0c4a50784b9625f9b708aaa088145eb21921c93413cdfccc1b5d4c509c8e",
+    "object_key": "media/audio/uk-UA/527b0c4a50784b96.mp3",
+    "sha256": "47145ac8c39d042aa7db536afe05c9a860c760fb3d1cc8d715d17520800050b9",
+    "bytes": 18285,
+    "duration_ms": 2256,
+    "speech_span_ms": 1390,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "54503e7628c1546614ce7b27203463d5bffd0b22e317dc63f66227ec4e61063b",
+    "object_key": "media/audio/uk-UA/54503e7628c15466.mp3",
+    "sha256": "0cda3b82b12760eb356606e978108ac328d63a23661342c12804bbfad56862b7",
+    "bytes": 17133,
+    "duration_ms": 2112,
+    "speech_span_ms": 1260,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "58fe8de97d4657269f9ba240baa2e2145735ded2bf8fb26762aff9bcaf6f2d81",
+    "object_key": "media/audio/uk-UA/58fe8de97d465726.mp3",
+    "sha256": "d53406214be2e051fc01991ad273f34e45724afe3fbc34acff69485cc0793625",
+    "bytes": 16173,
+    "duration_ms": 1992,
+    "speech_span_ms": 1130,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "5907092e9868f0d883b2a0d2bc5e405574896cb7b580a567864e9c4fb5a55091",
+    "object_key": "media/audio/uk-UA/5907092e9868f0d8.mp3",
+    "sha256": "f509fdc268447e8da87408f21b88834425b3a2b80d6d7cd091c1acd56fcf0c8d",
+    "bytes": 15021,
+    "duration_ms": 1848,
+    "speech_span_ms": 1000,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "598bf415a760cc33fa488a80ff0bb1fcaee58aaccaad085aeed995dfbd73a5aa",
+    "object_key": "media/audio/uk-UA/598bf415a760cc33.mp3",
+    "sha256": "c41a8552e710f66ce114fbbb8048194aa1520563207cfcd62e0b1136079b62f6",
+    "bytes": 14829,
+    "duration_ms": 1824,
+    "speech_span_ms": 970,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "59c1aa782635b5b02132dfb30daa6fecb3b98a1ae7fdc7bde40bc7e074344979",
+    "object_key": "media/audio/uk-UA/59c1aa782635b5b0.mp3",
+    "sha256": "7ccff334e56fbf7824a10811c9a99e9b36d7604fa801c0008781d7fe0e9887e0",
+    "bytes": 16557,
+    "duration_ms": 2040,
+    "speech_span_ms": 1170,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "59d5665011abe306fd7646cdfbd7a0f28767bc5752255a08c214c44fc1130ce6",
+    "object_key": "media/audio/uk-UA/59d5665011abe306.mp3",
+    "sha256": "5f314da63ff539cb1237013fc19a66eca7285184131d88d7fa861d12f599afd1",
+    "bytes": 16173,
+    "duration_ms": 1992,
+    "speech_span_ms": 1130,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "5b0c2f1719a08d9655306ff4306466e9a51cdd97d9b41f11f26d7bc31321f6d4",
+    "object_key": "media/audio/uk-UA/5b0c2f1719a08d96.mp3",
+    "sha256": "34993ecdc01ce3ece22ed7f5a1e6708805c7f87f711d473ba84b04777b2c4021",
+    "bytes": 16173,
+    "duration_ms": 1992,
+    "speech_span_ms": 1140,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "5c56f3602501afd97b9d11c45636a98c781976aa4954d8698fadba4e1d450ef9",
+    "object_key": "media/audio/uk-UA/5c56f3602501afd9.mp3",
+    "sha256": "d2f3100a67ae72f834b0dfb603a5935aa95706b157ad4f2d8a04aad8f1297b7a",
+    "bytes": 15213,
+    "duration_ms": 1872,
+    "speech_span_ms": 1020,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "5c63aaa69795392ad04636cdf28ce4d26024f9fd426e58adec0945d1052df717",
+    "object_key": "media/audio/uk-UA/5c63aaa69795392a.mp3",
+    "sha256": "875a526e944a1e549fb67239300f2ea2536c18dfe624b8ede232f9d258e899ae",
+    "bytes": 18093,
+    "duration_ms": 2232,
+    "speech_span_ms": 1370,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "60ce8e16559dc7cdd51eab49d4bcab857157f0c0ad0ee34df1b3ab18f50266c6",
+    "object_key": "media/audio/uk-UA/60ce8e16559dc7cd.mp3",
+    "sha256": "3f3e0dd04ae990fafe00fc9abb0563b2fa6c808baf8a0c17061f84cdedae390d",
+    "bytes": 16941,
+    "duration_ms": 2088,
+    "speech_span_ms": 1230,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "613ddd9f346514adbdf65a931bf9ede8944fe48cea300409e58761f041d2c73d",
+    "object_key": "media/audio/uk-UA/613ddd9f346514ad.mp3",
+    "sha256": "e6fb6ff89901b03c10bb8971c2d240cbea301a9da32bc332168be653ec207b2b",
+    "bytes": 15021,
+    "duration_ms": 1848,
+    "speech_span_ms": 1000,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "618e9f5bdd3053f86ad5471d16bce6c365606ff0687e64175a177c040b533910",
+    "object_key": "media/audio/uk-UA/618e9f5bdd3053f8.mp3",
+    "sha256": "4f25fff2072019e22f0f4e5437bb0040c83b89fc991dee9bae64efaedf32c825",
+    "bytes": 15213,
+    "duration_ms": 1872,
+    "speech_span_ms": 1010,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "61e53c1956cae08158923a25f98adfbc5e4efa73d6ff1568a6de06eb5ca5dc44",
+    "object_key": "media/audio/uk-UA/61e53c1956cae081.mp3",
+    "sha256": "64ad2c9f1027ffbe6e640396438c27b07db0e6e673fb8a080c46612f738d12a8",
+    "bytes": 15021,
+    "duration_ms": 1848,
+    "speech_span_ms": 980,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "6329e77d974366a7a17ad26433f475647eb4dbbab9807c51cea0e5069518426b",
+    "object_key": "media/audio/uk-UA/6329e77d974366a7.mp3",
+    "sha256": "64ac3ab69c873b859c50a91820ace5989a3d5814c3d18a68b8cd9d9a177ca8cf",
+    "bytes": 20781,
+    "duration_ms": 2568,
+    "speech_span_ms": 1700,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "6429d30db3393517f296cdea2d73091f8ac582b1e891f567779b41df93db75f0",
+    "object_key": "media/audio/uk-UA/6429d30db3393517.mp3",
+    "sha256": "064c7d9c5d63dfdee26405e9e2d01d233048f920354a9e3f68bef9416007a7ed",
+    "bytes": 20397,
+    "duration_ms": 2520,
+    "speech_span_ms": 1650,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "64f2e5b87e9d9380e141a6f9c886b25a7d0573ef0962fb4556dc98ca40fd60be",
+    "object_key": "media/audio/uk-UA/64f2e5b87e9d9380.mp3",
+    "sha256": "7f576dacdbd95f9a2388b31cbf7c089180af5776320295181b6beb277c633d63",
+    "bytes": 16365,
+    "duration_ms": 2016,
+    "speech_span_ms": 1150,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "6508fe77ff802ce3d156f5d2f611684a18af2395031e33e4789710ee52f6aa49",
+    "object_key": "media/audio/uk-UA/6508fe77ff802ce3.mp3",
+    "sha256": "50d21b4a5dabcf5ba64bbc65b75913f9875310b6dede493b768a093243178b5c",
+    "bytes": 13869,
+    "duration_ms": 1704,
+    "speech_span_ms": 850,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "652e9354f2886f91dcf921a92a8bf81afb30fcb6daf9c96d9dac5e5214df3b33",
+    "object_key": "media/audio/uk-UA/652e9354f2886f91.mp3",
+    "sha256": "a03abff816e83b0fa236015767a18eefa7fb74f69f8ce39c895fdd1071a2aade",
+    "bytes": 15405,
+    "duration_ms": 1896,
+    "speech_span_ms": 1040,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "678e110b681543a269990095090c616d61987ad5b9550ed89daa67fd54cda576",
+    "object_key": "media/audio/uk-UA/678e110b681543a2.mp3",
+    "sha256": "1862628b55ff8a1c24894f565abfde15a4a96b305a7d97a02909bddca84b509d",
+    "bytes": 17709,
+    "duration_ms": 2184,
+    "speech_span_ms": 1320,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "6957254cd9def173329f286098f1eb4f68e7e290c21fe8f6793cbc86faf842f8",
+    "object_key": "media/audio/uk-UA/6957254cd9def173.mp3",
+    "sha256": "844b2b96c4688bd90db8d8a0ca9cc8fbf218631ef3f6bfae5e118bb61fec3442",
+    "bytes": 14637,
+    "duration_ms": 1800,
+    "speech_span_ms": 940,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "6a95a41d9100e6bbc13e96d793a26f0896044d57a2a407af73970c81e2218085",
+    "object_key": "media/audio/uk-UA/6a95a41d9100e6bb.mp3",
+    "sha256": "2b986b32199fe3ec4580197d3e807a717e95e3ba920546af9289099a42432f2a",
+    "bytes": 14061,
+    "duration_ms": 1728,
+    "speech_span_ms": 860,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "6b0fc764d70989d1b12eda1ca15959258a7f195c98bc0f651639aa5af6e54aa3",
+    "object_key": "media/audio/uk-UA/6b0fc764d70989d1.mp3",
+    "sha256": "c76565f107b263d876ab512b9418570ed4e1ebdaad0b8db3bf2a90e3bcbe5e91",
+    "bytes": 15597,
+    "duration_ms": 1920,
+    "speech_span_ms": 1050,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "6bda9dc6b54d0fbcfb9e7a74bc661d7ad6009e502f0f10c7cc02727c7ec6c1db",
+    "object_key": "media/audio/uk-UA/6bda9dc6b54d0fbc.mp3",
+    "sha256": "e65de10ec7f06dca9bfb73f1278f15b1c538bc8bb1e5de17b899dcbfd7e48264",
+    "bytes": 17133,
+    "duration_ms": 2112,
+    "speech_span_ms": 1250,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "6cf41fe7dc613167972f559dc1a99b143af5f267ac39b2c5741bbd3980d2ce5f",
+    "object_key": "media/audio/uk-UA/6cf41fe7dc613167.mp3",
+    "sha256": "88a117610880517284c2c50367eb61ffa90bad61b21e308a3ffdc0b61df19bb0",
+    "bytes": 15021,
+    "duration_ms": 1848,
+    "speech_span_ms": 990,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "6cfc0f129b125e022247010b83489d6cba515d67a9eb19b2bcbfcc9704d5f340",
+    "object_key": "media/audio/uk-UA/6cfc0f129b125e02.mp3",
+    "sha256": "5b1b7d458fe9a0f513da9e0b9eb4ab59be0013da4cb13dc409fc031f143b0083",
+    "bytes": 16941,
+    "duration_ms": 2088,
+    "speech_span_ms": 1240,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "6ea89590ed4e1ca2a64d48c2314a20d00ac7c91fe5e8ddce197c70f7f7a13894",
+    "object_key": "media/audio/uk-UA/6ea89590ed4e1ca2.mp3",
+    "sha256": "e71bf553c19af23a2d8ab2c567fb9965f188d52db51483356c7cf61af03ad2e2",
+    "bytes": 15981,
+    "duration_ms": 1968,
+    "speech_span_ms": 1110,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "70009597159dbf755b6825d71525655694e55305daad1ee4041799e992be1c54",
+    "object_key": "media/audio/uk-UA/70009597159dbf75.mp3",
+    "sha256": "8b41fb2f774f0db359ad9dcaef1fadd7ebd0ebc8a8ce61360a930156fd495887",
+    "bytes": 19053,
+    "duration_ms": 2352,
+    "speech_span_ms": 1490,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "722b9f4c4fb2b26d275c86beb146e94d027ecef600e5ff0d7ec778e29bb0de2e",
+    "object_key": "media/audio/uk-UA/722b9f4c4fb2b26d.mp3",
+    "sha256": "736ca092752e66543098dad5253405f4db0e2272ff85c3b6c907d85af191f615",
+    "bytes": 16173,
+    "duration_ms": 1992,
+    "speech_span_ms": 1130,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "7234632008bc6fd7430836cab93849fc6da6aa8c4d7d85db4073c244676a76fc",
+    "object_key": "media/audio/uk-UA/7234632008bc6fd7.mp3",
+    "sha256": "899c4eb8c236179174f584e2b747905d180be10f538ce7b4c8c5773853f3b36c",
+    "bytes": 16365,
+    "duration_ms": 2016,
+    "speech_span_ms": 1150,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "732fd77388cabe237a7629f4619e46c59211913bb34b31f5b8678df5f4f02aee",
+    "object_key": "media/audio/uk-UA/732fd77388cabe23.mp3",
+    "sha256": "a9504cdd73c61bb5c5b6c8ef30f1ad788cdbf6abedfa6cb7efdea3203b52c530",
+    "bytes": 16173,
+    "duration_ms": 1992,
+    "speech_span_ms": 1140,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "75657ec1f793c9c8e98a24c57ec359f75d4146c0f0977a5d52ad27c7d76d1734",
+    "object_key": "media/audio/uk-UA/75657ec1f793c9c8.mp3",
+    "sha256": "57d6fddbae48690243e452cfd6d4a12f8ca764bedf2891ee6c8d016afe22870f",
+    "bytes": 15021,
+    "duration_ms": 1848,
+    "speech_span_ms": 990,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "7b0355a67dd3c75597e5d1715d6baf106cb316efa48d657f21d5d2efbf08b258",
+    "object_key": "media/audio/uk-UA/7b0355a67dd3c755.mp3",
+    "sha256": "00ab3cfe778b36d6854bccec7dd54b200b81acad4a1b8d84a181b3e92360ece9",
+    "bytes": 14829,
+    "duration_ms": 1824,
+    "speech_span_ms": 960,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "7c7a41ab2dc28f00c102d12621c184b45feb3e18cd755674393788d4789e7bc8",
+    "object_key": "media/audio/uk-UA/7c7a41ab2dc28f00.mp3",
+    "sha256": "e2c056adfd588fa2b5d567d81cd1b84ae7f9021269494ecae34dde84c67fc8b4",
+    "bytes": 16173,
+    "duration_ms": 1992,
+    "speech_span_ms": 1130,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "7de6c86ef18600a884c651aa79a3ade55b81589a3a34e5f07e076639999d69de",
+    "object_key": "media/audio/uk-UA/7de6c86ef18600a8.mp3",
+    "sha256": "1cb95520a3dba2f32bb4cc584d212eda3f66f9deb69eee7b1bdb9668ad60e874",
+    "bytes": 17709,
+    "duration_ms": 2184,
+    "speech_span_ms": 1320,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "7f26efb9f902b53791f85576598a6be32b837fc0690ff5506bf1b5e918ecc5c5",
+    "object_key": "media/audio/uk-UA/7f26efb9f902b537.mp3",
+    "sha256": "550ac9bcd054f12b8ca3fd4f2c51d7a282c5b7fb1eca88e7f224bbce6014a3be",
+    "bytes": 15405,
+    "duration_ms": 1896,
+    "speech_span_ms": 1040,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "806af0cbd4a0d072c6aaa98ce16f4f9c41a5c744f1ecc32fa3ef2335c64b2c91",
+    "object_key": "media/audio/uk-UA/806af0cbd4a0d072.mp3",
+    "sha256": "cb8a727a9d7acc95dfec2948540f6a5df2f053a53f0e93a2f99a3b49d1ea5f27",
+    "bytes": 15021,
+    "duration_ms": 1848,
+    "speech_span_ms": 990,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "82a63a0627a04c6aadbe66c541983891d9f831c7e73644262662b7bfe035a182",
+    "object_key": "media/audio/uk-UA/82a63a0627a04c6a.mp3",
+    "sha256": "f9c267be5160ac4860a74428afc7693b308cec6157883b70afb252b0996ee7c8",
+    "bytes": 14829,
+    "duration_ms": 1824,
+    "speech_span_ms": 970,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "8445d3e701d6f723df33b467357f0ced45d5fdbc89170bfa3069faed5934dc00",
+    "object_key": "media/audio/uk-UA/8445d3e701d6f723.mp3",
+    "sha256": "94d9c687441d1875f048e9923e184393ced8b109e8c494aac477c70d3301d073",
+    "bytes": 19245,
+    "duration_ms": 2376,
+    "speech_span_ms": 1520,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "84cff721b91a7962e658eda461dcc89337e09c7abad1ceaed3b3347ba90badf2",
+    "object_key": "media/audio/uk-UA/84cff721b91a7962.mp3",
+    "sha256": "1a759b7f2b0e8712d3b746eec249f89073851d9240627969498ba1729546197e",
+    "bytes": 15981,
+    "duration_ms": 1968,
+    "speech_span_ms": 1110,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "858a096e0f1346b7b091186271560757ca7412e7f0fc277b23dcc8c14abd3161",
+    "object_key": "media/audio/uk-UA/858a096e0f1346b7.mp3",
+    "sha256": "7477b87aa7f521027da91145aa2f45709506e41e6cab6fc9002958d61f695f68",
+    "bytes": 16365,
+    "duration_ms": 2016,
+    "speech_span_ms": 1150,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "866b3feff19a81581513499b1db693a0f3ef17d69f4f41ddc631f50a5e9dffa6",
+    "object_key": "media/audio/uk-UA/866b3feff19a8158.mp3",
+    "sha256": "56c519865389cd1608e85833134813a9100e24bb40f27a3a7e02e4b90880316b",
+    "bytes": 16749,
+    "duration_ms": 2064,
+    "speech_span_ms": 1210,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "89455c37914da8f732de1bf2baebcacfe597ed41264fe75b1476d576dcf547d1",
+    "object_key": "media/audio/uk-UA/89455c37914da8f7.mp3",
+    "sha256": "53c2570ca63bbf7e94ee7e329524dd59dcd952e1360972657800cfbbfae55583",
+    "bytes": 19437,
+    "duration_ms": 2400,
+    "speech_span_ms": 1530,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "8974ee9a1245094b5e5256124bdf73d89bf608e6ed88d747853ab1aadcdaceca",
+    "object_key": "media/audio/uk-UA/8974ee9a1245094b.mp3",
+    "sha256": "e36a54a803a383c5c0123da4098682c88816bdd297b52a813bd4dac273a2627b",
+    "bytes": 15981,
+    "duration_ms": 1968,
+    "speech_span_ms": 1110,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "8985d3a27907d5e094a4b26fd7bbb31c4a249c74eab4bd4494db79daec7b6696",
+    "object_key": "media/audio/uk-UA/8985d3a27907d5e0.mp3",
+    "sha256": "b0638aaf17daa5aefacee7abadbfc20b466cf32c1e089838f36eb3d6d240a1dc",
+    "bytes": 15789,
+    "duration_ms": 1944,
+    "speech_span_ms": 1090,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "89a681ee7d924d667331969209b562dc217e9e0142cfc7475a1067722b41b833",
+    "object_key": "media/audio/uk-UA/89a681ee7d924d66.mp3",
+    "sha256": "5e005417fc6b1bb6755e7ef7150c296c40d995f399ad0c1760f28bc8869b8f9f",
+    "bytes": 15213,
+    "duration_ms": 1872,
+    "speech_span_ms": 1010,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "89ba55f611c04cc095f16c9c5316a8dea65d0f13650c5266c2c01f910e1d77ce",
+    "object_key": "media/audio/uk-UA/89ba55f611c04cc0.mp3",
+    "sha256": "d258093650893a15dc689b2a10a56d5c2826a3bc09627e5380c8889e9e5d78b1",
+    "bytes": 17325,
+    "duration_ms": 2136,
+    "speech_span_ms": 1280,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "8d5d625478b9960a9a4a0080288513203583ea77279656569fed2938b89ced55",
+    "object_key": "media/audio/uk-UA/8d5d625478b9960a.mp3",
+    "sha256": "69ac2faee64c520383812d347b9cc544e98d2e7a283b9c88bb9db798031994af",
+    "bytes": 15021,
+    "duration_ms": 1848,
+    "speech_span_ms": 990,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "8de161f2e768c33fc6d00244269f339db0a1145cb1b5e8082b935ac3ac70718b",
+    "object_key": "media/audio/uk-UA/8de161f2e768c33f.mp3",
+    "sha256": "3f49265817f77cc18e755e3ef30f3ee4c933d23c875c69e5e7e6ed5b08324c9f",
+    "bytes": 15597,
+    "duration_ms": 1920,
+    "speech_span_ms": 1050,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "8fb64f8774046254299308bd22b3c8b1b6561e0c0211dd46be6dc73858f85198",
+    "object_key": "media/audio/uk-UA/8fb64f8774046254.mp3",
+    "sha256": "861660743a069f0be64dd38c013904f945438f0f47101357b16413bfd4f1053a",
+    "bytes": 16173,
+    "duration_ms": 1992,
+    "speech_span_ms": 1140,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "90fb162afd55513bff12adcf1ca6bfa76249735746a8bece92b0956e5d815bbb",
+    "object_key": "media/audio/uk-UA/90fb162afd55513b.mp3",
+    "sha256": "274e44bc271a6805b295d5db8c264588cbc250733f163230b241a1b29762d49c",
+    "bytes": 20781,
+    "duration_ms": 2568,
+    "speech_span_ms": 1720,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "92ad7a54e13271c1bb6bc15952331f1bef6dd8413a097369a1b07d8fbb559996",
+    "object_key": "media/audio/uk-UA/92ad7a54e13271c1.mp3",
+    "sha256": "66ac3f4be14cd64cb764db93a4659a47f392c5856d4654c392631f857ee493f8",
+    "bytes": 20013,
+    "duration_ms": 2472,
+    "speech_span_ms": 1610,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "933cad64f997a06c226f77243bdb33942b43ed83cab9ed1e0f1ae7badf7e1608",
+    "object_key": "media/audio/uk-UA/933cad64f997a06c.mp3",
+    "sha256": "6b41677f1fa0b102fc5be9b6858dd25d2ce2caf5d9f6c8a3db2a12a33d2a1461",
+    "bytes": 18093,
+    "duration_ms": 2232,
+    "speech_span_ms": 1370,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "94bdfe4a5b5f5b87bd2d20dced9e8418ac727aa9071f53e0bb76f9e37d8279be",
+    "object_key": "media/audio/uk-UA/94bdfe4a5b5f5b87.mp3",
+    "sha256": "3f7dee1d01b234e62d1d76b1cd24344ca0c13bb3d13a547ba202fb3ce677260d",
+    "bytes": 15405,
+    "duration_ms": 1896,
+    "speech_span_ms": 1030,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "9538a44d6947191a7bd56074570e88eff2e7d00b397e30e84df07232cb15dcd8",
+    "object_key": "media/audio/uk-UA/9538a44d6947191a.mp3",
+    "sha256": "f0fa84d2842e82c8fb0e4623a6dc0451bb6ce6d1b9a69caeaf8e4ebf2b59d36b",
+    "bytes": 15981,
+    "duration_ms": 1968,
+    "speech_span_ms": 1120,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "955b75b345c5b5d4ba6713083b5a15d570c13f7e093335a1d79cc792d6d5fb22",
+    "object_key": "media/audio/uk-UA/955b75b345c5b5d4.mp3",
+    "sha256": "1f13b7772f8682157b28db09e4e6125100b4716e430e9c6736da815ff207d881",
+    "bytes": 18093,
+    "duration_ms": 2232,
+    "speech_span_ms": 1370,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "99d6d3d485402afd06030f8bab1644791a4b1220c366a24600cc58a25559e007",
+    "object_key": "media/audio/uk-UA/99d6d3d485402afd.mp3",
+    "sha256": "27e80714c0fd567b346f04910261b424f1cb23486f3428692293ec74ef0c86da",
+    "bytes": 16941,
+    "duration_ms": 2088,
+    "speech_span_ms": 1230,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "9b997d282ff3914427ae18f56276530f7239792501369f7bc7d0123ea35a0dce",
+    "object_key": "media/audio/uk-UA/9b997d282ff39144.mp3",
+    "sha256": "7a5b4f3b1c9e10d0b2bd3308e53ad570d38cb769c114cae067a08b76e1f76a5e",
+    "bytes": 16941,
+    "duration_ms": 2088,
+    "speech_span_ms": 1240,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "9d8925d73d3837432cb1cf9a32a3635808a89646651a7e49b92a671efe3580ed",
+    "object_key": "media/audio/uk-UA/9d8925d73d383743.mp3",
+    "sha256": "dc94aee0c66e5a93c08cff7d7971636136f97dc68d38978e31f010a0c2410af4",
+    "bytes": 15597,
+    "duration_ms": 1920,
+    "speech_span_ms": 1050,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "9d9adb1a7da9546bdc4a6d562157aebedc85053b6be3e70203eea34fc6a654dd",
+    "object_key": "media/audio/uk-UA/9d9adb1a7da9546b.mp3",
+    "sha256": "5819bae8b3d2fc1425ce98ce70b1e0416ab0852c7bcf0f0f0d0fd0c838a0dfe9",
+    "bytes": 14829,
+    "duration_ms": 1824,
+    "speech_span_ms": 960,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "9e030b01fbf77603e7f9d7572e8f06760868be550e353ebb4f42ee37eaceac59",
+    "object_key": "media/audio/uk-UA/9e030b01fbf77603.mp3",
+    "sha256": "ddc2316659fa903a7161041dc61f697cfdbe0dedf9e70b3bfc3eeeecdd3c40a9",
+    "bytes": 15021,
+    "duration_ms": 1848,
+    "speech_span_ms": 980,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "9e1c931d6c2f3329613fabe80b99862fae61ced2978e3763c6d2c4c39e2f970a",
+    "object_key": "media/audio/uk-UA/9e1c931d6c2f3329.mp3",
+    "sha256": "eeea059ed16893868b4ad968fdd6fe7a27bf039a1c435346595ae6814505aa3b",
+    "bytes": 15789,
+    "duration_ms": 1944,
+    "speech_span_ms": 1090,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "a0ea5795d07716c2a3eef36dfe53f1671e2972e63c4599f9b266d7da06b40023",
+    "object_key": "media/audio/uk-UA/a0ea5795d07716c2.mp3",
+    "sha256": "db56f964e8c203c0e24563bcd1459c5ff5b578331d02715d2fdcb0045c4dadac",
+    "bytes": 17517,
+    "duration_ms": 2160,
+    "speech_span_ms": 1290,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "a0ecc5820eca7250f498fc97b66c481e52a14efcba43880e1930a0967160fb06",
+    "object_key": "media/audio/uk-UA/a0ecc5820eca7250.mp3",
+    "sha256": "3b92dbe3f9c8b995f05edc56f14fa27e8f01c1553589724c3a8a72af51d7936a",
+    "bytes": 15789,
+    "duration_ms": 1944,
+    "speech_span_ms": 1080,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "a307a56e2607a0e7025c7dad5d4ddb31259ce6508b60dcdc69fe2274e25d5c50",
+    "object_key": "media/audio/uk-UA/a307a56e2607a0e7.mp3",
+    "sha256": "a4f665346ce1725437aeefb2dfe53804215ee64d4730894da40a8d5111343b37",
+    "bytes": 17901,
+    "duration_ms": 2208,
+    "speech_span_ms": 1340,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "a33adb7b3b532c726eba5960d5d8be6a59845ea8fd2c5553a6d914ebd44c5552",
+    "object_key": "media/audio/uk-UA/a33adb7b3b532c72.mp3",
+    "sha256": "12cff56d452bb8d2158132067bf011c4cf96d0c9c0db8f3b6f9cd610c2cf371f",
+    "bytes": 17325,
+    "duration_ms": 2136,
+    "speech_span_ms": 1280,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "a6c2597ee70a756024c720fed0b6e50ad69c7a1a5378a2c7cc9dbba946b5d4f5",
+    "object_key": "media/audio/uk-UA/a6c2597ee70a7560.mp3",
+    "sha256": "fabeeb0929e23437cbb761e942db721236af20c2e384b87ba1bfb599d0ddde1c",
+    "bytes": 18861,
+    "duration_ms": 2328,
+    "speech_span_ms": 1480,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "a74fb7296f81f44e722f16f52b2b4c9be54511cc7d58fb274a5b0f1b8acd6de3",
+    "object_key": "media/audio/uk-UA/a74fb7296f81f44e.mp3",
+    "sha256": "1aec5148323bb3d8294833d83e990b857cef85f0ddb8facb7c6774980210c820",
+    "bytes": 16941,
+    "duration_ms": 2088,
+    "speech_span_ms": 1230,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "a7d5368013c1b3e437a147a9dee06c80c92f57b271396e334505b6e4c9db7d45",
+    "object_key": "media/audio/uk-UA/a7d5368013c1b3e4.mp3",
+    "sha256": "5a8695a47b52a5363a6d97a55b252d6a7875b6ec78041cec7c811653af4ca9f8",
+    "bytes": 15981,
+    "duration_ms": 1968,
+    "speech_span_ms": 1110,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "a9c851b9b806d6f4a0329c4d1d8436c0f3009ab07578bdefb8ca64e5525fd061",
+    "object_key": "media/audio/uk-UA/a9c851b9b806d6f4.mp3",
+    "sha256": "e5e8d90d5e61f2160f1046aa88fb04fcbd79aa17393729ffa7201e0f15c1bdb4",
+    "bytes": 20589,
+    "duration_ms": 2544,
+    "speech_span_ms": 1690,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "adfeafa99fc2adcf6ac0fbd5a1f4df41c85f1ba7c2322e3632bc98cbbc22b96f",
+    "object_key": "media/audio/uk-UA/adfeafa99fc2adcf.mp3",
+    "sha256": "f7be2001b168478026e25fd5ce2b9d669651047cbbf2ad3d08d54a087a32018e",
+    "bytes": 17325,
+    "duration_ms": 2136,
+    "speech_span_ms": 1280,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "ae5934a515979678f69685dbdfbf81799dade40b83d3a32561ad003d12bfc791",
+    "object_key": "media/audio/uk-UA/ae5934a515979678.mp3",
+    "sha256": "ae12788797c1455ba5e8d187b965878f63a36229ae40f856e647b6983992d27c",
+    "bytes": 16557,
+    "duration_ms": 2040,
+    "speech_span_ms": 1170,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "b0404525d4b7dca6477d5dd532bddeaa3f49a8b814739b31ac932fb962083b87",
+    "object_key": "media/audio/uk-UA/b0404525d4b7dca6.mp3",
+    "sha256": "b8751ebcca3ab5c19f4ba59b57d6b8ea8707a1554cac285bea1ba11c713337da",
+    "bytes": 17325,
+    "duration_ms": 2136,
+    "speech_span_ms": 1270,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "b125bf274deb039b69341ca64edb1018aae2b736056d45f1526cd807171118d0",
+    "object_key": "media/audio/uk-UA/b125bf274deb039b.mp3",
+    "sha256": "c243a28d6a816c07e9ba855fda72880b839bce8a0f780072c7d4af3da4e74f4d",
+    "bytes": 12717,
+    "duration_ms": 1560,
+    "speech_span_ms": 710,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "b1e8e3902987451dfef05b3d4d41f16f4a3d8a0e624b6eef2bf6ed0aa64af439",
+    "object_key": "media/audio/uk-UA/b1e8e3902987451d.mp3",
+    "sha256": "683af8806180fe10d7d01391c98100a5fa4a3f0ee5e5bc6c8298c1af26756b4b",
+    "bytes": 18093,
+    "duration_ms": 2232,
+    "speech_span_ms": 1380,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "b1fd611503db5131d5168b86ae47fa2b6847bc2253a50e14147754a5b9cfea66",
+    "object_key": "media/audio/uk-UA/b1fd611503db5131.mp3",
+    "sha256": "4910b513b2afa2ee53e76c4e3863ad08da2bd074e0516b9f51baf69626ba67da",
+    "bytes": 16749,
+    "duration_ms": 2064,
+    "speech_span_ms": 1210,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "b29f4a0500d47ae9675214848e44f401195cf6f7bc243da05fa902e94f84628b",
+    "object_key": "media/audio/uk-UA/b29f4a0500d47ae9.mp3",
+    "sha256": "bb676a1b32b89c74cc0adccafe2cd912bc6d4df0bdce6424c5ddd1328d73dabc",
+    "bytes": 16941,
+    "duration_ms": 2088,
+    "speech_span_ms": 1230,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "b3483659023b906d44406ad4c11d92c7eedbd2ccaeea7d0ca803fbcd4a1111f8",
+    "object_key": "media/audio/uk-UA/b3483659023b906d.mp3",
+    "sha256": "d0115a1fa2a71c02e7b0673c44f5c8f1926d99cfe5fc8a4ab7a1dfc4fa6f6d42",
+    "bytes": 18477,
+    "duration_ms": 2280,
+    "speech_span_ms": 1420,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "b4b953db6aae938a0adf9d4b93c6ec4b6b8d494d7374879c872aebbb59b3881a",
+    "object_key": "media/audio/uk-UA/b4b953db6aae938a.mp3",
+    "sha256": "a2cc09f119a1cfc945fd5e946dbb07c737259410941cb03e25c394c82f1469be",
+    "bytes": 15021,
+    "duration_ms": 1848,
+    "speech_span_ms": 980,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "b5092da88f07e9fdf3c4afb9731e243ae96096e467805748312f8c5bacf2b0b7",
+    "object_key": "media/audio/uk-UA/b5092da88f07e9fd.mp3",
+    "sha256": "cbad7a24dc3f4876598feedd8bfc4f6d72d5bfc566f00f942f1469b23f4ccd7e",
+    "bytes": 16365,
+    "duration_ms": 2016,
+    "speech_span_ms": 1160,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "b62db0b4b8bf9f78868d29d6e8735daad53e0b02ec07b93a315977a678dfdbea",
+    "object_key": "media/audio/uk-UA/b62db0b4b8bf9f78.mp3",
+    "sha256": "dab5f3dbf1e6c23eb6e256ea77ab0b12f9c1b9fa8aac456f8a2b4416679c3f82",
+    "bytes": 18285,
+    "duration_ms": 2256,
+    "speech_span_ms": 1390,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "b73396e69cc8c60528e41a3ee4c5ecef66ea7234961b8b9dee30e5678a30d152",
+    "object_key": "media/audio/uk-UA/b73396e69cc8c605.mp3",
+    "sha256": "a8d81fc4e18bc8dbc2569875c6ba8798aba400bcde067dafd00222a61d06e46e",
+    "bytes": 14829,
+    "duration_ms": 1824,
+    "speech_span_ms": 970,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "b7edf642a336e0ea1ad5052310c34edf837beb6d3a1221d29df003f1a146a8cf",
+    "object_key": "media/audio/uk-UA/b7edf642a336e0ea.mp3",
+    "sha256": "aa30c086548d295f3a06498b40bc9c41fdad95c417e28a29bbdbd0f080231c95",
+    "bytes": 16941,
+    "duration_ms": 2088,
+    "speech_span_ms": 1230,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "ba8d373d39a2ec157f82b7e109a14dc839861c9c9685bdfc7dc340b989255e0e",
+    "object_key": "media/audio/uk-UA/ba8d373d39a2ec15.mp3",
+    "sha256": "255ef30dc7854b8d5817aff0fb4a679d06afe007982ca717a90a32335ebb3cca",
+    "bytes": 16557,
+    "duration_ms": 2040,
+    "speech_span_ms": 1180,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "bb4cf9be6c88b300a94492a4159a66f61e111285f1db53f8a9dea95e7468ff04",
+    "object_key": "media/audio/uk-UA/bb4cf9be6c88b300.mp3",
+    "sha256": "1087567b51fa66212d85b74743cd369cd340091f028d1804dfb86d0ad42a79b7",
+    "bytes": 15981,
+    "duration_ms": 1968,
+    "speech_span_ms": 1110,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "bdc72340687d15c9d8663ef5fcda888fd359be8c3e81d246230870255489ff44",
+    "object_key": "media/audio/uk-UA/bdc72340687d15c9.mp3",
+    "sha256": "e4bd8f06eb7098759ae29d5215140ebfd2d70ae090eef0fd5a167e6a8b45de1b",
+    "bytes": 15021,
+    "duration_ms": 1848,
+    "speech_span_ms": 980,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "be22de736445b41b9afa879a29b79bd029081320f5789e867626afc5759bd1c6",
+    "object_key": "media/audio/uk-UA/be22de736445b41b.mp3",
+    "sha256": "8697a8fc1b7308ba20f5b04ebbeedeecc27fb19b9774c16265c2588209d04880",
+    "bytes": 15789,
+    "duration_ms": 1944,
+    "speech_span_ms": 1080,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "c3f1c46a208c987e89da17d441cc6ce67ce0d1c1229eaa13e56cac6b180be0b8",
+    "object_key": "media/audio/uk-UA/c3f1c46a208c987e.mp3",
+    "sha256": "c0994eb10de33d43934b21194ef1d83cc8f8356a3dc34c691c3b0b4a8ffa594d",
+    "bytes": 15405,
+    "duration_ms": 1896,
+    "speech_span_ms": 1040,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "c520f0a9be4136e86def628dd2b59e5e10c123bcda08a6cd8ad3ba11092cc900",
+    "object_key": "media/audio/uk-UA/c520f0a9be4136e8.mp3",
+    "sha256": "259d286012271ff1fea7588aa0e3824bcb60bfff239cc65fb056d3178669f866",
+    "bytes": 16749,
+    "duration_ms": 2064,
+    "speech_span_ms": 1200,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "c57ef74fd2673ef97e9a84405f40bf783e64b0ffe74b85d8371fee332af2c030",
+    "object_key": "media/audio/uk-UA/c57ef74fd2673ef9.mp3",
+    "sha256": "3337532e2ebcdfd985b784736cacdfbbd79e28553e8e74172b85ffbbde416b7d",
+    "bytes": 14253,
+    "duration_ms": 1752,
+    "speech_span_ms": 900,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "c6660d3bdc4790c21ab9f114648479e630618a890b851b390c90a4e7474b914f",
+    "object_key": "media/audio/uk-UA/c6660d3bdc4790c2.mp3",
+    "sha256": "e63870e7152accc3e0d18097677d48862b1f09665666a488b746afd0677519cb",
+    "bytes": 15021,
+    "duration_ms": 1848,
+    "speech_span_ms": 1000,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "c7952c7f95cd7f2e4754dcb9d7baca72289ad6200b61cdeee00549b242f117f1",
+    "object_key": "media/audio/uk-UA/c7952c7f95cd7f2e.mp3",
+    "sha256": "b85a52c72b19cb58aee17db11005ca7c8c3c13e8587e5cc35ffc63a0968ce557",
+    "bytes": 16557,
+    "duration_ms": 2040,
+    "speech_span_ms": 1170,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "c7d3629b31ae96204f750d792d3d8ae68dea9078cc14641b6bf24be31e7a5fbc",
+    "object_key": "media/audio/uk-UA/c7d3629b31ae9620.mp3",
+    "sha256": "2fdfeed2c6242980291e0524aee12e043b731472c8706bc446c480fed7309e19",
+    "bytes": 17517,
+    "duration_ms": 2160,
+    "speech_span_ms": 1290,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "c88b54418b4f485c2e66e1dc42f1ef861126f4b9ef2341648aec1db023f76748",
+    "object_key": "media/audio/uk-UA/c88b54418b4f485c.mp3",
+    "sha256": "39b7aa493f962843556146c676b856eb978620ff0419d47905836467a68c6d5a",
+    "bytes": 15021,
+    "duration_ms": 1848,
+    "speech_span_ms": 990,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "c95fe1f5d7b64dd7e091111e1fc9b3f3b61fec7f4e8e179bc31e566a28ce7f4f",
+    "object_key": "media/audio/uk-UA/c95fe1f5d7b64dd7.mp3",
+    "sha256": "4781c5a627f687918e7e3705299c202df3dfba05d2351e03014242cd53cddac6",
+    "bytes": 14253,
+    "duration_ms": 1752,
+    "speech_span_ms": 890,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "cc822c1aa5b5674b0e9d62a0857f4b770ba5ae49dce932122a098352d9639de1",
+    "object_key": "media/audio/uk-UA/cc822c1aa5b5674b.mp3",
+    "sha256": "f4030568c9ae30514cf6f8f68af157f150cfb8ae779f8ad25d0175a2fcb730ed",
+    "bytes": 18477,
+    "duration_ms": 2280,
+    "speech_span_ms": 1430,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "cf8e1db23d0cf14e4f68b7d3c3b26baf51c57ac8d7acd68d557aae2a0548071e",
+    "object_key": "media/audio/uk-UA/cf8e1db23d0cf14e.mp3",
+    "sha256": "24bba59ef737cb60c49080b16cee1114612f08b76be3a1b65e064137c92b057d",
+    "bytes": 15213,
+    "duration_ms": 1872,
+    "speech_span_ms": 1020,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "d0ba28f8fb16e52f39b74a0cc51af4c1a160e47a17e4d8765118867ba81d7009",
+    "object_key": "media/audio/uk-UA/d0ba28f8fb16e52f.mp3",
+    "sha256": "aae5e202b82bba6329d039a6a664125f9ed2bdc0e99855f6f3da7bb7a84e64be",
+    "bytes": 11949,
+    "duration_ms": 1464,
+    "speech_span_ms": 610,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "d31a0a2cc05415a66394e7b35df5d6a8a44c474f292c14b574134b4527d76716",
+    "object_key": "media/audio/uk-UA/d31a0a2cc05415a6.mp3",
+    "sha256": "07f45f4b2961a074f1fb48d45e76657ae038a1916eba8f4bd3b7cf6db74df305",
+    "bytes": 15213,
+    "duration_ms": 1872,
+    "speech_span_ms": 1010,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "d5d414968ce6f414ef964532c3d7ff1ae4b6eac17006b65526ad1eada019b8cb",
+    "object_key": "media/audio/uk-UA/d5d414968ce6f414.mp3",
+    "sha256": "426949c2dade7a78fe2a2ab93752486802e37cbff3cf80fed78f1acb12587728",
+    "bytes": 19821,
+    "duration_ms": 2448,
+    "speech_span_ms": 1590,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "d6445981bf8452ccbe3aba4ca1af8e94cb374c99595364202bba0b0e617a4de1",
+    "object_key": "media/audio/uk-UA/d6445981bf8452cc.mp3",
+    "sha256": "d6a7ec7da78c47e88e5372ba0a5394831e20dd941b95e6d36e7f26ba836be67a",
+    "bytes": 15021,
+    "duration_ms": 1848,
+    "speech_span_ms": 990,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "d93c8e387a5eb3596db015950cc462979dbc2148e7fee2d3054d3d4f6b83801d",
+    "object_key": "media/audio/uk-UA/d93c8e387a5eb359.mp3",
+    "sha256": "754f79b1287b4672dbc6f6c54d2f40aeeab33c9c308b652ad8a6b87bcc07614e",
+    "bytes": 14253,
+    "duration_ms": 1752,
+    "speech_span_ms": 900,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "d996623b85a9f4c4702d9161a248c5709449cc3356b52b5ef2a2fc3a0506c76e",
+    "object_key": "media/audio/uk-UA/d996623b85a9f4c4.mp3",
+    "sha256": "5f750f480e63489cf9d33bc44ef01f2dab438c7e2fde223388bc7ca52b626d02",
+    "bytes": 14637,
+    "duration_ms": 1800,
+    "speech_span_ms": 940,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "da3c2f1c7484fde2da0fea523a2327626c6d3f92d050906b8a4a91ba426b4a70",
+    "object_key": "media/audio/uk-UA/da3c2f1c7484fde2.mp3",
+    "sha256": "01464fe545a3c39b47267dff4a0e1686fbce3c19291bb51d8ee9a0564127590f",
+    "bytes": 19629,
+    "duration_ms": 2424,
+    "speech_span_ms": 1570,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "dba3fd0ff21ffe1f99cf5fe30a14ac4d9c40614fe4d8d467f2f882bbe4fe449c",
+    "object_key": "media/audio/uk-UA/dba3fd0ff21ffe1f.mp3",
+    "sha256": "7926b29cf4abbc2f9cd825ced3afdca379c53c64695d78ca20b2c57a05f4c146",
+    "bytes": 17709,
+    "duration_ms": 2184,
+    "speech_span_ms": 1320,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "dc03ea4e05a9ef95013274a0b62fbb52a8ff978ae1a40c1a38898f77c49d8635",
+    "object_key": "media/audio/uk-UA/dc03ea4e05a9ef95.mp3",
+    "sha256": "dcd48fd9774581e6a9cdd36a60d601778fc733c148bdfb91bef0c3ab0a92c620",
+    "bytes": 13869,
+    "duration_ms": 1704,
+    "speech_span_ms": 850,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "dfe2f25a0044896727ce038f120e6abb77bb8c59818374a62b8f69fee7f1d65a",
+    "object_key": "media/audio/uk-UA/dfe2f25a00448967.mp3",
+    "sha256": "ecb708438ae24788b25dbe2c22a2bb73550a313d27373daafb17f462bb4854f8",
+    "bytes": 19437,
+    "duration_ms": 2400,
+    "speech_span_ms": 1550,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "e1b3aeb2d36e80075911d24415296ad484d5700782104ad510b21b77e8d31bb3",
+    "object_key": "media/audio/uk-UA/e1b3aeb2d36e8007.mp3",
+    "sha256": "412ae07a700bdb955c251e26dad3c8f325de506aec84e7c9512e0ba68b834d28",
+    "bytes": 15405,
+    "duration_ms": 1896,
+    "speech_span_ms": 1030,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "e2e6f71db82609c9c40e2f9e25d196f45f7a0b92be5683318484977109cb2f78",
+    "object_key": "media/audio/uk-UA/e2e6f71db82609c9.mp3",
+    "sha256": "9478c2584a7069b2d9a56f9f7308788d33a494ccf794094ff3c0b61e8ceec312",
+    "bytes": 17901,
+    "duration_ms": 2208,
+    "speech_span_ms": 1340,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "e3ef683bfe6f037f14b83566d89437ce9d5a27bc307319f0d088d6b442a79297",
+    "object_key": "media/audio/uk-UA/e3ef683bfe6f037f.mp3",
+    "sha256": "c36c824c611b77d53e7ebe5cff8b6df573018404bcf1b7a074d47c0d8496b0c0",
+    "bytes": 17325,
+    "duration_ms": 2136,
+    "speech_span_ms": 1280,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "e4e5d9e97a5242564e0dd3db3736fdd3b0d1d3a828854b5eb51b43cd1f97d0ab",
+    "object_key": "media/audio/uk-UA/e4e5d9e97a524256.mp3",
+    "sha256": "0ee409252fcbe8ead084c7887289645bc8e99930db88b4eaf9d22bdef7df559e",
+    "bytes": 17133,
+    "duration_ms": 2112,
+    "speech_span_ms": 1250,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "e72454c76d58a59e859fc717c4d5b0889cfbebc21b5ba1df29f3c9032a8ce705",
+    "object_key": "media/audio/uk-UA/e72454c76d58a59e.mp3",
+    "sha256": "63012c85e141d015932dbcbb1297c824ef12e87364a69715e132bac038884da6",
+    "bytes": 13485,
+    "duration_ms": 1656,
+    "speech_span_ms": 790,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "eab4d57e8336f8819c9d9e8acb2fd0f96ba09495146b3948239ecb0a990aef3c",
+    "object_key": "media/audio/uk-UA/eab4d57e8336f881.mp3",
+    "sha256": "050a5d002e4e7370051315ea967086c2c412b9ee1e2f8b09fd14c17f9627fa2c",
+    "bytes": 15213,
+    "duration_ms": 1872,
+    "speech_span_ms": 1020,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "eb293136491fef319f840f152af604d5d6aef2e35097fb36704a59950397f452",
+    "object_key": "media/audio/uk-UA/eb293136491fef31.mp3",
+    "sha256": "6f61223fb0b2190c098af8c694662ed965f3ff338bcaac36a22f8ad1d9862ef4",
+    "bytes": 14637,
+    "duration_ms": 1800,
+    "speech_span_ms": 930,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "ee2fe90a1f69af8fbde319dae2efc9dbc205433601fc87cd0b3455d23c8373a2",
+    "object_key": "media/audio/uk-UA/ee2fe90a1f69af8f.mp3",
+    "sha256": "8c4dcfdcb37687884412d6ba771bc687ed245f8f4a0601f75cf7cd7de0d1ef32",
+    "bytes": 15213,
+    "duration_ms": 1872,
+    "speech_span_ms": 1020,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "ef1498e85703071c9071b7b4ba7a88425d15cce530e5bc37cd8d4a3065f46d24",
+    "object_key": "media/audio/uk-UA/ef1498e85703071c.mp3",
+    "sha256": "92efa43739e96c97fdfc970ff51f24834c050a9bc19fc22e33a731b6d5f3ddb7",
+    "bytes": 17133,
+    "duration_ms": 2112,
+    "speech_span_ms": 1250,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "f03793a531f1b877e13b35a015286d451bdbfb1ab34f2e22bf8d31c0b73ef654",
+    "object_key": "media/audio/uk-UA/f03793a531f1b877.mp3",
+    "sha256": "c1ec05f7949591534fe025e34476cc5148d5957b305e290f38e96f52b467809f",
+    "bytes": 13485,
+    "duration_ms": 1656,
+    "speech_span_ms": 800,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "f30490ddd694aac0bde76d907e421ae4a9f06ea9bd65a894b0e91699b7d61fea",
+    "object_key": "media/audio/uk-UA/f30490ddd694aac0.mp3",
+    "sha256": "1105aa2c3e668e0e46562230cfe456c64460b69d07a276f86705f39e004558bb",
+    "bytes": 17901,
+    "duration_ms": 2208,
+    "speech_span_ms": 1340,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "f3f534f49bc45b0fc7b7fb44db63cd83674dc9b2536085520588df16cab09553",
+    "object_key": "media/audio/uk-UA/f3f534f49bc45b0f.mp3",
+    "sha256": "7a91bcbaf1ef873750df0167f77e67bf26025696e2484c99da8829a903e257d2",
+    "bytes": 20205,
+    "duration_ms": 2496,
+    "speech_span_ms": 1630,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "f7c06b4c82422c35725d96afe6c09854c305c186b6988deb519998d93cd62a5a",
+    "object_key": "media/audio/uk-UA/f7c06b4c82422c35.mp3",
+    "sha256": "c52cd2de41496ebfad18b93a3068d2955f14af0804b9e05885ba202a2a2887ad",
+    "bytes": 18093,
+    "duration_ms": 2232,
+    "speech_span_ms": 1370,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "fb87e29387f1190bb6bc66b24a6c3f94e790cb514d937690e091606522f4644b",
+    "object_key": "media/audio/uk-UA/fb87e29387f1190b.mp3",
+    "sha256": "c85d733d77c0ad29b402829164094c3001330a6451270e85d4a52834da3d38a5",
+    "bytes": 18093,
+    "duration_ms": 2232,
+    "speech_span_ms": 1380,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "fba02773579511df3c0be77a2777ad5f698bad35802f12169e3c030c475d7c59",
+    "object_key": "media/audio/uk-UA/fba02773579511df.mp3",
+    "sha256": "2d363845bae9ccc0efe9d6a7e2dcff0a85fb2e6dcfed99277154005043e54837",
+    "bytes": 15021,
+    "duration_ms": 1848,
+    "speech_span_ms": 1000,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "fcd8bcfd351a68dceed610d5bd9f36379670a12e3c945c0c7a3eb701b0067301",
+    "object_key": "media/audio/uk-UA/fcd8bcfd351a68dc.mp3",
+    "sha256": "24f67a9997884e199c70fd13699406462cb73897dc388eb0e461bf71566c65d5",
+    "bytes": 16173,
+    "duration_ms": 1992,
+    "speech_span_ms": 1130,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "ff1e7e686dbc7edb0472bedd04ca1eec8fce6378e9f4299f08bc1de2ae052e69",
+    "object_key": "media/audio/uk-UA/ff1e7e686dbc7edb.mp3",
+    "sha256": "fc563b318dc8d27f6e995a3af503268d1929b79312c528d145c48188146307d5",
+    "bytes": 14445,
+    "duration_ms": 1776,
+    "speech_span_ms": 910,
+    "speech_segments": 1,
+    "status": "generated"
+  }
+]

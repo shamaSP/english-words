@@ -1,0 +1,2288 @@
+{
+  "input_version": "game-input-v1-draft",
+  "typo_ruleset_version": "typo-ruleset-v1",
+  "context_id": "019a5a3c-0000-7000-8000-0000000000c1",
+  "block_id": "019a5a3c-0000-7000-8000-0000000000b1",
+  "block_items": [
+    {
+      "learning_item_id": "29a6dfb2-4c26-76f5-8322-c15df8731d39",
+      "sense_id": "9b7cf413-4c7b-75ca-8ca5-9c762551f8c3",
+      "content_version_id": "3e8eef26-51cd-7e0b-8280-cc3e6a870360",
+      "english_form": "motorbike",
+      "ukrainian_meaning": "мотоцикл",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "мотоцикл"
+        },
+        {
+          "lang": "en",
+          "value": "motorbike"
+        }
+      ],
+      "lane_runner_typos": [],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "a688374a-b81e-7fe9-859d-c67f1598adfa",
+      "sense_id": "9703111f-7e4f-716e-82a3-33422ba214ee",
+      "content_version_id": "f5fc258f-b03d-78a5-89b8-4c5b74d6cfa3",
+      "english_form": "bear",
+      "ukrainian_meaning": "ведмідь",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "ведмідь"
+        },
+        {
+          "lang": "uk",
+          "value": "ведмедик"
+        },
+        {
+          "lang": "en",
+          "value": "bear"
+        }
+      ],
+      "lane_runner_typos": [
+        "baar",
+        "bcar",
+        "beor",
+        "beur",
+        "baor",
+        "baer",
+        "baur",
+        "boer",
+        "bour",
+        "bcor",
+        "bcer",
+        "bcur"
+      ],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "bb9f6b6c-003e-7480-82c6-201ee722a6f2",
+      "sense_id": "16161add-dd47-7425-8315-dbcb95afa705",
+      "content_version_id": "02806c64-e241-7fa0-8401-a31426e24e37",
+      "english_form": "drum",
+      "ukrainian_meaning": "барабан",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "барабан"
+        },
+        {
+          "lang": "en",
+          "value": "drum"
+        }
+      ],
+      "lane_runner_typos": ["dnum", "drom", "drvm", "dnom", "dnvm", "dnam"],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "cc91b1f4-6e2b-7033-8838-2903c12cff68",
+      "sense_id": "9686c3f7-fa01-7f9a-876d-797feb0810e5",
+      "content_version_id": "e9063584-968c-7a4f-82d5-4a6578b0a2d1",
+      "english_form": "bus",
+      "ukrainian_meaning": "автобус",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "автобус"
+        },
+        {
+          "lang": "en",
+          "value": "bus"
+        }
+      ],
+      "lane_runner_typos": ["bvs"],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "e40ee345-2420-71fc-8655-5e6a4a195206",
+      "sense_id": "232d83ec-7fa5-7d47-812d-d60970d29f89",
+      "content_version_id": "f764574d-8269-7d42-82c2-3e22bd50f0a0",
+      "english_form": "bread",
+      "ukrainian_meaning": "хліб",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "хліб"
+        },
+        {
+          "lang": "en",
+          "value": "bread"
+        }
+      ],
+      "lane_runner_typos": [
+        "bnead",
+        "braad",
+        "brcad",
+        "breod",
+        "breud",
+        "bnaad",
+        "bnoad",
+        "bncad",
+        "bneod",
+        "bneed",
+        "bneud",
+        "braod",
+        "braed",
+        "braud",
+        "broed",
+        "broud",
+        "brcod",
+        "brced",
+        "brcud"
+      ],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    }
+  ],
+  "new_today_items": [],
+  "known_items": [],
+  "extra_items": [
+    {
+      "learning_item_id": "1faeb5d4-d186-7e60-8a63-e9d549573a99",
+      "sense_id": "7c5f12f7-978f-7eda-8baa-f6befadcb882",
+      "content_version_id": "e22293a7-ff41-78fa-8b7c-3dd9c69e1a73",
+      "english_form": "basketball",
+      "ukrainian_meaning": "баскетбол",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "баскетбол"
+        },
+        {
+          "lang": "en",
+          "value": "basketball"
+        }
+      ],
+      "lane_runner_typos": [],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "2c863c7a-019b-78bc-84eb-fa2f25744ff9",
+      "sense_id": "5a18f41e-5d91-772c-841f-471a5f52eb91",
+      "content_version_id": "930063f5-7d7a-762e-87e4-c89483732852",
+      "english_form": "finger",
+      "ukrainian_meaning": "палець",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "палець"
+        },
+        {
+          "lang": "uk",
+          "value": "пальчик"
+        },
+        {
+          "lang": "en",
+          "value": "finger"
+        }
+      ],
+      "lane_runner_typos": [
+        "flnger",
+        "fjnger",
+        "fenger",
+        "fimger",
+        "fihger",
+        "firger",
+        "finqer",
+        "finjer",
+        "fingar",
+        "fingor",
+        "fingcr",
+        "flmger",
+        "flhger",
+        "flrger",
+        "fjmger",
+        "fjhger",
+        "fjrger",
+        "femger",
+        "fehger",
+        "ferger",
+        "flnqer",
+        "flnjer",
+        "fjnqer",
+        "fjnjer",
+        "fenqer",
+        "fenjer",
+        "flngar",
+        "flngor",
+        "flngcr",
+        "fjngar",
+        "fjngor",
+        "fjngcr",
+        "fengar",
+        "fengor",
+        "fengcr",
+        "fimqer",
+        "fimjer",
+        "fihqer",
+        "fihjer",
+        "firqer",
+        "firjer",
+        "fimgar",
+        "fimgor",
+        "fimgcr",
+        "fihgar",
+        "fihgor",
+        "fihgcr",
+        "firgar",
+        "firgor",
+        "firgcr",
+        "finqar",
+        "finqor",
+        "finqcr",
+        "finjar",
+        "finjor",
+        "finjcr"
+      ],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "3af2c8b2-86c4-79b4-8768-d7fdcf688c9a",
+      "sense_id": "77838b81-30b1-7c89-8ec8-5be054bb7e30",
+      "content_version_id": "73aaf1d7-8800-7434-8006-43d1f62a2cf2",
+      "english_form": "jeans",
+      "ukrainian_meaning": "джинси",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "джинси"
+        },
+        {
+          "lang": "en",
+          "value": "jeans"
+        }
+      ],
+      "lane_runner_typos": [
+        "jaans",
+        "joans",
+        "jcans",
+        "jeons",
+        "jeens",
+        "jeuns",
+        "jeams",
+        "jeahs",
+        "jears",
+        "jaons",
+        "jaens",
+        "jauns",
+        "joons",
+        "joens",
+        "jouns",
+        "jcons",
+        "jcens",
+        "jcuns",
+        "jaams",
+        "jaahs",
+        "jaars",
+        "joams",
+        "joahs",
+        "joars",
+        "jcams",
+        "jcahs",
+        "jcars",
+        "jeoms",
+        "jeohs",
+        "jeors",
+        "jeems",
+        "jeehs",
+        "jeums",
+        "jeuhs",
+        "jeurs"
+      ],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "51ed1267-2fe3-709d-8ced-547d9cd980f0",
+      "sense_id": "c27fb414-3dca-734f-871e-375c1b19eaa1",
+      "content_version_id": "31c90b98-ba3c-79ff-813c-773edc9c56db",
+      "english_form": "nose",
+      "ukrainian_meaning": "ніс",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "ніс"
+        },
+        {
+          "lang": "uk",
+          "value": "носик"
+        },
+        {
+          "lang": "en",
+          "value": "nose"
+        }
+      ],
+      "lane_runner_typos": [
+        "nase",
+        "nuse",
+        "nese",
+        "noze",
+        "noce",
+        "naze",
+        "nace",
+        "nuze",
+        "nuce",
+        "neze",
+        "nece"
+      ],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "363de4ae-aa99-7c0c-87bb-ed65c93d1e94",
+      "sense_id": "bbf25319-5c8e-78ff-8443-e9829f336f67",
+      "content_version_id": "571dec10-107d-79e4-8964-6eb1b05931cc",
+      "english_form": "hair",
+      "ukrainian_meaning": "волосся",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "волосся"
+        },
+        {
+          "lang": "en",
+          "value": "hair"
+        }
+      ],
+      "lane_runner_typos": [
+        "hoir",
+        "huir",
+        "halr",
+        "hajr",
+        "haer",
+        "holr",
+        "hojr",
+        "helr",
+        "hejr",
+        "heer",
+        "hulr",
+        "hujr",
+        "huer"
+      ],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "a2ccf6c7-70ca-7c4b-8a4f-6d2c9d0ad95a",
+      "sense_id": "cdc205b4-5ab9-7f2c-8419-64a3d60143cf",
+      "content_version_id": "75e82ea9-a45c-7cbe-8871-070c3c0b8320",
+      "english_form": "toilet",
+      "ukrainian_meaning": "туалет",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "туалет"
+        },
+        {
+          "lang": "uk",
+          "value": "унітаз"
+        },
+        {
+          "lang": "en",
+          "value": "toilet"
+        }
+      ],
+      "lane_runner_typos": [
+        "tailet",
+        "tuilet",
+        "teilet",
+        "tollet",
+        "tojlet",
+        "toelet",
+        "toiiet",
+        "toitet",
+        "toilat",
+        "toilot",
+        "toilct",
+        "tallet",
+        "tajlet",
+        "taelet",
+        "tullet",
+        "tujlet",
+        "tuelet",
+        "tellet",
+        "tejlet",
+        "teelet",
+        "taiiet",
+        "taitet",
+        "tuiiet",
+        "tuitet",
+        "teiiet",
+        "teitet",
+        "tailat",
+        "tailot",
+        "tailct",
+        "tuilat",
+        "tuilot",
+        "tuilct",
+        "teilat",
+        "teilot",
+        "teilct",
+        "toliet",
+        "toltet",
+        "tojiet",
+        "tojtet",
+        "toeiet",
+        "toetet",
+        "tollat",
+        "tollot",
+        "tollct",
+        "tojlat",
+        "tojlot",
+        "tojlct",
+        "toelat",
+        "toelot",
+        "toelct",
+        "toiiat",
+        "toiiot",
+        "toiict",
+        "toitat",
+        "toitot",
+        "toitct"
+      ],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "f72583e2-392b-7b92-86aa-ca253071cf96",
+      "sense_id": "1c4e9586-bf3b-75bb-8a7f-88348eac9f64",
+      "content_version_id": "30b875ad-3985-7e68-8a83-00ec221eda4c",
+      "english_form": "desk",
+      "ukrainian_meaning": "парта",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "парта"
+        },
+        {
+          "lang": "uk",
+          "value": "письмовий стіл"
+        },
+        {
+          "lang": "en",
+          "value": "desk"
+        }
+      ],
+      "lane_runner_typos": ["dask", "dosk", "dcsk", "dezk", "dazk", "dack", "dozk", "dczk", "dcck"],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "a9477696-074e-776a-88df-9f26cd2e2254",
+      "sense_id": "fa8959bf-0f6b-7286-8bbb-71c2fc9ebc62",
+      "content_version_id": "69e35c32-f897-75f8-80c1-db2f010cf506",
+      "english_form": "salad",
+      "ukrainian_meaning": "салат",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "салат"
+        },
+        {
+          "lang": "en",
+          "value": "salad"
+        }
+      ],
+      "lane_runner_typos": [
+        "solad",
+        "selad",
+        "sulad",
+        "saiad",
+        "satad",
+        "salod",
+        "saled",
+        "salud",
+        "soiad",
+        "sotad",
+        "seiad",
+        "setad",
+        "suiad",
+        "sutad",
+        "solod",
+        "solud",
+        "selod",
+        "seled",
+        "selud",
+        "sulod",
+        "suled",
+        "sulud",
+        "saiod",
+        "saied",
+        "saiud",
+        "satod",
+        "satud"
+      ],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "10af270b-55e7-7141-886c-4a57b9460375",
+      "sense_id": "75cfde46-4d3b-7c2e-87cf-fff3d9a0cde1",
+      "content_version_id": "4e389db9-8649-7e94-893f-511954cf97b5",
+      "english_form": "rice",
+      "ukrainian_meaning": "рис",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "рис"
+        },
+        {
+          "lang": "en",
+          "value": "rice"
+        }
+      ],
+      "lane_runner_typos": [
+        "rlce",
+        "rjce",
+        "rece",
+        "riee",
+        "rioe",
+        "rlee",
+        "rloe",
+        "rjee",
+        "rjoe",
+        "reee",
+        "reoe"
+      ],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "d529018b-03ae-70bd-8f89-592d2cf72931",
+      "sense_id": "78f9fff5-8ea8-7d03-8bae-8bf4ac84c795",
+      "content_version_id": "e6a2e54e-2aa9-7773-888f-0689b297504d",
+      "english_form": "chocolate",
+      "ukrainian_meaning": "шоколад",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "шоколад"
+        },
+        {
+          "lang": "uk",
+          "value": "шоколадка"
+        },
+        {
+          "lang": "en",
+          "value": "chocolate"
+        }
+      ],
+      "lane_runner_typos": [],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "e2e56a64-da2c-7b2c-8571-b1fa0ec2a401",
+      "sense_id": "48813d7d-b11e-762d-8161-9f4e0c4cf488",
+      "content_version_id": "c96eda98-2928-7703-8af2-d802ea9e977e",
+      "english_form": "plane",
+      "ukrainian_meaning": "літак",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "літак"
+        },
+        {
+          "lang": "en",
+          "value": "plane"
+        },
+        {
+          "lang": "en",
+          "value": "aeroplane"
+        },
+        {
+          "lang": "en",
+          "value": "airplane"
+        }
+      ],
+      "lane_runner_typos": [
+        "piane",
+        "ptane",
+        "plone",
+        "plene",
+        "plune",
+        "plame",
+        "plahe",
+        "plare",
+        "pione",
+        "piene",
+        "piune",
+        "ptone",
+        "ptene",
+        "ptune",
+        "piame",
+        "piahe",
+        "piare",
+        "ptame",
+        "ptahe",
+        "ptare",
+        "plome",
+        "plohe",
+        "plore",
+        "pleme",
+        "plehe",
+        "plere",
+        "pluhe",
+        "plure"
+      ],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "6f2ef597-fba1-76c2-8b33-57bb87fe0a2d",
+      "sense_id": "2ded4a3e-d98c-74c3-826b-7041e261715e",
+      "content_version_id": "36f90ef5-c797-70f0-8f61-4ab07047202c",
+      "english_form": "lemon",
+      "ukrainian_meaning": "лимон",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "лимон"
+        },
+        {
+          "lang": "en",
+          "value": "lemon"
+        }
+      ],
+      "lane_runner_typos": [
+        "lamon",
+        "lomon",
+        "lcmon",
+        "lenon",
+        "lemun",
+        "lemen",
+        "lanon",
+        "lonon",
+        "lcnon",
+        "laman",
+        "lamun",
+        "lamen",
+        "loman",
+        "lomun",
+        "lomen",
+        "lcman",
+        "lcmun",
+        "lcmen",
+        "lenan",
+        "lenun",
+        "lenen"
+      ],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "9defa6f7-73b4-71f3-825f-1af5e9f93861",
+      "sense_id": "1160be1d-416a-73b0-8397-25fc67377f29",
+      "content_version_id": "a0327d4c-6bda-7594-8475-bda4f00eefd4",
+      "english_form": "notebook",
+      "ukrainian_meaning": "зошит",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "зошит"
+        },
+        {
+          "lang": "uk",
+          "value": "блокнот"
+        },
+        {
+          "lang": "en",
+          "value": "notebook"
+        }
+      ],
+      "lane_runner_typos": [
+        "natebook",
+        "nutebook",
+        "netebook",
+        "nolebook",
+        "nofebook",
+        "notabook",
+        "notobook",
+        "notcbook",
+        "notedook",
+        "notehook",
+        "notepook",
+        "notebaok",
+        "notebuok",
+        "notebeok",
+        "noteboak",
+        "notebouk",
+        "noteboek",
+        "nalebook",
+        "nafebook",
+        "nulebook",
+        "nufebook",
+        "nelebook",
+        "nefebook",
+        "natabook",
+        "natobook",
+        "natcbook",
+        "nutabook",
+        "nutobook",
+        "nutcbook",
+        "netabook",
+        "netobook",
+        "netcbook",
+        "natedook",
+        "natehook",
+        "natepook",
+        "nutedook",
+        "nutehook",
+        "nutepook",
+        "netedook",
+        "netehook",
+        "netepook",
+        "natebaok",
+        "natebuok",
+        "natebeok",
+        "nutebaok",
+        "nutebuok",
+        "nutebeok",
+        "netebaok",
+        "netebuok",
+        "netebeok",
+        "nateboak",
+        "natebouk",
+        "nateboek",
+        "nuteboak",
+        "nutebouk",
+        "nuteboek",
+        "neteboak",
+        "netebouk",
+        "neteboek",
+        "nolabook",
+        "nolobook",
+        "nolcbook",
+        "nofabook",
+        "nofobook",
+        "nofcbook",
+        "noledook",
+        "nolehook",
+        "nolepook",
+        "nofedook",
+        "nofehook",
+        "nofepook",
+        "nolebaok",
+        "nolebuok",
+        "nolebeok",
+        "nofebaok",
+        "nofebuok",
+        "nofebeok",
+        "noleboak",
+        "nolebouk",
+        "noleboek",
+        "nofeboak",
+        "nofebouk",
+        "nofeboek",
+        "notadook",
+        "notahook",
+        "notapook",
+        "notodook",
+        "notohook",
+        "notopook",
+        "notcdook",
+        "notchook",
+        "notcpook",
+        "notabaok",
+        "notabuok",
+        "notabeok",
+        "notobaok",
+        "notobuok",
+        "notobeok",
+        "notcbaok",
+        "notcbuok",
+        "notcbeok",
+        "notaboak",
+        "notabouk",
+        "notaboek",
+        "notoboak",
+        "notobouk",
+        "notoboek",
+        "notcboak",
+        "notcbouk",
+        "notcboek",
+        "notedaok",
+        "noteduok",
+        "notedeok",
+        "notehaok",
+        "notehuok",
+        "noteheok",
+        "notepaok",
+        "notepuok",
+        "notepeok",
+        "notedoak",
+        "notedouk",
+        "notedoek",
+        "notehoak",
+        "notehouk",
+        "notehoek",
+        "notepoak",
+        "notepouk",
+        "notepoek",
+        "notebaak",
+        "notebauk",
+        "notebaek",
+        "notebuak",
+        "notebuuk",
+        "notebuek",
+        "notebeak",
+        "notebeuk",
+        "notebeek"
+      ],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "c72b75d7-a587-7d46-84cb-b22532523dbc",
+      "sense_id": "61fa7ccd-47ee-77a5-8274-b013e9f2758b",
+      "content_version_id": "5f629709-c4d9-7a03-8156-42fe5b8f2c4e",
+      "english_form": "card",
+      "ukrainian_meaning": "картка",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "картка"
+        },
+        {
+          "lang": "uk",
+          "value": "листівка"
+        },
+        {
+          "lang": "uk",
+          "value": "карта"
+        },
+        {
+          "lang": "en",
+          "value": "card"
+        }
+      ],
+      "lane_runner_typos": ["cerd", "cand", "cond", "cend", "cund"],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "c979c775-d8e3-7c3b-82ff-256238bb6913",
+      "sense_id": "3ef4f502-9828-7626-85ce-44699ee671f2",
+      "content_version_id": "e4f65402-21c2-7a0d-82f3-d40a66771819",
+      "english_form": "car",
+      "ukrainian_meaning": "машина",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "машина"
+        },
+        {
+          "lang": "uk",
+          "value": "автомобіль"
+        },
+        {
+          "lang": "uk",
+          "value": "авто"
+        },
+        {
+          "lang": "en",
+          "value": "car"
+        }
+      ],
+      "lane_runner_typos": ["cer"],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "f53279fe-f528-78d9-8e7e-7565e0abd129",
+      "sense_id": "92a79c3a-2d93-764c-8e2f-18cd4ca523f9",
+      "content_version_id": "46f28b81-80a4-7243-86af-7fa5e5564705",
+      "english_form": "bath",
+      "ukrainian_meaning": "ванна",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "ванна"
+        },
+        {
+          "lang": "en",
+          "value": "bath"
+        }
+      ],
+      "lane_runner_typos": ["buth", "balh", "bafh", "bolh", "bofh", "belh", "befh", "bulh", "bufh"],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "cb8904b7-3f52-7179-8491-be06c9c8dbbb",
+      "sense_id": "ece7b9ab-3bbe-7017-8f87-d6c8e6a173c9",
+      "content_version_id": "0633d062-3918-77e5-83a3-02716c199d1d",
+      "english_form": "tooth",
+      "ukrainian_meaning": "зуб",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "зуб"
+        },
+        {
+          "lang": "uk",
+          "value": "зубик"
+        },
+        {
+          "lang": "en",
+          "value": "tooth"
+        }
+      ],
+      "lane_runner_typos": [
+        "taoth",
+        "tuoth",
+        "teoth",
+        "toath",
+        "touth",
+        "toeth",
+        "toolh",
+        "toofh",
+        "taath",
+        "tauth",
+        "taeth",
+        "tuath",
+        "tuuth",
+        "tueth",
+        "teath",
+        "teuth",
+        "taolh",
+        "taofh",
+        "tuolh",
+        "tuofh",
+        "teolh",
+        "teofh",
+        "toalh",
+        "toafh",
+        "toulh",
+        "toufh",
+        "toelh",
+        "toefh"
+      ],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "65a0f7d7-edd4-7d8b-819b-0404a18e0a26",
+      "sense_id": "527ddb42-6180-7c97-8bfa-bc98d9220e7e",
+      "content_version_id": "8a678165-97ca-7dd8-8a10-ec1bf789c536",
+      "english_form": "wind",
+      "ukrainian_meaning": "вітер",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "вітер"
+        },
+        {
+          "lang": "uk",
+          "value": "вітерець"
+        },
+        {
+          "lang": "en",
+          "value": "wind"
+        }
+      ],
+      "lane_runner_typos": [
+        "wlnd",
+        "wjnd",
+        "wimd",
+        "wihd",
+        "wird",
+        "wlmd",
+        "wlhd",
+        "wlrd",
+        "wjmd",
+        "wjhd",
+        "wjrd",
+        "wemd",
+        "wehd",
+        "werd"
+      ],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "5901d3b7-94e9-72eb-832c-106cece846d6",
+      "sense_id": "c241bf39-b423-71ff-8a18-9470ea8b4f7f",
+      "content_version_id": "e7e82b78-5e63-78cf-813f-1243932144fd",
+      "english_form": "girl",
+      "ukrainian_meaning": "дівчинка",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "дівчинка"
+        },
+        {
+          "lang": "uk",
+          "value": "дівчина"
+        },
+        {
+          "lang": "en",
+          "value": "girl"
+        }
+      ],
+      "lane_runner_typos": ["glrl", "gjrl", "gerl", "ginl", "glnl", "gjnl", "genl"],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "16d7216f-6a01-7c3d-8840-8f93c78fec52",
+      "sense_id": "f447be19-a8e4-71a2-848a-5842b42f2227",
+      "content_version_id": "0947df81-c2a5-75cf-8801-f02ae1a52bf7",
+      "english_form": "ship",
+      "ukrainian_meaning": "корабель",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "корабель"
+        },
+        {
+          "lang": "uk",
+          "value": "судно"
+        },
+        {
+          "lang": "en",
+          "value": "ship"
+        }
+      ],
+      "lane_runner_typos": [
+        "sbip",
+        "shlp",
+        "shjp",
+        "shep",
+        "snlp",
+        "snjp",
+        "snep",
+        "sblp",
+        "sbjp",
+        "sbep"
+      ],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "65487b8c-ba9a-7a44-88a3-850c1c1f0cfe",
+      "sense_id": "a93b464c-5829-7b81-89ff-14c2da514c38",
+      "content_version_id": "72d645e0-0d55-75f2-8cc6-61fe0a83dbef",
+      "english_form": "bed",
+      "ukrainian_meaning": "ліжко",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "ліжко"
+        },
+        {
+          "lang": "uk",
+          "value": "ліжечко"
+        },
+        {
+          "lang": "en",
+          "value": "bed"
+        }
+      ],
+      "lane_runner_typos": ["bcd"],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "93e63ce6-60ab-7069-8d94-77bc776aa137",
+      "sense_id": "e129cb6d-0087-7261-8dab-df7563bc40e1",
+      "content_version_id": "a1be49a3-b48a-7fe8-89fe-bfa4074a586f",
+      "english_form": "coat",
+      "ukrainian_meaning": "пальто",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "пальто"
+        },
+        {
+          "lang": "en",
+          "value": "coat"
+        }
+      ],
+      "lane_runner_typos": [
+        "caat",
+        "cuat",
+        "ceat",
+        "coet",
+        "cout",
+        "caot",
+        "caet",
+        "caut",
+        "cuot",
+        "cuet",
+        "cuut",
+        "ceot",
+        "ceet",
+        "ceut"
+      ],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "99c79f13-634a-730f-8cc0-27508c580eec",
+      "sense_id": "23a93117-6a46-70c2-8b45-4227ae0eaa5f",
+      "content_version_id": "fff5d67e-7601-7623-8172-1bcec0aacc3a",
+      "english_form": "beach",
+      "ukrainian_meaning": "пляж",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "пляж"
+        },
+        {
+          "lang": "en",
+          "value": "beach"
+        }
+      ],
+      "lane_runner_typos": [
+        "baach",
+        "boach",
+        "bcach",
+        "beoch",
+        "beuch",
+        "beaeh",
+        "beaoh",
+        "baoch",
+        "baech",
+        "bauch",
+        "booch",
+        "boech",
+        "bouch",
+        "bcoch",
+        "bcech",
+        "bcuch",
+        "baaeh",
+        "baaoh",
+        "boaeh",
+        "boaoh",
+        "bcaeh",
+        "bcaoh",
+        "beoeh",
+        "beooh",
+        "beeeh",
+        "beeoh",
+        "beueh",
+        "beuoh"
+      ],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "4eb8a2bd-4c3f-7718-81e5-b18582a7ed65",
+      "sense_id": "faaa6c6a-a7d9-7f7d-89a5-a6be8e4510db",
+      "content_version_id": "d835b2cb-0da8-7ec6-8f13-7e09a984079a",
+      "english_form": "carrot",
+      "ukrainian_meaning": "морква",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "морква"
+        },
+        {
+          "lang": "uk",
+          "value": "морквина"
+        },
+        {
+          "lang": "en",
+          "value": "carrot"
+        }
+      ],
+      "lane_runner_typos": [
+        "corrot",
+        "cerrot",
+        "currot",
+        "canrot",
+        "carnot",
+        "carrat",
+        "carrut",
+        "carret",
+        "conrot",
+        "cenrot",
+        "cunrot",
+        "cornot",
+        "cernot",
+        "curnot",
+        "corrat",
+        "corrut",
+        "corret",
+        "cerrat",
+        "cerrut",
+        "cerret",
+        "currat",
+        "currut",
+        "curret",
+        "canrat",
+        "canrut",
+        "canret",
+        "carnat",
+        "carnut"
+      ],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "44314988-746d-7a6d-8652-af6fcdb56b10",
+      "sense_id": "bfdd104a-6683-70a5-8727-ed44b322bf87",
+      "content_version_id": "810b70de-3883-7302-8469-3cbc5bb60e3a",
+      "english_form": "leaf",
+      "ukrainian_meaning": "листок",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "листок"
+        },
+        {
+          "lang": "uk",
+          "value": "листочок"
+        },
+        {
+          "lang": "uk",
+          "value": "лист"
+        },
+        {
+          "lang": "en",
+          "value": "leaf"
+        }
+      ],
+      "lane_runner_typos": [
+        "laaf",
+        "lcaf",
+        "leof",
+        "leef",
+        "leuf",
+        "laof",
+        "laef",
+        "lauf",
+        "loef",
+        "louf",
+        "lcof",
+        "lcef",
+        "lcuf"
+      ],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "9f2a5393-6a72-7165-89fe-491764de2c21",
+      "sense_id": "9844aff9-84ca-7929-8145-06ceecdd2d7d",
+      "content_version_id": "997aeaf2-c41c-7be9-8df9-9c6a74e66763",
+      "english_form": "cake",
+      "ukrainian_meaning": "торт",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "торт"
+        },
+        {
+          "lang": "uk",
+          "value": "тістечко"
+        },
+        {
+          "lang": "en",
+          "value": "cake"
+        }
+      ],
+      "lane_runner_typos": ["ceke", "cahe", "cohe", "cehe", "cuhe"],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "1cebb67b-b96c-7abf-8839-08568b8e80aa",
+      "sense_id": "b2be1b12-1f47-72b7-89af-7adbd7da0f30",
+      "content_version_id": "87a76699-ebcc-7097-8826-4d494d3a5c16",
+      "english_form": "kitchen",
+      "ukrainian_meaning": "кухня",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "кухня"
+        },
+        {
+          "lang": "en",
+          "value": "kitchen"
+        }
+      ],
+      "lane_runner_typos": [
+        "kltchen",
+        "kjtchen",
+        "ketchen",
+        "kilchen",
+        "kifchen",
+        "kitehen",
+        "kitohen",
+        "kitcnen",
+        "kitcben",
+        "kitchan",
+        "kitchon",
+        "kitchcn",
+        "kllchen",
+        "klfchen",
+        "kjlchen",
+        "kjfchen",
+        "kelchen",
+        "kefchen",
+        "kltehen",
+        "kltohen",
+        "kjtehen",
+        "kjtohen",
+        "ketehen",
+        "ketohen",
+        "kltcnen",
+        "kltcben",
+        "kjtcnen",
+        "kjtcben",
+        "ketcnen",
+        "ketcben",
+        "kltchan",
+        "kltchon",
+        "kltchcn",
+        "kjtchan",
+        "kjtchon",
+        "kjtchcn",
+        "ketchan",
+        "ketchon",
+        "ketchcn",
+        "kilehen",
+        "kilohen",
+        "kifehen",
+        "kifohen",
+        "kilcnen",
+        "kilcben",
+        "kifcnen",
+        "kifcben",
+        "kilchan",
+        "kilchon",
+        "kilchcn",
+        "kifchan",
+        "kifchon",
+        "kifchcn",
+        "kitenen",
+        "kiteben",
+        "kitonen",
+        "kitoben",
+        "kitehan",
+        "kitehon",
+        "kitehcn",
+        "kitohan",
+        "kitohon",
+        "kitohcn",
+        "kitcnan",
+        "kitcnon",
+        "kitcncn",
+        "kitcban",
+        "kitcbon",
+        "kitcbcn"
+      ],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "3e21c5bf-8aba-7f90-8fc9-5ffcf8c41eb8",
+      "sense_id": "4720c08c-14aa-70c3-8dd5-398c46671e23",
+      "content_version_id": "b61bf175-25c1-7738-8ac9-15f1c4b43ebe",
+      "english_form": "football",
+      "ukrainian_meaning": "футбол",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "футбол"
+        },
+        {
+          "lang": "en",
+          "value": "football"
+        }
+      ],
+      "lane_runner_typos": [
+        "faotball",
+        "fuotball",
+        "feotball",
+        "foatball",
+        "foutball",
+        "foetball",
+        "foolball",
+        "foofball",
+        "footdall",
+        "foothall",
+        "footpall",
+        "footboll",
+        "footbell",
+        "footbull",
+        "footbail",
+        "footbatl",
+        "faatball",
+        "fautball",
+        "faetball",
+        "fuatball",
+        "fuutball",
+        "fuetball",
+        "featball",
+        "feutball",
+        "feetball",
+        "faolball",
+        "faofball",
+        "fuolball",
+        "fuofball",
+        "feolball",
+        "feofball",
+        "faotdall",
+        "faothall",
+        "faotpall",
+        "fuotdall",
+        "fuothall",
+        "fuotpall",
+        "feotdall",
+        "feothall",
+        "feotpall",
+        "faotboll",
+        "faotbell",
+        "faotbull",
+        "fuotboll",
+        "fuotbell",
+        "fuotbull",
+        "feotboll",
+        "feotbell",
+        "feotbull",
+        "faotbail",
+        "faotbatl",
+        "fuotbail",
+        "fuotbatl",
+        "feotbail",
+        "feotbatl",
+        "foalball",
+        "foafball",
+        "foulball",
+        "foufball",
+        "foelball",
+        "foefball",
+        "foatdall",
+        "foathall",
+        "foatpall",
+        "foutdall",
+        "fouthall",
+        "foutpall",
+        "foetdall",
+        "foethall",
+        "foetpall",
+        "foatboll",
+        "foatbell",
+        "foatbull",
+        "foutboll",
+        "foutbell",
+        "foutbull",
+        "foetboll",
+        "foetbell",
+        "foetbull",
+        "foatbail",
+        "foatbatl",
+        "foutbail",
+        "foutbatl",
+        "foetbail",
+        "foetbatl",
+        "fooldall",
+        "foolhall",
+        "foolpall",
+        "foofdall",
+        "foofhall",
+        "foofpall",
+        "foolboll",
+        "foolbell",
+        "foolbull",
+        "foofboll",
+        "foofbell",
+        "foofbull",
+        "foolbail",
+        "foolbatl",
+        "foofbail",
+        "foofbatl",
+        "footdoll",
+        "footdell",
+        "footdull",
+        "footholl",
+        "foothell",
+        "foothull",
+        "footpoll",
+        "footpell",
+        "footpull",
+        "footdail",
+        "footdatl",
+        "foothail",
+        "foothatl",
+        "footpail",
+        "footpatl",
+        "footboil",
+        "footbotl",
+        "footbeil",
+        "footbetl",
+        "footbuil",
+        "footbutl"
+      ],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "a62f3a59-5634-750b-827c-f53fb30a5410",
+      "sense_id": "50ac1981-9d2d-7fb0-8147-8e2e05aef8f8",
+      "content_version_id": "5596f1ac-3074-716d-8290-e6cfb83169c8",
+      "english_form": "butterfly",
+      "ukrainian_meaning": "метелик",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "метелик"
+        },
+        {
+          "lang": "en",
+          "value": "butterfly"
+        }
+      ],
+      "lane_runner_typos": [],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "32640060-05e7-79a9-8ece-2da87a13e8ca",
+      "sense_id": "14882b8b-dca5-777b-8d90-66dcac1ba219",
+      "content_version_id": "52122065-2f8e-796d-8e30-6556e987459d",
+      "english_form": "glove",
+      "ukrainian_meaning": "рукавичка",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "рукавичка"
+        },
+        {
+          "lang": "uk",
+          "value": "рукавиця"
+        },
+        {
+          "lang": "en",
+          "value": "glove"
+        }
+      ],
+      "lane_runner_typos": [
+        "giove",
+        "gtove",
+        "glave",
+        "gluve",
+        "gleve",
+        "gloue",
+        "glowe",
+        "giave",
+        "giuve",
+        "gieve",
+        "gtave",
+        "gtuve",
+        "gteve",
+        "gioue",
+        "giowe",
+        "gtoue",
+        "gtowe",
+        "glaue",
+        "glawe",
+        "gluue",
+        "gluwe",
+        "gleue",
+        "glewe"
+      ],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "4128bbe8-073c-70c4-8a38-6b8b074f622c",
+      "sense_id": "ba43f02f-3d58-7416-8b5d-846482213d68",
+      "content_version_id": "835dcb44-27a7-7729-8727-b87f65aed384",
+      "english_form": "cow",
+      "ukrainian_meaning": "корова",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "корова"
+        },
+        {
+          "lang": "en",
+          "value": "cow"
+        }
+      ],
+      "lane_runner_typos": ["cuw", "cew"],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "13502d53-e91c-7024-833f-a9ebd8f5ee92",
+      "sense_id": "f96a602f-d59a-7b97-822e-24705166c28f",
+      "content_version_id": "ad419d58-b796-7f25-84a3-a30d5edb67cc",
+      "english_form": "cheese",
+      "ukrainian_meaning": "сир",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "сир"
+        },
+        {
+          "lang": "en",
+          "value": "cheese"
+        }
+      ],
+      "lane_runner_typos": [
+        "cneese",
+        "cbeese",
+        "chaese",
+        "choese",
+        "chcese",
+        "chease",
+        "cheose",
+        "checse",
+        "cheeze",
+        "cheece",
+        "cnaese",
+        "cnoese",
+        "cncese",
+        "cbaese",
+        "cboese",
+        "cbcese",
+        "cnease",
+        "cneose",
+        "cnecse",
+        "cbease",
+        "cbeose",
+        "cbecse",
+        "cneeze",
+        "cneece",
+        "cbeeze",
+        "cbeece",
+        "chaase",
+        "chaose",
+        "chacse",
+        "choase",
+        "chocse",
+        "chcase",
+        "chcose",
+        "chccse",
+        "chaeze",
+        "chaece",
+        "choeze",
+        "choece",
+        "chceze",
+        "chcece",
+        "cheaze",
+        "cheace",
+        "cheoze",
+        "cheoce",
+        "checze",
+        "checce"
+      ],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "6360efcf-9dfe-7e64-87b6-f74586c8ccd3",
+      "sense_id": "c6ab671d-1521-7389-8522-a703039cc1c2",
+      "content_version_id": "e8efb184-963a-7c06-8f75-a0823bda0aa0",
+      "english_form": "tree",
+      "ukrainian_meaning": "дерево",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "дерево"
+        },
+        {
+          "lang": "uk",
+          "value": "деревце"
+        },
+        {
+          "lang": "en",
+          "value": "tree"
+        }
+      ],
+      "lane_runner_typos": ["tnee", "trae", "troe", "trce", "tnae", "tnoe", "tnce"],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "aa908e00-a225-75c0-8313-9ce6acd54f76",
+      "sense_id": "1597dc51-821b-7b29-83a3-167d196696d6",
+      "content_version_id": "716f4c91-c34e-736e-8c76-4ec56412647d",
+      "english_form": "sausage",
+      "ukrainian_meaning": "ковбаса",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "ковбаса"
+        },
+        {
+          "lang": "uk",
+          "value": "сосиска"
+        },
+        {
+          "lang": "uk",
+          "value": "ковбаска"
+        },
+        {
+          "lang": "en",
+          "value": "sausage"
+        }
+      ],
+      "lane_runner_typos": [
+        "sousage",
+        "seusage",
+        "suusage",
+        "saosage",
+        "savsage",
+        "saasage",
+        "sauzage",
+        "saucage",
+        "sausoge",
+        "sausege",
+        "sausuge",
+        "sausaqe",
+        "sausaje",
+        "soosage",
+        "sovsage",
+        "soasage",
+        "seosage",
+        "sevsage",
+        "seasage",
+        "suosage",
+        "suvsage",
+        "suasage",
+        "souzage",
+        "soucage",
+        "seuzage",
+        "seucage",
+        "suuzage",
+        "suucage",
+        "sousoge",
+        "sousege",
+        "sousuge",
+        "seusoge",
+        "seusege",
+        "seusuge",
+        "suusoge",
+        "suusege",
+        "suusuge",
+        "sousaqe",
+        "sousaje",
+        "seusaqe",
+        "seusaje",
+        "suusaqe",
+        "suusaje",
+        "saozage",
+        "saocage",
+        "savzage",
+        "savcage",
+        "saazage",
+        "saacage",
+        "saosoge",
+        "saosege",
+        "saosuge",
+        "savsoge",
+        "savsege",
+        "savsuge",
+        "saasoge",
+        "saasege",
+        "saasuge",
+        "saosaqe",
+        "saosaje",
+        "savsaqe",
+        "savsaje",
+        "saasaqe",
+        "saasaje",
+        "sauzoge",
+        "sauzege",
+        "sauzuge",
+        "saucoge",
+        "saucege",
+        "saucuge",
+        "sauzaqe",
+        "sauzaje",
+        "saucaqe",
+        "saucaje",
+        "sausoqe",
+        "sausoje",
+        "sauseqe",
+        "sauseje",
+        "sausuqe",
+        "sausuje"
+      ],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "3d54fa1a-06d9-7480-8f6b-8618df143473",
+      "sense_id": "db13c242-612c-7a91-81ff-ba5e06f2a107",
+      "content_version_id": "8e632dd1-d837-7ef9-8917-eecc74283aa6",
+      "english_form": "mouth",
+      "ukrainian_meaning": "рот",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "рот"
+        },
+        {
+          "lang": "uk",
+          "value": "ротик"
+        },
+        {
+          "lang": "en",
+          "value": "mouth"
+        }
+      ],
+      "lane_runner_typos": [
+        "mauth",
+        "muuth",
+        "meuth",
+        "mooth",
+        "movth",
+        "moath",
+        "moulh",
+        "moufh",
+        "maoth",
+        "mavth",
+        "maath",
+        "muoth",
+        "muvth",
+        "muath",
+        "meoth",
+        "mevth",
+        "meath",
+        "maulh",
+        "maufh",
+        "muulh",
+        "muufh",
+        "meulh",
+        "meufh",
+        "moolh",
+        "moofh",
+        "movlh",
+        "movfh",
+        "moalh",
+        "moafh"
+      ],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "cb584e38-4870-7d5b-8b0f-c5c33faadee3",
+      "sense_id": "21a0ef7d-4af8-734f-8ff8-1096a8d24a8c",
+      "content_version_id": "cffd12e1-4c29-7d5d-8b92-8d868d38fd78",
+      "english_form": "fridge",
+      "ukrainian_meaning": "холодильник",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "холодильник"
+        },
+        {
+          "lang": "en",
+          "value": "fridge"
+        }
+      ],
+      "lane_runner_typos": [
+        "fnidge",
+        "frldge",
+        "frjdge",
+        "fredge",
+        "fribge",
+        "fripge",
+        "fridqe",
+        "fridje",
+        "fnldge",
+        "fnjdge",
+        "fnedge",
+        "fnibge",
+        "fnipge",
+        "fnidqe",
+        "fnidje",
+        "frlbge",
+        "frlpge",
+        "frjbge",
+        "frjpge",
+        "frebge",
+        "frepge",
+        "frldqe",
+        "frldje",
+        "frjdqe",
+        "frjdje",
+        "fredqe",
+        "fredje",
+        "fribqe",
+        "fribje",
+        "fripqe",
+        "fripje"
+      ],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "aac0dfac-b519-7dd2-8aa6-cbf5e7a69d91",
+      "sense_id": "707c6541-5af5-7519-819b-055e320bc460",
+      "content_version_id": "d87772a5-a61b-7d7e-8b40-e031fc414258",
+      "english_form": "tea",
+      "ukrainian_meaning": "чай",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "чай"
+        },
+        {
+          "lang": "en",
+          "value": "tea"
+        }
+      ],
+      "lane_runner_typos": ["taa", "toa", "tca"],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "5e414b4d-2163-7b44-890f-12aa36827051",
+      "sense_id": "ea992f20-8da7-7c17-8039-45423933b429",
+      "content_version_id": "b219e8c5-f3ea-73c5-84f0-76d24476f6a7",
+      "english_form": "school",
+      "ukrainian_meaning": "школа",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "школа"
+        },
+        {
+          "lang": "en",
+          "value": "school"
+        }
+      ],
+      "lane_runner_typos": [
+        "sehool",
+        "sohool",
+        "scnool",
+        "scbool",
+        "schaol",
+        "schuol",
+        "scheol",
+        "schoal",
+        "schoul",
+        "schoel",
+        "senool",
+        "sebool",
+        "sonool",
+        "sobool",
+        "sehaol",
+        "sehuol",
+        "seheol",
+        "sohaol",
+        "sohuol",
+        "soheol",
+        "sehoal",
+        "sehoul",
+        "sehoel",
+        "sohoal",
+        "sohoul",
+        "sohoel",
+        "scnaol",
+        "scnuol",
+        "scneol",
+        "scbaol",
+        "scbuol",
+        "scbeol",
+        "scnoal",
+        "scnoul",
+        "scnoel",
+        "scboal",
+        "scboul",
+        "scboel",
+        "schaal",
+        "schaul",
+        "schael",
+        "schual",
+        "schuul",
+        "schuel",
+        "scheal",
+        "scheul",
+        "scheel"
+      ],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "d4d2af52-0af7-7a2d-8cef-ef97d6e2e15e",
+      "sense_id": "7fbbd46e-66aa-7109-85d3-b19d525bd836",
+      "content_version_id": "e1c4aa40-72ba-75bb-86c2-8bcded1ae2b1",
+      "english_form": "rabbit",
+      "ukrainian_meaning": "кролик",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "кролик"
+        },
+        {
+          "lang": "en",
+          "value": "rabbit"
+        }
+      ],
+      "lane_runner_typos": [
+        "robbit",
+        "rebbit",
+        "rubbit",
+        "radbit",
+        "rahbit",
+        "rapbit",
+        "rabdit",
+        "rabhit",
+        "rabpit",
+        "rabblt",
+        "rabbjt",
+        "rodbit",
+        "rohbit",
+        "ropbit",
+        "redbit",
+        "rehbit",
+        "repbit",
+        "rudbit",
+        "ruhbit",
+        "rupbit",
+        "robdit",
+        "robhit",
+        "robpit",
+        "rebdit",
+        "rebhit",
+        "rebpit",
+        "rubdit",
+        "rubhit",
+        "rubpit",
+        "robblt",
+        "robbjt",
+        "robbet",
+        "rebblt",
+        "rebbjt",
+        "rebbet",
+        "rubblt",
+        "rubbjt",
+        "rubbet",
+        "raddit",
+        "radhit",
+        "radpit",
+        "rahdit",
+        "rahhit",
+        "rahpit",
+        "rapdit",
+        "raphit",
+        "rappit",
+        "radblt",
+        "radbjt",
+        "radbet",
+        "rahblt",
+        "rahbjt",
+        "rahbet",
+        "rapblt",
+        "rapbjt",
+        "rapbet",
+        "rabdlt",
+        "rabdjt",
+        "rabdet",
+        "rabhlt",
+        "rabhjt",
+        "rabhet",
+        "rabplt",
+        "rabpjt",
+        "rabpet"
+      ],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    },
+    {
+      "learning_item_id": "b0103831-1a11-7a87-87a4-50ad50054b14",
+      "sense_id": "8aa23703-c4bf-7a49-81d1-d738cd0d5dc9",
+      "content_version_id": "3e6efaca-5e28-71ac-8340-018ad3342e11",
+      "english_form": "chair",
+      "ukrainian_meaning": "стілець",
+      "accepted_answers": [
+        {
+          "lang": "uk",
+          "value": "стілець"
+        },
+        {
+          "lang": "uk",
+          "value": "стільчик"
+        },
+        {
+          "lang": "en",
+          "value": "chair"
+        }
+      ],
+      "lane_runner_typos": [
+        "cnair",
+        "cbair",
+        "cheir",
+        "chuir",
+        "chalr",
+        "chajr",
+        "chaer",
+        "cnoir",
+        "cneir",
+        "cnuir",
+        "cboir",
+        "cbeir",
+        "cbuir",
+        "cnalr",
+        "cnajr",
+        "cnaer",
+        "cbalr",
+        "cbajr",
+        "cbaer",
+        "cholr",
+        "chojr",
+        "choer",
+        "chelr",
+        "chejr",
+        "chulr",
+        "chujr",
+        "chuer"
+      ],
+      "media": {
+        "image_url": null,
+        "audio_en_url": null,
+        "audio_uk_url": null
+      }
+    }
+  ]
+}

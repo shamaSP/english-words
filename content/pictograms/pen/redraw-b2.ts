@@ -1,0 +1,181 @@
+// Перемальовані pen-піктограми пакета batch-002 (власник позначив «погано» 18.11.2026). Полотно 96×96 (DS v1.3 §9A).
+import { circle, type PenLayer } from '../../../packages/content-tools/src/media/pen.ts';
+import { oval } from './lib/b2.ts';
+
+const redraw: Record<string, PenLayer[]> = {
+  armchair: [
+    { hatch: 'M70 36 H84 V68 H70 Z', spacing: 2.2 },
+    { hatch: 'M28 56 H68 V68 H28 Z', spacing: 2.2 },
+    { role: 'outline', d: 'M26 14 C26 8 32 8 36 8 H60 C64 8 70 8 70 14 V54 H26 Z' },
+    { role: 'outline', d: 'M10 38 C10 32 14 30 20 30 H28 V70 H10 Z' },
+    { role: 'outline', d: 'M68 30 H76 C82 30 86 32 86 38 V70 H68 Z' },
+    { role: 'outline', d: 'M28 54 H68 V70 H28 Z' },
+    { role: 'thin', d: 'M36 20 H60 M36 28 H60 M36 36 H60' },
+    { d: 'M14 70 V84 M82 70 V84', w: 3 },
+    { d: 'M32 70 V80 M64 70 V80', w: 2.4 },
+  ],
+  blanket: [
+    {
+      hatch:
+        'M12 22 C24 20 30 22 40 22 V40 H12 Z M40 40 H62 V58 H40 Z M62 22 C70 22 78 22 86 20 V40 H62 Z M12 58 H40 V72 C28 68 20 70 12 72 Z M62 58 H86 V68 C78 72 70 70 62 70 Z',
+      spacing: 2.4,
+    },
+    { role: 'outline', d: 'M12 20 C30 14 66 26 86 18 V68 C66 76 30 64 12 72 Z' },
+    {
+      role: 'thin',
+      d: 'M12 40 C30 36 66 48 86 40 M12 58 C30 54 66 66 86 58 M40 18 V68 M62 22 V68',
+    },
+    {
+      d: 'M6 24 H12 M6 32 H12 M6 40 H12 M6 48 H12 M6 56 H12 M6 64 H12 M86 24 H92 M86 32 H92 M86 40 H92 M86 48 H92 M86 56 H92 M86 64 H92',
+      w: 2,
+    },
+  ],
+  bone: [
+    {
+      hatch:
+        'M20 56 C24 62 32 60 32 54 C28 58 24 58 20 56 Z M76 56 C72 62 64 60 64 54 C68 58 72 58 76 56 Z',
+      spacing: 1.8,
+    },
+    {
+      role: 'outline',
+      d: 'M32 42 C32 34 28 31 23 31 C14 31 12 40 17 45 C10 50 13 63 23 63 C28 63 32 60 32 54 H64 C64 60 68 63 73 63 C83 63 86 50 79 45 C84 40 82 31 73 31 C68 31 64 34 64 42 Z',
+    },
+    { role: 'thin', d: 'M38 44 H58' },
+    { role: 'thin', d: 'M16 70 L24 74 M80 70 L72 74' },
+  ],
+  butter: [
+    { hatch: 'M52 46 L68 34 V58 L52 72 Z', spacing: 2.2 },
+    { role: 'outline', d: 'M8 46 L24 34 H68 L52 46 Z' },
+    { role: 'outline', d: 'M8 46 H52 V72 H8 Z' },
+    { role: 'outline', d: 'M52 46 L68 34 V58 L52 72 Z' },
+    { role: 'thin', d: 'M16 58 H38 M16 64 H30' },
+    { role: 'outline', d: 'M60 90 L76 66 L82 70 L68 92 Z' },
+    { role: 'outline', d: 'M76 66 L86 52 L92 56 L82 70 Z' },
+    { role: 'thin', d: 'M66 86 L74 74' },
+  ],
+  dictionary: [
+    { hatch: 'M16 14 L22 14 L22 82 L16 86 Z', spacing: 2 },
+    { role: 'outline', d: 'M18 12 H74 V84 H18 Z' },
+    { d: 'M18 12 L24 8 H80 L74 12 M74 84 L80 80 V8', w: 2.6 },
+    { role: 'outline', d: 'M28 22 H64 V44 H28 Z' },
+    { role: 'thin', d: 'M34 30 H58 M34 37 H50' },
+    { role: 'thin', d: 'M30 58 H64 M30 66 H64 M30 74 H54' },
+    { d: 'M74 24 H80 M74 34 H80 M74 44 H80 M74 54 H80 M74 64 H80', w: 2.4 },
+  ],
+  feather: [
+    { hatch: 'M60 22 C70 38 66 56 56 72 C60 56 62 40 60 22 Z', spacing: 2.2 },
+    {
+      role: 'outline',
+      d: 'M44 8 C56 14 68 30 66 46 L60 44 L64 54 L56 52 L58 62 C52 68 46 72 44 78 C34 62 28 44 32 28 C34 18 38 12 44 8 Z',
+    },
+    { d: 'M44 8 C42 30 42 56 44 78 L40 90', w: 2.6 },
+    { role: 'thin', d: 'M42 24 L34 20 M42 34 L32 30 M42 44 L32 42 M42 54 L34 54 M42 66 L36 68' },
+    { role: 'thin', d: 'M44 22 L58 18 M44 32 L62 30 M44 42 L60 42 M44 52 L56 54' },
+  ],
+  forest: [
+    { hatch: 'M48 12 L58 30 H50 L62 50 H52 L68 72 H48 Z', spacing: 2 },
+    { role: 'outline', d: 'M48 12 L38 30 H44 L32 50 H40 L26 72 H70 L56 50 H64 L52 30 H58 Z' },
+    { role: 'outline', d: 'M16 40 L8 54 H12 L4 68 H28 L20 54 H24 Z' },
+    { role: 'outline', d: 'M80 40 L72 54 H76 L68 68 H92 L84 54 H88 Z' },
+    { d: 'M48 72 V84 M16 68 V80 M80 68 V80', w: 3 },
+    { d: 'M4 86 H92', w: 2.4 },
+  ],
+  island: [
+    { hatch: 'M20 80 C34 70 62 70 78 80 C62 86 34 86 20 80 Z', spacing: 1.8 },
+    { role: 'outline', d: 'M10 82 C20 66 40 62 52 66 C66 66 80 74 88 82 Z' },
+    { d: 'M48 66 C46 52 50 38 56 28', w: 3 },
+    { role: 'outline', d: 'M56 28 C44 16 24 18 12 36 C26 26 44 26 56 28 Z' },
+    { role: 'outline', d: 'M56 28 C66 14 84 14 92 30 C80 24 66 24 56 28 Z' },
+    { role: 'outline', d: 'M56 28 C46 12 52 2 66 2 C60 10 60 20 56 28 Z' },
+    { fill: circle(52, 33, 3) },
+    { fill: circle(59, 33, 3) },
+    { role: 'thin', d: 'M6 92 C12 88 18 92 24 88 M60 92 C66 88 72 92 78 88' },
+  ],
+  jam: [
+    { hatch: 'M62 44 H74 V76 C74 82 68 86 62 86 Z', spacing: 2 },
+    { role: 'outline', d: 'M18 26 C12 26 12 38 18 38 H78 C84 38 84 26 78 26 Z' },
+    { d: 'M22 38 V76 C22 82 28 86 34 86 H62 C68 86 74 82 74 76 V38', w: 3 },
+    { role: 'thin', d: 'M26 32 H70 M34 26 V38 M48 26 V38 M62 26 V38' },
+    { d: 'M24 38 C34 44 62 44 72 38', w: 2.2 },
+    { role: 'outline', d: 'M32 52 H64 V76 H32 Z' },
+    {
+      role: 'outline',
+      d: 'M48 74 C38 68 38 58 42 58 C45 58 48 60 48 62 C48 60 51 58 54 58 C58 58 58 68 48 74 Z',
+    },
+    { fill: circle(44, 62, 1) },
+    { fill: circle(52, 62, 1) },
+    { fill: circle(48, 68, 1) },
+  ],
+  mirror: [
+    { hatch: 'M66 40 C66 52 56 62 46 62 C58 58 62 50 66 40 Z', spacing: 2 },
+    { role: 'outline', d: oval(48, 38, 28) },
+    { d: oval(48, 38, 22), w: 2.2 },
+    { role: 'thin', d: 'M34 28 L44 20 M32 38 L48 24' },
+    { role: 'outline', d: 'M44 66 H52 V86 C52 90 44 90 44 86 Z' },
+    { d: 'M42 66 H54', w: 3 },
+  ],
+  raincoat: [
+    { hatch: 'M56 34 C70 40 74 60 72 84 H58 Z', spacing: 2.2 },
+    { role: 'outline', d: 'M28 38 C28 16 68 16 68 38 C68 44 62 46 48 46 C34 46 28 44 28 38 Z' },
+    { role: 'outline', d: oval(48, 38, 11, 9) },
+    {
+      role: 'outline',
+      d: 'M28 40 L14 74 L24 78 L32 56 V86 H64 V56 L72 78 L82 74 L68 40 C62 46 34 46 28 40 Z',
+    },
+    { d: 'M48 46 V86', w: 2.2 },
+    { fill: circle(42, 56, 1.8) },
+    { fill: circle(42, 68, 1.8) },
+    { fill: circle(54, 56, 1.8) },
+    { fill: circle(54, 68, 1.8) },
+    {
+      role: 'thin',
+      d: 'M8 14 L12 24 M88 20 L84 30 M20 4 L24 12 M78 6 L74 14 M6 50 L10 56 M90 56 L86 62',
+    },
+  ],
+  sugar: [
+    { hatch: 'M68 40 L84 30 V52 L68 62 Z M42 62 L56 54 V74 L42 82 Z', spacing: 1.8 },
+    { role: 'outline', d: 'M52 34 L68 26 L84 34 L68 42 Z' },
+    { role: 'outline', d: 'M52 34 L68 42 V62 L52 54 Z' },
+    { role: 'outline', d: 'M68 42 L84 34 V54 L68 62 Z' },
+    { role: 'outline', d: 'M26 58 L42 50 L58 58 L42 66 Z' },
+    { role: 'outline', d: 'M26 58 L42 66 V86 L26 78 Z' },
+    { role: 'outline', d: 'M42 66 L58 58 V78 L42 86 Z' },
+    { role: 'thin', d: 'M12 8 V16 M8 12 H16 M84 74 V80 M81 77 H87' },
+    { fill: circle(14, 86, 1.4) },
+    { fill: circle(20, 90, 1.4) },
+    { fill: circle(70, 86, 1.4) },
+    { fill: circle(78, 90, 1.4) },
+  ],
+  violin: [
+    { hatch: 'M52 68 C58 62 66 62 66 70 C66 80 58 86 50 86 C56 80 56 74 52 68 Z', spacing: 1.8 },
+    {
+      role: 'outline',
+      d: 'M40 30 C28 30 22 38 24 48 C26 52 30 54 30 57 C30 60 24 62 22 68 C20 80 30 88 40 88 C50 88 60 80 58 68 C56 62 50 60 50 57 C50 54 54 52 56 48 C58 38 52 30 40 30 Z',
+    },
+    { role: 'outline', d: 'M38 30 V10 H42 V30 Z' },
+    { role: 'outline', d: oval(40, 8, 4.5, 4.5) },
+    { role: 'thin', d: 'M39 12 V70 M41 12 V70' },
+    { role: 'thin', d: 'M31 54 C29 60 29 66 32 70 M49 54 C51 60 51 66 48 70' },
+    { d: 'M34 72 H46', w: 2.4 },
+    { d: 'M36 84 H44', w: 2.4 },
+    { d: 'M84 10 C92 38 88 66 76 90', w: 2.4 },
+    { role: 'thin', d: 'M84 10 L76 90' },
+    { d: 'M72 84 L80 90', w: 3.2 },
+  ],
+  yoghurt: [
+    { hatch: 'M62 40 H70 L64 82 H58 Z', spacing: 1.8 },
+    { role: 'outline', d: 'M24 36 H72 L66 84 H30 Z' },
+    { role: 'outline', d: 'M20 28 H76 V36 H20 Z' },
+    { role: 'outline', d: 'M76 28 C86 22 90 32 84 38 C80 40 76 38 76 36' },
+    { role: 'outline', d: 'M33 50 H63 V70 H33 Z' },
+    {
+      role: 'outline',
+      d: 'M48 68 C40 62 38 54 43 53 C46 53 48 55 48 57 C48 55 50 53 53 53 C58 54 56 62 48 68 Z',
+    },
+    { d: 'M30 78 H66', w: 2 },
+    { d: 'M8 92 L18 62', w: 2.6 },
+    { role: 'outline', d: oval(20, 54, 5, 7) },
+  ],
+};
+
+export default redraw;

@@ -1,0 +1,14 @@
+/* Design System v1.3 §7: білий папір, лише Inter (локально, @fontsource-variable/inter, OFL). */
+/* хмари HOME випливають з-за краю вікна: усе, що за ним, обрізаємо без горизонтальної прокрутки */
+html,
+body {
+  overflow-x: clip;
+}
+body {
+  margin: 0;
+  background: var(--paper-primary);
+  color: var(--ink-primary);
+  font-family: var(--font-family);
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom)
+    env(safe-area-inset-left);
+}

@@ -1,0 +1,29 @@
+{
+  "name": "@ew/api-worker",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "smoke": "node scripts/smoke.mjs",
+    "deploy:dry": "wrangler deploy --dry-run --outdir .wrangler/dry-run"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20261104.1",
+    "@electric-sql/pglite": "^0.5.15",
+    "@types/node": "^22.20.5",
+    "typescript": "~6.0.3",
+    "vitest": "^5.1.0",
+    "wrangler": "4.157.0",
+    "@ew/content-tools": "workspace:*"
+  },
+  "dependencies": {
+    "@ew/application": "workspace:*",
+    "@ew/auth": "workspace:*",
+    "@ew/contracts": "workspace:*",
+    "@ew/db": "workspace:*",
+    "hono": "^4.13.16"
+  }
+}

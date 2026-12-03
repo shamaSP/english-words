@@ -1,0 +1,1142 @@
+{
+  "matcher_version": "pen-catalog-v1",
+  "renderer_version": "pen-pictogram-v1",
+  "svgs": {
+    "pen:apron": {
+      "path": "media/pictograms/4519be34e6e6b379.svg",
+      "sha256": "4519be34e6e6b379d50f342bec599335ba4ccb4960dafba18b02d0422adef5d5"
+    },
+    "pen:armchair": {
+      "path": "media/pictograms/8e4a0f6523014d84.svg",
+      "sha256": "8e4a0f6523014d849d730741ce7ccefdc5da83213623fab71778c2522b543a94"
+    },
+    "pen:bean": {
+      "path": "media/pictograms/751465cf03329b5c.svg",
+      "sha256": "751465cf03329b5c1416b18c14fab316ba002be42cbcb8b684afc697503ddff9"
+    },
+    "pen:belt": {
+      "path": "media/pictograms/77d07a08c254d243.svg",
+      "sha256": "77d07a08c254d243d01a6a7b3dc89545e346307b038930ee92d21dfeaa7cdc0c"
+    },
+    "pen:blanket": {
+      "path": "media/pictograms/b79a0342c292e54d.svg",
+      "sha256": "b79a0342c292e54d0f8d0ffdf88cf3cb418d1b6c759db99d11b884f3417f2f9b"
+    },
+    "pen:bone": {
+      "path": "media/pictograms/26e7aaeec9e9ff5a.svg",
+      "sha256": "26e7aaeec9e9ff5af8bed6361d9d8c73d61f077f6090321fb3d00dbb17002679"
+    },
+    "pen:brain": {
+      "path": "media/pictograms/45bb52895ec3d6de.svg",
+      "sha256": "45bb52895ec3d6deafe2a5fc1ce7ae08a7fab63a3f890cb36a606b67ca34f5c9"
+    },
+    "pen:bridge": {
+      "path": "media/pictograms/d0f7efcdcb59b316.svg",
+      "sha256": "d0f7efcdcb59b316b80ffef680b0aae1f6f844289562444d77f34ca807df1272"
+    },
+    "pen:butter": {
+      "path": "media/pictograms/63ca5099ef5e2ae9.svg",
+      "sha256": "63ca5099ef5e2ae942b1c9254abd7e39565d70c9320672c7383d7672f8cb2381"
+    },
+    "pen:calendar": {
+      "path": "media/pictograms/0bef88b06b7ecb32.svg",
+      "sha256": "0bef88b06b7ecb32390170a8a5c1cc3c1b26f77107d1c6a61f8125e3abf6379c"
+    },
+    "pen:castle": {
+      "path": "media/pictograms/f6277cbde2b66f79.svg",
+      "sha256": "f6277cbde2b66f79292f5f80a3ab7dc33da76bd4532c2d7120e3d05ab4e3649f"
+    },
+    "pen:cheek": {
+      "path": "media/pictograms/a9652a089f61dde4.svg",
+      "sha256": "a9652a089f61dde4a7170ca9d28e48dc009dbbf3a264a5eaef01eaefeaeca179"
+    },
+    "pen:chef": {
+      "path": "media/pictograms/915a3e7fa3b05c3b.svg",
+      "sha256": "915a3e7fa3b05c3bb05c6be329590facc25625e704b0e9b51d793a0760e75f80"
+    },
+    "pen:corn": {
+      "path": "media/pictograms/da161f5a1c89262b.svg",
+      "sha256": "da161f5a1c89262be51a9c2b051ee2c56746d241749c5df525499f19fb373007"
+    },
+    "pen:crown": {
+      "path": "media/pictograms/169d158b71a03736.svg",
+      "sha256": "169d158b71a037368ffea7cb2b5f752b31768d1ab0aa92b76a1966e1ca22975d"
+    },
+    "pen:dictionary": {
+      "path": "media/pictograms/65456187eb691f03.svg",
+      "sha256": "65456187eb691f037d0d86fe1c57c7d95281d1cd8d617ef6e301ad27182801b7"
+    },
+    "pen:dinosaur": {
+      "path": "media/pictograms/808e0f66770e4010.svg",
+      "sha256": "808e0f66770e4010d5461cd1a68c88f82cc11a6362626a8f5a00518f54ef9ece"
+    },
+    "pen:envelope": {
+      "path": "media/pictograms/21e06978a89f7e72.svg",
+      "sha256": "21e06978a89f7e7209e44a9e541ede9e815f9eb16e33f0346665f25876ff1b53"
+    },
+    "pen:farmer": {
+      "path": "media/pictograms/e23d8973a63a5b8f.svg",
+      "sha256": "e23d8973a63a5b8fad4c44211328cab80c506566fabf0129d1e2f36265b88207"
+    },
+    "pen:feather": {
+      "path": "media/pictograms/56dca9ac2d46993c.svg",
+      "sha256": "56dca9ac2d46993c6dc361d6a2a75fc6f2f0ce6d9a1234e468f49ee0306cc237"
+    },
+    "pen:flag": {
+      "path": "media/pictograms/1668a0fb73c5c8cc.svg",
+      "sha256": "1668a0fb73c5c8cc12f6039113dab4eac023557c901aa5cb7c2b225f4eb5ea3c"
+    },
+    "pen:forest": {
+      "path": "media/pictograms/4ade93cabeaf442d.svg",
+      "sha256": "4ade93cabeaf442da3ad3c79dc4fc0aeb614b5173454a77a27d74340092a5a5b"
+    },
+    "pen:garlic": {
+      "path": "media/pictograms/367356e2eade7e3d.svg",
+      "sha256": "367356e2eade7e3d20ca7951e2502ab86199810750aaf20f5fa0076560b251ac"
+    },
+    "pen:glasses": {
+      "path": "media/pictograms/4774e757e31c619f.svg",
+      "sha256": "4774e757e31c619f5cb58eb9bf95f62fa218f4d79e6cbe5e53422246a7677fac"
+    },
+    "pen:heart": {
+      "path": "media/pictograms/d7789cf5daf5bce8.svg",
+      "sha256": "d7789cf5daf5bce88b4e2424cc67ae27c993d395fa482703941cf82147ef3fd8"
+    },
+    "pen:hill": {
+      "path": "media/pictograms/73f3617e125486ec.svg",
+      "sha256": "73f3617e125486ec740445624a301d0c3133fe7798e1aa95bab58daf5f359167"
+    },
+    "pen:honey": {
+      "path": "media/pictograms/521b69fe64661e13.svg",
+      "sha256": "521b69fe64661e1304bd0437dc6e76bc665fbf21a071be7646385cb650f8ac1b"
+    },
+    "pen:island": {
+      "path": "media/pictograms/81530827506a5b56.svg",
+      "sha256": "81530827506a5b566e505ab16c25a4561dc86d28b8be88c537e02b5c33d03bd4"
+    },
+    "pen:jam": {
+      "path": "media/pictograms/ad1c75507c3b160f.svg",
+      "sha256": "ad1c75507c3b160f2056c30ac05be5ea612ea2020a67c4c5e3935439c56f622b"
+    },
+    "pen:king": {
+      "path": "media/pictograms/b3504c5c92cc8c6c.svg",
+      "sha256": "b3504c5c92cc8c6cca2ce1bad213eee05301aa09b88faa642a8abbaa1307077a"
+    },
+    "pen:lake": {
+      "path": "media/pictograms/5a6949c52319e7eb.svg",
+      "sha256": "5a6949c52319e7ebc5d146b46d7b36a068742521e0c9ca34dbd10707f9e39e57"
+    },
+    "pen:lip": {
+      "path": "media/pictograms/2053a87a0a4b8d09.svg",
+      "sha256": "2053a87a0a4b8d096dc9e29c131656955dfa87c4f8c74c429b240fab1d421241"
+    },
+    "pen:medal": {
+      "path": "media/pictograms/2676c7da356ed548.svg",
+      "sha256": "2676c7da356ed5487c2f96a5e816ec4e5ebbeca511e16411df3bc33b7d067a0d"
+    },
+    "pen:melon": {
+      "path": "media/pictograms/e7f9ac8d117076a7.svg",
+      "sha256": "e7f9ac8d117076a7a7a3aa627e44bdc527b2ee221fd12a4abcf8662d02e04a37"
+    },
+    "pen:mirror": {
+      "path": "media/pictograms/4477aa14b5b7b0c4.svg",
+      "sha256": "4477aa14b5b7b0c4b02268e04e8667ec96988402306c869b472922d30a7e86d7"
+    },
+    "pen:mushroom": {
+      "path": "media/pictograms/8148ca7d84a709b1.svg",
+      "sha256": "8148ca7d84a709b1ea45cab1f6c465ad2b94acd435cb885611e4986d87b5c6c2"
+    },
+    "pen:nurse": {
+      "path": "media/pictograms/f37fbd2fb4fd402a.svg",
+      "sha256": "f37fbd2fb4fd402a729d652d2be9d49d935f111d5ddca4783f90a1f2be9ac97d"
+    },
+    "pen:onion": {
+      "path": "media/pictograms/a632ca25a09ef7b2.svg",
+      "sha256": "a632ca25a09ef7b2bc45646602012d84bd14cc1e6ed1be54c0f341185d4892a6"
+    },
+    "pen:oven": {
+      "path": "media/pictograms/42e6debb9a44dd35.svg",
+      "sha256": "42e6debb9a44dd35792f8226ee5f8c9a740407b27b27ff318614792fb32b4e6e"
+    },
+    "pen:pasta": {
+      "path": "media/pictograms/f9ebc1deb7b9868a.svg",
+      "sha256": "f9ebc1deb7b9868a00a896f92b97d4bda89ea8abd91de1ec054fa9764cb853b9"
+    },
+    "pen:pear": {
+      "path": "media/pictograms/139afb08f3b865aa.svg",
+      "sha256": "139afb08f3b865aa746e2db6bef72ca22919b233c63a0b41d901e9259a9f4cc3"
+    },
+    "pen:pilot": {
+      "path": "media/pictograms/5185a84a994aaec4.svg",
+      "sha256": "5185a84a994aaec4ee329a594c3ef7e48a298d2986df83ae2661950fc018d10a"
+    },
+    "pen:queen": {
+      "path": "media/pictograms/40c28bf10a57a9d7.svg",
+      "sha256": "40c28bf10a57a9d7887e4d9e112d90bd0bf6e74f3e168ebc5bc98e985fc6c037"
+    },
+    "pen:raincoat": {
+      "path": "media/pictograms/91463598f02af44d.svg",
+      "sha256": "91463598f02af44d08ef4971b456a7a67d633bd463d8a4bdf7f7d2e89556e1dc"
+    },
+    "pen:rat": {
+      "path": "media/pictograms/bd17b7c6df996977.svg",
+      "sha256": "bd17b7c6df9969778c157ccbb827febb441d56b28cdf3942e757f11ebb3cf90f"
+    },
+    "pen:road": {
+      "path": "media/pictograms/d23a890ea4820daf.svg",
+      "sha256": "d23a890ea4820daf5c6b7891862259e047cd759bd55245deb3c831f90a297609"
+    },
+    "pen:robin": {
+      "path": "media/pictograms/f150fe640c103d37.svg",
+      "sha256": "f150fe640c103d375e55e3e3e6c85b024c30313fcba8e7314ef292434b0ed420"
+    },
+    "pen:rose": {
+      "path": "media/pictograms/08666400cb42cf48.svg",
+      "sha256": "08666400cb42cf48f6a5a7b50b24178a78d6cd338173d6589e9e5622e7de731b"
+    },
+    "pen:shelf": {
+      "path": "media/pictograms/b8f4c6d9cf715a81.svg",
+      "sha256": "b8f4c6d9cf715a81068b070e795f1c97cf7f3d5c0aa79d2451dda99c614066be"
+    },
+    "pen:shoulder": {
+      "path": "media/pictograms/bfa8a5c16b869931.svg",
+      "sha256": "bfa8a5c16b8699315ff8404bbe94555882ed881878f19138397bd723f7800fb3"
+    },
+    "pen:soap": {
+      "path": "media/pictograms/869f1db6a0617877.svg",
+      "sha256": "869f1db6a0617877e4e0321534e3bd3c92969014e707f1566796bd43ac245720"
+    },
+    "pen:sugar": {
+      "path": "media/pictograms/190f3ae7c3ccaea2.svg",
+      "sha256": "190f3ae7c3ccaea241b3d3be56528fde137ac274874c0d9fca62a90bdf7a4498"
+    },
+    "pen:sunglasses": {
+      "path": "media/pictograms/d4530ba1c65b33b5.svg",
+      "sha256": "d4530ba1c65b33b5fff88b3afaa67c45bd20f1d1670ff60e6c63ccbac68d8832"
+    },
+    "pen:swimsuit": {
+      "path": "media/pictograms/ff641d356c117858.svg",
+      "sha256": "ff641d356c117858f09590ca677cb572b69d3fbf7885530e21f8d7fe930d5e20"
+    },
+    "pen:tie": {
+      "path": "media/pictograms/7dc870a963fcddf1.svg",
+      "sha256": "7dc870a963fcddf1e134e191a55654891fc187f047a39d9297929df8b4f51b48"
+    },
+    "pen:toe": {
+      "path": "media/pictograms/b6940b35fa15d232.svg",
+      "sha256": "b6940b35fa15d2322c46384bc92a0bc54ac34d1f58a98ebbbf91ff3fc58a7d5f"
+    },
+    "pen:towel": {
+      "path": "media/pictograms/f652f239f6e704b7.svg",
+      "sha256": "f652f239f6e704b7e76d5adc2e5a965788829ee4a898c4675eacf0feae8682d1"
+    },
+    "pen:traffic light": {
+      "path": "media/pictograms/531efda35f5ca23d.svg",
+      "sha256": "531efda35f5ca23d7dd55e1c071de9b6012d00e01e0ea53cf0cff6e7218a8a8d"
+    },
+    "pen:tram": {
+      "path": "media/pictograms/51d07a748b1ce04c.svg",
+      "sha256": "51d07a748b1ce04c0678d200914a88eaa82af869aa473e362b79cf665bedd577"
+    },
+    "pen:umbrella": {
+      "path": "media/pictograms/1725feb8b69798b9.svg",
+      "sha256": "1725feb8b69798b911eef26546b4f1c81feba61c0d3a156db48eddf7e8ec706d"
+    },
+    "pen:vase": {
+      "path": "media/pictograms/63e58dca3093e2f7.svg",
+      "sha256": "63e58dca3093e2f7320dfca93f6fbd6e9e38564ca895bedeaa296f8c4c6e0041"
+    },
+    "pen:violin": {
+      "path": "media/pictograms/451df0549eb45827.svg",
+      "sha256": "451df0549eb45827558f402cd1182e7b46f3b46176a6e596156650baf8613e65"
+    },
+    "pen:yoghurt": {
+      "path": "media/pictograms/0a4b99571a430953.svg",
+      "sha256": "0a4b99571a430953eae4771a3d56e426be07e83fbc9b3b5f9672cdfe3af2937d"
+    }
+  },
+  "matches": [
+    {
+      "key": "ew:stage1-batch-002:rat.noun.animal",
+      "status": "proposed",
+      "primary": "pen:rat",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:rat",
+          "via": "pen",
+          "query": "rat"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:dinosaur.noun.animal",
+      "status": "proposed",
+      "primary": "pen:dinosaur",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:dinosaur",
+          "via": "pen",
+          "query": "dinosaur"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:robin.noun.animal",
+      "status": "proposed",
+      "primary": "pen:robin",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:robin",
+          "via": "pen",
+          "query": "robin"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:butter.noun.food",
+      "status": "proposed",
+      "primary": "pen:butter",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:butter",
+          "via": "pen",
+          "query": "butter"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:bean.noun.food",
+      "status": "proposed",
+      "primary": "pen:bean",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:bean",
+          "via": "pen",
+          "query": "bean"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:corn.noun.food",
+      "status": "proposed",
+      "primary": "pen:corn",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:corn",
+          "via": "pen",
+          "query": "corn"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:garlic.noun.food",
+      "status": "proposed",
+      "primary": "pen:garlic",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:garlic",
+          "via": "pen",
+          "query": "garlic"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:onion.noun.food",
+      "status": "proposed",
+      "primary": "pen:onion",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:onion",
+          "via": "pen",
+          "query": "onion"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:mushroom.noun.food",
+      "status": "proposed",
+      "primary": "pen:mushroom",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:mushroom",
+          "via": "pen",
+          "query": "mushroom"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:pear.noun.food",
+      "status": "proposed",
+      "primary": "pen:pear",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:pear",
+          "via": "pen",
+          "query": "pear"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:melon.noun.food",
+      "status": "proposed",
+      "primary": "pen:melon",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:melon",
+          "via": "pen",
+          "query": "melon"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:yoghurt.noun.food",
+      "status": "proposed",
+      "primary": "pen:yoghurt",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:yoghurt",
+          "via": "pen",
+          "query": "yoghurt"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:honey.noun.food",
+      "status": "proposed",
+      "primary": "pen:honey",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:honey",
+          "via": "pen",
+          "query": "honey"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:pasta.noun.food",
+      "status": "proposed",
+      "primary": "pen:pasta",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:pasta",
+          "via": "pen",
+          "query": "pasta"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:jam.noun.food",
+      "status": "proposed",
+      "primary": "pen:jam",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:jam",
+          "via": "pen",
+          "query": "jam"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:sugar.noun.food",
+      "status": "proposed",
+      "primary": "pen:sugar",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:sugar",
+          "via": "pen",
+          "query": "sugar"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:apron.noun.clothing",
+      "status": "proposed",
+      "primary": "pen:apron",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:apron",
+          "via": "pen",
+          "query": "apron"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:belt.noun.clothing",
+      "status": "proposed",
+      "primary": "pen:belt",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:belt",
+          "via": "pen",
+          "query": "belt"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:tie.noun.clothing",
+      "status": "proposed",
+      "primary": "pen:tie",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:tie",
+          "via": "pen",
+          "query": "tie"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:raincoat.noun.clothing",
+      "status": "proposed",
+      "primary": "pen:raincoat",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:raincoat",
+          "via": "pen",
+          "query": "raincoat"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:sunglasses.noun.clothing",
+      "status": "proposed",
+      "primary": "pen:sunglasses",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:sunglasses",
+          "via": "pen",
+          "query": "sunglasses"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:glasses.noun.clothing",
+      "status": "proposed",
+      "primary": "pen:glasses",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:glasses",
+          "via": "pen",
+          "query": "glasses"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:swimsuit.noun.clothing",
+      "status": "proposed",
+      "primary": "pen:swimsuit",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:swimsuit",
+          "via": "pen",
+          "query": "swimsuit"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:heart.noun.body-part",
+      "status": "proposed",
+      "primary": "pen:heart",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:heart",
+          "via": "pen",
+          "query": "heart"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:brain.noun.body-part",
+      "status": "proposed",
+      "primary": "pen:brain",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:brain",
+          "via": "pen",
+          "query": "brain"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:bone.noun.body-part",
+      "status": "proposed",
+      "primary": "pen:bone",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:bone",
+          "via": "pen",
+          "query": "bone"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:shoulder.noun.body-part",
+      "status": "proposed",
+      "primary": "pen:shoulder",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:shoulder",
+          "via": "pen",
+          "query": "shoulder"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:cheek.noun.body-part",
+      "status": "proposed",
+      "primary": "pen:cheek",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:cheek",
+          "via": "pen",
+          "query": "cheek"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:lip.noun.body-part",
+      "status": "proposed",
+      "primary": "pen:lip",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:lip",
+          "via": "pen",
+          "query": "lip"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:toe.noun.body-part",
+      "status": "proposed",
+      "primary": "pen:toe",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:toe",
+          "via": "pen",
+          "query": "toe"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:armchair.noun.furniture",
+      "status": "proposed",
+      "primary": "pen:armchair",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:armchair",
+          "via": "pen",
+          "query": "armchair"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:shelf.noun.furniture",
+      "status": "proposed",
+      "primary": "pen:shelf",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:shelf",
+          "via": "pen",
+          "query": "shelf"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:mirror.noun.home-object",
+      "status": "proposed",
+      "primary": "pen:mirror",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:mirror",
+          "via": "pen",
+          "query": "mirror"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:towel.noun.home-object",
+      "status": "proposed",
+      "primary": "pen:towel",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:towel",
+          "via": "pen",
+          "query": "towel"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:blanket.noun.home-object",
+      "status": "proposed",
+      "primary": "pen:blanket",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:blanket",
+          "via": "pen",
+          "query": "blanket"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:oven.noun.home-object",
+      "status": "proposed",
+      "primary": "pen:oven",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:oven",
+          "via": "pen",
+          "query": "oven"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:vase.noun.home-object",
+      "status": "proposed",
+      "primary": "pen:vase",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:vase",
+          "via": "pen",
+          "query": "vase"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:soap.noun.home-object",
+      "status": "proposed",
+      "primary": "pen:soap",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:soap",
+          "via": "pen",
+          "query": "soap"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:umbrella.noun.home-object",
+      "status": "proposed",
+      "primary": "pen:umbrella",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:umbrella",
+          "via": "pen",
+          "query": "umbrella"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:calendar.noun.school-object",
+      "status": "proposed",
+      "primary": "pen:calendar",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:calendar",
+          "via": "pen",
+          "query": "calendar"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:dictionary.noun.school-object",
+      "status": "proposed",
+      "primary": "pen:dictionary",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:dictionary",
+          "via": "pen",
+          "query": "dictionary"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:envelope.noun.school-object",
+      "status": "proposed",
+      "primary": "pen:envelope",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:envelope",
+          "via": "pen",
+          "query": "envelope"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:lake.noun.landscape",
+      "status": "proposed",
+      "primary": "pen:lake",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:lake",
+          "via": "pen",
+          "query": "lake"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:forest.noun.landscape",
+      "status": "proposed",
+      "primary": "pen:forest",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:forest",
+          "via": "pen",
+          "query": "forest"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:island.noun.landscape",
+      "status": "proposed",
+      "primary": "pen:island",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:island",
+          "via": "pen",
+          "query": "island"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:hill.noun.landscape",
+      "status": "proposed",
+      "primary": "pen:hill",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:hill",
+          "via": "pen",
+          "query": "hill"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:rose.noun.plant",
+      "status": "proposed",
+      "primary": "pen:rose",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:rose",
+          "via": "pen",
+          "query": "rose"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:feather.noun.nature-object",
+      "status": "proposed",
+      "primary": "pen:feather",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:feather",
+          "via": "pen",
+          "query": "feather"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:tram.noun.vehicle",
+      "status": "proposed",
+      "primary": "pen:tram",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:tram",
+          "via": "pen",
+          "query": "tram"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:bridge.noun.transport-place",
+      "status": "proposed",
+      "primary": "pen:bridge",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:bridge",
+          "via": "pen",
+          "query": "bridge"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:road.noun.transport-place",
+      "status": "proposed",
+      "primary": "pen:road",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:road",
+          "via": "pen",
+          "query": "road"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:traffic_light.noun.transport-place",
+      "status": "proposed",
+      "primary": "pen:traffic light",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:traffic light",
+          "via": "pen",
+          "query": "traffic light"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:violin.noun.instrument",
+      "status": "proposed",
+      "primary": "pen:violin",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:violin",
+          "via": "pen",
+          "query": "violin"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:flag.noun.object",
+      "status": "proposed",
+      "primary": "pen:flag",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:flag",
+          "via": "pen",
+          "query": "flag"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:medal.noun.object",
+      "status": "proposed",
+      "primary": "pen:medal",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:medal",
+          "via": "pen",
+          "query": "medal"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:crown.noun.object",
+      "status": "proposed",
+      "primary": "pen:crown",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:crown",
+          "via": "pen",
+          "query": "crown"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:castle.noun.place",
+      "status": "proposed",
+      "primary": "pen:castle",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:castle",
+          "via": "pen",
+          "query": "castle"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:nurse.noun.person",
+      "status": "proposed",
+      "primary": "pen:nurse",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:nurse",
+          "via": "pen",
+          "query": "nurse"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:farmer.noun.person",
+      "status": "proposed",
+      "primary": "pen:farmer",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:farmer",
+          "via": "pen",
+          "query": "farmer"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:chef.noun.person",
+      "status": "proposed",
+      "primary": "pen:chef",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:chef",
+          "via": "pen",
+          "query": "chef"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:pilot.noun.person",
+      "status": "proposed",
+      "primary": "pen:pilot",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:pilot",
+          "via": "pen",
+          "query": "pilot"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:king.noun.person",
+      "status": "proposed",
+      "primary": "pen:king",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:king",
+          "via": "pen",
+          "query": "king"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-002:queen.noun.person",
+      "status": "proposed",
+      "primary": "pen:queen",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:queen",
+          "via": "pen",
+          "query": "queen"
+        }
+      ],
+      "flags": []
+    }
+  ]
+}

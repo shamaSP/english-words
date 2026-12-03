@@ -1,0 +1,814 @@
+{
+  "fixture": "pcg32_kat_v1",
+  "prng_algorithm_version": "pcg32-xsh-rr-64-32-v1",
+  "source": "Shared Contract v1.0 §7.2; Catch Spec v1.5 §3.1; ADR-0009 §7. Згенеровано generate_kat.py (незалежна реалізація).",
+  "note": "initstate/initseq — десяткові рядки (uint64 не вміщається в JSON number).",
+  "raw": [
+    {
+      "initstate": "42",
+      "initseq": "54",
+      "uint32": [
+        2707161783, 2068313097, 3122475824, 2211639955, 3215226955, 3421331566, 3217466285,
+        2167406445
+      ]
+    },
+    {
+      "initstate": "0",
+      "initseq": "0",
+      "uint32": [
+        3837872008, 932996374, 1548399547, 1612522464, 473443212, 3522865942, 1734871597, 2449558126
+      ]
+    },
+    {
+      "initstate": "18446744073709551615",
+      "initseq": "18446744073709551615",
+      "uint32": [
+        645251143, 2004461623, 2705697299, 1600907046, 1379681477, 1973683926, 3865328403,
+        2386383264
+      ]
+    },
+    {
+      "initstate": "9600629759793949339",
+      "initseq": "15726070495360670683",
+      "uint32": [
+        465482994, 3895364073, 1746730475, 3759121132, 2984354868, 3193308813, 719162516, 2669372405
+      ]
+    }
+  ],
+  "bounded": [
+    {
+      "initstate": "42",
+      "initseq": "54",
+      "bound": 1,
+      "values": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    },
+    {
+      "initstate": "42",
+      "initseq": "54",
+      "bound": 2,
+      "values": [1, 1, 0, 1, 1, 0, 1, 1, 0, 0, 0, 1]
+    },
+    {
+      "initstate": "42",
+      "initseq": "54",
+      "bound": 3,
+      "values": [0, 0, 2, 1, 1, 1, 2, 0, 0, 2, 0, 1]
+    },
+    {
+      "initstate": "42",
+      "initseq": "54",
+      "bound": 6,
+      "values": [3, 3, 2, 1, 1, 4, 5, 3, 0, 2, 0, 1]
+    },
+    {
+      "initstate": "42",
+      "initseq": "54",
+      "bound": 7,
+      "values": [4, 4, 6, 0, 3, 2, 5, 1, 0, 0, 4, 6]
+    },
+    {
+      "initstate": "42",
+      "initseq": "54",
+      "bound": 100,
+      "values": [83, 97, 24, 55, 55, 66, 85, 45, 74, 44, 42, 93]
+    },
+    {
+      "initstate": "42",
+      "initseq": "54",
+      "bound": 4294967295,
+      "values": [
+        2707161783, 2068313097, 3122475824, 2211639955, 3215226955, 3421331566, 3217466285,
+        2167406445, 3860803674, 4181216144, 853247742, 499135993
+      ]
+    }
+  ],
+  "u01": [
+    {
+      "initstate": "42",
+      "initseq": "54",
+      "values": [0.6303102204110473, 0.4815666696522385, 0.7270080558955669, 0.5149375542532653]
+    }
+  ],
+  "domains": [
+    {
+      "game": "catch",
+      "label": "round_order",
+      "rng_seed": "0123456789abcdef",
+      "domain_string": "catch:v1:0123456789abcdef:round_order",
+      "sha256": "8423611037d7095e18749769ad346e65b9f998d673d1ca2b1be089c76cf6aa14",
+      "initstate": "6776183745853596548",
+      "initseq": "7308837164674413592",
+      "uint32": [88911811, 2059025138, 144043321, 2455684291]
+    },
+    {
+      "game": "catch",
+      "label": "round_order",
+      "rng_seed": "ffffffffffffffff",
+      "domain_string": "catch:v1:ffffffffffffffff:round_order",
+      "sha256": "91c01592c46ded698e1f18c6cc1bb1d6e0b62d04cd34ecac7d43d9219e51c703",
+      "initstate": "7632877634494775441",
+      "initseq": "15470176761305112462",
+      "uint32": [2794424634, 74371602, 440947579, 616171172]
+    },
+    {
+      "game": "catch",
+      "label": "round_order",
+      "rng_seed": "0000000000000000",
+      "domain_string": "catch:v1:0000000000000000:round_order",
+      "sha256": "6cf919feea8b4f1219bab98226979fcf1438750b75659e593def08f1afa15a0f",
+      "initstate": "1319427057244567916",
+      "initseq": "14960842678805838361",
+      "uint32": [1987249800, 1584796018, 2740209319, 1693806047]
+    },
+    {
+      "game": "catch",
+      "label": "round_order",
+      "rng_seed": "a1b2c3d4e5f60718",
+      "domain_string": "catch:v1:a1b2c3d4e5f60718:round_order",
+      "sha256": "509de4827151e6bf224160509fd34527ad3cba3f9a6395cfd38388b8ca7a011f",
+      "initstate": "13827829253856861520",
+      "initseq": "2829900622073970978",
+      "uint32": [1250242680, 2512064987, 1485001723, 800491382]
+    },
+    {
+      "game": "catch",
+      "label": "spawn_scheduler",
+      "rng_seed": "0123456789abcdef",
+      "domain_string": "catch:v1:0123456789abcdef:spawn_scheduler",
+      "sha256": "fe0484437522709c477e597997e0d82c6284aba9963175a96d6f3dd0ac1a5b98",
+      "initstate": "11272547754347595006",
+      "initseq": "3231579673818922567",
+      "uint32": [1873000479, 65618965, 3944547965, 370569217]
+    },
+    {
+      "game": "catch",
+      "label": "spawn_scheduler",
+      "rng_seed": "ffffffffffffffff",
+      "domain_string": "catch:v1:ffffffffffffffff:spawn_scheduler",
+      "sha256": "58c749a85e537738f97977209f6efa9a9af727b281fda12ecc13fb2ad4adfdfb",
+      "initstate": "4068812454367971160",
+      "initseq": "11167359855742122489",
+      "uint32": [1828447732, 2106226102, 3106294827, 3356877487]
+    },
+    {
+      "game": "catch",
+      "label": "spawn_scheduler",
+      "rng_seed": "0000000000000000",
+      "domain_string": "catch:v1:0000000000000000:spawn_scheduler",
+      "sha256": "3ed497deb3aad604fb3d92fe4ff835b138befa1587c5db546853c88d92564f4d",
+      "initstate": "348653710678152254",
+      "initseq": "12769385340936011259",
+      "uint32": [1036203107, 3309142432, 1499565697, 1719527143]
+    },
+    {
+      "game": "catch",
+      "label": "spawn_scheduler",
+      "rng_seed": "a1b2c3d4e5f60718",
+      "domain_string": "catch:v1:a1b2c3d4e5f60718:spawn_scheduler",
+      "sha256": "594fcbab4fb5d98f1cc525476531287e26d4339c0995493ebb57628a46f74d86",
+      "initstate": "10365515371159179097",
+      "initseq": "9090570158902461724",
+      "uint32": [3086359979, 4259662142, 3988894844, 3909326555]
+    },
+    {
+      "game": "catch",
+      "label": "spawn_geometry",
+      "rng_seed": "0123456789abcdef",
+      "domain_string": "catch:v1:0123456789abcdef:spawn_geometry",
+      "sha256": "eeb4150ed208b86105fe29d7e34ad2fb4836c3e69ba9f8ed5304125c6a0d9029",
+      "initstate": "7041387715666228462",
+      "initseq": "18145648191057034757",
+      "uint32": [2716240732, 3669983544, 2562486930, 1108322744]
+    },
+    {
+      "game": "catch",
+      "label": "spawn_geometry",
+      "rng_seed": "ffffffffffffffff",
+      "domain_string": "catch:v1:ffffffffffffffff:spawn_geometry",
+      "sha256": "312841035fb0cd70a804559d53f3f69aa9b9e4ac90fcf41c616f5512b8f86cef",
+      "initstate": "8128346824596596785",
+      "initseq": "11166379866559153320",
+      "uint32": [1260526944, 1593309480, 2192780736, 3990222446]
+    },
+    {
+      "game": "catch",
+      "label": "spawn_geometry",
+      "rng_seed": "0000000000000000",
+      "domain_string": "catch:v1:0000000000000000:spawn_geometry",
+      "sha256": "e0417e5eedc05960da3ec5c8c0a878b07cc544589e59a42fc7199933682effeb",
+      "initstate": "6942792426293445088",
+      "initseq": "12716099093836152538",
+      "uint32": [2127520459, 1891954759, 4062592287, 1907563633]
+    },
+    {
+      "game": "catch",
+      "label": "spawn_geometry",
+      "rng_seed": "a1b2c3d4e5f60718",
+      "domain_string": "catch:v1:a1b2c3d4e5f60718:spawn_geometry",
+      "sha256": "eed0234dfffccaadd8cbf488122f38fef2e111f8a952e797a81e6e41ab4586a1",
+      "initstate": "12523099887298138350",
+      "initseq": "18318443240983153624",
+      "uint32": [464874968, 3143153495, 928058906, 1040205768]
+    },
+    {
+      "game": "catch",
+      "label": "modality",
+      "rng_seed": "0123456789abcdef",
+      "domain_string": "catch:v1:0123456789abcdef:modality",
+      "sha256": "d020bfdc241dc7f0ed4ccd8cb7934ccb75c94e4ba4eeff60efb0505aaae1de74",
+      "initstate": "17349868133627666640",
+      "initseq": "14649246104479943917",
+      "uint32": [2407341870, 1877149004, 2761992835, 796193212]
+    },
+    {
+      "game": "catch",
+      "label": "modality",
+      "rng_seed": "ffffffffffffffff",
+      "domain_string": "catch:v1:ffffffffffffffff:modality",
+      "sha256": "87b70399429a225d0dd207180ffb1c20fd18de04394439c3b63b14b0e86aa9ea",
+      "initstate": "6711096005561137031",
+      "initseq": "2314000350807839245",
+      "uint32": [3643607279, 1633976028, 440180681, 849419724]
+    },
+    {
+      "game": "catch",
+      "label": "modality",
+      "rng_seed": "0000000000000000",
+      "domain_string": "catch:v1:0000000000000000:modality",
+      "sha256": "27354588b01c4acff3e36fba8dd000f81bf7b16ae1ad80ff81542de710c81ac9",
+      "initstate": "14936782658653730087",
+      "initseq": "17870512628542989299",
+      "uint32": [3060496071, 3194712375, 369558480, 506742028]
+    },
+    {
+      "game": "catch",
+      "label": "modality",
+      "rng_seed": "a1b2c3d4e5f60718",
+      "domain_string": "catch:v1:a1b2c3d4e5f60718:modality",
+      "sha256": "9959bd40a7e6f808a8e1027b09ad4ca8275622c7fd0c9fb1fe2b1584c6a43ed4",
+      "initstate": "646520152547744153",
+      "initseq": "12127258152832000424",
+      "uint32": [179268605, 3388836567, 885885954, 1173026628]
+    },
+    {
+      "game": "pop_rush",
+      "label": "target_order",
+      "rng_seed": "0123456789abcdef",
+      "domain_string": "pop_rush:v1:0123456789abcdef:target_order",
+      "sha256": "c5711ecde370e5f924223eb49bbdc4af894a6ba204c18fda3f4c35cf62737fc5",
+      "initstate": "18006922808812007877",
+      "initseq": "12665456528514228772",
+      "uint32": [265283147, 1018969432, 3397415549, 3536045020]
+    },
+    {
+      "game": "pop_rush",
+      "label": "target_order",
+      "rng_seed": "ffffffffffffffff",
+      "domain_string": "pop_rush:v1:ffffffffffffffff:target_order",
+      "sha256": "4a88e79c767e68ddfaeb9a0760cda87420f784da0f50429fc627243ee7c82976",
+      "initstate": "15954140727863642186",
+      "initseq": "8406194516815178746",
+      "uint32": [2938063390, 3946653335, 2946199295, 1269032442]
+    },
+    {
+      "game": "pop_rush",
+      "label": "target_order",
+      "rng_seed": "0000000000000000",
+      "domain_string": "pop_rush:v1:0000000000000000:target_order",
+      "sha256": "58c9aa3af0e1250f4c65d4bb266294db54529c4e2e435f6abbabe4a905578311",
+      "initstate": "1091526906599885144",
+      "initseq": "15822379309358933324",
+      "uint32": [3566866402, 2551298554, 3917502019, 925172928]
+    },
+    {
+      "game": "pop_rush",
+      "label": "target_order",
+      "rng_seed": "a1b2c3d4e5f60718",
+      "domain_string": "pop_rush:v1:a1b2c3d4e5f60718:target_order",
+      "sha256": "4b4eabd5a2cd1e6c94e4f619df05e7413dfc99c8ab2d9a2f3edb2ccfbd7cc29f",
+      "initstate": "7790890504650706507",
+      "initseq": "4748770787856934036",
+      "uint32": [2687144708, 1060495298, 1073903905, 769539665]
+    },
+    {
+      "game": "pop_rush",
+      "label": "spawn_scheduler",
+      "rng_seed": "0123456789abcdef",
+      "domain_string": "pop_rush:v1:0123456789abcdef:spawn_scheduler",
+      "sha256": "57c33f385196ccd7ecd973cef3b72d72091231afe82daa4871b417464615574d",
+      "initstate": "15549968888983700311",
+      "initseq": "8227434352044399084",
+      "uint32": [1294545472, 1797061335, 3739077909, 1483831839]
+    },
+    {
+      "game": "pop_rush",
+      "label": "spawn_scheduler",
+      "rng_seed": "ffffffffffffffff",
+      "domain_string": "pop_rush:v1:ffffffffffffffff:spawn_scheduler",
+      "sha256": "5c1dbf8476e570916f87e351f67198fb1c5d03511b11f78bcc7171c479b76061",
+      "initstate": "10480128630087163228",
+      "initseq": "18129365602729690991",
+      "uint32": [2914050657, 3508229688, 2550344639, 3223750323]
+    },
+    {
+      "game": "pop_rush",
+      "label": "spawn_scheduler",
+      "rng_seed": "0000000000000000",
+      "domain_string": "pop_rush:v1:0000000000000000:spawn_scheduler",
+      "sha256": "6bc26c5cdcaaaf137f4d721193959fe47677280cd64974d6a95111b22612a968",
+      "initstate": "1418540271065154155",
+      "initseq": "16474050420829998463",
+      "uint32": [3366729032, 1355907232, 1928169208, 2866415503]
+    },
+    {
+      "game": "pop_rush",
+      "label": "spawn_scheduler",
+      "rng_seed": "a1b2c3d4e5f60718",
+      "domain_string": "pop_rush:v1:a1b2c3d4e5f60718:spawn_scheduler",
+      "sha256": "c7126c24ea6ef1ede082628faf694f93a1d70dc127ac8e6ac6920d6bb6be7e3c",
+      "initstate": "17145607208288654023",
+      "initseq": "10614819049481339616",
+      "uint32": [3356552687, 3972796890, 1365656265, 3817130719]
+    },
+    {
+      "game": "pop_rush",
+      "label": "spawn_geometry",
+      "rng_seed": "0123456789abcdef",
+      "domain_string": "pop_rush:v1:0123456789abcdef:spawn_geometry",
+      "sha256": "ad4941430fc07c2ebff20f9db460541012789034d48a005ae7209eed07cf02bb",
+      "initstate": "3349763394642201005",
+      "initseq": "1176671731495989951",
+      "uint32": [3644551953, 552188309, 1596638438, 3089884695]
+    },
+    {
+      "game": "pop_rush",
+      "label": "spawn_geometry",
+      "rng_seed": "ffffffffffffffff",
+      "domain_string": "pop_rush:v1:ffffffffffffffff:spawn_geometry",
+      "sha256": "ff16e956adeaede8cfb17f389e22eacacc6d8f6bcedc4a211e2cf40113fe6b4b",
+      "initstate": "16784329416488064767",
+      "initseq": "14621537203159806415",
+      "uint32": [689373658, 3530975422, 1454221684, 737604164]
+    },
+    {
+      "game": "pop_rush",
+      "label": "spawn_geometry",
+      "rng_seed": "0000000000000000",
+      "domain_string": "pop_rush:v1:0000000000000000:spawn_geometry",
+      "sha256": "9d0efb940641706dee61cbeeb1dd2a5cef18531e02dee5a18cc32a36525a1a15",
+      "initstate": "7885874444050828957",
+      "initseq": "6641364356796473838",
+      "uint32": [2201920293, 3737747220, 2726790435, 2919489413]
+    },
+    {
+      "game": "pop_rush",
+      "label": "spawn_geometry",
+      "rng_seed": "a1b2c3d4e5f60718",
+      "domain_string": "pop_rush:v1:a1b2c3d4e5f60718:spawn_geometry",
+      "sha256": "e02062172a66a3a516d39736fd48dd1519f5951baa5e089d8f493dba1ab047cd",
+      "initstate": "11935495768428912864",
+      "initseq": "1575495697029387030",
+      "uint32": [3482347187, 575693720, 3673852748, 1579979150]
+    },
+    {
+      "game": "pop_rush",
+      "label": "modality",
+      "rng_seed": "0123456789abcdef",
+      "domain_string": "pop_rush:v1:0123456789abcdef:modality",
+      "sha256": "9fbd2c29ad42a7aa632dcba8b70efada1a2c1aecf332941b5fdd7c23b5725431",
+      "initstate": "12296870619046002079",
+      "initseq": "15778940426419645795",
+      "uint32": [2833953414, 903199891, 2627757145, 4163730459]
+    },
+    {
+      "game": "pop_rush",
+      "label": "modality",
+      "rng_seed": "ffffffffffffffff",
+      "domain_string": "pop_rush:v1:ffffffffffffffff:modality",
+      "sha256": "9dec94aaa63ad07f820c602fa184079e86556415dfd76f9b19aa3dd2efd870b1",
+      "initstate": "9209925725473533085",
+      "initseq": "11387216010649013378",
+      "uint32": [3796241055, 2862870260, 4146450047, 3000481666]
+    },
+    {
+      "game": "pop_rush",
+      "label": "modality",
+      "rng_seed": "0000000000000000",
+      "domain_string": "pop_rush:v1:0000000000000000:modality",
+      "sha256": "47683e8b77432f15fef148948a730dda4b15ca457eb3c5e4fe7f47ac2c4c9249",
+      "initstate": "1526512979418179655",
+      "initseq": "15712341713996018174",
+      "uint32": [2194083452, 1860880251, 1242871104, 587572412]
+    },
+    {
+      "game": "pop_rush",
+      "label": "modality",
+      "rng_seed": "a1b2c3d4e5f60718",
+      "domain_string": "pop_rush:v1:a1b2c3d4e5f60718:modality",
+      "sha256": "e80cd78733a86735074ad8ba2ba959524d8f6f603c7ca0bb302390ab18812d17",
+      "initstate": "3848229345887194344",
+      "initseq": "5933959989320763911",
+      "uint32": [1084204869, 269703088, 896836742, 2386993922]
+    },
+    {
+      "game": "lane_runner",
+      "label": "target_order",
+      "rng_seed": "0123456789abcdef",
+      "domain_string": "lane_runner:v1:0123456789abcdef:target_order",
+      "sha256": "279881d0f92bd75657b1d883eac2e8393e19ccc9757ce5b16be15de0d8f4dac1",
+      "initstate": "6257518559199598631",
+      "initseq": "4172799367248916823",
+      "uint32": [2265016307, 2295545079, 377100904, 2427066272]
+    },
+    {
+      "game": "lane_runner",
+      "label": "target_order",
+      "rng_seed": "ffffffffffffffff",
+      "domain_string": "lane_runner:v1:ffffffffffffffff:target_order",
+      "sha256": "d1413d6301b0a5ae0435de9ffc226b1f90c6df383498a41ebecd6fffa8e04d46",
+      "initstate": "12584658253763133905",
+      "initseq": "2263941706093049092",
+      "uint32": [1694219107, 2611593499, 2243825521, 1939217868]
+    },
+    {
+      "game": "lane_runner",
+      "label": "target_order",
+      "rng_seed": "0000000000000000",
+      "domain_string": "lane_runner:v1:0000000000000000:target_order",
+      "sha256": "722e22b8a27bbf8eee35ea2d76616b92cb01a3dcc1c25a598c11fb51be95bdd4",
+      "initstate": "10286076012741668466",
+      "initseq": "10550633712249877998",
+      "uint32": [3616375527, 895773008, 3977501096, 2402643324]
+    },
+    {
+      "game": "lane_runner",
+      "label": "target_order",
+      "rng_seed": "a1b2c3d4e5f60718",
+      "domain_string": "lane_runner:v1:a1b2c3d4e5f60718:target_order",
+      "sha256": "7edda3dff599bc0ce260507572294b5e017ca5007718f74b345dec30fd40cbf8",
+      "initstate": "917777705374834046",
+      "initseq": "6794570034389737698",
+      "uint32": [2057473719, 4215318705, 96662374, 894222655]
+    },
+    {
+      "game": "lane_runner",
+      "label": "lane_placement",
+      "rng_seed": "0123456789abcdef",
+      "domain_string": "lane_runner:v1:0123456789abcdef:lane_placement",
+      "sha256": "dbe8e5c9dc849a40946161f85ca6061d04b7e4a25b8be0a204db758b52daf5ae",
+      "initstate": "4655179248655788251",
+      "initseq": "2091541995194507668",
+      "uint32": [2937278019, 1545638754, 2401424602, 1645145608]
+    },
+    {
+      "game": "lane_runner",
+      "label": "lane_placement",
+      "rng_seed": "ffffffffffffffff",
+      "domain_string": "lane_runner:v1:ffffffffffffffff:lane_placement",
+      "sha256": "b5b8665f215e5f0219e62e26ff1c2f80b9e76df75300f28e4991207cbb71f638",
+      "initstate": "170958808290867381",
+      "initseq": "9236633242943022617",
+      "uint32": [1955765907, 4040522972, 1496235847, 427172561]
+    },
+    {
+      "game": "lane_runner",
+      "label": "lane_placement",
+      "rng_seed": "0000000000000000",
+      "domain_string": "lane_runner:v1:0000000000000000:lane_placement",
+      "sha256": "51c92b64079f10d116d0b9a947f1965dc7ea0356c9efcf2547171eff49cde519",
+      "initstate": "15064715607648487761",
+      "initseq": "6743842782126395414",
+      "uint32": [3680110614, 1792173251, 610049518, 488087441]
+    },
+    {
+      "game": "lane_runner",
+      "label": "lane_placement",
+      "rng_seed": "a1b2c3d4e5f60718",
+      "domain_string": "lane_runner:v1:a1b2c3d4e5f60718:lane_placement",
+      "sha256": "ca01346ea89054b2bb290d543a24007f9dc0589a14670008d48e6dfd2eca4081",
+      "initstate": "12850054689872675274",
+      "initseq": "9151354275753699771",
+      "uint32": [4048339398, 2869311788, 2187852914, 3762080167]
+    },
+    {
+      "game": "lane_runner",
+      "label": "distractor_selection",
+      "rng_seed": "0123456789abcdef",
+      "domain_string": "lane_runner:v1:0123456789abcdef:distractor_selection",
+      "sha256": "7aafafea58b71c01f4df48d6771e619aa7f3d0472c1ded3e2b819e502fcc5ecf",
+      "initstate": "80140485908213626",
+      "initseq": "11124206054626877428",
+      "uint32": [4119995958, 4099807178, 45500676, 2458949982]
+    },
+    {
+      "game": "lane_runner",
+      "label": "distractor_selection",
+      "rng_seed": "ffffffffffffffff",
+      "domain_string": "lane_runner:v1:ffffffffffffffff:distractor_selection",
+      "sha256": "0c8322e75a7ae7659b33ce08eac2b7bb5f17df63a9f4cd877fe3386d46ec00ee",
+      "initstate": "7342972248294327052",
+      "initseq": "13526494316256441243",
+      "uint32": [1869482818, 816095693, 4216206249, 2327568248]
+    },
+    {
+      "game": "lane_runner",
+      "label": "distractor_selection",
+      "rng_seed": "0000000000000000",
+      "domain_string": "lane_runner:v1:0000000000000000:distractor_selection",
+      "sha256": "6d99d31a50dd4c7377c90f1808c7e8ddb05dbba21aded284a1d5e23f3aee46af",
+      "initstate": "8308258748708919661",
+      "initseq": "15990249314556299639",
+      "uint32": [3677598797, 4284318210, 2973411816, 344218680]
+    },
+    {
+      "game": "lane_runner",
+      "label": "distractor_selection",
+      "rng_seed": "a1b2c3d4e5f60718",
+      "domain_string": "lane_runner:v1:a1b2c3d4e5f60718:distractor_selection",
+      "sha256": "80dd77efc6a6117950614f336f3e9e5e74ff54aef99faf55c56c71f33816d449",
+      "initstate": "8723937326544706944",
+      "initseq": "6817955533208641872",
+      "uint32": [3050730464, 1910232022, 2439011260, 2099573808]
+    },
+    {
+      "game": "platform_jump",
+      "label": "content_order",
+      "rng_seed": "0123456789abcdef",
+      "domain_string": "platform_jump:v1:0123456789abcdef:content_order",
+      "sha256": "0e1728229937c9c64e1a8122360a203fe9f4591379b6636d808b1bf821b422e4",
+      "initstate": "14324041220671149838",
+      "initseq": "4548646851267598926",
+      "uint32": [1717633614, 2285144157, 1365027482, 4232928873]
+    },
+    {
+      "game": "platform_jump",
+      "label": "content_order",
+      "rng_seed": "ffffffffffffffff",
+      "domain_string": "platform_jump:v1:ffffffffffffffff:content_order",
+      "sha256": "f65008ba63ebca28db5d4177b49f084bcc52f64c3baaf42a3abbb376ac8a0db3",
+      "initstate": "2939420520368066806",
+      "initseq": "5406746950101982683",
+      "uint32": [3867210346, 4029038345, 182678278, 2571336920]
+    },
+    {
+      "game": "platform_jump",
+      "label": "content_order",
+      "rng_seed": "0000000000000000",
+      "domain_string": "platform_jump:v1:0000000000000000:content_order",
+      "sha256": "9e477ee78059e06149fab3b0ed05a61495c3d21a8392a144a7929d6f83bea888",
+      "initstate": "7052735426636695454",
+      "initseq": "1487883245322500681",
+      "uint32": [3356155103, 3437324930, 1801857267, 3559530257]
+    },
+    {
+      "game": "platform_jump",
+      "label": "content_order",
+      "rng_seed": "a1b2c3d4e5f60718",
+      "domain_string": "platform_jump:v1:a1b2c3d4e5f60718:content_order",
+      "sha256": "6d8c116fbdcbdd530e284a859e4e9ca012e5cc11beaedbf32ab4f9aefa529d18",
+      "initstate": "6043210289473752173",
+      "initseq": "11573211585183361038",
+      "uint32": [555354250, 3061983572, 337398453, 3670266909]
+    },
+    {
+      "game": "platform_jump",
+      "label": "side_assignment",
+      "rng_seed": "0123456789abcdef",
+      "domain_string": "platform_jump:v1:0123456789abcdef:side_assignment",
+      "sha256": "9e00405fdc1a4e1f5cc03693dc3407c19bbc63cbcb0baf6929df87e03a6de8b3",
+      "initstate": "2255769997152354462",
+      "initseq": "13909144096124354652",
+      "uint32": [3816523556, 3075322897, 2215529747, 1553892254]
+    },
+    {
+      "game": "platform_jump",
+      "label": "side_assignment",
+      "rng_seed": "ffffffffffffffff",
+      "domain_string": "platform_jump:v1:ffffffffffffffff:side_assignment",
+      "sha256": "1a060bb21a0c8a779343ec6a2c5842acabf9ff4bca4c9d88eacd5a07bc7418d4",
+      "initstate": "8613710546095244826",
+      "initseq": "12412580470782182291",
+      "uint32": [2888954095, 938401542, 2043432117, 110636652]
+    },
+    {
+      "game": "platform_jump",
+      "label": "side_assignment",
+      "rng_seed": "0000000000000000",
+      "domain_string": "platform_jump:v1:0000000000000000:side_assignment",
+      "sha256": "175fdc1836fff6a24d4d974e0e7444be3ffaa56c648d42d7215966694eb65740",
+      "initstate": "11742853686225559319",
+      "initseq": "13710210770419535181",
+      "uint32": [1196530242, 1171245169, 810065667, 2331260104]
+    },
+    {
+      "game": "platform_jump",
+      "label": "side_assignment",
+      "rng_seed": "a1b2c3d4e5f60718",
+      "domain_string": "platform_jump:v1:a1b2c3d4e5f60718:side_assignment",
+      "sha256": "51dc0c1cc688d213d2596bc4e37bd78c7b3d85c7ca2edb760f5f389c44559633",
+      "initstate": "1428354416285375569",
+      "initseq": "10148716503485864402",
+      "uint32": [1523914689, 3773064215, 2475529096, 4264041181]
+    },
+    {
+      "game": "word_wheels",
+      "label": "layout",
+      "rng_seed": "0123456789abcdef",
+      "domain_string": "word_wheels:v1:0123456789abcdef:layout",
+      "sha256": "71c9ef731f088b885f6248baa9d44a9d6412b55336e0cce74118d03a76b4f286",
+      "initstate": "9838966742103083377",
+      "initseq": "11334105237671141983",
+      "uint32": [4066563707, 992209579, 1577897767, 2430886004]
+    },
+    {
+      "game": "word_wheels",
+      "label": "layout",
+      "rng_seed": "ffffffffffffffff",
+      "domain_string": "word_wheels:v1:ffffffffffffffff:layout",
+      "sha256": "45cc1f8c71bb70598a7e0e4fa8a34c3eb5a9fa67ba7330f62ead900551b9ec5e",
+      "initstate": "6444857163123772485",
+      "initseq": "4489142871857725066",
+      "uint32": [3005927305, 4112631315, 3871429276, 2405616751]
+    },
+    {
+      "game": "word_wheels",
+      "label": "layout",
+      "rng_seed": "0000000000000000",
+      "domain_string": "word_wheels:v1:0000000000000000:layout",
+      "sha256": "b5fb3f38e7c86ff9db79cd747824ebe7baf48be286528f3bab1fab8dcbfac921",
+      "initstate": "17973805533265656757",
+      "initseq": "16711490942062655963",
+      "uint32": [917228374, 1432882856, 274349212, 2598857210]
+    },
+    {
+      "game": "word_wheels",
+      "label": "layout",
+      "rng_seed": "a1b2c3d4e5f60718",
+      "domain_string": "word_wheels:v1:a1b2c3d4e5f60718:layout",
+      "sha256": "fe938f8debff6db65d71b9d4791631d24f36fd827138320bd52be484136ff9b9",
+      "initstate": "13145444274521740286",
+      "initseq": "15145911734339465565",
+      "uint32": [1163677265, 3791225838, 1629885502, 3953204534]
+    },
+    {
+      "game": "word_wheels",
+      "label": "mirror",
+      "rng_seed": "0123456789abcdef",
+      "domain_string": "word_wheels:v1:0123456789abcdef:mirror",
+      "sha256": "96ac83383b36cbb433ab2d00eee0921ff4533b8ca8a67175378a246f048485e1",
+      "initstate": "13027565975078415510",
+      "initseq": "2275128074585353011",
+      "uint32": [3578664135, 266085027, 816415129, 1969336399]
+    },
+    {
+      "game": "word_wheels",
+      "label": "mirror",
+      "rng_seed": "ffffffffffffffff",
+      "domain_string": "word_wheels:v1:ffffffffffffffff:mirror",
+      "sha256": "26bea9b64e211100233bf2082662629e8898998483d6be1e97713579fbf6b9ac",
+      "initstate": "4821696559824422",
+      "initseq": "11412792321208630051",
+      "uint32": [1791022778, 2868689874, 3474831102, 2501018003]
+    },
+    {
+      "game": "word_wheels",
+      "label": "mirror",
+      "rng_seed": "0000000000000000",
+      "domain_string": "word_wheels:v1:0000000000000000:mirror",
+      "sha256": "c9462de923800b8cc41463b8828f9c7dd7ba437eb3f47197dbb30bb93baf9bd1",
+      "initstate": "10091300281777997513",
+      "initseq": "9051267142709875908",
+      "uint32": [4009354837, 47289623, 764983046, 3327668167]
+    },
+    {
+      "game": "word_wheels",
+      "label": "mirror",
+      "rng_seed": "a1b2c3d4e5f60718",
+      "domain_string": "word_wheels:v1:a1b2c3d4e5f60718:mirror",
+      "sha256": "6badf349d2bc4e80e5bacda08d842b78203d1f573fcaad23295d125e542e89f4",
+      "initstate": "9245534696408067435",
+      "initseq": "8659160452373002981",
+      "uint32": [1112845416, 3829254226, 3469857878, 51520752]
+    },
+    {
+      "game": "word_wheels",
+      "label": "pairs",
+      "rng_seed": "0123456789abcdef",
+      "domain_string": "word_wheels:v1:0123456789abcdef:pairs",
+      "sha256": "a989fe2950a5075944318c45db02ebcbf8a84e14d913788d5bdd3906473c8ecb",
+      "initstate": "6415277957933074857",
+      "initseq": "14693841350014284100",
+      "uint32": [344754834, 3040455867, 453283277, 2792915287]
+    },
+    {
+      "game": "word_wheels",
+      "label": "pairs",
+      "rng_seed": "ffffffffffffffff",
+      "domain_string": "word_wheels:v1:ffffffffffffffff:pairs",
+      "sha256": "99b95e76dc1dd4662d3f5f72a90e0da504fff921906f69dd1d850d66027d01ba",
+      "initstate": "7409580119647238553",
+      "initseq": "11893178311886454573",
+      "uint32": [2677396455, 2348708415, 1847679574, 3959952224]
+    },
+    {
+      "game": "word_wheels",
+      "label": "pairs",
+      "rng_seed": "0000000000000000",
+      "domain_string": "word_wheels:v1:0000000000000000:pairs",
+      "sha256": "7a0e7b9376bed7a65144c3391f48402557448b6c0cab8580f16097a50cdfb42d",
+      "initstate": "12022287146778562170",
+      "initseq": "2684224676863099985",
+      "uint32": [1330367487, 237926011, 2334636083, 2417960674]
+    },
+    {
+      "game": "word_wheels",
+      "label": "pairs",
+      "rng_seed": "a1b2c3d4e5f60718",
+      "domain_string": "word_wheels:v1:a1b2c3d4e5f60718:pairs",
+      "sha256": "334334182e10ad06344f04c9ea6912b9eebbe4ea94c100f5471b506f9c1c2061",
+      "initstate": "481058525359129395",
+      "initseq": "13335837903713226548",
+      "uint32": [4126855008, 3313980754, 51882916, 3280362365]
+    },
+    {
+      "game": "word_wheels",
+      "label": "language_side",
+      "rng_seed": "0123456789abcdef",
+      "domain_string": "word_wheels:v1:0123456789abcdef:language_side",
+      "sha256": "e87045b17d68e8b4b1c4a3b7a06902c4538984d296be3e14f2961181923ff4e8",
+      "initstate": "13035784010478219496",
+      "initseq": "14123967520383943857",
+      "uint32": [2345822921, 1329860203, 2420039187, 1786733675]
+    },
+    {
+      "game": "word_wheels",
+      "label": "language_side",
+      "rng_seed": "ffffffffffffffff",
+      "domain_string": "word_wheels:v1:ffffffffffffffff:language_side",
+      "sha256": "b675046b85e35ed8b5d1fc6229843961a4b58bcdd394e8117f3a543cf7335ae4",
+      "initstate": "15591149122168845750",
+      "initseq": "7005776008640778677",
+      "uint32": [2784688328, 1117336168, 1659822251, 1355875003]
+    },
+    {
+      "game": "word_wheels",
+      "label": "language_side",
+      "rng_seed": "0000000000000000",
+      "domain_string": "word_wheels:v1:0000000000000000:language_side",
+      "sha256": "6b3524acc9c8bb7157efd0183b5c01318b347059f139fd8f039af31d33b33ab8",
+      "initstate": "8195364715432785259",
+      "initseq": "3531204991724351319",
+      "uint32": [4131345685, 3447483777, 3161507617, 3197391918]
+    },
+    {
+      "game": "word_wheels",
+      "label": "language_side",
+      "rng_seed": "a1b2c3d4e5f60718",
+      "domain_string": "word_wheels:v1:a1b2c3d4e5f60718:language_side",
+      "sha256": "0816c4a6a7609483c772c0e07c3b09214804c9bb08af1b60686cbf962b528537",
+      "initstate": "9481309388695410184",
+      "initseq": "2380499285574709959",
+      "uint32": [504460543, 3987114058, 1539229003, 2042671759]
+    },
+    {
+      "game": "word_wheels",
+      "label": "initial_rotations",
+      "rng_seed": "0123456789abcdef",
+      "domain_string": "word_wheels:v1:0123456789abcdef:initial_rotations",
+      "sha256": "dacb0a2d7ea558789ef8adb3b40e1a7108a5819bfd60addf376be60ec6f51d93",
+      "initstate": "8671863043842034650",
+      "initseq": "8149842644951759006",
+      "uint32": [2141980763, 252476414, 1657032221, 246228179]
+    },
+    {
+      "game": "word_wheels",
+      "label": "initial_rotations",
+      "rng_seed": "ffffffffffffffff",
+      "domain_string": "word_wheels:v1:ffffffffffffffff:initial_rotations",
+      "sha256": "227d024e73c4e6bafd81cce27d076d11739acc9c34a7ca4d5ea5415243a88049",
+      "initstate": "13467667735207116066",
+      "initseq": "1255668108363596285",
+      "uint32": [2033902284, 2760242245, 1346402744, 653053810]
+    },
+    {
+      "game": "word_wheels",
+      "label": "initial_rotations",
+      "rng_seed": "0000000000000000",
+      "domain_string": "word_wheels:v1:0000000000000000:initial_rotations",
+      "sha256": "ddcd7ee3013e90e1ac9d775b74bd0ebd9e5545c24eb7a48acee7c1a2188182f0",
+      "initstate": "16253559233012747741",
+      "initseq": "13623034230290750892",
+      "uint32": [327765970, 1909874085, 3111882285, 2994784402]
+    },
+    {
+      "game": "word_wheels",
+      "label": "initial_rotations",
+      "rng_seed": "a1b2c3d4e5f60718",
+      "domain_string": "word_wheels:v1:a1b2c3d4e5f60718:initial_rotations",
+      "sha256": "e5abaf4689dcbae9c13f350701176588642c23bbd1e2537b2b3c6b8b3eee32cf",
+      "initstate": "16842016238659939301",
+      "initseq": "9828287054989311937",
+      "uint32": [1765957083, 644401166, 3796217134, 1993650447]
+    }
+  ]
+}

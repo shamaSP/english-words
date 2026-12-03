@@ -1,0 +1,42 @@
+{
+  "name": "@ew/content-tools",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    "./asset-audit": "./src/asset-audit.ts",
+    "./cefrj": "./src/cefrj.ts",
+    "./enrich": "./src/enrich.ts",
+    "./seed-stage1": "./src/seed-stage1.ts",
+    "./media-seed": "./src/media-seed.ts",
+    "./assessment-eligibility": "./src/assessment-eligibility.ts",
+    "./class-setup": "./src/class-setup.ts"
+  },
+  "bin": {
+    "ew-asset-audit": "./src/asset-audit-cli.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "import:cefrj": "node --experimental-strip-types --no-warnings src/cefrj-cli.ts",
+    "enrich": "node --experimental-strip-types --no-warnings src/enrich-cli.ts",
+    "enrich:check": "node --experimental-strip-types --no-warnings src/enrich-cli.ts --check",
+    "media": "node --experimental-strip-types --no-warnings src/media-cli.ts all",
+    "media:check": "node --experimental-strip-types --no-warnings src/media-cli.ts all --check",
+    "tts:generate": "python3 scripts/gemini_tts.py",
+    "pen": "node --experimental-strip-types --no-warnings src/pen-cli.ts",
+    "pen:check": "node --experimental-strip-types --no-warnings src/pen-cli.ts --check",
+    "seed:sql": "node --experimental-strip-types --no-warnings src/seed-cli.ts",
+    "revise:sql": "node --experimental-strip-types --no-warnings src/revise-cli.ts",
+    "media:seed-sql": "node --experimental-strip-types --no-warnings src/media-seed-cli.ts",
+    "transcriptions:seed-sql": "node --experimental-strip-types --no-warnings src/transcriptions-cli.ts",
+    "class:setup-sql": "node --experimental-strip-types --no-warnings src/class-setup-cli.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "typescript": "~6.0.3",
+    "vitest": "^5.1.0",
+    "@ew/db": "workspace:*",
+    "@electric-sql/pglite": "^0.5.15"
+  }
+}

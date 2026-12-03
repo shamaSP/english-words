@@ -1,0 +1,76 @@
+/* Кабінет викладача (D-40): одна колонка на мобільному, ширша на десктопі; токени DS v1.4, без нових кольорів. */
+.tc-page {
+  box-sizing: border-box;
+  max-width: 880px;
+  margin: 0 auto;
+  padding: var(--space-7) var(--page-margin-mobile) var(--space-8);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-5);
+  align-content: start;
+}
+.tc-head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  align-items: flex-start;
+  justify-content: space-between;
+}
+.tc-class {
+  display: grid;
+  gap: var(--space-5);
+  padding: var(--space-5);
+}
+.tc-class__head,
+.tc-link,
+.tc-students,
+.tc-confirm {
+  display: grid;
+  gap: var(--space-2);
+  min-width: 0;
+}
+.tc-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+.tc-link__url {
+  margin: 0;
+  font: inherit;
+  overflow-wrap: anywhere;
+  color: var(--ink-primary);
+}
+.tc-link__url a {
+  color: inherit;
+}
+.tc-table-wrap {
+  overflow-x: auto;
+}
+.tc-table {
+  width: 100%;
+  border-collapse: collapse;
+  color: var(--ink-primary);
+}
+.tc-table th,
+.tc-table td {
+  text-align: left;
+  padding: var(--space-2) var(--space-3) var(--space-2) 0;
+  border-bottom: 1px solid var(--grid-line, rgba(23, 51, 198, 0.15));
+  white-space: nowrap;
+}
+.tc-table thead th {
+  font-weight: 600;
+}
+.tc-table tbody th {
+  font-weight: 500;
+}
+.tc-muted {
+  opacity: 0.7;
+  font-weight: 400;
+}
+@media (min-width: 720px) {
+  .tc-page {
+    padding-left: var(--page-margin-desktop, var(--space-7));
+    padding-right: var(--page-margin-desktop, var(--space-7));
+  }
+}

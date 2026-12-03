@@ -1,0 +1,52 @@
+.uikit {
+  min-height: 100vh;
+}
+.uikit__page {
+  max-width: 420px;
+  margin: 0 auto;
+  padding: var(--space-6) var(--page-margin-mobile) var(--space-8);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-5);
+  box-sizing: border-box;
+}
+.uikit__section {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-4);
+}
+.uikit__row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+.uikit__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+.uikit__motion-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  min-height: var(--touch-target);
+}
+/* /__test — єдина точка входу для ручного тестування. */
+.testhub__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-2);
+}
+.testhub__link {
+  display: flex;
+  align-items: center;
+  min-height: var(--touch-target);
+  color: inherit;
+  text-underline-offset: 3px;
+}
+.testhub__note {
+  opacity: 0.65;
+  white-space: pre;
+}

@@ -1,0 +1,895 @@
+{
+  "matcher_version": "pen-catalog-v1",
+  "renderer_version": "pen-pictogram-v1",
+  "svgs": {},
+  "matches": [
+    {
+      "key": "ew:class-design-001:designer.noun.person",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:font.noun.type",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:typography.noun.design",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:layout.noun.design",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:prototype.noun.design",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:logo.noun.brand",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:sketch.noun.drawing",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:picture.noun.image",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:photo.noun.image",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:illustration.noun.picture",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:poster.noun.print",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:banner.noun.ad",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:packaging.noun.product",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:print.verb.paper",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:printer.noun.device",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:palette.noun.colour",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:shade.noun.colour",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:brightness.noun.light",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:texture.noun.surface",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:pattern.noun.decoration",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:grid.noun.layout",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:frame.noun.border",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:composition.noun.art",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:proportion.noun.size",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:outline.noun.shape",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:pixel.noun.screen",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:vector.noun.graphics",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:resolution.noun.image",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:template.noun.design",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:draft.noun.version",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:brief.noun.task",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:client.noun.person",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:feedback.noun.opinion",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:portfolio.noun.work",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:project.noun.work",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:presentation.noun.talk",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:screen.noun.device",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:button.noun.ui",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:menu.noun.ui",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:website.noun.internet",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:user.noun.person",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:edit.verb.change",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:align.verb.layout",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:trend.noun.fashion",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:square.noun.shape",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:triangle.noun.shape",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:rectangle.noun.shape",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:stripe.noun.pattern",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:border.noun.edge",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:arrow.noun.sign",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:wide.adjective.size",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:narrow.adjective.size",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:thick.adjective.size",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:thin.adjective.size",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:transparent.adjective.material",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:bold.adjective.font",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:italic.adjective.font",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:elegant.adjective.style",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:symmetrical.adjective.composition",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:visual.adjective.design",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:vertical.adjective.direction",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:margin.noun.layout",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:heading.noun.text",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:caption.noun.text",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:spacing.noun.layout",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:alignment.noun.layout",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:kerning.noun.font",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:saturation.noun.colour",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:opacity.noun.graphics",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:highlight.noun.light",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:scroll.verb.screen",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:zoom.verb.image",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:scale.noun.size",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:cursor.noun.screen",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:save.verb.file",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:undo.verb.action",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:export.verb.file",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:format.noun.file",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:folder.noun.computer",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:video.noun.media",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:animation.noun.media",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:navigation.noun.ui",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:wireframe.noun.ui",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:usability.noun.ui",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:responsive.adjective.web",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:contract.noun.business",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:invoice.noun.business",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:team.noun.work",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:colleague.noun.work",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:revision.noun.work",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:version.noun.work",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:option.noun.choice",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:branding.noun.marketing",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:marketing.noun.business",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:customer.noun.shop",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:marker.noun.pen",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:keyboard.noun.computer",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:monitor.noun.computer",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:glue.noun.material",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:printing.noun.process",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:label.noun.product",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:sticker.noun.print",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:flyer.noun.print",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:business_card.noun.print",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:artist.noun.person",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:painting.noun.art",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:sculpture.noun.art",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:craft.noun.art",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:ugly.adjective.look",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:mood_board.noun.design",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:class-design-001:reference.noun.design",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    }
+  ]
+}

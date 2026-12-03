@@ -1,0 +1,9 @@
+{
+  // Spike A: лише локальний workerd. Не має маршрутів і workers.dev — публічно не доступний.
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "english-words-spike-a",
+  "main": "./src/worker.ts",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": false,
+}

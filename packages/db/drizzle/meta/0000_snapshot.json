@@ -1,0 +1,6429 @@
+{
+  "id": "0987e424-5911-46e6-a04d-743b8bda546c",
+  "prevId": "00000000-0000-0000-0000-000000000000",
+  "version": "7",
+  "dialect": "postgresql",
+  "tables": {
+    "public.alphabet_answer_events": {
+      "name": "alphabet_answer_events",
+      "schema": "",
+      "columns": {
+        "alphabet_answer_event_id": {
+          "name": "alphabet_answer_event_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "alphabet_session_id": {
+          "name": "alphabet_session_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "alphabet_check_cycle_id": {
+          "name": "alphabet_check_cycle_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "context_id": {
+          "name": "context_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "alphabet_unit_id": {
+          "name": "alphabet_unit_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "alphabet_content_version_id": {
+          "name": "alphabet_content_version_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "config_version_id": {
+          "name": "config_version_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "question_token": {
+          "name": "question_token",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "exercise_type": {
+          "name": "exercise_type",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "evidence_channel": {
+          "name": "evidence_channel",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "raw_answer": {
+          "name": "raw_answer",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "normalized_answer": {
+          "name": "normalized_answer",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "correctness": {
+          "name": "correctness",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "scheduler_version": {
+          "name": "scheduler_version",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "parameter_set_version": {
+          "name": "parameter_set_version",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "alphabet_answer_events_alphabet_session_id_fkey": {
+          "name": "alphabet_answer_events_alphabet_session_id_fkey",
+          "tableFrom": "alphabet_answer_events",
+          "tableTo": "alphabet_sessions",
+          "columnsFrom": ["alphabet_session_id"],
+          "columnsTo": ["alphabet_session_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "alphabet_answer_events_alphabet_check_cycle_id_fkey": {
+          "name": "alphabet_answer_events_alphabet_check_cycle_id_fkey",
+          "tableFrom": "alphabet_answer_events",
+          "tableTo": "alphabet_check_cycles",
+          "columnsFrom": ["alphabet_check_cycle_id"],
+          "columnsTo": ["alphabet_check_cycle_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "alphabet_answer_events_context_id_fkey": {
+          "name": "alphabet_answer_events_context_id_fkey",
+          "tableFrom": "alphabet_answer_events",
+          "tableTo": "learning_contexts",
+          "columnsFrom": ["context_id"],
+          "columnsTo": ["context_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "alphabet_answer_events_alphabet_unit_id_fkey": {
+          "name": "alphabet_answer_events_alphabet_unit_id_fkey",
+          "tableFrom": "alphabet_answer_events",
+          "tableTo": "alphabet_units",
+          "columnsFrom": ["alphabet_unit_id"],
+          "columnsTo": ["alphabet_unit_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "alphabet_answer_events_alphabet_content_version_id_fkey": {
+          "name": "alphabet_answer_events_alphabet_content_version_id_fkey",
+          "tableFrom": "alphabet_answer_events",
+          "tableTo": "alphabet_unit_versions",
+          "columnsFrom": ["alphabet_content_version_id"],
+          "columnsTo": ["alphabet_content_version_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "fk_alphabet_answer_config_version": {
+          "name": "fk_alphabet_answer_config_version",
+          "tableFrom": "alphabet_answer_events",
+          "tableTo": "config_versions",
+          "columnsFrom": ["config_version_id"],
+          "columnsTo": ["config_version_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "alphabet_answer_events_question_token_key": {
+          "name": "alphabet_answer_events_question_token_key",
+          "nullsNotDistinct": false,
+          "columns": ["question_token"]
+        }
+      },
+      "policies": {},
+      "checkConstraints": {
+        "alphabet_answer_events_correctness_check": {
+          "name": "alphabet_answer_events_correctness_check",
+          "value": "correctness = ANY (ARRAY['correct'::text, 'incorrect'::text, 'timeout'::text])"
+        },
+        "alphabet_answer_events_check": {
+          "name": "alphabet_answer_events_check",
+          "value": "(alphabet_session_id IS NOT NULL) <> (alphabet_check_cycle_id IS NOT NULL)"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.alphabet_channel_results": {
+      "name": "alphabet_channel_results",
+      "schema": "",
+      "columns": {
+        "alphabet_check_cycle_id": {
+          "name": "alphabet_check_cycle_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "channel": {
+          "name": "channel",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "status": {
+          "name": "status",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "passed_at": {
+          "name": "passed_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "expires_at": {
+          "name": "expires_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "alphabet_channel_results_alphabet_check_cycle_id_fkey": {
+          "name": "alphabet_channel_results_alphabet_check_cycle_id_fkey",
+          "tableFrom": "alphabet_channel_results",
+          "tableTo": "alphabet_check_cycles",
+          "columnsFrom": ["alphabet_check_cycle_id"],
+          "columnsTo": ["alphabet_check_cycle_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "alphabet_channel_results_pkey": {
+          "name": "alphabet_channel_results_pkey",
+          "columns": ["alphabet_check_cycle_id", "channel"]
+        }
+      },
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "alphabet_channel_results_status_check": {
+          "name": "alphabet_channel_results_status_check",
+          "value": "status = ANY (ARRAY['pending'::text, 'pass'::text, 'fail'::text])"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.alphabet_check_cycles": {
+      "name": "alphabet_check_cycles",
+      "schema": "",
+      "columns": {
+        "alphabet_check_cycle_id": {
+          "name": "alphabet_check_cycle_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "context_id": {
+          "name": "context_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "alphabet_unit_id": {
+          "name": "alphabet_unit_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "alphabet_content_version_id": {
+          "name": "alphabet_content_version_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "config_version_id": {
+          "name": "config_version_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "required_channels": {
+          "name": "required_channels",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "weak_channels": {
+          "name": "weak_channels",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'[]'::jsonb"
+        },
+        "state": {
+          "name": "state",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "started_at": {
+          "name": "started_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "expires_at": {
+          "name": "expires_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "state_version": {
+          "name": "state_version",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 1
+        }
+      },
+      "indexes": {
+        "uq_alphabet_active_check": {
+          "name": "uq_alphabet_active_check",
+          "columns": [
+            {
+              "expression": "context_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "alphabet_unit_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": true,
+          "where": "(state = 'active'::text)",
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "alphabet_check_cycles_context_id_fkey": {
+          "name": "alphabet_check_cycles_context_id_fkey",
+          "tableFrom": "alphabet_check_cycles",
+          "tableTo": "learning_contexts",
+          "columnsFrom": ["context_id"],
+          "columnsTo": ["context_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "alphabet_check_cycles_alphabet_unit_id_fkey": {
+          "name": "alphabet_check_cycles_alphabet_unit_id_fkey",
+          "tableFrom": "alphabet_check_cycles",
+          "tableTo": "alphabet_units",
+          "columnsFrom": ["alphabet_unit_id"],
+          "columnsTo": ["alphabet_unit_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "alphabet_check_cycles_alphabet_content_version_id_fkey": {
+          "name": "alphabet_check_cycles_alphabet_content_version_id_fkey",
+          "tableFrom": "alphabet_check_cycles",
+          "tableTo": "alphabet_unit_versions",
+          "columnsFrom": ["alphabet_content_version_id"],
+          "columnsTo": ["alphabet_content_version_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "fk_alphabet_cycle_config_version": {
+          "name": "fk_alphabet_cycle_config_version",
+          "tableFrom": "alphabet_check_cycles",
+          "tableTo": "config_versions",
+          "columnsFrom": ["config_version_id"],
+          "columnsTo": ["config_version_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "alphabet_check_cycles_state_check": {
+          "name": "alphabet_check_cycles_state_check",
+          "value": "state = ANY (ARRAY['active'::text, 'passed'::text, 'needs_relearn'::text, 'expired'::text, 'cancelled'::text])"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.alphabet_letter_states": {
+      "name": "alphabet_letter_states",
+      "schema": "",
+      "columns": {
+        "context_id": {
+          "name": "context_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "alphabet_unit_id": {
+          "name": "alphabet_unit_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "current_state": {
+          "name": "current_state",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "weak_channels": {
+          "name": "weak_channels",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'[]'::jsonb"
+        },
+        "introduced_at": {
+          "name": "introduced_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "known_at": {
+          "name": "known_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "contact_count": {
+          "name": "contact_count",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 0
+        },
+        "state_version": {
+          "name": "state_version",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 1
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "alphabet_letter_states_context_id_fkey": {
+          "name": "alphabet_letter_states_context_id_fkey",
+          "tableFrom": "alphabet_letter_states",
+          "tableTo": "learning_contexts",
+          "columnsFrom": ["context_id"],
+          "columnsTo": ["context_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "alphabet_letter_states_alphabet_unit_id_fkey": {
+          "name": "alphabet_letter_states_alphabet_unit_id_fkey",
+          "tableFrom": "alphabet_letter_states",
+          "tableTo": "alphabet_units",
+          "columnsFrom": ["alphabet_unit_id"],
+          "columnsTo": ["alphabet_unit_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "alphabet_letter_states_pkey": {
+          "name": "alphabet_letter_states_pkey",
+          "columns": ["context_id", "alphabet_unit_id"]
+        }
+      },
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "alphabet_letter_states_current_state_check": {
+          "name": "alphabet_letter_states_current_state_check",
+          "value": "current_state = ANY (ARRAY['new'::text, 'learning'::text, 'ready_for_check'::text, 'known'::text, 'review_due'::text, 'relearning'::text])"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.alphabet_memory_states": {
+      "name": "alphabet_memory_states",
+      "schema": "",
+      "columns": {
+        "context_id": {
+          "name": "context_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "alphabet_unit_id": {
+          "name": "alphabet_unit_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "fsrs_state": {
+          "name": "fsrs_state",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "due_at": {
+          "name": "due_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "scheduler_version": {
+          "name": "scheduler_version",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "parameter_set_version": {
+          "name": "parameter_set_version",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "state_version": {
+          "name": "state_version",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 1
+        }
+      },
+      "indexes": {
+        "ix_alphabet_due": {
+          "name": "ix_alphabet_due",
+          "columns": [
+            {
+              "expression": "context_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "due_at",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "alphabet_memory_states_context_id_fkey": {
+          "name": "alphabet_memory_states_context_id_fkey",
+          "tableFrom": "alphabet_memory_states",
+          "tableTo": "learning_contexts",
+          "columnsFrom": ["context_id"],
+          "columnsTo": ["context_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "alphabet_memory_states_alphabet_unit_id_fkey": {
+          "name": "alphabet_memory_states_alphabet_unit_id_fkey",
+          "tableFrom": "alphabet_memory_states",
+          "tableTo": "alphabet_units",
+          "columnsFrom": ["alphabet_unit_id"],
+          "columnsTo": ["alphabet_unit_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "alphabet_memory_states_pkey": {
+          "name": "alphabet_memory_states_pkey",
+          "columns": ["context_id", "alphabet_unit_id"]
+        }
+      },
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.alphabet_sequence_items": {
+      "name": "alphabet_sequence_items",
+      "schema": "",
+      "columns": {
+        "alphabet_sequence_version_id": {
+          "name": "alphabet_sequence_version_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "alphabet_unit_id": {
+          "name": "alphabet_unit_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "order_index": {
+          "name": "order_index",
+          "type": "smallint",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "alphabet_sequence_items_alphabet_sequence_version_id_fkey": {
+          "name": "alphabet_sequence_items_alphabet_sequence_version_id_fkey",
+          "tableFrom": "alphabet_sequence_items",
+          "tableTo": "alphabet_sequence_versions",
+          "columnsFrom": ["alphabet_sequence_version_id"],
+          "columnsTo": ["alphabet_sequence_version_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "alphabet_sequence_items_alphabet_unit_id_fkey": {
+          "name": "alphabet_sequence_items_alphabet_unit_id_fkey",
+          "tableFrom": "alphabet_sequence_items",
+          "tableTo": "alphabet_units",
+          "columnsFrom": ["alphabet_unit_id"],
+          "columnsTo": ["alphabet_unit_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "alphabet_sequence_items_pkey": {
+          "name": "alphabet_sequence_items_pkey",
+          "columns": ["alphabet_sequence_version_id", "alphabet_unit_id"]
+        }
+      },
+      "uniqueConstraints": {
+        "alphabet_sequence_items_alphabet_sequence_version_id_order__key": {
+          "name": "alphabet_sequence_items_alphabet_sequence_version_id_order__key",
+          "nullsNotDistinct": false,
+          "columns": ["alphabet_sequence_version_id", "order_index"]
+        }
+      },
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.alphabet_sequence_versions": {
+      "name": "alphabet_sequence_versions",
+      "schema": "",
+      "columns": {
+        "alphabet_sequence_version_id": {
+          "name": "alphabet_sequence_version_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "version_no": {
+          "name": "version_no",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "status": {
+          "name": "status",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "config": {
+          "name": "config",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'{}'::jsonb"
+        },
+        "published_at": {
+          "name": "published_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "alphabet_sequence_versions_version_no_key": {
+          "name": "alphabet_sequence_versions_version_no_key",
+          "nullsNotDistinct": false,
+          "columns": ["version_no"]
+        }
+      },
+      "policies": {},
+      "checkConstraints": {
+        "alphabet_sequence_versions_status_check": {
+          "name": "alphabet_sequence_versions_status_check",
+          "value": "status = ANY (ARRAY['draft'::text, 'published'::text, 'deprecated'::text])"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.alphabet_sessions": {
+      "name": "alphabet_sessions",
+      "schema": "",
+      "columns": {
+        "alphabet_session_id": {
+          "name": "alphabet_session_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "context_id": {
+          "name": "context_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "session_kind": {
+          "name": "session_kind",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "state": {
+          "name": "state",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "snapshot": {
+          "name": "snapshot",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "started_at": {
+          "name": "started_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "ended_at": {
+          "name": "ended_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "state_version": {
+          "name": "state_version",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 1
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "alphabet_sessions_context_id_fkey": {
+          "name": "alphabet_sessions_context_id_fkey",
+          "tableFrom": "alphabet_sessions",
+          "tableTo": "learning_contexts",
+          "columnsFrom": ["context_id"],
+          "columnsTo": ["context_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "alphabet_sessions_session_kind_check": {
+          "name": "alphabet_sessions_session_kind_check",
+          "value": "session_kind = ANY (ARRAY['learn'::text, 'review'::text, 'relearn'::text])"
+        },
+        "alphabet_sessions_state_check": {
+          "name": "alphabet_sessions_state_check",
+          "value": "state = ANY (ARRAY['active'::text, 'completed'::text, 'aborted'::text, 'expired'::text])"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.alphabet_unit_versions": {
+      "name": "alphabet_unit_versions",
+      "schema": "",
+      "columns": {
+        "alphabet_content_version_id": {
+          "name": "alphabet_content_version_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "alphabet_unit_id": {
+          "name": "alphabet_unit_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "version_no": {
+          "name": "version_no",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "uppercase_form": {
+          "name": "uppercase_form",
+          "type": "char(1)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "lowercase_form": {
+          "name": "lowercase_form",
+          "type": "char(1)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "letter_name_audio_asset_id": {
+          "name": "letter_name_audio_asset_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "confusable_group_id": {
+          "name": "confusable_group_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "content_status": {
+          "name": "content_status",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "metadata": {
+          "name": "metadata",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'{}'::jsonb"
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "alphabet_unit_versions_alphabet_unit_id_fkey": {
+          "name": "alphabet_unit_versions_alphabet_unit_id_fkey",
+          "tableFrom": "alphabet_unit_versions",
+          "tableTo": "alphabet_units",
+          "columnsFrom": ["alphabet_unit_id"],
+          "columnsTo": ["alphabet_unit_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "alphabet_unit_versions_letter_name_audio_asset_id_fkey": {
+          "name": "alphabet_unit_versions_letter_name_audio_asset_id_fkey",
+          "tableFrom": "alphabet_unit_versions",
+          "tableTo": "content_assets",
+          "columnsFrom": ["letter_name_audio_asset_id"],
+          "columnsTo": ["asset_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "alphabet_unit_versions_alphabet_unit_id_version_no_key": {
+          "name": "alphabet_unit_versions_alphabet_unit_id_version_no_key",
+          "nullsNotDistinct": false,
+          "columns": ["alphabet_unit_id", "version_no"]
+        }
+      },
+      "policies": {},
+      "checkConstraints": {
+        "alphabet_unit_versions_content_status_check": {
+          "name": "alphabet_unit_versions_content_status_check",
+          "value": "content_status = ANY (ARRAY['draft'::text, 'published'::text, 'deprecated'::text])"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.alphabet_units": {
+      "name": "alphabet_units",
+      "schema": "",
+      "columns": {
+        "alphabet_unit_id": {
+          "name": "alphabet_unit_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "canonical_letter": {
+          "name": "canonical_letter",
+          "type": "char(1)",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "alphabet_units_canonical_letter_key": {
+          "name": "alphabet_units_canonical_letter_key",
+          "nullsNotDistinct": false,
+          "columns": ["canonical_letter"]
+        }
+      },
+      "policies": {},
+      "checkConstraints": {
+        "alphabet_units_canonical_letter_check": {
+          "name": "alphabet_units_canonical_letter_check",
+          "value": "canonical_letter ~ '^[A-Z]$'::text"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.answer_events": {
+      "name": "answer_events",
+      "schema": "",
+      "columns": {
+        "answer_event_id": {
+          "name": "answer_event_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "context_id": {
+          "name": "context_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "learning_item_id": {
+          "name": "learning_item_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "content_version_id": {
+          "name": "content_version_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "config_version_id": {
+          "name": "config_version_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "test_cycle_id": {
+          "name": "test_cycle_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "practice_review_id": {
+          "name": "practice_review_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "source_kind": {
+          "name": "source_kind",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "question_token": {
+          "name": "question_token",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "exercise_type": {
+          "name": "exercise_type",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "evidence_channel": {
+          "name": "evidence_channel",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "template_id": {
+          "name": "template_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "validator_version": {
+          "name": "validator_version",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "raw_answer": {
+          "name": "raw_answer",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "normalized_answer": {
+          "name": "normalized_answer",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "correctness": {
+          "name": "correctness",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "timer_mode": {
+          "name": "timer_mode",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "response_time_ms": {
+          "name": "response_time_ms",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "scheduler_version": {
+          "name": "scheduler_version",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "parameter_set_version": {
+          "name": "parameter_set_version",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {
+        "ix_answers_context_time": {
+          "name": "ix_answers_context_time",
+          "columns": [
+            {
+              "expression": "context_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "created_at",
+              "isExpression": false,
+              "asc": false,
+              "nulls": "first"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "answer_events_context_id_fkey": {
+          "name": "answer_events_context_id_fkey",
+          "tableFrom": "answer_events",
+          "tableTo": "learning_contexts",
+          "columnsFrom": ["context_id"],
+          "columnsTo": ["context_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "answer_events_learning_item_id_fkey": {
+          "name": "answer_events_learning_item_id_fkey",
+          "tableFrom": "answer_events",
+          "tableTo": "learning_items",
+          "columnsFrom": ["learning_item_id"],
+          "columnsTo": ["learning_item_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "answer_events_content_version_id_fkey": {
+          "name": "answer_events_content_version_id_fkey",
+          "tableFrom": "answer_events",
+          "tableTo": "learning_item_versions",
+          "columnsFrom": ["content_version_id"],
+          "columnsTo": ["content_version_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "answer_events_test_cycle_id_fkey": {
+          "name": "answer_events_test_cycle_id_fkey",
+          "tableFrom": "answer_events",
+          "tableTo": "test_cycles",
+          "columnsFrom": ["test_cycle_id"],
+          "columnsTo": ["test_cycle_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "answer_events_practice_review_id_fkey": {
+          "name": "answer_events_practice_review_id_fkey",
+          "tableFrom": "answer_events",
+          "tableTo": "practice_reviews",
+          "columnsFrom": ["practice_review_id"],
+          "columnsTo": ["practice_review_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "fk_answer_config_version": {
+          "name": "fk_answer_config_version",
+          "tableFrom": "answer_events",
+          "tableTo": "config_versions",
+          "columnsFrom": ["config_version_id"],
+          "columnsTo": ["config_version_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "answer_events_question_token_key": {
+          "name": "answer_events_question_token_key",
+          "nullsNotDistinct": false,
+          "columns": ["question_token"]
+        }
+      },
+      "policies": {},
+      "checkConstraints": {
+        "answer_events_source_kind_check": {
+          "name": "answer_events_source_kind_check",
+          "value": "source_kind = ANY (ARRAY['test'::text, 'retest'::text, 'practice'::text, 'confirmation'::text, 'recovery_retest'::text])"
+        },
+        "answer_events_correctness_check": {
+          "name": "answer_events_correctness_check",
+          "value": "correctness = ANY (ARRAY['correct'::text, 'incorrect'::text, 'soft_error'::text, 'timeout'::text])"
+        },
+        "answer_events_timer_mode_check": {
+          "name": "answer_events_timer_mode_check",
+          "value": "timer_mode = ANY (ARRAY['adaptive'::text, 'extended_x2'::text, 'untimed'::text])"
+        },
+        "answer_events_check": {
+          "name": "answer_events_check",
+          "value": "((source_kind = ANY (ARRAY['test'::text, 'retest'::text, 'recovery_retest'::text])) AND (test_cycle_id IS NOT NULL) AND (practice_review_id IS NULL)) OR ((source_kind = ANY (ARRAY['practice'::text, 'confirmation'::text])) AND (practice_review_id IS NOT NULL) AND (test_cycle_id IS NULL))"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.assessment_answers": {
+      "name": "assessment_answers",
+      "schema": "",
+      "columns": {
+        "assessment_answer_id": {
+          "name": "assessment_answer_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "assessment_session_id": {
+          "name": "assessment_session_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "question_token": {
+          "name": "question_token",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "learning_item_id": {
+          "name": "learning_item_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "content_version_id": {
+          "name": "content_version_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "exercise_type": {
+          "name": "exercise_type",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "raw_answer": {
+          "name": "raw_answer",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "normalized_answer": {
+          "name": "normalized_answer",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "correct": {
+          "name": "correct",
+          "type": "boolean",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "timeout": {
+          "name": "timeout",
+          "type": "boolean",
+          "primaryKey": false,
+          "notNull": true,
+          "default": false
+        },
+        "response_time_ms": {
+          "name": "response_time_ms",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "assessment_answers_assessment_session_id_fkey": {
+          "name": "assessment_answers_assessment_session_id_fkey",
+          "tableFrom": "assessment_answers",
+          "tableTo": "assessment_sessions",
+          "columnsFrom": ["assessment_session_id"],
+          "columnsTo": ["assessment_session_id"],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        },
+        "assessment_answers_learning_item_id_fkey": {
+          "name": "assessment_answers_learning_item_id_fkey",
+          "tableFrom": "assessment_answers",
+          "tableTo": "learning_items",
+          "columnsFrom": ["learning_item_id"],
+          "columnsTo": ["learning_item_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "assessment_answers_content_version_id_fkey": {
+          "name": "assessment_answers_content_version_id_fkey",
+          "tableFrom": "assessment_answers",
+          "tableTo": "learning_item_versions",
+          "columnsFrom": ["content_version_id"],
+          "columnsTo": ["content_version_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "assessment_answers_question_token_key": {
+          "name": "assessment_answers_question_token_key",
+          "nullsNotDistinct": false,
+          "columns": ["question_token"]
+        }
+      },
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.assessment_sessions": {
+      "name": "assessment_sessions",
+      "schema": "",
+      "columns": {
+        "assessment_session_id": {
+          "name": "assessment_session_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "context_id": {
+          "name": "context_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "state": {
+          "name": "state",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "literacy_mode": {
+          "name": "literacy_mode",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "current_difficulty": {
+          "name": "current_difficulty",
+          "type": "smallint",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "confirmed_difficulty": {
+          "name": "confirmed_difficulty",
+          "type": "smallint",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 0
+        },
+        "consecutive_correct": {
+          "name": "consecutive_correct",
+          "type": "smallint",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 0
+        },
+        "total_errors": {
+          "name": "total_errors",
+          "type": "smallint",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 0
+        },
+        "shown_count": {
+          "name": "shown_count",
+          "type": "smallint",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 0
+        },
+        "heartbeat_at": {
+          "name": "heartbeat_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "snapshot": {
+          "name": "snapshot",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "state_version": {
+          "name": "state_version",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 1
+        },
+        "started_at": {
+          "name": "started_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "ended_at": {
+          "name": "ended_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "indexes": {
+        "uq_context_active_assessment": {
+          "name": "uq_context_active_assessment",
+          "columns": [
+            {
+              "expression": "context_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": true,
+          "where": "(state = 'active'::text)",
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "assessment_sessions_context_id_fkey": {
+          "name": "assessment_sessions_context_id_fkey",
+          "tableFrom": "assessment_sessions",
+          "tableTo": "learning_contexts",
+          "columnsFrom": ["context_id"],
+          "columnsTo": ["context_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "assessment_sessions_state_check": {
+          "name": "assessment_sessions_state_check",
+          "value": "state = ANY (ARRAY['active'::text, 'completed'::text, 'aborted'::text, 'expired'::text])"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.audit_events": {
+      "name": "audit_events",
+      "schema": "",
+      "columns": {
+        "audit_event_id": {
+          "name": "audit_event_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "actor_user_id": {
+          "name": "actor_user_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "action": {
+          "name": "action",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "target_type": {
+          "name": "target_type",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "target_id": {
+          "name": "target_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "reason_code": {
+          "name": "reason_code",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "request_id": {
+          "name": "request_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "occurred_at": {
+          "name": "occurred_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "before_json": {
+          "name": "before_json",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "after_json": {
+          "name": "after_json",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "metadata": {
+          "name": "metadata",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'{}'::jsonb"
+        }
+      },
+      "indexes": {
+        "ix_audit_target_time": {
+          "name": "ix_audit_target_time",
+          "columns": [
+            {
+              "expression": "target_type",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "target_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "occurred_at",
+              "isExpression": false,
+              "asc": false,
+              "nulls": "first"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "audit_events_actor_user_id_fkey": {
+          "name": "audit_events_actor_user_id_fkey",
+          "tableFrom": "audit_events",
+          "tableTo": "user_profiles",
+          "columnsFrom": ["actor_user_id"],
+          "columnsTo": ["user_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.categories": {
+      "name": "categories",
+      "schema": "",
+      "columns": {
+        "category_id": {
+          "name": "category_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "slug": {
+          "name": "slug",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "name_uk": {
+          "name": "name_uk",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "active": {
+          "name": "active",
+          "type": "boolean",
+          "primaryKey": false,
+          "notNull": true,
+          "default": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "categories_slug_key": {
+          "name": "categories_slug_key",
+          "nullsNotDistinct": false,
+          "columns": ["slug"]
+        }
+      },
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.class_category_selections": {
+      "name": "class_category_selections",
+      "schema": "",
+      "columns": {
+        "class_id": {
+          "name": "class_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "category_id": {
+          "name": "category_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "active": {
+          "name": "active",
+          "type": "boolean",
+          "primaryKey": false,
+          "notNull": true,
+          "default": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "class_category_selections_class_id_fkey": {
+          "name": "class_category_selections_class_id_fkey",
+          "tableFrom": "class_category_selections",
+          "tableTo": "classes",
+          "columnsFrom": ["class_id"],
+          "columnsTo": ["class_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "class_category_selections_category_id_fkey": {
+          "name": "class_category_selections_category_id_fkey",
+          "tableFrom": "class_category_selections",
+          "tableTo": "categories",
+          "columnsFrom": ["category_id"],
+          "columnsTo": ["category_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "class_category_selections_pkey": {
+          "name": "class_category_selections_pkey",
+          "columns": ["class_id", "category_id"]
+        }
+      },
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.class_daily_metrics": {
+      "name": "class_daily_metrics",
+      "schema": "",
+      "columns": {
+        "class_id": {
+          "name": "class_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "learning_day": {
+          "name": "learning_day",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "metric_json": {
+          "name": "metric_json",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "computed_at": {
+          "name": "computed_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "class_daily_metrics_class_id_fkey": {
+          "name": "class_daily_metrics_class_id_fkey",
+          "tableFrom": "class_daily_metrics",
+          "tableTo": "classes",
+          "columnsFrom": ["class_id"],
+          "columnsTo": ["class_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "class_daily_metrics_pkey": {
+          "name": "class_daily_metrics_pkey",
+          "columns": ["class_id", "learning_day"]
+        }
+      },
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.class_join_credentials": {
+      "name": "class_join_credentials",
+      "schema": "",
+      "columns": {
+        "credential_id": {
+          "name": "credential_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "class_id": {
+          "name": "class_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "token_hash": {
+          "name": "token_hash",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "token_fingerprint": {
+          "name": "token_fingerprint",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "token_ciphertext": {
+          "name": "token_ciphertext",
+          "type": "bytea",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "encryption_key_version": {
+          "name": "encryption_key_version",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "status": {
+          "name": "status",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "created_by": {
+          "name": "created_by",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "revoked_at": {
+          "name": "revoked_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "revoked_by": {
+          "name": "revoked_by",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "state_version": {
+          "name": "state_version",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 1
+        }
+      },
+      "indexes": {
+        "uq_class_active_join_credential": {
+          "name": "uq_class_active_join_credential",
+          "columns": [
+            {
+              "expression": "class_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": true,
+          "where": "(status = 'active'::text)",
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "class_join_credentials_class_id_fkey": {
+          "name": "class_join_credentials_class_id_fkey",
+          "tableFrom": "class_join_credentials",
+          "tableTo": "classes",
+          "columnsFrom": ["class_id"],
+          "columnsTo": ["class_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "class_join_credentials_created_by_fkey": {
+          "name": "class_join_credentials_created_by_fkey",
+          "tableFrom": "class_join_credentials",
+          "tableTo": "user_profiles",
+          "columnsFrom": ["created_by"],
+          "columnsTo": ["user_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "class_join_credentials_revoked_by_fkey": {
+          "name": "class_join_credentials_revoked_by_fkey",
+          "tableFrom": "class_join_credentials",
+          "tableTo": "user_profiles",
+          "columnsFrom": ["revoked_by"],
+          "columnsTo": ["user_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "class_join_credentials_token_hash_key": {
+          "name": "class_join_credentials_token_hash_key",
+          "nullsNotDistinct": false,
+          "columns": ["token_hash"]
+        },
+        "class_join_credentials_token_fingerprint_key": {
+          "name": "class_join_credentials_token_fingerprint_key",
+          "nullsNotDistinct": false,
+          "columns": ["token_fingerprint"]
+        }
+      },
+      "policies": {},
+      "checkConstraints": {
+        "class_join_credentials_status_check": {
+          "name": "class_join_credentials_status_check",
+          "value": "status = ANY (ARRAY['active'::text, 'revoked'::text])"
+        },
+        "class_join_credentials_check": {
+          "name": "class_join_credentials_check",
+          "value": "((status = 'active'::text) AND (token_ciphertext IS NOT NULL) AND (encryption_key_version IS NOT NULL)) OR ((status = 'revoked'::text) AND (token_ciphertext IS NULL))"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.class_learning_settings": {
+      "name": "class_learning_settings",
+      "schema": "",
+      "columns": {
+        "class_id": {
+          "name": "class_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "daily_target_new_items": {
+          "name": "daily_target_new_items",
+          "type": "smallint",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 10
+        },
+        "maximum_stage": {
+          "name": "maximum_stage",
+          "type": "smallint",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 6
+        },
+        "state_version": {
+          "name": "state_version",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 1
+        },
+        "effective_at": {
+          "name": "effective_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "updated_by": {
+          "name": "updated_by",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "class_learning_settings_class_id_fkey": {
+          "name": "class_learning_settings_class_id_fkey",
+          "tableFrom": "class_learning_settings",
+          "tableTo": "classes",
+          "columnsFrom": ["class_id"],
+          "columnsTo": ["class_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "class_learning_settings_updated_by_fkey": {
+          "name": "class_learning_settings_updated_by_fkey",
+          "tableFrom": "class_learning_settings",
+          "tableTo": "user_profiles",
+          "columnsFrom": ["updated_by"],
+          "columnsTo": ["user_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "class_learning_settings_daily_target_new_items_check": {
+          "name": "class_learning_settings_daily_target_new_items_check",
+          "value": "((daily_target_new_items >= 10) AND (daily_target_new_items <= 30)) AND (((daily_target_new_items)::integer % 5) = 0)"
+        },
+        "class_learning_settings_maximum_stage_check": {
+          "name": "class_learning_settings_maximum_stage_check",
+          "value": "(maximum_stage >= 1) AND (maximum_stage <= 6)"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.class_memberships": {
+      "name": "class_memberships",
+      "schema": "",
+      "columns": {
+        "membership_id": {
+          "name": "membership_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "class_id": {
+          "name": "class_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "student_id": {
+          "name": "student_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "state": {
+          "name": "state",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "joined_at": {
+          "name": "joined_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "ended_at": {
+          "name": "ended_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "end_reason": {
+          "name": "end_reason",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "state_version": {
+          "name": "state_version",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 1
+        }
+      },
+      "indexes": {
+        "uq_student_active_real_class": {
+          "name": "uq_student_active_real_class",
+          "columns": [
+            {
+              "expression": "student_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": true,
+          "where": "(state = 'active'::text)",
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "class_memberships_class_id_fkey": {
+          "name": "class_memberships_class_id_fkey",
+          "tableFrom": "class_memberships",
+          "tableTo": "classes",
+          "columnsFrom": ["class_id"],
+          "columnsTo": ["class_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "class_memberships_student_id_fkey": {
+          "name": "class_memberships_student_id_fkey",
+          "tableFrom": "class_memberships",
+          "tableTo": "user_profiles",
+          "columnsFrom": ["student_id"],
+          "columnsTo": ["user_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "class_memberships_class_id_student_id_key": {
+          "name": "class_memberships_class_id_student_id_key",
+          "nullsNotDistinct": false,
+          "columns": ["class_id", "student_id"]
+        }
+      },
+      "policies": {},
+      "checkConstraints": {
+        "class_memberships_state_check": {
+          "name": "class_memberships_state_check",
+          "value": "state = ANY (ARRAY['active'::text, 'left'::text, 'removed'::text, 'archived'::text])"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.classes": {
+      "name": "classes",
+      "schema": "",
+      "columns": {
+        "class_id": {
+          "name": "class_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "teacher_id": {
+          "name": "teacher_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "name": {
+          "name": "name",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "description": {
+          "name": "description",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "academic_year": {
+          "name": "academic_year",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "class_timezone": {
+          "name": "class_timezone",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "enrollment_mode": {
+          "name": "enrollment_mode",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "enrollment_open": {
+          "name": "enrollment_open",
+          "type": "boolean",
+          "primaryKey": false,
+          "notNull": true,
+          "default": true
+        },
+        "status": {
+          "name": "status",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "state_version": {
+          "name": "state_version",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 1
+        },
+        "deleted_at": {
+          "name": "deleted_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "anonymized_at": {
+          "name": "anonymized_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "updated_at": {
+          "name": "updated_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "classes_teacher_id_fkey": {
+          "name": "classes_teacher_id_fkey",
+          "tableFrom": "classes",
+          "tableTo": "user_profiles",
+          "columnsFrom": ["teacher_id"],
+          "columnsTo": ["user_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "classes_enrollment_mode_check": {
+          "name": "classes_enrollment_mode_check",
+          "value": "enrollment_mode = ANY (ARRAY['automatic'::text, 'approval'::text])"
+        },
+        "classes_status_check": {
+          "name": "classes_status_check",
+          "value": "status = ANY (ARRAY['active'::text, 'archived'::text])"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.config_versions": {
+      "name": "config_versions",
+      "schema": "",
+      "columns": {
+        "config_version_id": {
+          "name": "config_version_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "config_key": {
+          "name": "config_key",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "version_no": {
+          "name": "version_no",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "value_json": {
+          "name": "value_json",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "effective_at": {
+          "name": "effective_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "config_versions_config_key_version_no_key": {
+          "name": "config_versions_config_key_version_no_key",
+          "nullsNotDistinct": false,
+          "columns": ["config_key", "version_no"]
+        }
+      },
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.consent_records": {
+      "name": "consent_records",
+      "schema": "",
+      "columns": {
+        "consent_record_id": {
+          "name": "consent_record_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "user_id": {
+          "name": "user_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "policy_profile_version": {
+          "name": "policy_profile_version",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "consent_scope": {
+          "name": "consent_scope",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "status": {
+          "name": "status",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "guardian_reference": {
+          "name": "guardian_reference",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "recorded_at": {
+          "name": "recorded_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "expires_at": {
+          "name": "expires_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "revoked_at": {
+          "name": "revoked_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "metadata": {
+          "name": "metadata",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'{}'::jsonb"
+        }
+      },
+      "indexes": {
+        "uq_effective_consent_grant": {
+          "name": "uq_effective_consent_grant",
+          "columns": [
+            {
+              "expression": "user_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "policy_profile_version",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "consent_scope",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": true,
+          "where": "(status = 'granted'::text)",
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "consent_records_user_id_fkey": {
+          "name": "consent_records_user_id_fkey",
+          "tableFrom": "consent_records",
+          "tableTo": "user_profiles",
+          "columnsFrom": ["user_id"],
+          "columnsTo": ["user_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "consent_records_status_check": {
+          "name": "consent_records_status_check",
+          "value": "status = ANY (ARRAY['granted'::text, 'revoked'::text, 'expired'::text])"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.content_assets": {
+      "name": "content_assets",
+      "schema": "",
+      "columns": {
+        "asset_id": {
+          "name": "asset_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "asset_type": {
+          "name": "asset_type",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "storage_key": {
+          "name": "storage_key",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "access_mode": {
+          "name": "access_mode",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "locale": {
+          "name": "locale",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "source_url": {
+          "name": "source_url",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "author_text": {
+          "name": "author_text",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "license_type": {
+          "name": "license_type",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "license_evidence": {
+          "name": "license_evidence",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'{}'::jsonb"
+        },
+        "alt_text": {
+          "name": "alt_text",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "metadata": {
+          "name": "metadata",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'{}'::jsonb"
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "content_assets_storage_key_key": {
+          "name": "content_assets_storage_key_key",
+          "nullsNotDistinct": false,
+          "columns": ["storage_key"]
+        }
+      },
+      "policies": {},
+      "checkConstraints": {
+        "content_assets_asset_type_check": {
+          "name": "content_assets_asset_type_check",
+          "value": "asset_type = ANY (ARRAY['image'::text, 'audio'::text, 'other'::text])"
+        },
+        "content_assets_access_mode_check": {
+          "name": "content_assets_access_mode_check",
+          "value": "access_mode = ANY (ARRAY['public'::text, 'private'::text])"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.context_accommodations": {
+      "name": "context_accommodations",
+      "schema": "",
+      "columns": {
+        "context_id": {
+          "name": "context_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "timer_mode": {
+          "name": "timer_mode",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'adaptive'"
+        },
+        "accessibility_json": {
+          "name": "accessibility_json",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'{}'::jsonb"
+        },
+        "set_by": {
+          "name": "set_by",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "source": {
+          "name": "source",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "state_version": {
+          "name": "state_version",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 1
+        },
+        "updated_at": {
+          "name": "updated_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "context_accommodations_context_id_fkey": {
+          "name": "context_accommodations_context_id_fkey",
+          "tableFrom": "context_accommodations",
+          "tableTo": "learning_contexts",
+          "columnsFrom": ["context_id"],
+          "columnsTo": ["context_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "context_accommodations_set_by_fkey": {
+          "name": "context_accommodations_set_by_fkey",
+          "tableFrom": "context_accommodations",
+          "tableTo": "user_profiles",
+          "columnsFrom": ["set_by"],
+          "columnsTo": ["user_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "context_accommodations_timer_mode_check": {
+          "name": "context_accommodations_timer_mode_check",
+          "value": "timer_mode = ANY (ARRAY['adaptive'::text, 'extended_x2'::text, 'untimed'::text])"
+        },
+        "context_accommodations_source_check": {
+          "name": "context_accommodations_source_check",
+          "value": "source = ANY (ARRAY['self'::text, 'teacher'::text, 'admin'::text])"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.context_category_selections": {
+      "name": "context_category_selections",
+      "schema": "",
+      "columns": {
+        "context_id": {
+          "name": "context_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "category_id": {
+          "name": "category_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "active": {
+          "name": "active",
+          "type": "boolean",
+          "primaryKey": false,
+          "notNull": true,
+          "default": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "context_category_selections_context_id_fkey": {
+          "name": "context_category_selections_context_id_fkey",
+          "tableFrom": "context_category_selections",
+          "tableTo": "learning_contexts",
+          "columnsFrom": ["context_id"],
+          "columnsTo": ["context_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "context_category_selections_category_id_fkey": {
+          "name": "context_category_selections_category_id_fkey",
+          "tableFrom": "context_category_selections",
+          "tableTo": "categories",
+          "columnsFrom": ["category_id"],
+          "columnsTo": ["category_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "context_category_selections_pkey": {
+          "name": "context_category_selections_pkey",
+          "columns": ["context_id", "category_id"]
+        }
+      },
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.context_stage_pins": {
+      "name": "context_stage_pins",
+      "schema": "",
+      "columns": {
+        "context_id": {
+          "name": "context_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "stage": {
+          "name": "stage",
+          "type": "smallint",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "stage_core_set_version_id": {
+          "name": "stage_core_set_version_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "pinned_at": {
+          "name": "pinned_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "pinned_by_event_id": {
+          "name": "pinned_by_event_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "context_stage_pins_context_id_fkey": {
+          "name": "context_stage_pins_context_id_fkey",
+          "tableFrom": "context_stage_pins",
+          "tableTo": "learning_contexts",
+          "columnsFrom": ["context_id"],
+          "columnsTo": ["context_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "context_stage_pins_stage_core_set_version_id_stage_fkey": {
+          "name": "context_stage_pins_stage_core_set_version_id_stage_fkey",
+          "tableFrom": "context_stage_pins",
+          "tableTo": "stage_core_set_versions",
+          "columnsFrom": ["stage_core_set_version_id", "stage"],
+          "columnsTo": ["core_set_version_id", "stage"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "context_stage_pins_pkey": {
+          "name": "context_stage_pins_pkey",
+          "columns": ["context_id", "stage"]
+        }
+      },
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "context_stage_pins_stage_check": {
+          "name": "context_stage_pins_stage_check",
+          "value": "(stage >= 1) AND (stage <= 5)"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.daily_learning_metrics": {
+      "name": "daily_learning_metrics",
+      "schema": "",
+      "columns": {
+        "context_id": {
+          "name": "context_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "learning_day": {
+          "name": "learning_day",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "metric_json": {
+          "name": "metric_json",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "computed_at": {
+          "name": "computed_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "daily_learning_metrics_context_id_fkey": {
+          "name": "daily_learning_metrics_context_id_fkey",
+          "tableFrom": "daily_learning_metrics",
+          "tableTo": "learning_contexts",
+          "columnsFrom": ["context_id"],
+          "columnsTo": ["context_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "daily_learning_metrics_pkey": {
+          "name": "daily_learning_metrics_pkey",
+          "columns": ["context_id", "learning_day"]
+        }
+      },
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.domain_events": {
+      "name": "domain_events",
+      "schema": "",
+      "columns": {
+        "event_id": {
+          "name": "event_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "event_type": {
+          "name": "event_type",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "schema_version": {
+          "name": "schema_version",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "occurred_at": {
+          "name": "occurred_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "actor_kind": {
+          "name": "actor_kind",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "actor_user_id": {
+          "name": "actor_user_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "system_actor": {
+          "name": "system_actor",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "context_id": {
+          "name": "context_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "session_id": {
+          "name": "session_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "idempotency_key": {
+          "name": "idempotency_key",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "aggregate_type": {
+          "name": "aggregate_type",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "aggregate_id": {
+          "name": "aggregate_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "correlation_id": {
+          "name": "correlation_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "causation_id": {
+          "name": "causation_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "content_version_id": {
+          "name": "content_version_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "config_version_id": {
+          "name": "config_version_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "state_version_before": {
+          "name": "state_version_before",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "state_version_after": {
+          "name": "state_version_after",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "payload": {
+          "name": "payload",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {
+        "ix_domain_events_aggregate": {
+          "name": "ix_domain_events_aggregate",
+          "columns": [
+            {
+              "expression": "aggregate_type",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "aggregate_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "occurred_at",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "domain_events_actor_user_id_fkey": {
+          "name": "domain_events_actor_user_id_fkey",
+          "tableFrom": "domain_events",
+          "tableTo": "user_profiles",
+          "columnsFrom": ["actor_user_id"],
+          "columnsTo": ["user_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "domain_events_context_id_fkey": {
+          "name": "domain_events_context_id_fkey",
+          "tableFrom": "domain_events",
+          "tableTo": "learning_contexts",
+          "columnsFrom": ["context_id"],
+          "columnsTo": ["context_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "domain_events_session_id_fkey": {
+          "name": "domain_events_session_id_fkey",
+          "tableFrom": "domain_events",
+          "tableTo": "learning_sessions",
+          "columnsFrom": ["session_id"],
+          "columnsTo": ["session_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "domain_events_content_version_id_fkey": {
+          "name": "domain_events_content_version_id_fkey",
+          "tableFrom": "domain_events",
+          "tableTo": "learning_item_versions",
+          "columnsFrom": ["content_version_id"],
+          "columnsTo": ["content_version_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "domain_events_config_version_id_fkey": {
+          "name": "domain_events_config_version_id_fkey",
+          "tableFrom": "domain_events",
+          "tableTo": "config_versions",
+          "columnsFrom": ["config_version_id"],
+          "columnsTo": ["config_version_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "domain_events_actor_kind_check": {
+          "name": "domain_events_actor_kind_check",
+          "value": "actor_kind = ANY (ARRAY['user'::text, 'system'::text])"
+        },
+        "domain_events_check": {
+          "name": "domain_events_check",
+          "value": "((actor_kind = 'user'::text) AND (actor_user_id IS NOT NULL) AND (system_actor IS NULL)) OR ((actor_kind = 'system'::text) AND (actor_user_id IS NULL) AND (system_actor IS NOT NULL))"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.exposure_events": {
+      "name": "exposure_events",
+      "schema": "",
+      "columns": {
+        "exposure_event_id": {
+          "name": "exposure_event_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "context_id": {
+          "name": "context_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "block_id": {
+          "name": "block_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "learning_item_id": {
+          "name": "learning_item_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "content_version_id": {
+          "name": "content_version_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "interaction_token": {
+          "name": "interaction_token",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "source_type": {
+          "name": "source_type",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "source_id": {
+          "name": "source_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "modality": {
+          "name": "modality",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "qualified": {
+          "name": "qualified",
+          "type": "boolean",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "rejection_reason": {
+          "name": "rejection_reason",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "event_payload": {
+          "name": "event_payload",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'{}'::jsonb"
+        },
+        "server_occurred_at": {
+          "name": "server_occurred_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "client_occurred_at": {
+          "name": "client_occurred_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "indexes": {
+        "ix_exposure_context_item_time": {
+          "name": "ix_exposure_context_item_time",
+          "columns": [
+            {
+              "expression": "context_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "learning_item_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "server_occurred_at",
+              "isExpression": false,
+              "asc": false,
+              "nulls": "first"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "exposure_events_context_id_fkey": {
+          "name": "exposure_events_context_id_fkey",
+          "tableFrom": "exposure_events",
+          "tableTo": "learning_contexts",
+          "columnsFrom": ["context_id"],
+          "columnsTo": ["context_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "exposure_events_block_id_fkey": {
+          "name": "exposure_events_block_id_fkey",
+          "tableFrom": "exposure_events",
+          "tableTo": "learning_blocks",
+          "columnsFrom": ["block_id"],
+          "columnsTo": ["block_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "exposure_events_learning_item_id_fkey": {
+          "name": "exposure_events_learning_item_id_fkey",
+          "tableFrom": "exposure_events",
+          "tableTo": "learning_items",
+          "columnsFrom": ["learning_item_id"],
+          "columnsTo": ["learning_item_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "exposure_events_content_version_id_fkey": {
+          "name": "exposure_events_content_version_id_fkey",
+          "tableFrom": "exposure_events",
+          "tableTo": "learning_item_versions",
+          "columnsFrom": ["content_version_id"],
+          "columnsTo": ["content_version_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "exposure_events_interaction_token_key": {
+          "name": "exposure_events_interaction_token_key",
+          "nullsNotDistinct": false,
+          "columns": ["interaction_token"]
+        }
+      },
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.idempotency_records": {
+      "name": "idempotency_records",
+      "schema": "",
+      "columns": {
+        "actor_subject": {
+          "name": "actor_subject",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "idempotency_key": {
+          "name": "idempotency_key",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "route_fingerprint": {
+          "name": "route_fingerprint",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "request_hash": {
+          "name": "request_hash",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "response_status": {
+          "name": "response_status",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "response_body": {
+          "name": "response_body",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "expires_at": {
+          "name": "expires_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {
+        "ix_idempotency_expiry": {
+          "name": "ix_idempotency_expiry",
+          "columns": [
+            {
+              "expression": "expires_at",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {},
+      "compositePrimaryKeys": {
+        "idempotency_records_pkey": {
+          "name": "idempotency_records_pkey",
+          "columns": ["actor_subject", "idempotency_key"]
+        }
+      },
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.job_runs": {
+      "name": "job_runs",
+      "schema": "",
+      "columns": {
+        "job_run_id": {
+          "name": "job_run_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "job_id": {
+          "name": "job_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "attempt": {
+          "name": "attempt",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "started_at": {
+          "name": "started_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "finished_at": {
+          "name": "finished_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "outcome": {
+          "name": "outcome",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "error_code": {
+          "name": "error_code",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "summary": {
+          "name": "summary",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "job_runs_job_id_fkey": {
+          "name": "job_runs_job_id_fkey",
+          "tableFrom": "job_runs",
+          "tableTo": "outbox_jobs",
+          "columnsFrom": ["job_id"],
+          "columnsTo": ["job_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.join_requests": {
+      "name": "join_requests",
+      "schema": "",
+      "columns": {
+        "join_request_id": {
+          "name": "join_request_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "class_id": {
+          "name": "class_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "student_id": {
+          "name": "student_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "credential_id": {
+          "name": "credential_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "state": {
+          "name": "state",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "reason_code": {
+          "name": "reason_code",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "decided_at": {
+          "name": "decided_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "decided_by": {
+          "name": "decided_by",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "state_version": {
+          "name": "state_version",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 1
+        }
+      },
+      "indexes": {
+        "uq_student_pending_join_request": {
+          "name": "uq_student_pending_join_request",
+          "columns": [
+            {
+              "expression": "student_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": true,
+          "where": "(state = 'pending'::text)",
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "join_requests_class_id_fkey": {
+          "name": "join_requests_class_id_fkey",
+          "tableFrom": "join_requests",
+          "tableTo": "classes",
+          "columnsFrom": ["class_id"],
+          "columnsTo": ["class_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "join_requests_student_id_fkey": {
+          "name": "join_requests_student_id_fkey",
+          "tableFrom": "join_requests",
+          "tableTo": "user_profiles",
+          "columnsFrom": ["student_id"],
+          "columnsTo": ["user_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "join_requests_credential_id_fkey": {
+          "name": "join_requests_credential_id_fkey",
+          "tableFrom": "join_requests",
+          "tableTo": "class_join_credentials",
+          "columnsFrom": ["credential_id"],
+          "columnsTo": ["credential_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "join_requests_decided_by_fkey": {
+          "name": "join_requests_decided_by_fkey",
+          "tableFrom": "join_requests",
+          "tableTo": "user_profiles",
+          "columnsFrom": ["decided_by"],
+          "columnsTo": ["user_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "join_requests_state_check": {
+          "name": "join_requests_state_check",
+          "value": "state = ANY (ARRAY['pending'::text, 'approved'::text, 'rejected'::text, 'cancelled'::text])"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.learning_block_items": {
+      "name": "learning_block_items",
+      "schema": "",
+      "columns": {
+        "block_id": {
+          "name": "block_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "learning_item_id": {
+          "name": "learning_item_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "content_version_id": {
+          "name": "content_version_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "position": {
+          "name": "position",
+          "type": "smallint",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "learning_block_items_block_id_fkey": {
+          "name": "learning_block_items_block_id_fkey",
+          "tableFrom": "learning_block_items",
+          "tableTo": "learning_blocks",
+          "columnsFrom": ["block_id"],
+          "columnsTo": ["block_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "learning_block_items_learning_item_id_fkey": {
+          "name": "learning_block_items_learning_item_id_fkey",
+          "tableFrom": "learning_block_items",
+          "tableTo": "learning_items",
+          "columnsFrom": ["learning_item_id"],
+          "columnsTo": ["learning_item_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "learning_block_items_content_version_id_fkey": {
+          "name": "learning_block_items_content_version_id_fkey",
+          "tableFrom": "learning_block_items",
+          "tableTo": "learning_item_versions",
+          "columnsFrom": ["content_version_id"],
+          "columnsTo": ["content_version_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "learning_block_items_pkey": {
+          "name": "learning_block_items_pkey",
+          "columns": ["block_id", "learning_item_id"]
+        }
+      },
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.learning_blocks": {
+      "name": "learning_blocks",
+      "schema": "",
+      "columns": {
+        "block_id": {
+          "name": "block_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "context_id": {
+          "name": "context_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "block_type": {
+          "name": "block_type",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "algorithm_version": {
+          "name": "algorithm_version",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "config_version_id": {
+          "name": "config_version_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "selection_snapshot": {
+          "name": "selection_snapshot",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "presentation_seed": {
+          "name": "presentation_seed",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "state": {
+          "name": "state",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "completed_at": {
+          "name": "completed_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "learning_blocks_context_id_fkey": {
+          "name": "learning_blocks_context_id_fkey",
+          "tableFrom": "learning_blocks",
+          "tableTo": "learning_contexts",
+          "columnsFrom": ["context_id"],
+          "columnsTo": ["context_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "fk_block_config_version": {
+          "name": "fk_block_config_version",
+          "tableFrom": "learning_blocks",
+          "tableTo": "config_versions",
+          "columnsFrom": ["config_version_id"],
+          "columnsTo": ["config_version_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "learning_blocks_state_check": {
+          "name": "learning_blocks_state_check",
+          "value": "state = ANY (ARRAY['active'::text, 'completed'::text, 'cancelled'::text])"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.learning_contexts": {
+      "name": "learning_contexts",
+      "schema": "",
+      "columns": {
+        "context_id": {
+          "name": "context_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "student_id": {
+          "name": "student_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "context_type": {
+          "name": "context_type",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "class_id": {
+          "name": "class_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "status": {
+          "name": "status",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'active'"
+        },
+        "literacy_mode": {
+          "name": "literacy_mode",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "placement_difficulty": {
+          "name": "placement_difficulty",
+          "type": "smallint",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 1
+        },
+        "opened_stage": {
+          "name": "opened_stage",
+          "type": "smallint",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 1
+        },
+        "config_version_id": {
+          "name": "config_version_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "privacy_policy_profile_version": {
+          "name": "privacy_policy_profile_version",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "state_version": {
+          "name": "state_version",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 1
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "updated_at": {
+          "name": "updated_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {
+        "uq_student_class_context": {
+          "name": "uq_student_class_context",
+          "columns": [
+            {
+              "expression": "student_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "class_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": true,
+          "where": "(context_type = 'class'::text)",
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        },
+        "uq_student_self_context": {
+          "name": "uq_student_self_context",
+          "columns": [
+            {
+              "expression": "student_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": true,
+          "where": "(context_type = 'self'::text)",
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "learning_contexts_student_id_fkey": {
+          "name": "learning_contexts_student_id_fkey",
+          "tableFrom": "learning_contexts",
+          "tableTo": "user_profiles",
+          "columnsFrom": ["student_id"],
+          "columnsTo": ["user_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "learning_contexts_class_id_fkey": {
+          "name": "learning_contexts_class_id_fkey",
+          "tableFrom": "learning_contexts",
+          "tableTo": "classes",
+          "columnsFrom": ["class_id"],
+          "columnsTo": ["class_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "fk_context_config_version": {
+          "name": "fk_context_config_version",
+          "tableFrom": "learning_contexts",
+          "tableTo": "config_versions",
+          "columnsFrom": ["config_version_id"],
+          "columnsTo": ["config_version_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "uq_context_owner": {
+          "name": "uq_context_owner",
+          "nullsNotDistinct": false,
+          "columns": ["context_id", "student_id"]
+        }
+      },
+      "policies": {},
+      "checkConstraints": {
+        "learning_contexts_context_type_check": {
+          "name": "learning_contexts_context_type_check",
+          "value": "context_type = ANY (ARRAY['self'::text, 'class'::text])"
+        },
+        "learning_contexts_status_check": {
+          "name": "learning_contexts_status_check",
+          "value": "status = ANY (ARRAY['active'::text, 'archived'::text, 'consent_limited'::text])"
+        },
+        "learning_contexts_literacy_mode_check": {
+          "name": "learning_contexts_literacy_mode_check",
+          "value": "literacy_mode = ANY (ARRAY['pre_reader'::text, 'emerging_reader'::text, 'independent_reader'::text])"
+        },
+        "learning_contexts_placement_difficulty_check": {
+          "name": "learning_contexts_placement_difficulty_check",
+          "value": "(placement_difficulty >= 1) AND (placement_difficulty <= 4)"
+        },
+        "learning_contexts_opened_stage_check": {
+          "name": "learning_contexts_opened_stage_check",
+          "value": "(opened_stage >= 1) AND (opened_stage <= 6)"
+        },
+        "learning_contexts_check": {
+          "name": "learning_contexts_check",
+          "value": "((context_type = 'self'::text) AND (class_id IS NULL)) OR ((context_type = 'class'::text) AND (class_id IS NOT NULL))"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.learning_item_categories": {
+      "name": "learning_item_categories",
+      "schema": "",
+      "columns": {
+        "content_version_id": {
+          "name": "content_version_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "category_id": {
+          "name": "category_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "learning_item_categories_content_version_id_fkey": {
+          "name": "learning_item_categories_content_version_id_fkey",
+          "tableFrom": "learning_item_categories",
+          "tableTo": "learning_item_versions",
+          "columnsFrom": ["content_version_id"],
+          "columnsTo": ["content_version_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "learning_item_categories_category_id_fkey": {
+          "name": "learning_item_categories_category_id_fkey",
+          "tableFrom": "learning_item_categories",
+          "tableTo": "categories",
+          "columnsFrom": ["category_id"],
+          "columnsTo": ["category_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "learning_item_categories_pkey": {
+          "name": "learning_item_categories_pkey",
+          "columns": ["content_version_id", "category_id"]
+        }
+      },
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.learning_item_components": {
+      "name": "learning_item_components",
+      "schema": "",
+      "columns": {
+        "content_version_id": {
+          "name": "content_version_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "component_learning_item_id": {
+          "name": "component_learning_item_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "slot_key": {
+          "name": "slot_key",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "learning_item_components_content_version_id_fkey": {
+          "name": "learning_item_components_content_version_id_fkey",
+          "tableFrom": "learning_item_components",
+          "tableTo": "learning_item_versions",
+          "columnsFrom": ["content_version_id"],
+          "columnsTo": ["content_version_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "learning_item_components_component_learning_item_id_fkey": {
+          "name": "learning_item_components_component_learning_item_id_fkey",
+          "tableFrom": "learning_item_components",
+          "tableTo": "learning_items",
+          "columnsFrom": ["component_learning_item_id"],
+          "columnsTo": ["learning_item_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "learning_item_components_pkey": {
+          "name": "learning_item_components_pkey",
+          "columns": ["content_version_id", "component_learning_item_id", "slot_key"]
+        }
+      },
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.learning_item_prerequisites": {
+      "name": "learning_item_prerequisites",
+      "schema": "",
+      "columns": {
+        "content_version_id": {
+          "name": "content_version_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "prerequisite_learning_item_id": {
+          "name": "prerequisite_learning_item_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "requirement": {
+          "name": "requirement",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "learning_item_prerequisites_content_version_id_fkey": {
+          "name": "learning_item_prerequisites_content_version_id_fkey",
+          "tableFrom": "learning_item_prerequisites",
+          "tableTo": "learning_item_versions",
+          "columnsFrom": ["content_version_id"],
+          "columnsTo": ["content_version_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "learning_item_prerequisites_prerequisite_learning_item_id_fkey": {
+          "name": "learning_item_prerequisites_prerequisite_learning_item_id_fkey",
+          "tableFrom": "learning_item_prerequisites",
+          "tableTo": "learning_items",
+          "columnsFrom": ["prerequisite_learning_item_id"],
+          "columnsTo": ["learning_item_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "learning_item_prerequisites_pkey": {
+          "name": "learning_item_prerequisites_pkey",
+          "columns": ["content_version_id", "prerequisite_learning_item_id"]
+        }
+      },
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "learning_item_prerequisites_requirement_check": {
+          "name": "learning_item_prerequisites_requirement_check",
+          "value": "requirement = ANY (ARRAY['mandatory'::text, 'recommended'::text])"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.learning_item_template_configs": {
+      "name": "learning_item_template_configs",
+      "schema": "",
+      "columns": {
+        "content_version_id": {
+          "name": "content_version_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "evidence_channel": {
+          "name": "evidence_channel",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "template_id": {
+          "name": "template_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "validator_version": {
+          "name": "validator_version",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "config_json": {
+          "name": "config_json",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "learning_item_template_configs_content_version_id_fkey": {
+          "name": "learning_item_template_configs_content_version_id_fkey",
+          "tableFrom": "learning_item_template_configs",
+          "tableTo": "learning_item_versions",
+          "columnsFrom": ["content_version_id"],
+          "columnsTo": ["content_version_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "learning_item_template_config_template_id_validator_versio_fkey": {
+          "name": "learning_item_template_config_template_id_validator_versio_fkey",
+          "tableFrom": "learning_item_template_configs",
+          "tableTo": "validator_definitions",
+          "columnsFrom": ["template_id", "validator_version"],
+          "columnsTo": ["template_id", "validator_version"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "learning_item_template_configs_pkey": {
+          "name": "learning_item_template_configs_pkey",
+          "columns": ["content_version_id", "evidence_channel"]
+        }
+      },
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.learning_item_version_assets": {
+      "name": "learning_item_version_assets",
+      "schema": "",
+      "columns": {
+        "content_version_id": {
+          "name": "content_version_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "asset_id": {
+          "name": "asset_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "role": {
+          "name": "role",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "learning_item_version_assets_asset_id_fkey": {
+          "name": "learning_item_version_assets_asset_id_fkey",
+          "tableFrom": "learning_item_version_assets",
+          "tableTo": "content_assets",
+          "columnsFrom": ["asset_id"],
+          "columnsTo": ["asset_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "learning_item_version_assets_content_version_id_fkey": {
+          "name": "learning_item_version_assets_content_version_id_fkey",
+          "tableFrom": "learning_item_version_assets",
+          "tableTo": "learning_item_versions",
+          "columnsFrom": ["content_version_id"],
+          "columnsTo": ["content_version_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "learning_item_version_assets_pkey": {
+          "name": "learning_item_version_assets_pkey",
+          "columns": ["content_version_id", "asset_id", "role"]
+        }
+      },
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.learning_item_versions": {
+      "name": "learning_item_versions",
+      "schema": "",
+      "columns": {
+        "content_version_id": {
+          "name": "content_version_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "learning_item_id": {
+          "name": "learning_item_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "version_no": {
+          "name": "version_no",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "content_status": {
+          "name": "content_status",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "english_form": {
+          "name": "english_form",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "ukrainian_meaning": {
+          "name": "ukrainian_meaning",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "learning_stage_required": {
+          "name": "learning_stage_required",
+          "type": "smallint",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "cefr_level": {
+          "name": "cefr_level",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "difficulty_level": {
+          "name": "difficulty_level",
+          "type": "smallint",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "frequency_rank": {
+          "name": "frequency_rank",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "usefulness_score": {
+          "name": "usefulness_score",
+          "type": "numeric",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "semantic_group_id": {
+          "name": "semantic_group_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "accepted_answers": {
+          "name": "accepted_answers",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'[]'::jsonb"
+        },
+        "accepted_spelling_variants": {
+          "name": "accepted_spelling_variants",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'[]'::jsonb"
+        },
+        "pattern_structure": {
+          "name": "pattern_structure",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "grammatical_frame": {
+          "name": "grammatical_frame",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "inflection_forms": {
+          "name": "inflection_forms",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "grammar_features": {
+          "name": "grammar_features",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "register": {
+          "name": "register",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "regional_variant": {
+          "name": "regional_variant",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "variant_group_id": {
+          "name": "variant_group_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "assessment_eligible": {
+          "name": "assessment_eligible",
+          "type": "boolean",
+          "primaryKey": false,
+          "notNull": true,
+          "default": false
+        },
+        "source_metadata": {
+          "name": "source_metadata",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'{}'::jsonb"
+        },
+        "created_by": {
+          "name": "created_by",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "last_substantive_editor_id": {
+          "name": "last_substantive_editor_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "reviewed_by": {
+          "name": "reviewed_by",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "reviewed_at": {
+          "name": "reviewed_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "published_by": {
+          "name": "published_by",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "publish_override_reason": {
+          "name": "publish_override_reason",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "published_at": {
+          "name": "published_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {
+        "uq_learning_item_one_published": {
+          "name": "uq_learning_item_one_published",
+          "columns": [
+            {
+              "expression": "learning_item_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": true,
+          "where": "(content_status = 'published'::text)",
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "learning_item_versions_learning_item_id_fkey": {
+          "name": "learning_item_versions_learning_item_id_fkey",
+          "tableFrom": "learning_item_versions",
+          "tableTo": "learning_items",
+          "columnsFrom": ["learning_item_id"],
+          "columnsTo": ["learning_item_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "learning_item_versions_semantic_group_id_fkey": {
+          "name": "learning_item_versions_semantic_group_id_fkey",
+          "tableFrom": "learning_item_versions",
+          "tableTo": "semantic_groups",
+          "columnsFrom": ["semantic_group_id"],
+          "columnsTo": ["semantic_group_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "learning_item_versions_created_by_fkey": {
+          "name": "learning_item_versions_created_by_fkey",
+          "tableFrom": "learning_item_versions",
+          "tableTo": "user_profiles",
+          "columnsFrom": ["created_by"],
+          "columnsTo": ["user_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "learning_item_versions_last_substantive_editor_id_fkey": {
+          "name": "learning_item_versions_last_substantive_editor_id_fkey",
+          "tableFrom": "learning_item_versions",
+          "tableTo": "user_profiles",
+          "columnsFrom": ["last_substantive_editor_id"],
+          "columnsTo": ["user_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "learning_item_versions_reviewed_by_fkey": {
+          "name": "learning_item_versions_reviewed_by_fkey",
+          "tableFrom": "learning_item_versions",
+          "tableTo": "user_profiles",
+          "columnsFrom": ["reviewed_by"],
+          "columnsTo": ["user_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "learning_item_versions_published_by_fkey": {
+          "name": "learning_item_versions_published_by_fkey",
+          "tableFrom": "learning_item_versions",
+          "tableTo": "user_profiles",
+          "columnsFrom": ["published_by"],
+          "columnsTo": ["user_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "learning_item_versions_learning_item_id_version_no_key": {
+          "name": "learning_item_versions_learning_item_id_version_no_key",
+          "nullsNotDistinct": false,
+          "columns": ["learning_item_id", "version_no"]
+        }
+      },
+      "policies": {},
+      "checkConstraints": {
+        "learning_item_versions_content_status_check": {
+          "name": "learning_item_versions_content_status_check",
+          "value": "content_status = ANY (ARRAY['draft'::text, 'in_review'::text, 'published'::text, 'deprecated'::text])"
+        },
+        "learning_item_versions_learning_stage_required_check": {
+          "name": "learning_item_versions_learning_stage_required_check",
+          "value": "(learning_stage_required >= 1) AND (learning_stage_required <= 6)"
+        },
+        "learning_item_versions_difficulty_level_check": {
+          "name": "learning_item_versions_difficulty_level_check",
+          "value": "(difficulty_level >= 1) AND (difficulty_level <= 4)"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.learning_items": {
+      "name": "learning_items",
+      "schema": "",
+      "columns": {
+        "learning_item_id": {
+          "name": "learning_item_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "sense_id": {
+          "name": "sense_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "item_type": {
+          "name": "item_type",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "active": {
+          "name": "active",
+          "type": "boolean",
+          "primaryKey": false,
+          "notNull": true,
+          "default": true
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "learning_items_sense_id_fkey": {
+          "name": "learning_items_sense_id_fkey",
+          "tableFrom": "learning_items",
+          "tableTo": "senses",
+          "columnsFrom": ["sense_id"],
+          "columnsTo": ["sense_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.learning_sessions": {
+      "name": "learning_sessions",
+      "schema": "",
+      "columns": {
+        "session_id": {
+          "name": "session_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "user_id": {
+          "name": "user_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "context_id": {
+          "name": "context_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "device_session_identifier": {
+          "name": "device_session_identifier",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "started_at": {
+          "name": "started_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "last_activity_at": {
+          "name": "last_activity_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "ended_at": {
+          "name": "ended_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "expired_at": {
+          "name": "expired_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "active_ms": {
+          "name": "active_ms",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 0
+        },
+        "passive_ms": {
+          "name": "passive_ms",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 0
+        }
+      },
+      "indexes": {
+        "ix_learning_sessions_context_time": {
+          "name": "ix_learning_sessions_context_time",
+          "columns": [
+            {
+              "expression": "context_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "started_at",
+              "isExpression": false,
+              "asc": false,
+              "nulls": "first"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "learning_sessions_user_id_fkey": {
+          "name": "learning_sessions_user_id_fkey",
+          "tableFrom": "learning_sessions",
+          "tableTo": "user_profiles",
+          "columnsFrom": ["user_id"],
+          "columnsTo": ["user_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "learning_sessions_context_id_fkey": {
+          "name": "learning_sessions_context_id_fkey",
+          "tableFrom": "learning_sessions",
+          "tableTo": "learning_contexts",
+          "columnsFrom": ["context_id"],
+          "columnsTo": ["context_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "learning_sessions_context_id_user_id_fkey": {
+          "name": "learning_sessions_context_id_user_id_fkey",
+          "tableFrom": "learning_sessions",
+          "tableTo": "learning_contexts",
+          "columnsFrom": ["context_id", "user_id"],
+          "columnsTo": ["context_id", "student_id"],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.lexemes": {
+      "name": "lexemes",
+      "schema": "",
+      "columns": {
+        "lexeme_id": {
+          "name": "lexeme_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "english_form": {
+          "name": "english_form",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "normalized_form": {
+          "name": "normalized_form",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.memory_states": {
+      "name": "memory_states",
+      "schema": "",
+      "columns": {
+        "context_id": {
+          "name": "context_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "learning_item_id": {
+          "name": "learning_item_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "fsrs_state": {
+          "name": "fsrs_state",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "difficulty": {
+          "name": "difficulty",
+          "type": "double precision",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "stability": {
+          "name": "stability",
+          "type": "double precision",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "retrievability": {
+          "name": "retrievability",
+          "type": "double precision",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "due_at": {
+          "name": "due_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "last_review_at": {
+          "name": "last_review_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "scheduler_version": {
+          "name": "scheduler_version",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "parameter_set_version": {
+          "name": "parameter_set_version",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "state_version": {
+          "name": "state_version",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 1
+        }
+      },
+      "indexes": {
+        "ix_memory_due": {
+          "name": "ix_memory_due",
+          "columns": [
+            {
+              "expression": "context_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "due_at",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "memory_states_context_id_fkey": {
+          "name": "memory_states_context_id_fkey",
+          "tableFrom": "memory_states",
+          "tableTo": "learning_contexts",
+          "columnsFrom": ["context_id"],
+          "columnsTo": ["context_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "memory_states_learning_item_id_fkey": {
+          "name": "memory_states_learning_item_id_fkey",
+          "tableFrom": "memory_states",
+          "tableTo": "learning_items",
+          "columnsFrom": ["learning_item_id"],
+          "columnsTo": ["learning_item_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "memory_states_pkey": {
+          "name": "memory_states_pkey",
+          "columns": ["context_id", "learning_item_id"]
+        }
+      },
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.outbox_jobs": {
+      "name": "outbox_jobs",
+      "schema": "",
+      "columns": {
+        "job_id": {
+          "name": "job_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "job_type": {
+          "name": "job_type",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "dedupe_key": {
+          "name": "dedupe_key",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "status": {
+          "name": "status",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "payload": {
+          "name": "payload",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "scheduled_at": {
+          "name": "scheduled_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "claimed_at": {
+          "name": "claimed_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "lease_until": {
+          "name": "lease_until",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "claim_token": {
+          "name": "claim_token",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "attempt": {
+          "name": "attempt",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 0
+        },
+        "max_attempts": {
+          "name": "max_attempts",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 10
+        },
+        "last_error_code": {
+          "name": "last_error_code",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "updated_at": {
+          "name": "updated_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {
+        "ix_outbox_due": {
+          "name": "ix_outbox_due",
+          "columns": [
+            {
+              "expression": "status",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "scheduled_at",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "outbox_jobs_dedupe_key_key": {
+          "name": "outbox_jobs_dedupe_key_key",
+          "nullsNotDistinct": false,
+          "columns": ["dedupe_key"]
+        }
+      },
+      "policies": {},
+      "checkConstraints": {
+        "outbox_jobs_status_check": {
+          "name": "outbox_jobs_status_check",
+          "value": "status = ANY (ARRAY['pending'::text, 'claimed'::text, 'succeeded'::text, 'retry'::text, 'dead_letter'::text])"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.points_ledger": {
+      "name": "points_ledger",
+      "schema": "",
+      "columns": {
+        "points_event_id": {
+          "name": "points_event_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "context_id": {
+          "name": "context_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "class_id": {
+          "name": "class_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "source_event_id": {
+          "name": "source_event_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "points": {
+          "name": "points",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "learning_day": {
+          "name": "learning_day",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "points_ledger_context_id_fkey": {
+          "name": "points_ledger_context_id_fkey",
+          "tableFrom": "points_ledger",
+          "tableTo": "learning_contexts",
+          "columnsFrom": ["context_id"],
+          "columnsTo": ["context_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "points_ledger_class_id_fkey": {
+          "name": "points_ledger_class_id_fkey",
+          "tableFrom": "points_ledger",
+          "tableTo": "classes",
+          "columnsFrom": ["class_id"],
+          "columnsTo": ["class_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "points_ledger_source_event_id_key": {
+          "name": "points_ledger_source_event_id_key",
+          "nullsNotDistinct": false,
+          "columns": ["source_event_id"]
+        }
+      },
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.practice_reviews": {
+      "name": "practice_reviews",
+      "schema": "",
+      "columns": {
+        "practice_review_id": {
+          "name": "practice_review_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "context_id": {
+          "name": "context_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "learning_item_id": {
+          "name": "learning_item_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "content_version_id": {
+          "name": "content_version_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "config_version_id": {
+          "name": "config_version_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "review_kind": {
+          "name": "review_kind",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "state": {
+          "name": "state",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "activity_snapshot": {
+          "name": "activity_snapshot",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "started_at": {
+          "name": "started_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "expires_at": {
+          "name": "expires_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "completed_at": {
+          "name": "completed_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "state_version": {
+          "name": "state_version",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 1
+        }
+      },
+      "indexes": {
+        "uq_context_active_practice_review": {
+          "name": "uq_context_active_practice_review",
+          "columns": [
+            {
+              "expression": "context_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": true,
+          "where": "(state = 'active'::text)",
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "practice_reviews_context_id_fkey": {
+          "name": "practice_reviews_context_id_fkey",
+          "tableFrom": "practice_reviews",
+          "tableTo": "learning_contexts",
+          "columnsFrom": ["context_id"],
+          "columnsTo": ["context_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "practice_reviews_learning_item_id_fkey": {
+          "name": "practice_reviews_learning_item_id_fkey",
+          "tableFrom": "practice_reviews",
+          "tableTo": "learning_items",
+          "columnsFrom": ["learning_item_id"],
+          "columnsTo": ["learning_item_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "practice_reviews_content_version_id_fkey": {
+          "name": "practice_reviews_content_version_id_fkey",
+          "tableFrom": "practice_reviews",
+          "tableTo": "learning_item_versions",
+          "columnsFrom": ["content_version_id"],
+          "columnsTo": ["content_version_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "fk_practice_config_version": {
+          "name": "fk_practice_config_version",
+          "tableFrom": "practice_reviews",
+          "tableTo": "config_versions",
+          "columnsFrom": ["config_version_id"],
+          "columnsTo": ["config_version_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "practice_reviews_review_kind_check": {
+          "name": "practice_reviews_review_kind_check",
+          "value": "review_kind = ANY (ARRAY['due_review'::text, 'suspect_confirmation'::text, 'yellow_check'::text])"
+        },
+        "practice_reviews_state_check": {
+          "name": "practice_reviews_state_check",
+          "value": "state = ANY (ARRAY['active'::text, 'completed'::text, 'expired'::text, 'cancelled'::text])"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.privacy_deletion_requests": {
+      "name": "privacy_deletion_requests",
+      "schema": "",
+      "columns": {
+        "deletion_request_id": {
+          "name": "deletion_request_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "user_id": {
+          "name": "user_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "deletion_subject_hmac": {
+          "name": "deletion_subject_hmac",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "policy_profile_version": {
+          "name": "policy_profile_version",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "status": {
+          "name": "status",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "tombstone_object_ref": {
+          "name": "tombstone_object_ref",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "requested_at": {
+          "name": "requested_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "anonymized_at": {
+          "name": "anonymized_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "completed_at": {
+          "name": "completed_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "state_version": {
+          "name": "state_version",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 1
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "privacy_deletion_requests_user_id_fkey": {
+          "name": "privacy_deletion_requests_user_id_fkey",
+          "tableFrom": "privacy_deletion_requests",
+          "tableTo": "user_profiles",
+          "columnsFrom": ["user_id"],
+          "columnsTo": ["user_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "privacy_deletion_requests_deletion_subject_hmac_key": {
+          "name": "privacy_deletion_requests_deletion_subject_hmac_key",
+          "nullsNotDistinct": false,
+          "columns": ["deletion_subject_hmac"]
+        }
+      },
+      "policies": {},
+      "checkConstraints": {
+        "privacy_deletion_requests_status_check": {
+          "name": "privacy_deletion_requests_status_check",
+          "value": "status = ANY (ARRAY['requested'::text, 'anonymizing'::text, 'tombstone_written'::text, 'completed'::text, 'failed'::text])"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.recovery_methods": {
+      "name": "recovery_methods",
+      "schema": "",
+      "columns": {
+        "recovery_method_id": {
+          "name": "recovery_method_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "user_id": {
+          "name": "user_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "method_type": {
+          "name": "method_type",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "secret_hash": {
+          "name": "secret_hash",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "verified_at": {
+          "name": "verified_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "used_at": {
+          "name": "used_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "revoked_at": {
+          "name": "revoked_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {
+        "uq_user_active_recovery_code": {
+          "name": "uq_user_active_recovery_code",
+          "columns": [
+            {
+              "expression": "user_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": true,
+          "where": "((method_type = 'recovery_code'::text) AND (used_at IS NULL) AND (revoked_at IS NULL))",
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "recovery_methods_user_id_fkey": {
+          "name": "recovery_methods_user_id_fkey",
+          "tableFrom": "recovery_methods",
+          "tableTo": "user_profiles",
+          "columnsFrom": ["user_id"],
+          "columnsTo": ["user_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "recovery_methods_method_type_check": {
+          "name": "recovery_methods_method_type_check",
+          "value": "method_type = ANY (ARRAY['verified_email'::text, 'recovery_code'::text, 'admin_assisted'::text])"
+        },
+        "recovery_methods_check": {
+          "name": "recovery_methods_check",
+          "value": "((method_type = 'recovery_code'::text) AND (secret_hash IS NOT NULL)) OR (method_type <> 'recovery_code'::text)"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.semantic_groups": {
+      "name": "semantic_groups",
+      "schema": "",
+      "columns": {
+        "semantic_group_id": {
+          "name": "semantic_group_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "code": {
+          "name": "code",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "description": {
+          "name": "description",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "semantic_groups_code_key": {
+          "name": "semantic_groups_code_key",
+          "nullsNotDistinct": false,
+          "columns": ["code"]
+        }
+      },
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.senses": {
+      "name": "senses",
+      "schema": "",
+      "columns": {
+        "sense_id": {
+          "name": "sense_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "lexeme_id": {
+          "name": "lexeme_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "part_of_speech": {
+          "name": "part_of_speech",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "sense_key": {
+          "name": "sense_key",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "gloss_uk": {
+          "name": "gloss_uk",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "senses_lexeme_id_fkey": {
+          "name": "senses_lexeme_id_fkey",
+          "tableFrom": "senses",
+          "tableTo": "lexemes",
+          "columnsFrom": ["lexeme_id"],
+          "columnsTo": ["lexeme_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "senses_sense_key_key": {
+          "name": "senses_sense_key_key",
+          "nullsNotDistinct": false,
+          "columns": ["sense_key"]
+        }
+      },
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.staff_role_assignments": {
+      "name": "staff_role_assignments",
+      "schema": "",
+      "columns": {
+        "assignment_id": {
+          "name": "assignment_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "user_id": {
+          "name": "user_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "staff_role": {
+          "name": "staff_role",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "status": {
+          "name": "status",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'active'"
+        },
+        "granted_by": {
+          "name": "granted_by",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "granted_at": {
+          "name": "granted_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "revoked_by": {
+          "name": "revoked_by",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "revoked_at": {
+          "name": "revoked_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "reason": {
+          "name": "reason",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "state_version": {
+          "name": "state_version",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 1
+        }
+      },
+      "indexes": {
+        "uq_active_staff_role": {
+          "name": "uq_active_staff_role",
+          "columns": [
+            {
+              "expression": "user_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "staff_role",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": true,
+          "where": "(status = 'active'::text)",
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "staff_role_assignments_user_id_fkey": {
+          "name": "staff_role_assignments_user_id_fkey",
+          "tableFrom": "staff_role_assignments",
+          "tableTo": "user_profiles",
+          "columnsFrom": ["user_id"],
+          "columnsTo": ["user_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "staff_role_assignments_granted_by_fkey": {
+          "name": "staff_role_assignments_granted_by_fkey",
+          "tableFrom": "staff_role_assignments",
+          "tableTo": "user_profiles",
+          "columnsFrom": ["granted_by"],
+          "columnsTo": ["user_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "staff_role_assignments_revoked_by_fkey": {
+          "name": "staff_role_assignments_revoked_by_fkey",
+          "tableFrom": "staff_role_assignments",
+          "tableTo": "user_profiles",
+          "columnsFrom": ["revoked_by"],
+          "columnsTo": ["user_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "staff_role_assignments_staff_role_check": {
+          "name": "staff_role_assignments_staff_role_check",
+          "value": "staff_role = ANY (ARRAY['content_editor'::text, 'content_reviewer'::text, 'content_publisher'::text, 'super_admin'::text])"
+        },
+        "staff_role_assignments_status_check": {
+          "name": "staff_role_assignments_status_check",
+          "value": "status = ANY (ARRAY['active'::text, 'revoked'::text])"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.stage_core_set_items": {
+      "name": "stage_core_set_items",
+      "schema": "",
+      "columns": {
+        "core_set_version_id": {
+          "name": "core_set_version_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "learning_item_id": {
+          "name": "learning_item_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "stage_core_set_items_core_set_version_id_fkey": {
+          "name": "stage_core_set_items_core_set_version_id_fkey",
+          "tableFrom": "stage_core_set_items",
+          "tableTo": "stage_core_set_versions",
+          "columnsFrom": ["core_set_version_id"],
+          "columnsTo": ["core_set_version_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "stage_core_set_items_learning_item_id_fkey": {
+          "name": "stage_core_set_items_learning_item_id_fkey",
+          "tableFrom": "stage_core_set_items",
+          "tableTo": "learning_items",
+          "columnsFrom": ["learning_item_id"],
+          "columnsTo": ["learning_item_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "stage_core_set_items_pkey": {
+          "name": "stage_core_set_items_pkey",
+          "columns": ["core_set_version_id", "learning_item_id"]
+        }
+      },
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.stage_core_set_versions": {
+      "name": "stage_core_set_versions",
+      "schema": "",
+      "columns": {
+        "core_set_version_id": {
+          "name": "core_set_version_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "stage": {
+          "name": "stage",
+          "type": "smallint",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "version_no": {
+          "name": "version_no",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "status": {
+          "name": "status",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "published_at": {
+          "name": "published_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "stage_core_set_versions_stage_version_no_key": {
+          "name": "stage_core_set_versions_stage_version_no_key",
+          "nullsNotDistinct": false,
+          "columns": ["stage", "version_no"]
+        },
+        "stage_core_set_versions_core_set_version_id_stage_key": {
+          "name": "stage_core_set_versions_core_set_version_id_stage_key",
+          "nullsNotDistinct": false,
+          "columns": ["core_set_version_id", "stage"]
+        }
+      },
+      "policies": {},
+      "checkConstraints": {
+        "stage_core_set_versions_stage_check": {
+          "name": "stage_core_set_versions_stage_check",
+          "value": "(stage >= 1) AND (stage <= 5)"
+        },
+        "stage_core_set_versions_status_check": {
+          "name": "stage_core_set_versions_status_check",
+          "value": "status = ANY (ARRAY['draft'::text, 'published'::text, 'deprecated'::text])"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.stage_metric_snapshots": {
+      "name": "stage_metric_snapshots",
+      "schema": "",
+      "columns": {
+        "context_id": {
+          "name": "context_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "stage": {
+          "name": "stage",
+          "type": "smallint",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "snapshot_at": {
+          "name": "snapshot_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "metric_json": {
+          "name": "metric_json",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "stage_metric_snapshots_context_id_fkey": {
+          "name": "stage_metric_snapshots_context_id_fkey",
+          "tableFrom": "stage_metric_snapshots",
+          "tableTo": "learning_contexts",
+          "columnsFrom": ["context_id"],
+          "columnsTo": ["context_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "stage_metric_snapshots_pkey": {
+          "name": "stage_metric_snapshots_pkey",
+          "columns": ["context_id", "stage", "snapshot_at"]
+        }
+      },
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.student_word_states": {
+      "name": "student_word_states",
+      "schema": "",
+      "columns": {
+        "context_id": {
+          "name": "context_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "learning_item_id": {
+          "name": "learning_item_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "current_state": {
+          "name": "current_state",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "mastery_scope": {
+          "name": "mastery_scope",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'written'"
+        },
+        "passed_channels": {
+          "name": "passed_channels",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'{}'::jsonb"
+        },
+        "weak_channels": {
+          "name": "weak_channels",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'[]'::jsonb"
+        },
+        "exposure_count": {
+          "name": "exposure_count",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 0
+        },
+        "exposure_by_mode": {
+          "name": "exposure_by_mode",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'{}'::jsonb"
+        },
+        "correct_count": {
+          "name": "correct_count",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 0
+        },
+        "error_count": {
+          "name": "error_count",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 0
+        },
+        "fall_count": {
+          "name": "fall_count",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 0
+        },
+        "introduced_at": {
+          "name": "introduced_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "learned_at": {
+          "name": "learned_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "last_seen": {
+          "name": "last_seen",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "last_correct": {
+          "name": "last_correct",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "last_error": {
+          "name": "last_error",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "queue_entered_at": {
+          "name": "queue_entered_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "state_version": {
+          "name": "state_version",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 1
+        }
+      },
+      "indexes": {
+        "ix_word_state_context_state": {
+          "name": "ix_word_state_context_state",
+          "columns": [
+            {
+              "expression": "context_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "current_state",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "student_word_states_context_id_fkey": {
+          "name": "student_word_states_context_id_fkey",
+          "tableFrom": "student_word_states",
+          "tableTo": "learning_contexts",
+          "columnsFrom": ["context_id"],
+          "columnsTo": ["context_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "student_word_states_learning_item_id_fkey": {
+          "name": "student_word_states_learning_item_id_fkey",
+          "tableFrom": "student_word_states",
+          "tableTo": "learning_items",
+          "columnsFrom": ["learning_item_id"],
+          "columnsTo": ["learning_item_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "student_word_states_pkey": {
+          "name": "student_word_states_pkey",
+          "columns": ["context_id", "learning_item_id"]
+        }
+      },
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "student_word_states_current_state_check": {
+          "name": "student_word_states_current_state_check",
+          "value": "current_state = ANY (ARRAY['new'::text, 'learning'::text, 'ready_for_test'::text, 'green'::text, 'suspect'::text, 'yellow'::text, 'fallen'::text, 'relearning'::text, 'ready_for_retest'::text])"
+        },
+        "student_word_states_mastery_scope_check": {
+          "name": "student_word_states_mastery_scope_check",
+          "value": "mastery_scope = ANY (ARRAY['oral'::text, 'written'::text, 'oral_written'::text])"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.teacher_applications": {
+      "name": "teacher_applications",
+      "schema": "",
+      "columns": {
+        "teacher_application_id": {
+          "name": "teacher_application_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "user_id": {
+          "name": "user_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "state": {
+          "name": "state",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "policy_version": {
+          "name": "policy_version",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "evidence_metadata": {
+          "name": "evidence_metadata",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'{}'::jsonb"
+        },
+        "submitted_at": {
+          "name": "submitted_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "decided_at": {
+          "name": "decided_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "decided_by": {
+          "name": "decided_by",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "reason_code": {
+          "name": "reason_code",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "state_version": {
+          "name": "state_version",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 1
+        }
+      },
+      "indexes": {
+        "uq_teacher_application_pending": {
+          "name": "uq_teacher_application_pending",
+          "columns": [
+            {
+              "expression": "user_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": true,
+          "where": "(state = 'pending'::text)",
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "teacher_applications_user_id_fkey": {
+          "name": "teacher_applications_user_id_fkey",
+          "tableFrom": "teacher_applications",
+          "tableTo": "user_profiles",
+          "columnsFrom": ["user_id"],
+          "columnsTo": ["user_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "teacher_applications_decided_by_fkey": {
+          "name": "teacher_applications_decided_by_fkey",
+          "tableFrom": "teacher_applications",
+          "tableTo": "user_profiles",
+          "columnsFrom": ["decided_by"],
+          "columnsTo": ["user_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "teacher_applications_state_check": {
+          "name": "teacher_applications_state_check",
+          "value": "state = ANY (ARRAY['pending'::text, 'approved'::text, 'rejected'::text, 'cancelled'::text])"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.test_channel_results": {
+      "name": "test_channel_results",
+      "schema": "",
+      "columns": {
+        "test_cycle_id": {
+          "name": "test_cycle_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "channel": {
+          "name": "channel",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "status": {
+          "name": "status",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "passed_at": {
+          "name": "passed_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "expires_at": {
+          "name": "expires_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "test_channel_results_test_cycle_id_fkey": {
+          "name": "test_channel_results_test_cycle_id_fkey",
+          "tableFrom": "test_channel_results",
+          "tableTo": "test_cycles",
+          "columnsFrom": ["test_cycle_id"],
+          "columnsTo": ["test_cycle_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "test_channel_results_pkey": {
+          "name": "test_channel_results_pkey",
+          "columns": ["test_cycle_id", "channel"]
+        }
+      },
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "test_channel_results_status_check": {
+          "name": "test_channel_results_status_check",
+          "value": "status = ANY (ARRAY['pending'::text, 'pass'::text, 'fail'::text])"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.test_cycles": {
+      "name": "test_cycles",
+      "schema": "",
+      "columns": {
+        "test_cycle_id": {
+          "name": "test_cycle_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "context_id": {
+          "name": "context_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "learning_item_id": {
+          "name": "learning_item_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "content_version_id": {
+          "name": "content_version_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "config_version_id": {
+          "name": "config_version_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "cycle_kind": {
+          "name": "cycle_kind",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "state": {
+          "name": "state",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "required_channels": {
+          "name": "required_channels",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "weak_channels": {
+          "name": "weak_channels",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'[]'::jsonb"
+        },
+        "started_at": {
+          "name": "started_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "expires_at": {
+          "name": "expires_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "state_version": {
+          "name": "state_version",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 1
+        }
+      },
+      "indexes": {
+        "ix_test_cycles_context_state": {
+          "name": "ix_test_cycles_context_state",
+          "columns": [
+            {
+              "expression": "context_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "state",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "started_at",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        },
+        "uq_active_test_cycle": {
+          "name": "uq_active_test_cycle",
+          "columns": [
+            {
+              "expression": "context_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "learning_item_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": true,
+          "where": "(state = 'active'::text)",
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "test_cycles_context_id_fkey": {
+          "name": "test_cycles_context_id_fkey",
+          "tableFrom": "test_cycles",
+          "tableTo": "learning_contexts",
+          "columnsFrom": ["context_id"],
+          "columnsTo": ["context_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "test_cycles_learning_item_id_fkey": {
+          "name": "test_cycles_learning_item_id_fkey",
+          "tableFrom": "test_cycles",
+          "tableTo": "learning_items",
+          "columnsFrom": ["learning_item_id"],
+          "columnsTo": ["learning_item_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "test_cycles_content_version_id_fkey": {
+          "name": "test_cycles_content_version_id_fkey",
+          "tableFrom": "test_cycles",
+          "tableTo": "learning_item_versions",
+          "columnsFrom": ["content_version_id"],
+          "columnsTo": ["content_version_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        },
+        "fk_test_cycle_config_version": {
+          "name": "fk_test_cycle_config_version",
+          "tableFrom": "test_cycles",
+          "tableTo": "config_versions",
+          "columnsFrom": ["config_version_id"],
+          "columnsTo": ["config_version_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "test_cycles_cycle_kind_check": {
+          "name": "test_cycles_cycle_kind_check",
+          "value": "cycle_kind = ANY (ARRAY['first_test'::text, 'retest'::text, 'recovery_retest'::text])"
+        },
+        "test_cycles_state_check": {
+          "name": "test_cycles_state_check",
+          "value": "state = ANY (ARRAY['active'::text, 'passed'::text, 'needs_relearn'::text, 'expired'::text, 'cancelled'::text])"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.user_profiles": {
+      "name": "user_profiles",
+      "schema": "",
+      "columns": {
+        "user_id": {
+          "name": "user_id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "auth_subject": {
+          "name": "auth_subject",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "username": {
+          "name": "username",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "username_norm": {
+          "name": "username_norm",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "display_name": {
+          "name": "display_name",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "birth_year": {
+          "name": "birth_year",
+          "type": "smallint",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "role": {
+          "name": "role",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "account_status": {
+          "name": "account_status",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'active'"
+        },
+        "teacher_status": {
+          "name": "teacher_status",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "profile_timezone": {
+          "name": "profile_timezone",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "email": {
+          "name": "email",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "email_verified_at": {
+          "name": "email_verified_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "last_active_context_id": {
+          "name": "last_active_context_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "state_version": {
+          "name": "state_version",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 1
+        },
+        "deleted_at": {
+          "name": "deleted_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "anonymized_at": {
+          "name": "anonymized_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "updated_at": {
+          "name": "updated_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "fk_user_last_context_owner": {
+          "name": "fk_user_last_context_owner",
+          "tableFrom": "user_profiles",
+          "tableTo": "learning_contexts",
+          "columnsFrom": ["last_active_context_id", "user_id"],
+          "columnsTo": ["context_id", "student_id"],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "user_profiles_auth_subject_key": {
+          "name": "user_profiles_auth_subject_key",
+          "nullsNotDistinct": false,
+          "columns": ["auth_subject"]
+        },
+        "user_profiles_username_norm_key": {
+          "name": "user_profiles_username_norm_key",
+          "nullsNotDistinct": false,
+          "columns": ["username_norm"]
+        }
+      },
+      "policies": {},
+      "checkConstraints": {
+        "user_profiles_birth_year_check": {
+          "name": "user_profiles_birth_year_check",
+          "value": "(birth_year >= 1900) AND (birth_year <= 2100)"
+        },
+        "user_profiles_role_check": {
+          "name": "user_profiles_role_check",
+          "value": "role = ANY (ARRAY['student'::text, 'teacher'::text, 'admin'::text])"
+        },
+        "user_profiles_account_status_check": {
+          "name": "user_profiles_account_status_check",
+          "value": "account_status = ANY (ARRAY['active'::text, 'suspended'::text])"
+        },
+        "user_profiles_teacher_status_check": {
+          "name": "user_profiles_teacher_status_check",
+          "value": "teacher_status = ANY (ARRAY['pending'::text, 'active'::text, 'rejected'::text, 'suspended'::text])"
+        },
+        "user_profiles_check": {
+          "name": "user_profiles_check",
+          "value": "((role = 'teacher'::text) AND (teacher_status IS NOT NULL)) OR ((role <> 'teacher'::text) AND (teacher_status IS NULL))"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.validator_definitions": {
+      "name": "validator_definitions",
+      "schema": "",
+      "columns": {
+        "template_id": {
+          "name": "template_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "validator_version": {
+          "name": "validator_version",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "stage": {
+          "name": "stage",
+          "type": "smallint",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "evidence_channel": {
+          "name": "evidence_channel",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "status": {
+          "name": "status",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "schema_json": {
+          "name": "schema_json",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "normalization_profile": {
+          "name": "normalization_profile",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {},
+      "compositePrimaryKeys": {
+        "validator_definitions_pkey": {
+          "name": "validator_definitions_pkey",
+          "columns": ["template_id", "validator_version"]
+        }
+      },
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "validator_definitions_stage_check": {
+          "name": "validator_definitions_stage_check",
+          "value": "(stage >= 3) AND (stage <= 6)"
+        },
+        "validator_definitions_status_check": {
+          "name": "validator_definitions_status_check",
+          "value": "status = ANY (ARRAY['draft'::text, 'published'::text, 'deprecated'::text])"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.weekly_ranking_snapshots": {
+      "name": "weekly_ranking_snapshots",
+      "schema": "",
+      "columns": {
+        "class_id": {
+          "name": "class_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "week_start": {
+          "name": "week_start",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "closed_at": {
+          "name": "closed_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "ranking_json": {
+          "name": "ranking_json",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "weekly_ranking_snapshots_class_id_fkey": {
+          "name": "weekly_ranking_snapshots_class_id_fkey",
+          "tableFrom": "weekly_ranking_snapshots",
+          "tableTo": "classes",
+          "columnsFrom": ["class_id"],
+          "columnsTo": ["class_id"],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "weekly_ranking_snapshots_pkey": {
+          "name": "weekly_ranking_snapshots_pkey",
+          "columns": ["class_id", "week_start"]
+        }
+      },
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    }
+  },
+  "enums": {},
+  "schemas": {},
+  "sequences": {},
+  "roles": {},
+  "policies": {},
+  "views": {},
+  "_meta": {
+    "columns": {},
+    "schemas": {},
+    "tables": {}
+  }
+}

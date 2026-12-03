@@ -1,0 +1,267 @@
+/*
+ * Спільні блоки оболонки й екранів учня — DS v1.3 §13–15 + поправки v1.4 (D-16).
+ * Жодних CSS-рамок, тіней, градієнтів чи border-radius: межі й заливки малює PenFrame.
+ */
+@import './tokens.css';
+
+/* Card: контейнер логічного блоку (DS v1.4 §2.3) */
+.ew-card {
+  position: relative;
+  box-sizing: border-box;
+  min-width: 0;
+  padding: var(--space-4);
+}
+.ew-card > :not(.ew-frame),
+.ew-sticker > :not(.ew-frame),
+.ew-navcard > :not(.ew-frame),
+.ew-iconbtn > :not(.ew-frame) {
+  position: relative;
+}
+
+/* Sticker: кремова плашка під піктограму (DS v1.4 §2.1) */
+.ew-sticker {
+  position: relative;
+  box-sizing: border-box;
+  background: var(--paper-note);
+  display: grid;
+  place-items: center;
+  padding: var(--space-4);
+}
+
+/* NavCard */
+.ew-navcard {
+  position: relative;
+  box-sizing: border-box;
+  min-width: 0;
+  min-height: 64px;
+  padding: var(--space-3) var(--space-4);
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  color: var(--ink-primary);
+  text-decoration: none;
+  cursor: pointer;
+}
+.ew-navcard--large {
+  min-height: 80px;
+  padding: var(--space-4) var(--space-5);
+}
+.ew-navcard__text {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  gap: var(--space-1);
+}
+.ew-navcard__text > .ew-text + .ew-text {
+  white-space: pre-line;
+}
+/* D-45: лічильник на картці розділу (напр. «5 слів чекають перевірки») — текст, не колір; видно на будь-якій ширині. */
+.ew-navcard__badge {
+  font: 500 clamp(11px, 3.1vw, 14px) / 1.25 var(--font-family);
+  color: var(--ink-primary);
+}
+.ew-navcard > .ew-navcard__marker {
+  position: absolute;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+  overflow: visible;
+}
+.ew-navcard__media {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+}
+.ew-navcard__media > img {
+  display: block;
+  height: var(--ew-navcard-media, 48px);
+  width: auto;
+}
+.ew-navcard__chevron {
+  flex: none;
+}
+.ew-art {
+  display: block;
+  flex: none;
+}
+.ew-navcard:focus {
+  outline: none;
+}
+.ew-navcard:focus-visible .ew-focus-ring {
+  opacity: 1;
+}
+.ew-navcard .ew-frame-ink {
+  opacity: 0.92;
+}
+@media (hover: hover) {
+  .ew-navcard:hover .ew-frame-ink {
+    opacity: 1;
+  }
+}
+
+/* IconButton */
+.ew-iconbtn {
+  appearance: none;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  position: relative;
+  flex: none;
+  width: var(--touch-target);
+  height: var(--touch-target);
+  display: inline-grid;
+  place-items: center;
+  color: var(--ink-primary);
+  cursor: pointer;
+}
+.ew-iconbtn .ew-frame {
+  position: absolute;
+  inset: 0;
+  overflow: visible;
+  pointer-events: none;
+}
+.ew-iconbtn:focus {
+  outline: none;
+}
+.ew-iconbtn:focus-visible .ew-focus-ring {
+  opacity: 1;
+}
+.ew-iconbtn--art {
+  width: var(--ew-iconbtn-size, var(--touch-target));
+  height: var(--ew-iconbtn-size, var(--touch-target));
+}
+.ew-iconbtn--art > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.ew-iconbtn:disabled {
+  opacity: var(--state-disabled-opacity);
+  cursor: not-allowed;
+}
+
+/* StepDots */
+.ew-dots {
+  display: block;
+  flex: none;
+  overflow: visible;
+}
+
+/* AppShell — розміри за 01_HOME (mobile: 1024 px = 390 LU; desktop 1536 px) */
+.ew-shell {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1440px;
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin: 0 auto;
+  padding: var(--space-4) var(--page-margin-mobile) var(--space-5);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
+  gap: var(--space-3);
+  --ew-iconbtn-size: 40px;
+}
+.ew-shell__bar {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--touch-target);
+}
+.ew-shell__wordmark {
+  flex: 1;
+  min-width: 0;
+  font-family: var(--font-family);
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--ink-primary);
+  text-decoration: none;
+}
+.ew-shell__wordmark:focus-visible {
+  outline: 2px dashed var(--ink-primary);
+  outline-offset: 4px;
+}
+.ew-shell__tools {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+.ew-shell__hello {
+  margin: 0 var(--space-2) 0 0;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink-primary);
+}
+.ew-shell__hello strong {
+  font-weight: 800;
+}
+.ew-shell__avatar {
+  display: block;
+  width: var(--ew-iconbtn-size);
+  height: var(--ew-iconbtn-size);
+}
+/* Вузький мобільний: привітання лишається для екранних читачів, місце — wordmark'у й кнопкам. */
+@media (max-width: 479px) {
+  .ew-shell {
+    --ew-iconbtn-size: 36px;
+  }
+  .ew-shell__wordmark {
+    font-size: 21px;
+  }
+  .ew-shell__tools {
+    gap: var(--space-1);
+  }
+}
+@media (max-width: 559px) {
+  .ew-shell__hello-text {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+  .ew-shell__hello {
+    margin: 0;
+  }
+  /* План 1.8: без підпису аватар у кружечку виглядав як кнопка профілю, але не натискався. */
+  .ew-shell__avatar {
+    display: none;
+  }
+}
+@media (max-width: 359px) {
+  .ew-shell__avatar {
+    display: none;
+  }
+  .ew-shell__wordmark {
+    font-size: 19px;
+  }
+}
+@media (min-width: 720px) {
+  .ew-shell {
+    padding: var(--space-5) var(--space-6) var(--space-6);
+    gap: var(--space-4);
+    --ew-iconbtn-size: 52px;
+  }
+  .ew-shell__wordmark {
+    font-size: 40px;
+    letter-spacing: -0.025em;
+  }
+  .ew-shell__tools {
+    gap: var(--space-4);
+  }
+  .ew-shell__hello {
+    font-size: 18px;
+    margin-right: var(--space-5);
+  }
+}

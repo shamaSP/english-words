@@ -1,0 +1,118 @@
+.catch {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  padding: var(--space-3) var(--page-margin-mobile) var(--space-4);
+  gap: var(--space-3);
+  max-width: 560px;
+  margin: 0 auto;
+}
+.catch--scene {
+  /* Сцена займає рівно висоту екрана: тоді contain-scale і VIEWPORT_BLOCKED (Catch §5.1) рахуються від реального місця. */
+  height: 100vh;
+  height: 100dvh;
+  min-height: 0;
+  overflow: hidden;
+}
+.catch__bar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+.catch__bar .ew-progress {
+  flex: 1;
+  /* Без цього flex-елемент не стискається нижче ширини свого SVG після звуження вікна. */
+  min-width: 0;
+  overflow: hidden;
+}
+.catch__bar > * {
+  flex-shrink: 0;
+}
+.catch__bar > .ew-progress {
+  flex-shrink: 1;
+}
+.catch__stage {
+  position: relative;
+  /* Окремий шар: рух сцени не перемальовує папір навколо (плавність на телефоні). */
+  will-change: transform;
+  flex: 1;
+  min-height: 0;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.catch__stage svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.catch__overlay {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: var(--space-4);
+  padding: var(--space-5);
+  text-align: center;
+  background: rgba(255, 255, 255, 0.92);
+}
+.catch__screen {
+  display: grid;
+  gap: var(--space-4);
+  padding-top: var(--space-4);
+}
+.catch__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+.catch__tags .ew-choice {
+  min-height: var(--touch-target);
+  width: auto;
+}
+.catch__stats {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: var(--space-2) var(--space-4);
+  margin: 0;
+}
+.catch__stats dd {
+  margin: 0;
+  font-weight: 600;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* Власник 19.11.2026: повзунок керування платформою під полем — лише на сенсорних екранах. */
+.catch__slider {
+  display: none;
+  flex-shrink: 0;
+  padding: var(--space-1) 0 var(--space-3);
+}
+@media (pointer: coarse) {
+  .catch__slider {
+    display: block;
+  }
+}
+.catch__slider svg {
+  display: block;
+  width: 100%;
+  height: 64px;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: grab;
+}
+.catch__slider--off svg {
+  opacity: 0.45;
+  cursor: default;
+}

@@ -1,0 +1,26 @@
+docs/
+**/*.md
+pnpm-lock.yaml
+**/dist/
+**/dev-dist/
+packages/db/drizzle/
+**/.wrangler/
+
+# Згенеровано content-tools (enrich); перевіряє enrich:check
+content/enrichment/**/*.enriched.json
+content/enrichment/**/*.report.json
+content/enrichment/**/*.review.md
+packages/application/src/learning/lexicon/enable1-3to8.ts
+# Згенеровано content-tools (media); перевіряє media:check
+content/enrichment/**/*.pictograms.json
+content/enrichment/**/*.tts-plan.json
+content/enrichment/**/*.tts-results.json
+content/enrichment/**/*.media.json
+content/enrichment/**/*.assets.json
+content/assets/
+
+# Службовий запит на озвучку (пише агент, push запускає tts-gemini)
+content/enrichment/stage1/tts-gemini.request.json
+
+# Нативний Android-проєкт (ADR-0016): згенеровано Capacitor, форматує Android Studio / Gradle
+apps/android/android/

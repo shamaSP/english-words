@@ -1,0 +1,2295 @@
+{
+  "matcher_version": "pen-catalog-v1",
+  "renderer_version": "pen-pictogram-v1",
+  "svgs": {},
+  "matches": [
+    {
+      "key": "ew:stage1-batch-005:a.determiner.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:an.determiner.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:the.determiner.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:all.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:another.determiner.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:any.determiner.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:both.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:each.determiner.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:enough.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:every.determiner.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:few.determiner.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:half.determiner.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:her.determiner.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:his.determiner.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:its.determiner.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:last.determiner.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:least.determiner.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:less.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:many.determiner.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:more.determiner.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:most.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:much.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:my.determiner.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:next.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:no.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:one.determiner.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:other.determiner.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:our.determiner.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:several.determiner.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:some.determiner.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:such.determiner.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:that.conjunction.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:their.determiner.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:these.determiner.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:this.determiner.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:those.determiner.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:what.determiner.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:whatever.determiner.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:which.determiner.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:whose.determiner.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:your.determiner.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:about.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:abroad.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:actually.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:after.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:again.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:ago.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:ahead.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:almost.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:already.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:also.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:always.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:angrily.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:anymore.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:anyway.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:anywhere.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:apart.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:apparently.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:automatically.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:badly.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:basically.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:before.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:besides.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:carefully.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:certainly.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:clearly.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:correctly.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:deep.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:deeply.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:differently.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:downstairs.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:downtown.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:easily.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:either.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:else.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:elsewhere.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:especially.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:even.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:ever.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:everywhere.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:exactly.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:extremely.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:fairly.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:far.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:finally.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:forever.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:fortunately.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:forward.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:fully.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:gradually.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:greatly.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:happily.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:hardly.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:heavily.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:home.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:how.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:however.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:importantly.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:indeed.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:instead.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:just.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:later.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:latter.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:loudly.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:lot.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:luckily.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:mainly.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:maybe.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:mostly.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:nearly.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:never.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:not.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:now.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:nowadays.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:often.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:once.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:overseas.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:partly.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:past.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:perfectly.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:perhaps.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:physically.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:please.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:possibly.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:pretty.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:probably.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:quickly.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:quietly.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:quite.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:rather.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:really.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:recently.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:regularly.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:roughly.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:round.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:sadly.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:seriously.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:silently.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:simply.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:slowly.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:smoothly.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:so.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:softly.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:someday.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:somewhere.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:soon.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:then.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:therefore.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:today.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:together.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:tomorrow.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:tonight.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:too.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:truly.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:twice.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:unfortunately.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:upstairs.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:usually.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:very.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:when.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:where.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:why.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:widely.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:worldwide.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:yeah.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:yes.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:yesterday.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:yet.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:against.preposition.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:among.preposition.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:as.conjunction.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:at.preposition.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:beside.preposition.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:beyond.preposition.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:by.preposition.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:during.preposition.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:except.conjunction.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:for.conjunction.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:from.preposition.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:of.preposition.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:plus.preposition.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:since.preposition.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:than.conjunction.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:till.preposition.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:to.particle.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:towards.adverb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:until.preposition.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:upon.preposition.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:with.preposition.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:within.preposition.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:without.preposition.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:anybody.pronoun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:anyone.pronoun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:anything.pronoun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:each_other.pronoun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:everybody.pronoun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:everyone.pronoun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:everything.pronoun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:he.pronoun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:hers.pronoun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:herself.pronoun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:him.pronoun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:himself.pronoun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:i.pronoun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:it.pronoun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:itself.pronoun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:me.pronoun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:mine.pronoun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:myself.pronoun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:no_one.pronoun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:nobody.pronoun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:nothing.pronoun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:ours.pronoun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:ourselves.pronoun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:she.pronoun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:somebody.pronoun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:someone.pronoun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:something.pronoun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:theirs.pronoun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:them.pronoun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:themselves.pronoun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:they.pronoun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:us.pronoun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:we.pronoun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:who.pronoun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:whom.pronoun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:yours.pronoun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:yourself.pronoun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:you.pronoun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:although.conjunction.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:and.conjunction.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:because.conjunction.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:but.conjunction.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:if.conjunction.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:or.conjunction.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:though.conjunction.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:while.conjunction.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:am.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:are.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:be.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:been.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:is.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:was.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:were.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:can.modal_verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:could.modal_verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:have_to.modal_verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:might.modal_verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:must.modal_verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:shall.modal_verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:should.modal_verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:will.modal_verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:would.modal_verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:did.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:do.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:does.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:doing.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:done.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:good_afternoon.interjection.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:good_morning.interjection.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:good_night.interjection.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:hey.interjection.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:hi.interjection.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:welcome.interjection.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:had.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:has.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:have.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:april.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:august.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:december.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:february.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:friday.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:january.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:july.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:june.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:march.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:may.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:monday.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:november.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:october.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:saturday.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:september.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:sunday.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:thursday.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:tuesday.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-005:wednesday.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    }
+  ]
+}

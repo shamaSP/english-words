@@ -1,0 +1,297 @@
+/* Атоми Design System v1.3 §11–12. Жодних видимих CSS-рамок, тіней, градієнтів, радіусів (§5): межі малює PenFrame. */
+@import './tokens.css';
+
+.ew-root {
+  font-family: var(--font-family);
+  color: var(--ink-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* A01 TEXT (§7.7) */
+.ew-text {
+  margin: 0;
+  font-family: var(--font-family);
+}
+.ew-text--display {
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+.ew-text--h1 {
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.015em;
+}
+.ew-text--h2 {
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+.ew-text--h3 {
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.ew-text--bodyLarge {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+.ew-text--body {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+.ew-text--label {
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+}
+.ew-text--micro {
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.ew-text--numeric {
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+.ew-tone--ink {
+  color: var(--ink-primary);
+}
+.ew-tone--muted {
+  color: var(--ink-muted);
+}
+.ew-tone--success {
+  color: var(--state-success);
+}
+.ew-tone--error {
+  color: var(--state-error);
+}
+
+.ew-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Спільне для елементів з PenFrame */
+.ew-btn,
+.ew-choice,
+.ew-field__box {
+  position: relative;
+}
+.ew-frame .ew-frame-ink {
+  transition: opacity var(--motion-fast) ease-out;
+}
+.ew-frame .ew-focus-ring {
+  opacity: 0;
+}
+
+/* A04 BUTTON (§12.1) */
+.ew-btn {
+  appearance: none;
+  border: 0;
+  /* заливку (папір або тінт) малює PenFrame у межах рукописного контуру — DS v1.4 §2.3 */
+  background: transparent;
+  border-radius: 0;
+  min-height: var(--touch-target);
+  min-width: var(--touch-target);
+  padding: 0 var(--space-5);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  font-family: var(--font-family);
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: var(--ink-primary);
+  cursor: pointer;
+  transition: transform var(--motion-instant) ease-out;
+}
+.ew-btn--secondary {
+  font-weight: 700;
+}
+.ew-btn--destructive {
+  color: var(--state-error);
+}
+.ew-btn .ew-frame-ink {
+  opacity: 0.92;
+}
+@media (hover: hover) {
+  .ew-btn:hover:not(:disabled) .ew-frame-ink {
+    opacity: 1;
+  }
+}
+.ew-btn:active:not(:disabled) {
+  transform: translateY(1px) scale(0.99);
+}
+.ew-btn:focus {
+  outline: none;
+}
+.ew-btn:focus-visible .ew-focus-ring {
+  opacity: 1;
+}
+.ew-btn:disabled {
+  opacity: var(--state-disabled-opacity);
+  cursor: not-allowed;
+}
+
+.ew-btn > :not(.ew-frame) {
+  position: relative;
+}
+
+/* A05 INPUT (§12.2) */
+.ew-field {
+  display: grid;
+  gap: var(--space-2);
+  min-width: 0;
+}
+.ew-field__box {
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  min-height: var(--touch-target);
+  /* DS-08: без білої плашки — крізь поле видно папір */
+  background: transparent;
+}
+.ew-field__input {
+  appearance: none;
+  border: 0;
+  outline: none;
+  background: transparent;
+  border-radius: 0;
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  height: var(--touch-target);
+  padding: 0 var(--space-3);
+  font-family: var(--font-family);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+.ew-field__input::placeholder {
+  color: var(--ink-muted);
+  font-weight: 500;
+}
+.ew-field__icon {
+  display: inline-flex;
+  padding-right: var(--space-3);
+}
+.ew-field__box:focus-within .ew-focus-ring {
+  opacity: 1;
+}
+.ew-field.is-disabled {
+  opacity: var(--state-disabled-opacity);
+}
+
+/* A06 SELECTION */
+.ew-choice-row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: var(--touch-target);
+  cursor: pointer;
+}
+.ew-mark .ew-focus-ring {
+  opacity: 0;
+}
+.ew-choice-row input:focus-visible + .ew-mark .ew-focus-ring {
+  opacity: 1;
+}
+.ew-choice-row.is-disabled {
+  opacity: var(--state-disabled-opacity);
+  cursor: not-allowed;
+}
+
+.ew-choice {
+  appearance: none;
+  border: 0;
+  /* DS-08: без білої плашки — крізь варіант видно папір */
+  background: transparent;
+  border-radius: 0;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  min-height: 52px;
+  padding: var(--space-3) var(--space-4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  font-family: var(--font-family);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ink-primary);
+  cursor: pointer;
+  transition: transform var(--motion-instant) ease-out;
+}
+.ew-choice:active:not(:disabled) {
+  transform: scale(0.985);
+}
+.ew-choice:focus {
+  outline: none;
+}
+.ew-choice:focus-visible .ew-focus-ring {
+  opacity: 1;
+}
+.ew-choice--correct {
+  color: var(--state-success);
+}
+.ew-choice--wrong {
+  color: var(--ink-primary);
+}
+.ew-choice__label {
+  position: relative;
+}
+.ew-choice__icon {
+  display: inline-flex;
+}
+.ew-choice:disabled {
+  opacity: var(--state-disabled-opacity);
+  cursor: not-allowed;
+}
+
+/* A07 STATUS */
+.ew-status {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  margin: 0;
+}
+
+/* A10, A11 */
+.ew-divider,
+.ew-progress {
+  width: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ew-btn,
+  .ew-choice,
+  .ew-frame .ew-frame-ink {
+    transition: none;
+  }
+  .ew-btn:active:not(:disabled),
+  .ew-choice:active:not(:disabled) {
+    transform: none;
+  }
+}

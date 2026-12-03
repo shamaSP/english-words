@@ -1,0 +1,97 @@
+{
+  "taxonomy_version": "categories-v2",
+  "status": "needs_review",
+  "note": "categories-v1 + теми для слів без зображень (рішення власника 17.11.2026: «розкласти по наявних темах + нові»). Нові теми додано без cefrj_topic_seeds; потребує підтвердження власником у черзі перегляду. Нових тем pipeline сам не створює (Dictionary §10). 26.11.2026: + `design` — професійна лексика класу «Дизайнери Д-21» (D-40, рішення власника 26.11).",
+  "categories": [
+    {
+      "slug": "animals",
+      "name_uk": "Тварини",
+      "cefrj_topic_seeds": []
+    },
+    {
+      "slug": "food",
+      "name_uk": "Їжа та напої",
+      "cefrj_topic_seeds": ["Food and drink"]
+    },
+    {
+      "slug": "clothes",
+      "name_uk": "Одяг",
+      "cefrj_topic_seeds": ["Clothes"]
+    },
+    {
+      "slug": "body",
+      "name_uk": "Тіло",
+      "cefrj_topic_seeds": ["Health and body care"]
+    },
+    {
+      "slug": "home",
+      "name_uk": "Дім і речі",
+      "cefrj_topic_seeds": ["Objects and rooms", "House and home, environment"]
+    },
+    {
+      "slug": "school",
+      "name_uk": "Школа",
+      "cefrj_topic_seeds": ["Education"]
+    },
+    {
+      "slug": "nature",
+      "name_uk": "Природа і погода",
+      "cefrj_topic_seeds": ["Weather"]
+    },
+    {
+      "slug": "transport",
+      "name_uk": "Транспорт",
+      "cefrj_topic_seeds": ["Ways of travelling", "Travel"]
+    },
+    {
+      "slug": "play",
+      "name_uk": "Іграшки та дозвілля",
+      "cefrj_topic_seeds": ["Hobbies and pastimes", "Free time, entertainment"]
+    },
+    {
+      "slug": "people",
+      "name_uk": "Люди і сім'я",
+      "cefrj_topic_seeds": ["Family life", "Personal identification"]
+    },
+    {
+      "slug": "actions",
+      "name_uk": "Дії",
+      "cefrj_topic_seeds": []
+    },
+    {
+      "slug": "qualities",
+      "name_uk": "Якості та опис",
+      "cefrj_topic_seeds": []
+    },
+    {
+      "slug": "feelings",
+      "name_uk": "Почуття і стани",
+      "cefrj_topic_seeds": []
+    },
+    {
+      "slug": "language",
+      "name_uk": "Мова і спілкування",
+      "cefrj_topic_seeds": []
+    },
+    {
+      "slug": "ideas",
+      "name_uk": "Поняття і абстракції",
+      "cefrj_topic_seeds": []
+    },
+    {
+      "slug": "time",
+      "name_uk": "Час і календар",
+      "cefrj_topic_seeds": []
+    },
+    {
+      "slug": "grammar",
+      "name_uk": "Службові слова",
+      "cefrj_topic_seeds": []
+    },
+    {
+      "slug": "design",
+      "name_uk": "Дизайн",
+      "cefrj_topic_seeds": []
+    }
+  ]
+}

@@ -1,0 +1,3374 @@
+{
+  "matcher_version": "pen-catalog-v1",
+  "renderer_version": "pen-pictogram-v1",
+  "svgs": {
+    "pen:T-shirt": {
+      "path": "media/pictograms/906527456e8c2462.svg",
+      "sha256": "906527456e8c2462dbc6d55e7d4b2dd2286d09385dc2df8e883d003161a8bbcd"
+    },
+    "pen:TV": {
+      "path": "media/pictograms/399827e1c7a51294.svg",
+      "sha256": "399827e1c7a5129491b959da365389ccc824956add6cae9a120a2750e1580f0c"
+    },
+    "pen:airport": {
+      "path": "media/pictograms/3b901b19f7135de3.svg",
+      "sha256": "3b901b19f7135de39e715f7ae52c50a28d594ce1d7c52b53cf2444a81f5a448d"
+    },
+    "pen:apple": {
+      "path": "media/pictograms/cc6038e1455e1911.svg",
+      "sha256": "cc6038e1455e19112b7367aaf9617b1f2493feeb79281af4b4ef7cfdcd1664c4"
+    },
+    "pen:arm": {
+      "path": "media/pictograms/02820786003b97d4.svg",
+      "sha256": "02820786003b97d4b5e566fc466925d76f3bf50181d0fe04ffd2e61d5d894a47"
+    },
+    "pen:baby": {
+      "path": "media/pictograms/77d483ead98eed28.svg",
+      "sha256": "77d483ead98eed285bd2c39e64f2ce78c763894eba35a2c635b48e7c09b1e633"
+    },
+    "pen:bag": {
+      "path": "media/pictograms/ccafe1649a895280.svg",
+      "sha256": "ccafe1649a895280e338fa55dd53fa1a45bc9f51f0878a0961bda2adec2e1a3a"
+    },
+    "pen:ball": {
+      "path": "media/pictograms/0f0cb734ab48215e.svg",
+      "sha256": "0f0cb734ab48215e3ece84ce687b89b5b301f340438c0ccc26aeb82c11171777"
+    },
+    "pen:balloon": {
+      "path": "media/pictograms/8feb142994ffe6c5.svg",
+      "sha256": "8feb142994ffe6c533f92cbf37b05e6537ecb2883a09204f7c0043d4361378b8"
+    },
+    "pen:banana": {
+      "path": "media/pictograms/d30841a24294cf07.svg",
+      "sha256": "d30841a24294cf070ee2f1ccb0f944d449920e6ce306bb0351222df2b48d4102"
+    },
+    "pen:basketball": {
+      "path": "media/pictograms/d21b92519ad6ea57.svg",
+      "sha256": "d21b92519ad6ea577b7ce0556cc14e1aad22189b636457c9404b2edc5a171063"
+    },
+    "pen:bath": {
+      "path": "media/pictograms/21ec79f56f5dc356.svg",
+      "sha256": "21ec79f56f5dc356bb942c63c9351ef2063100a7f54abf577ce7ffd67524e808"
+    },
+    "pen:beach": {
+      "path": "media/pictograms/1773871fbccd5063.svg",
+      "sha256": "1773871fbccd5063d349b2d0d96d62340ed8e65d550b68df4f70f76e8715d975"
+    },
+    "pen:bear": {
+      "path": "media/pictograms/427b3eb1079a5edd.svg",
+      "sha256": "427b3eb1079a5edd2cb63bc52c87843107db36dfb0399f2548b5f86be13ebb81"
+    },
+    "pen:bed": {
+      "path": "media/pictograms/6f8abcd4ae541d45.svg",
+      "sha256": "6f8abcd4ae541d45a6a7fcd54b2671ce9a0a7c33848eb95f4efbc161f901833b"
+    },
+    "pen:bedroom": {
+      "path": "media/pictograms/2ea453973d5c9093.svg",
+      "sha256": "2ea453973d5c9093929afccfb52eb4a871cab8d6457a0901f78b07a4e77aecbd"
+    },
+    "pen:bee": {
+      "path": "media/pictograms/273ddcc3f3016fe5.svg",
+      "sha256": "273ddcc3f3016fe53091e307f704ee64b4d0a492824bf4a3626d0858c179e3d6"
+    },
+    "pen:bike": {
+      "path": "media/pictograms/017e2edf7351a184.svg",
+      "sha256": "017e2edf7351a18477431471a812ecdc8669fa2cd0173677902266d598f0dbb1"
+    },
+    "pen:bird": {
+      "path": "media/pictograms/a3541fca68b2578c.svg",
+      "sha256": "a3541fca68b2578c4135cb12e2d82df07a710028e97887d3d7c45c268f95b3b1"
+    },
+    "pen:biscuit": {
+      "path": "media/pictograms/faed0a2099f11d2e.svg",
+      "sha256": "faed0a2099f11d2ef34219460986a53409533ab8f2913fabfe5a1102ec13da19"
+    },
+    "pen:board": {
+      "path": "media/pictograms/f8f0b692efa489ec.svg",
+      "sha256": "f8f0b692efa489ecce5bfeb0d9175d391bfda24a23508a44682259d986c730b3"
+    },
+    "pen:boat": {
+      "path": "media/pictograms/751b0c01d2dede13.svg",
+      "sha256": "751b0c01d2dede13082acec50841f7734fe158aa89a154cb2537a7e53194c12b"
+    },
+    "pen:book": {
+      "path": "media/pictograms/853e5c976b664d85.svg",
+      "sha256": "853e5c976b664d850149505717026d40b0e35c4e5ea46773eec5837060f5a600"
+    },
+    "pen:boot": {
+      "path": "media/pictograms/0814b34eeb82ff48.svg",
+      "sha256": "0814b34eeb82ff487d1d25becd6fefe8669c150c8a206fd7d0fe6978b15b7516"
+    },
+    "pen:bottle": {
+      "path": "media/pictograms/8b2713bcebeb48b6.svg",
+      "sha256": "8b2713bcebeb48b67480aac561da91fe412c184ccbfd711279290f623ad19b62"
+    },
+    "pen:bowl": {
+      "path": "media/pictograms/9b7784c0324a1afd.svg",
+      "sha256": "9b7784c0324a1afde66cb3f5a16d0fe4bb7aeb5e6ed5fa05142354c7d8b20552"
+    },
+    "pen:boy": {
+      "path": "media/pictograms/05d5b4cf51d8f676.svg",
+      "sha256": "05d5b4cf51d8f676e92f16da2950304fe3cb95b22cbea6425a482199590569a8"
+    },
+    "pen:bread": {
+      "path": "media/pictograms/cc34bddb5f49b550.svg",
+      "sha256": "cc34bddb5f49b550b6538a6e07f83ef34150c1562344ae53fc4de908531ac344"
+    },
+    "pen:brother": {
+      "path": "media/pictograms/b2a707492b21c626.svg",
+      "sha256": "b2a707492b21c626c246bae1ac7e84493c599c609470ebd6f9f9f5bd56b1ed5f"
+    },
+    "pen:burger": {
+      "path": "media/pictograms/6046ab9deda6c715.svg",
+      "sha256": "6046ab9deda6c715e5661172e230a8053b59408ef605c06fdcb10b44a5a446f5"
+    },
+    "pen:bus": {
+      "path": "media/pictograms/34b0f4c0b4577cf4.svg",
+      "sha256": "34b0f4c0b4577cf4721bb387bf09aa58737035d50169db196e77e6ae7e3da869"
+    },
+    "pen:butterfly": {
+      "path": "media/pictograms/d086577d8bd9db6c.svg",
+      "sha256": "d086577d8bd9db6cc10667005dfb9837fab365ad600a5f9a2988c4adc881afa5"
+    },
+    "pen:cake": {
+      "path": "media/pictograms/a2fe87ac6a3fd2fb.svg",
+      "sha256": "a2fe87ac6a3fd2fb411a581493ce30b2e0fa2d7ef4593a51519f46ea9a28f23f"
+    },
+    "pen:camera": {
+      "path": "media/pictograms/0039e05cc767dc8f.svg",
+      "sha256": "0039e05cc767dc8fb722f3e83e26a9a166f11f0e6c328bc431aa550dbaf098bf"
+    },
+    "pen:cap": {
+      "path": "media/pictograms/de5c21311819994e.svg",
+      "sha256": "de5c21311819994ea9c16156d1a3b6dae362b49ce436d3135f487accae35ad37"
+    },
+    "pen:car": {
+      "path": "media/pictograms/42943db8166b6bee.svg",
+      "sha256": "42943db8166b6beefab6380a6f39a1cc1408af30375af1949758d5da05536085"
+    },
+    "pen:card": {
+      "path": "media/pictograms/f2fec5bb10808047.svg",
+      "sha256": "f2fec5bb1080804764859dd4d8cf62f1bac0695be40b10759c0b8c8100760898"
+    },
+    "pen:carrot": {
+      "path": "media/pictograms/1ee834a0f838de10.svg",
+      "sha256": "1ee834a0f838de10c7196af6e637ecffbae4fa871f940098c90f65b77033c7b9"
+    },
+    "pen:cat": {
+      "path": "media/pictograms/8182c0f31940d00a.svg",
+      "sha256": "8182c0f31940d00a3f464e215ae94609928ed3bf320713766083593aab573a0e"
+    },
+    "pen:chair": {
+      "path": "media/pictograms/cd5a883326dead5e.svg",
+      "sha256": "cd5a883326dead5ef115a43c0e2228fb6da2510fc4b6348f85ecdab7c7442733"
+    },
+    "pen:cheese": {
+      "path": "media/pictograms/629aa8fca46f3495.svg",
+      "sha256": "629aa8fca46f3495dd8d334aaacf4d32b2a12bb1157e742335008b11819ce2b7"
+    },
+    "pen:chicken": {
+      "path": "media/pictograms/646940b65bbaae16.svg",
+      "sha256": "646940b65bbaae165423042c1839e504b8e72cd1a4559e49c7f473241895678f"
+    },
+    "pen:child": {
+      "path": "media/pictograms/de16ce2c54787116.svg",
+      "sha256": "de16ce2c5478711673e3352ffcc7cf6e5bee0268b510654fbbb8eeec315a86a8"
+    },
+    "pen:chocolate": {
+      "path": "media/pictograms/582af3ee8756ece1.svg",
+      "sha256": "582af3ee8756ece1f025488358c77425c8372c2606eaa7cf609e023ef80345b0"
+    },
+    "pen:clock": {
+      "path": "media/pictograms/149534ba8cbbc6de.svg",
+      "sha256": "149534ba8cbbc6deec3f51395cd112879d3c02b8205cf444703f3beb5a6def29"
+    },
+    "pen:cloud": {
+      "path": "media/pictograms/b316a8255f59f7d4.svg",
+      "sha256": "b316a8255f59f7d474f7a59f31343decc9caa28a67db5c53a583d41f09506fa1"
+    },
+    "pen:coat": {
+      "path": "media/pictograms/bbc87f37ee6e2f30.svg",
+      "sha256": "bbc87f37ee6e2f302269eaf831dff4ac5e86403297074ec3cd37e64709866417"
+    },
+    "pen:coffee": {
+      "path": "media/pictograms/73c56c7196761eab.svg",
+      "sha256": "73c56c7196761eab95ed70332939a4ffc291033627900e413f474d22689d051e"
+    },
+    "pen:computer": {
+      "path": "media/pictograms/99801bb878e769b9.svg",
+      "sha256": "99801bb878e769b9efe4e4e0c4152a2c10063e0076ff4a7eafed8628655207f2"
+    },
+    "pen:cow": {
+      "path": "media/pictograms/ab7173c6a8fb26aa.svg",
+      "sha256": "ab7173c6a8fb26aa5037717e10ac636780a4eb8714cb42b31a9fe1760820e41e"
+    },
+    "pen:cup": {
+      "path": "media/pictograms/a8de8a618ce798a4.svg",
+      "sha256": "a8de8a618ce798a47bf286fa88a8b92f0b8a5c76837b99eae4c92b24fceb27cf"
+    },
+    "pen:desk": {
+      "path": "media/pictograms/07fbb5eeb4fb3300.svg",
+      "sha256": "07fbb5eeb4fb3300a8c76c6feb534610604d6fbfa0c364f33fd3d9ee42ec3664"
+    },
+    "pen:doctor": {
+      "path": "media/pictograms/01b7fbe819d413fd.svg",
+      "sha256": "01b7fbe819d413fd82bcc2a687174c877f2ece6b542563c6c88874748eb312b3"
+    },
+    "pen:dog": {
+      "path": "media/pictograms/de6d8cf3cd0c2617.svg",
+      "sha256": "de6d8cf3cd0c26171203a76b4689b83cf46618112ce303cbe86562eaeeb696a5"
+    },
+    "pen:doll": {
+      "path": "media/pictograms/5b123b9eddd97aae.svg",
+      "sha256": "5b123b9eddd97aae0212941ffca2f0dc220e76de1bd0adfd2712c1671596e06b"
+    },
+    "pen:door": {
+      "path": "media/pictograms/3ef73d6d9bf3de34.svg",
+      "sha256": "3ef73d6d9bf3de34c83cc56d5b6591e67c2aa34ebb348858d16ca76a24a1449c"
+    },
+    "pen:dress": {
+      "path": "media/pictograms/5db465125533d9f8.svg",
+      "sha256": "5db465125533d9f82bed7ac8c6d54ae0f7053bbaee7809563b24dbe6bd055b5b"
+    },
+    "pen:drum": {
+      "path": "media/pictograms/5733256d3594ceec.svg",
+      "sha256": "5733256d3594ceeca9b793d52e4b287798618b77aca1db95db9f180e70912922"
+    },
+    "pen:duck": {
+      "path": "media/pictograms/ec38c7ec5aabd697.svg",
+      "sha256": "ec38c7ec5aabd69766498a123d9ea6e5fe95ac3da07032a13ab6254aa0a38d4f"
+    },
+    "pen:ear": {
+      "path": "media/pictograms/ac339360172f826a.svg",
+      "sha256": "ac339360172f826a05ae93b630cb6dfded2da1443e26975e6be64e327ca242bd"
+    },
+    "pen:egg": {
+      "path": "media/pictograms/4a6272f457084729.svg",
+      "sha256": "4a6272f4570847294680fcd28af7fb68ff406149bef323438fd1df24b573038c"
+    },
+    "pen:elephant": {
+      "path": "media/pictograms/993d137bc305ddf9.svg",
+      "sha256": "993d137bc305ddf951d406b94228c71fb8870f17cd4933a75a08a7d790bd5f65"
+    },
+    "pen:eye": {
+      "path": "media/pictograms/f2ca9a967f78cd4b.svg",
+      "sha256": "f2ca9a967f78cd4b2a97e72755d047874d43eb54331053f119e8c0c173f760a1"
+    },
+    "pen:face": {
+      "path": "media/pictograms/73b3a8522714a37a.svg",
+      "sha256": "73b3a8522714a37ac59222d99bde9643afed4755824a0378bac0e46e4a207ed2"
+    },
+    "pen:family": {
+      "path": "media/pictograms/f28f19da26d77d0b.svg",
+      "sha256": "f28f19da26d77d0b242d109df4472f83cfb07992c3af7bde87b731f21a24410e"
+    },
+    "pen:father": {
+      "path": "media/pictograms/0addfe6313b902d8.svg",
+      "sha256": "0addfe6313b902d858a39b08e330b00f28c82577778291c27f379109126058c1"
+    },
+    "pen:finger": {
+      "path": "media/pictograms/2f1416990ff3f99c.svg",
+      "sha256": "2f1416990ff3f99cc1f808e3d33c358602a74a583076f0080e1d49a7aaf18e7a"
+    },
+    "pen:fire": {
+      "path": "media/pictograms/0360c20861f919ad.svg",
+      "sha256": "0360c20861f919adcdcd54e6bc6a56c869ac72b85cfdd8518d8447bff40d721c"
+    },
+    "pen:fish": {
+      "path": "media/pictograms/1c4ad33b2c0d8470.svg",
+      "sha256": "1c4ad33b2c0d8470746a72402ccf039d46f05944d8f00e10f1540aba6fca89d3"
+    },
+    "pen:flower": {
+      "path": "media/pictograms/e9e9b67d9ba7411a.svg",
+      "sha256": "e9e9b67d9ba7411a6bea2359cb1519ad40bd57f4e92f2195de00b50299d5f454"
+    },
+    "pen:foot": {
+      "path": "media/pictograms/bdbab2dfd8cd2424.svg",
+      "sha256": "bdbab2dfd8cd2424277ac76a89c103cb08cc6402c546adccc0b3ce56d7e851aa"
+    },
+    "pen:football": {
+      "path": "media/pictograms/5978236dd2f9c0f5.svg",
+      "sha256": "5978236dd2f9c0f5de1d11449bc3f194683d076f93e9edb2dd8a1f8a819e3350"
+    },
+    "pen:fork": {
+      "path": "media/pictograms/dedb88bf6ccf4999.svg",
+      "sha256": "dedb88bf6ccf4999d19d059449fc18fad116639442c54e60835d389b4e502f3a"
+    },
+    "pen:fridge": {
+      "path": "media/pictograms/f255913cdb696787.svg",
+      "sha256": "f255913cdb69678735c82add60e0b278bee6a15156bf628f4104143c5afc39f4"
+    },
+    "pen:friend": {
+      "path": "media/pictograms/722b2f3ba1864e5e.svg",
+      "sha256": "722b2f3ba1864e5eeca35b4e4d97b6a26e72b5a2536eff928edff95aa81113f6"
+    },
+    "pen:frog": {
+      "path": "media/pictograms/217e6d82ee3a8be7.svg",
+      "sha256": "217e6d82ee3a8be70b08be7abc8c8567cacfbbe5a34fc3a7551a765f8f3b09a8"
+    },
+    "pen:gift": {
+      "path": "media/pictograms/635f6865f609e977.svg",
+      "sha256": "635f6865f609e977b1edb7a8e40a6805fc13ad4fd11325b271e2c091c9a9168a"
+    },
+    "pen:girl": {
+      "path": "media/pictograms/a9042acdc7872af4.svg",
+      "sha256": "a9042acdc7872af40d5b727cdc5985d93382d44b96737f341222b030d8d27718"
+    },
+    "pen:glass": {
+      "path": "media/pictograms/4fb56914932406b9.svg",
+      "sha256": "4fb56914932406b96cfa9405efdeeaa923af7586f815d69b4d4fb8b5b08ddee1"
+    },
+    "pen:glove": {
+      "path": "media/pictograms/0b44b706f3ddfdc6.svg",
+      "sha256": "0b44b706f3ddfdc69692cb76d84b6365921661045cfd77358334f4d3ab1a5eb5"
+    },
+    "pen:grandfather": {
+      "path": "media/pictograms/82c07f88c1511443.svg",
+      "sha256": "82c07f88c151144316836bd12b8e2d76262d80501e7db92de7287f24f73c93d4"
+    },
+    "pen:grandmother": {
+      "path": "media/pictograms/94f734ea6b11b77b.svg",
+      "sha256": "94f734ea6b11b77b47768bc41244edc3aa2beac17da1af40027e71b4f2db0101"
+    },
+    "pen:grape": {
+      "path": "media/pictograms/59394f3cb5a567ae.svg",
+      "sha256": "59394f3cb5a567ae4cb0e680eac51309626d97e0028ed1d8adf11f9b0db18e5b"
+    },
+    "pen:grass": {
+      "path": "media/pictograms/3fc52ff3f4d61e7a.svg",
+      "sha256": "3fc52ff3f4d61e7a65c90e42d37d434027d20c47b9b570ea6611cc7f26a3edb4"
+    },
+    "pen:guitar": {
+      "path": "media/pictograms/111bcc56aecd57cf.svg",
+      "sha256": "111bcc56aecd57cff2029df2ba19091a879413957087e01253e6a47aa9f22fdb"
+    },
+    "pen:hair": {
+      "path": "media/pictograms/2f7a6ab7c27c846d.svg",
+      "sha256": "2f7a6ab7c27c846d125efc1c6ffb0f9a937ff814d90d1ee1c90c0d890f4afe7a"
+    },
+    "pen:hand": {
+      "path": "media/pictograms/f3363f898073b3e8.svg",
+      "sha256": "f3363f898073b3e8d6d4aefcc4fc18db0d687893541f13141d55f55744ce0a02"
+    },
+    "pen:hat": {
+      "path": "media/pictograms/de2fe2a1632326a9.svg",
+      "sha256": "de2fe2a1632326a9950edc5bf056724b2cc68746038b01e407e9a8b112c5996f"
+    },
+    "pen:head": {
+      "path": "media/pictograms/2e1e32b5dbfbef0e.svg",
+      "sha256": "2e1e32b5dbfbef0ebc1ad61d7bb6a3f144587dd54b06504f8ae3f6ef8ff520bc"
+    },
+    "pen:helicopter": {
+      "path": "media/pictograms/3aed85c19798e47a.svg",
+      "sha256": "3aed85c19798e47a86baf54139f1d35e6c5b697823ce7bdffca8fdf99719ac2a"
+    },
+    "pen:horse": {
+      "path": "media/pictograms/4a3c801620396ef1.svg",
+      "sha256": "4a3c801620396ef181c59b9d11bcd39eb04116ba635ab97ce9d95add9150f16c"
+    },
+    "pen:house": {
+      "path": "media/pictograms/b31801881929f4fd.svg",
+      "sha256": "b31801881929f4fd74c285d66758d5cfc3267487509c6443ce921439fdbf67a9"
+    },
+    "pen:ice cream": {
+      "path": "media/pictograms/5e1ad75f403c7829.svg",
+      "sha256": "5e1ad75f403c782968ca30f09b32ae01bf3557c089a9027d6eafe5bb3efbc8c3"
+    },
+    "pen:jacket": {
+      "path": "media/pictograms/47c33830b7d696d8.svg",
+      "sha256": "47c33830b7d696d8e8d976a9e3aa4a8850f42173e905402d9c064914116745d5"
+    },
+    "pen:jeans": {
+      "path": "media/pictograms/17f5d44128e95bd9.svg",
+      "sha256": "17f5d44128e95bd9260b8dd1a92c0b7d3998b132867da3ba6a6b87cf3c7cfabe"
+    },
+    "pen:juice": {
+      "path": "media/pictograms/faf7816949e5c30e.svg",
+      "sha256": "faf7816949e5c30e35254f722a2f8b758893c45bb499b0fa9215246005028afb"
+    },
+    "pen:key": {
+      "path": "media/pictograms/629f29ca703b38c6.svg",
+      "sha256": "629f29ca703b38c67959265bd4411d1f567c51914bbcb1e7f5d5982d1e7464a8"
+    },
+    "pen:kitchen": {
+      "path": "media/pictograms/a7a6890ad6411fe2.svg",
+      "sha256": "a7a6890ad6411fe2edc2c8608b1bda1bb4bf0faf14f343f18f2ec0634dd75d21"
+    },
+    "pen:kite": {
+      "path": "media/pictograms/ed77c216a0df0b29.svg",
+      "sha256": "ed77c216a0df0b294101f557ad797c7a6b684f6da99138116558dd13a9703718"
+    },
+    "pen:knee": {
+      "path": "media/pictograms/8e4df05754c0d0fd.svg",
+      "sha256": "8e4df05754c0d0fde1781b95ff8595740f0f5dc39f2a7a82340782a1ba99875c"
+    },
+    "pen:knife": {
+      "path": "media/pictograms/ea474cabc2d33cc1.svg",
+      "sha256": "ea474cabc2d33cc16d00ce4454d9d2118c24e587bb1c92e6ccdbb6c6810d186b"
+    },
+    "pen:lamp": {
+      "path": "media/pictograms/97d4139e3c96b7bf.svg",
+      "sha256": "97d4139e3c96b7bf611dca6f5cfc234f4fb060e8e16793d29b644e43d8e923ad"
+    },
+    "pen:leaf": {
+      "path": "media/pictograms/43733cd28441b9b2.svg",
+      "sha256": "43733cd28441b9b26507b8d09dfeac781d494fd0fb1f5735790984a13875b009"
+    },
+    "pen:leg": {
+      "path": "media/pictograms/e66a9229541dcaae.svg",
+      "sha256": "e66a9229541dcaae0f7bb38529cd4b864d924c9e90489830917d042d01d0673c"
+    },
+    "pen:lemon": {
+      "path": "media/pictograms/68f7ac70bfbdc1e2.svg",
+      "sha256": "68f7ac70bfbdc1e22718452cd9e035d93d661f053fddb822206adc415a6c7b9a"
+    },
+    "pen:lion": {
+      "path": "media/pictograms/1dafa9b12ac3cbe8.svg",
+      "sha256": "1dafa9b12ac3cbe820f65c85670ce499ee2f669530d3df442b0e5c64c7c3f15e"
+    },
+    "pen:man": {
+      "path": "media/pictograms/a0bf4de1f0861838.svg",
+      "sha256": "a0bf4de1f0861838bdfd05eb562ed34beb07b3fdd65d5afb1bc4a4eb1dc506e3"
+    },
+    "pen:map": {
+      "path": "media/pictograms/df03a174bb56f326.svg",
+      "sha256": "df03a174bb56f3268b894cc355ecd77fdfe51da09173b92ede0809750ff19308"
+    },
+    "pen:meat": {
+      "path": "media/pictograms/496abe15cf32406e.svg",
+      "sha256": "496abe15cf32406e3640e1329b71bbc8d96980f37089dc1191385adcdf266ef3"
+    },
+    "pen:milk": {
+      "path": "media/pictograms/971b4c8ba50eced6.svg",
+      "sha256": "971b4c8ba50eced6c1010f3352b6502c7fefd021ecb1a4335bea5094b354508a"
+    },
+    "pen:monkey": {
+      "path": "media/pictograms/7af2891b5d7f5074.svg",
+      "sha256": "7af2891b5d7f50745cfbcf1e6d81189deca251b7e84aa6b81814b7807d6ce885"
+    },
+    "pen:moon": {
+      "path": "media/pictograms/fd0f9231ef57ddda.svg",
+      "sha256": "fd0f9231ef57ddda81887a2a7659b1c654263ae7107d174277f991ab6fdfbd31"
+    },
+    "pen:mother": {
+      "path": "media/pictograms/ae09f616f0ec35b2.svg",
+      "sha256": "ae09f616f0ec35b2251b85951e35c4147b812fdcdd1a55fdeca8227be79e6e20"
+    },
+    "pen:motorbike": {
+      "path": "media/pictograms/221775057f22747d.svg",
+      "sha256": "221775057f22747daeeab9fd641f149f31041ee504670a563e5bb3d635c4c6a0"
+    },
+    "pen:mountain": {
+      "path": "media/pictograms/f7495f3d719309ac.svg",
+      "sha256": "f7495f3d719309accac318dbbcc5416d4df4f1b96868a83557ffb81c3830dcd1"
+    },
+    "pen:mouse": {
+      "path": "media/pictograms/9cc88f41692d2aae.svg",
+      "sha256": "9cc88f41692d2aaebf8aebf0006b68cdfde4f74b7962f9eb12d9adcd58c4fae8"
+    },
+    "pen:mouth": {
+      "path": "media/pictograms/f527521e39f3288c.svg",
+      "sha256": "f527521e39f3288c268278d0ebdd6cfd4419a73e843893a37b75fc9cc2ad2e45"
+    },
+    "pen:neck": {
+      "path": "media/pictograms/059617aca1bb6f35.svg",
+      "sha256": "059617aca1bb6f35aa9175825fd0734dfe58151bf3c82bf9ef5973c94b7a0e52"
+    },
+    "pen:nose": {
+      "path": "media/pictograms/e6bf7cee21e7bf4f.svg",
+      "sha256": "e6bf7cee21e7bf4f4ba623a0b711e974fbf49cef967ee2d89d708dc6eb65150c"
+    },
+    "pen:notebook": {
+      "path": "media/pictograms/06b24e756454f522.svg",
+      "sha256": "06b24e756454f5228e27e219c1988b921c35746c815b487ea1a489738a9e22c1"
+    },
+    "pen:orange": {
+      "path": "media/pictograms/ad6c8b822b390920.svg",
+      "sha256": "ad6c8b822b390920ee430ecc299a7259b40c44de404e73411a1edff675f85b7a"
+    },
+    "pen:paper": {
+      "path": "media/pictograms/57672cbe8a5e6402.svg",
+      "sha256": "57672cbe8a5e64027fb5e60fe7144625811f2a90a715b09b9a25fd28253e8246"
+    },
+    "pen:pen": {
+      "path": "media/pictograms/1048c0a236f71330.svg",
+      "sha256": "1048c0a236f713304a13ec3c418025e244517cc2d6183a50e3848699fb6e504e"
+    },
+    "pen:pencil": {
+      "path": "media/pictograms/28f38179f957b3c3.svg",
+      "sha256": "28f38179f957b3c38b9c5762f8e15195ec78a1f82642ce919b2eb05184e3cddc"
+    },
+    "pen:piano": {
+      "path": "media/pictograms/ed9d92a492f0bb6d.svg",
+      "sha256": "ed9d92a492f0bb6d34413a209b2fa4e40075c46562984eef4fccf90118f5a25d"
+    },
+    "pen:pig": {
+      "path": "media/pictograms/ef4c7e5ad208c29c.svg",
+      "sha256": "ef4c7e5ad208c29c8b6d45212995533d540dd71b2b2c8c87457c324ad51ea45a"
+    },
+    "pen:pizza": {
+      "path": "media/pictograms/47ac2460308c22d0.svg",
+      "sha256": "47ac2460308c22d0b1d5be9a74ed4c6899fcb43a99f053091819938ddeed451b"
+    },
+    "pen:plane": {
+      "path": "media/pictograms/2f1216b54d8e329f.svg",
+      "sha256": "2f1216b54d8e329fd4bdf411d314e04e6bcff9b8efe34d7fadab818481c17661"
+    },
+    "pen:plate": {
+      "path": "media/pictograms/0bb57308f28c9523.svg",
+      "sha256": "0bb57308f28c952322fecd603a3fed663f0b49e393463776d3e816984e0091cf"
+    },
+    "pen:potato": {
+      "path": "media/pictograms/28f17ac8456cbb5a.svg",
+      "sha256": "28f17ac8456cbb5a1e57934237f2b0fda12167bdab4051bdb134eeb4e1ec0f6e"
+    },
+    "pen:puzzle": {
+      "path": "media/pictograms/f910f74a99c16ab1.svg",
+      "sha256": "f910f74a99c16ab14ebfe03358a037f6017846792502640563017ce7c87c4da1"
+    },
+    "pen:rabbit": {
+      "path": "media/pictograms/f0e2e9835d2a5049.svg",
+      "sha256": "f0e2e9835d2a50494f8401aa0fd06a5f1c861ce4f139dc24176c5a1735106917"
+    },
+    "pen:rain": {
+      "path": "media/pictograms/29b071de27049811.svg",
+      "sha256": "29b071de2704981153824c836f199a6918e86bb48090f2acaec669095df97489"
+    },
+    "pen:rainbow": {
+      "path": "media/pictograms/2f04c5f83ca13231.svg",
+      "sha256": "2f04c5f83ca1323100f90315ea67d4d1df2848362bedb6e7084ab9791c433eba"
+    },
+    "pen:rice": {
+      "path": "media/pictograms/b98640e6b8c1b2cf.svg",
+      "sha256": "b98640e6b8c1b2cf74935fba553dbae61df272726978fcc2cb0b4eb20179fcac"
+    },
+    "pen:river": {
+      "path": "media/pictograms/97aea1b6701c09c2.svg",
+      "sha256": "97aea1b6701c09c21b8187159588549550a9522bd25468b35a1707917688825b"
+    },
+    "pen:robot": {
+      "path": "media/pictograms/895f14cbf9fd04d0.svg",
+      "sha256": "895f14cbf9fd04d0b391eb78b7b9d6fa8371ebbd04c236ab8cbfa3f220ab9c6c"
+    },
+    "pen:rocket": {
+      "path": "media/pictograms/832ccc1409e8b132.svg",
+      "sha256": "832ccc1409e8b132462147073ee0d2c85eda48e64c648b44a064ecd26fc3a166"
+    },
+    "pen:ruler": {
+      "path": "media/pictograms/480b891105a888cb.svg",
+      "sha256": "480b891105a888cb85f9a66a3dae8166b5b72254b4858c1a95bcb73dd0c13e98"
+    },
+    "pen:salad": {
+      "path": "media/pictograms/ed7af27045c89ecb.svg",
+      "sha256": "ed7af27045c89ecb35c32e0f06d0a900ca31e38fdc541275fd6cf179200c7e4a"
+    },
+    "pen:sandwich": {
+      "path": "media/pictograms/b876287e86698daa.svg",
+      "sha256": "b876287e86698daac02904ca941bc912fe224068c670acc2fd8aa630375eaa09"
+    },
+    "pen:sausage": {
+      "path": "media/pictograms/7fb131a8872b6e34.svg",
+      "sha256": "7fb131a8872b6e34b67c1543520861f1391228630e9a3ec3cd4da5465a4d8f5e"
+    },
+    "pen:scarf": {
+      "path": "media/pictograms/e8fc4d6153fb1b92.svg",
+      "sha256": "e8fc4d6153fb1b925b92e18e753b3d9c709df23306ec50e6268a296d670f8634"
+    },
+    "pen:school": {
+      "path": "media/pictograms/5b5ae44cd39c4088.svg",
+      "sha256": "5b5ae44cd39c40882faabc466b5c2e9b46f60ad4a330b43f5b5fa9043efa362b"
+    },
+    "pen:scissors": {
+      "path": "media/pictograms/f380b400cf1b9b8e.svg",
+      "sha256": "f380b400cf1b9b8ee89f6e656af73e83796c0bb46daa3784fb170434b3236a16"
+    },
+    "pen:sea": {
+      "path": "media/pictograms/e91c48647e185783.svg",
+      "sha256": "e91c48647e185783008a4c3ecbd52feae078b43fdae6eb47ecf788cfa1c2db89"
+    },
+    "pen:sheep": {
+      "path": "media/pictograms/993187e89f027adc.svg",
+      "sha256": "993187e89f027adc08b5c1ae09baef07a9157dae6e1d519787d5b671ec0080dc"
+    },
+    "pen:ship": {
+      "path": "media/pictograms/3b294877041ece0e.svg",
+      "sha256": "3b294877041ece0e4524b59106bcb094a671edf2a4a2e9f483afec1b022f1be3"
+    },
+    "pen:shirt": {
+      "path": "media/pictograms/a23361efda066856.svg",
+      "sha256": "a23361efda066856fc5f3e09f71742b8bfa0958e0b806b512b6cfffcde6f9cb7"
+    },
+    "pen:shoe": {
+      "path": "media/pictograms/793ad11a2f7eb350.svg",
+      "sha256": "793ad11a2f7eb35066e4193ebb7a0a5af12491cce36b9832de7275cb9b2eeb9d"
+    },
+    "pen:shower": {
+      "path": "media/pictograms/7aa8633569f88bb9.svg",
+      "sha256": "7aa8633569f88bb9c0491f8f00c9236f09295d62e3b1dba9c18398fbf3a88456"
+    },
+    "pen:sister": {
+      "path": "media/pictograms/f15a3b841a52d1a6.svg",
+      "sha256": "f15a3b841a52d1a6e249136529d5aa2550976e39309515d94eb10fe54550beed"
+    },
+    "pen:skirt": {
+      "path": "media/pictograms/affd715dde5867ce.svg",
+      "sha256": "affd715dde5867ce3b9a146c3cfa3fc0573ec0fddd45ea3362dee825f990d4ee"
+    },
+    "pen:snake": {
+      "path": "media/pictograms/74763a12993a0012.svg",
+      "sha256": "74763a12993a0012542c69976e285fcc650979ed039dc9845fb204fdf4a31099"
+    },
+    "pen:snow": {
+      "path": "media/pictograms/08d875bcb8185d17.svg",
+      "sha256": "08d875bcb8185d17f214185e6ef94a90aec1ac4dbf157d2e7c44941d38ddf8b8"
+    },
+    "pen:sock": {
+      "path": "media/pictograms/5bd194959e8a1663.svg",
+      "sha256": "5bd194959e8a1663a7b4f2ac41558757600125985fe471291b0393cfa8300fcc"
+    },
+    "pen:sofa": {
+      "path": "media/pictograms/32f5efd8eb27d207.svg",
+      "sha256": "32f5efd8eb27d20760121301ca9b09b008bb296ba9212500208a4e42fee418ea"
+    },
+    "pen:soup": {
+      "path": "media/pictograms/f1991abb6abdf852.svg",
+      "sha256": "f1991abb6abdf852474ab28862052368c38e52de100980a63be502c101bd0f8f"
+    },
+    "pen:spider": {
+      "path": "media/pictograms/68f854be7230d24d.svg",
+      "sha256": "68f854be7230d24d5c9473d756ef8d3fc5dd1813277c7420393fda467c1c83eb"
+    },
+    "pen:spoon": {
+      "path": "media/pictograms/ed2c68e15b1d863d.svg",
+      "sha256": "ed2c68e15b1d863dc809ff5a2d7027438088c0f679cd5f451502bab29ed6621c"
+    },
+    "pen:star": {
+      "path": "media/pictograms/8c0b1ecc06c35d4f.svg",
+      "sha256": "8c0b1ecc06c35d4ff0345734777c3caa146c579585ff45b7b350e826cca14404"
+    },
+    "pen:station": {
+      "path": "media/pictograms/e24245b5997834b0.svg",
+      "sha256": "e24245b5997834b06ed6d5d7694a55bf931b5dfb6d9df215942436cb6310427c"
+    },
+    "pen:strawberry": {
+      "path": "media/pictograms/309ce9c9cb8027bc.svg",
+      "sha256": "309ce9c9cb8027bca9bcc29934f3f6c5ea8251d3519c10383945efb31576ad70"
+    },
+    "pen:student": {
+      "path": "media/pictograms/834ccd8650d5971b.svg",
+      "sha256": "834ccd8650d5971bb6e4133e99440b83574b7a034d0b99f9b38a7c2af9e4599f"
+    },
+    "pen:sun": {
+      "path": "media/pictograms/9cf81f0bde0011e8.svg",
+      "sha256": "9cf81f0bde0011e840b75b5779bd0d1b0154bdadd0139a24088d4d5d92dc45e3"
+    },
+    "pen:sweater": {
+      "path": "media/pictograms/ffec43451cd6b355.svg",
+      "sha256": "ffec43451cd6b355dbe35c08e006d161023bcb50072cde29ff58760ec4dc94d2"
+    },
+    "pen:sweet": {
+      "path": "media/pictograms/900d0f7a25d75fc6.svg",
+      "sha256": "900d0f7a25d75fc6b8ebdcbe04f930d1c55b2f93eaa771cee9e22fcfdf4ae922"
+    },
+    "pen:table": {
+      "path": "media/pictograms/488e41686d513a3a.svg",
+      "sha256": "488e41686d513a3a1ee45a33c8f6f68b9c8abe9d6b4a7dc9682525512cbd6451"
+    },
+    "pen:taxi": {
+      "path": "media/pictograms/48e6df17d04701c1.svg",
+      "sha256": "48e6df17d04701c1781eec7ddfe1feee5a913a07397e2134402c70677e5889c7"
+    },
+    "pen:tea": {
+      "path": "media/pictograms/362524be4a593ed9.svg",
+      "sha256": "362524be4a593ed9c943e9f2246c158b1b5644c1c52ae370c34a4abd07339ec4"
+    },
+    "pen:teacher": {
+      "path": "media/pictograms/4f72c87e326d15ac.svg",
+      "sha256": "4f72c87e326d15ac6ec63721d4bf3e5779e37d53a2eb92a159a2910dae807092"
+    },
+    "pen:tennis": {
+      "path": "media/pictograms/849b3cea33cd28d1.svg",
+      "sha256": "849b3cea33cd28d1744c2caef3b10c876e2dfdab1fc535308408c1bbfc709be5"
+    },
+    "pen:tiger": {
+      "path": "media/pictograms/cbbf3e52a20078ec.svg",
+      "sha256": "cbbf3e52a20078ece53399e5eb2fffccf4e873ab20e31d0ae617f6fe6e888353"
+    },
+    "pen:toilet": {
+      "path": "media/pictograms/03d23d57a0839cc6.svg",
+      "sha256": "03d23d57a0839cc63aaea27b4776a406156ba917cc1d21c55f4760a2b9ab2fd2"
+    },
+    "pen:tomato": {
+      "path": "media/pictograms/13ab3fb14070b6d0.svg",
+      "sha256": "13ab3fb14070b6d0e6a20ceb1b68ba21458a1e66946de7922ee1f3b6220f521c"
+    },
+    "pen:tooth": {
+      "path": "media/pictograms/0019c169afe61989.svg",
+      "sha256": "0019c169afe61989ddcd9718daf4d7c9bf74e7a919086ddb7acaffdc731af612"
+    },
+    "pen:toy": {
+      "path": "media/pictograms/fe3ed3801b7df3ab.svg",
+      "sha256": "fe3ed3801b7df3abdbcceecb678e241b3fde28fcbae5f1bf48d7bc7d9a2875eb"
+    },
+    "pen:train": {
+      "path": "media/pictograms/87604d5db9c574d3.svg",
+      "sha256": "87604d5db9c574d3ea5cd33bfdba2a15ee26cfc309f470a58afcf3812471c89d"
+    },
+    "pen:tree": {
+      "path": "media/pictograms/78a377c3d6c9bdfc.svg",
+      "sha256": "78a377c3d6c9bdfcd3b8b937130204f6853713fea1b549527a10a4d848c4334c"
+    },
+    "pen:truck": {
+      "path": "media/pictograms/6e0097517ad1ea41.svg",
+      "sha256": "6e0097517ad1ea414a888ffb6d34b34703de0ec278d9a44b83a93ee9c34faaf3"
+    },
+    "pen:van": {
+      "path": "media/pictograms/cae8f795bc2ff3bd.svg",
+      "sha256": "cae8f795bc2ff3bdd3bb52be54fb754a1c731a60dd280f45f487d13cc2a9b387"
+    },
+    "pen:water": {
+      "path": "media/pictograms/c8ef4a84b2bec4f2.svg",
+      "sha256": "c8ef4a84b2bec4f27194a21443bc0aa609a5a6820df1a2b511442758ed8effcf"
+    },
+    "pen:wind": {
+      "path": "media/pictograms/f1b945c5e7296955.svg",
+      "sha256": "f1b945c5e72969557f3d7f70200508c84f97e74bdaebb7b495711d8b39749f4a"
+    },
+    "pen:window": {
+      "path": "media/pictograms/ec1da66f87847e1d.svg",
+      "sha256": "ec1da66f87847e1d9e80a287b63aa856e3a9197e7e1e0d99ae523c797e7906ce"
+    },
+    "pen:woman": {
+      "path": "media/pictograms/4621529458fe4a94.svg",
+      "sha256": "4621529458fe4a9467e490cf2455d8746850e069aba735fc188a5d8bfbe19907"
+    }
+  },
+  "matches": [
+    {
+      "key": "ew:stage1-pilot-batch-001:cat.noun.animal",
+      "status": "proposed",
+      "primary": "pen:cat",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:cat",
+          "via": "pen",
+          "query": "cat"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:dog.noun.animal",
+      "status": "proposed",
+      "primary": "pen:dog",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:dog",
+          "via": "pen",
+          "query": "dog"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:rabbit.noun.animal",
+      "status": "proposed",
+      "primary": "pen:rabbit",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:rabbit",
+          "via": "pen",
+          "query": "rabbit"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:mouse.noun.animal",
+      "status": "proposed",
+      "primary": "pen:mouse",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:mouse",
+          "via": "pen",
+          "query": "mouse"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:fish.noun.animal",
+      "status": "proposed",
+      "primary": "pen:fish",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:fish",
+          "via": "pen",
+          "query": "fish"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:horse.noun.animal",
+      "status": "proposed",
+      "primary": "pen:horse",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:horse",
+          "via": "pen",
+          "query": "horse"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:pig.noun.animal",
+      "status": "proposed",
+      "primary": "pen:pig",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:pig",
+          "via": "pen",
+          "query": "pig"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:cow.noun.animal",
+      "status": "proposed",
+      "primary": "pen:cow",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:cow",
+          "via": "pen",
+          "query": "cow"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:sheep.noun.animal",
+      "status": "proposed",
+      "primary": "pen:sheep",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:sheep",
+          "via": "pen",
+          "query": "sheep"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:bird.noun.animal",
+      "status": "proposed",
+      "primary": "pen:bird",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:bird",
+          "via": "pen",
+          "query": "bird"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:duck.noun.animal",
+      "status": "proposed",
+      "primary": "pen:duck",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:duck",
+          "via": "pen",
+          "query": "duck"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:chicken.noun.animal",
+      "status": "proposed",
+      "primary": "pen:chicken",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:chicken",
+          "via": "pen",
+          "query": "chicken"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:frog.noun.animal",
+      "status": "proposed",
+      "primary": "pen:frog",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:frog",
+          "via": "pen",
+          "query": "frog"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:lion.noun.animal",
+      "status": "proposed",
+      "primary": "pen:lion",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:lion",
+          "via": "pen",
+          "query": "lion"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:tiger.noun.animal",
+      "status": "proposed",
+      "primary": "pen:tiger",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:tiger",
+          "via": "pen",
+          "query": "tiger"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:bear.noun.animal",
+      "status": "proposed",
+      "primary": "pen:bear",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:bear",
+          "via": "pen",
+          "query": "bear"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:monkey.noun.animal",
+      "status": "proposed",
+      "primary": "pen:monkey",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:monkey",
+          "via": "pen",
+          "query": "monkey"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:elephant.noun.animal",
+      "status": "proposed",
+      "primary": "pen:elephant",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:elephant",
+          "via": "pen",
+          "query": "elephant"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:snake.noun.animal",
+      "status": "proposed",
+      "primary": "pen:snake",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:snake",
+          "via": "pen",
+          "query": "snake"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:spider.noun.animal",
+      "status": "proposed",
+      "primary": "pen:spider",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:spider",
+          "via": "pen",
+          "query": "spider"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:bee.noun.insect",
+      "status": "proposed",
+      "primary": "pen:bee",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:bee",
+          "via": "pen",
+          "query": "bee"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:butterfly.noun.insect",
+      "status": "proposed",
+      "primary": "pen:butterfly",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:butterfly",
+          "via": "pen",
+          "query": "butterfly"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:apple.noun.fruit",
+      "status": "proposed",
+      "primary": "pen:apple",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:apple",
+          "via": "pen",
+          "query": "apple"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:banana.noun.fruit",
+      "status": "proposed",
+      "primary": "pen:banana",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:banana",
+          "via": "pen",
+          "query": "banana"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:orange.noun.fruit",
+      "status": "proposed",
+      "primary": "pen:orange",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:orange",
+          "via": "pen",
+          "query": "orange"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:grape.noun.fruit",
+      "status": "proposed",
+      "primary": "pen:grape",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:grape",
+          "via": "pen",
+          "query": "grape"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:lemon.noun.fruit",
+      "status": "proposed",
+      "primary": "pen:lemon",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:lemon",
+          "via": "pen",
+          "query": "lemon"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:strawberry.noun.fruit",
+      "status": "proposed",
+      "primary": "pen:strawberry",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:strawberry",
+          "via": "pen",
+          "query": "strawberry"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:tomato.noun.vegetable",
+      "status": "proposed",
+      "primary": "pen:tomato",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:tomato",
+          "via": "pen",
+          "query": "tomato"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:potato.noun.vegetable",
+      "status": "proposed",
+      "primary": "pen:potato",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:potato",
+          "via": "pen",
+          "query": "potato"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:carrot.noun.vegetable",
+      "status": "proposed",
+      "primary": "pen:carrot",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:carrot",
+          "via": "pen",
+          "query": "carrot"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:bread.noun.food",
+      "status": "proposed",
+      "primary": "pen:bread",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:bread",
+          "via": "pen",
+          "query": "bread"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:cheese.noun.food",
+      "status": "proposed",
+      "primary": "pen:cheese",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:cheese",
+          "via": "pen",
+          "query": "cheese"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:egg.noun.food",
+      "status": "proposed",
+      "primary": "pen:egg",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:egg",
+          "via": "pen",
+          "query": "egg"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:cake.noun.food",
+      "status": "proposed",
+      "primary": "pen:cake",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:cake",
+          "via": "pen",
+          "query": "cake"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:biscuit.noun.food",
+      "status": "proposed",
+      "primary": "pen:biscuit",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:biscuit",
+          "via": "pen",
+          "query": "biscuit"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:sweet.noun.food",
+      "status": "proposed",
+      "primary": "pen:sweet",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:sweet",
+          "via": "pen",
+          "query": "sweet"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:chocolate.noun.food",
+      "status": "proposed",
+      "primary": "pen:chocolate",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:chocolate",
+          "via": "pen",
+          "query": "chocolate"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:ice_cream.noun.food",
+      "status": "proposed",
+      "primary": "pen:ice cream",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:ice cream",
+          "via": "pen",
+          "query": "ice cream"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:pizza.noun.food",
+      "status": "proposed",
+      "primary": "pen:pizza",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:pizza",
+          "via": "pen",
+          "query": "pizza"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:burger.noun.food",
+      "status": "proposed",
+      "primary": "pen:burger",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:burger",
+          "via": "pen",
+          "query": "burger"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:sandwich.noun.food",
+      "status": "proposed",
+      "primary": "pen:sandwich",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:sandwich",
+          "via": "pen",
+          "query": "sandwich"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:soup.noun.food",
+      "status": "proposed",
+      "primary": "pen:soup",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:soup",
+          "via": "pen",
+          "query": "soup"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:salad.noun.food",
+      "status": "proposed",
+      "primary": "pen:salad",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:salad",
+          "via": "pen",
+          "query": "salad"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:rice.noun.food",
+      "status": "proposed",
+      "primary": "pen:rice",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:rice",
+          "via": "pen",
+          "query": "rice"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:meat.noun.food",
+      "status": "proposed",
+      "primary": "pen:meat",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:meat",
+          "via": "pen",
+          "query": "meat"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:sausage.noun.food",
+      "status": "proposed",
+      "primary": "pen:sausage",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:sausage",
+          "via": "pen",
+          "query": "sausage"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:milk.noun.drink",
+      "status": "proposed",
+      "primary": "pen:milk",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:milk",
+          "via": "pen",
+          "query": "milk"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:water.noun.drink",
+      "status": "proposed",
+      "primary": "pen:water",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:water",
+          "via": "pen",
+          "query": "water"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:juice.noun.drink",
+      "status": "proposed",
+      "primary": "pen:juice",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:juice",
+          "via": "pen",
+          "query": "juice"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:tea.noun.drink",
+      "status": "proposed",
+      "primary": "pen:tea",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:tea",
+          "via": "pen",
+          "query": "tea"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:coffee.noun.drink",
+      "status": "proposed",
+      "primary": "pen:coffee",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:coffee",
+          "via": "pen",
+          "query": "coffee"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:shirt.noun.clothing",
+      "status": "proposed",
+      "primary": "pen:shirt",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:shirt",
+          "via": "pen",
+          "query": "shirt"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:t_shirt.noun.clothing",
+      "status": "proposed",
+      "primary": "pen:T-shirt",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:T-shirt",
+          "via": "pen",
+          "query": "T-shirt"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:sweater.noun.clothing",
+      "status": "proposed",
+      "primary": "pen:sweater",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:sweater",
+          "via": "pen",
+          "query": "sweater"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:jacket.noun.clothing",
+      "status": "proposed",
+      "primary": "pen:jacket",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:jacket",
+          "via": "pen",
+          "query": "jacket"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:coat.noun.clothing",
+      "status": "proposed",
+      "primary": "pen:coat",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:coat",
+          "via": "pen",
+          "query": "coat"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:dress.noun.clothing",
+      "status": "proposed",
+      "primary": "pen:dress",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:dress",
+          "via": "pen",
+          "query": "dress"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:skirt.noun.clothing",
+      "status": "proposed",
+      "primary": "pen:skirt",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:skirt",
+          "via": "pen",
+          "query": "skirt"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:jeans.noun.clothing",
+      "status": "proposed",
+      "primary": "pen:jeans",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:jeans",
+          "via": "pen",
+          "query": "jeans"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:hat.noun.clothing",
+      "status": "proposed",
+      "primary": "pen:hat",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:hat",
+          "via": "pen",
+          "query": "hat"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:cap.noun.clothing",
+      "status": "proposed",
+      "primary": "pen:cap",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:cap",
+          "via": "pen",
+          "query": "cap"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:scarf.noun.clothing",
+      "status": "proposed",
+      "primary": "pen:scarf",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:scarf",
+          "via": "pen",
+          "query": "scarf"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:glove.noun.clothing",
+      "status": "proposed",
+      "primary": "pen:glove",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:glove",
+          "via": "pen",
+          "query": "glove"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:shoe.noun.clothing",
+      "status": "proposed",
+      "primary": "pen:shoe",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:shoe",
+          "via": "pen",
+          "query": "shoe"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:boot.noun.clothing",
+      "status": "proposed",
+      "primary": "pen:boot",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:boot",
+          "via": "pen",
+          "query": "boot"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:sock.noun.clothing",
+      "status": "proposed",
+      "primary": "pen:sock",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:sock",
+          "via": "pen",
+          "query": "sock"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:head.noun.body_part",
+      "status": "proposed",
+      "primary": "pen:head",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:head",
+          "via": "pen",
+          "query": "head"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:face.noun.body_part",
+      "status": "proposed",
+      "primary": "pen:face",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:face",
+          "via": "pen",
+          "query": "face"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:hair.noun.body_part",
+      "status": "proposed",
+      "primary": "pen:hair",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:hair",
+          "via": "pen",
+          "query": "hair"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:eye.noun.body_part",
+      "status": "proposed",
+      "primary": "pen:eye",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:eye",
+          "via": "pen",
+          "query": "eye"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:ear.noun.body_part",
+      "status": "proposed",
+      "primary": "pen:ear",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:ear",
+          "via": "pen",
+          "query": "ear"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:nose.noun.body_part",
+      "status": "proposed",
+      "primary": "pen:nose",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:nose",
+          "via": "pen",
+          "query": "nose"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:mouth.noun.body_part",
+      "status": "proposed",
+      "primary": "pen:mouth",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:mouth",
+          "via": "pen",
+          "query": "mouth"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:tooth.noun.body_part",
+      "status": "proposed",
+      "primary": "pen:tooth",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:tooth",
+          "via": "pen",
+          "query": "tooth"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:neck.noun.body_part",
+      "status": "proposed",
+      "primary": "pen:neck",
+      "confidence": "medium",
+      "candidates": [
+        {
+          "icon": "pen:neck",
+          "via": "pen",
+          "query": "neck"
+        }
+      ],
+      "flags": [
+        "scene"
+      ]
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:hand.noun.body_part",
+      "status": "proposed",
+      "primary": "pen:hand",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:hand",
+          "via": "pen",
+          "query": "hand"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:arm.noun.body_part",
+      "status": "proposed",
+      "primary": "pen:arm",
+      "confidence": "medium",
+      "candidates": [
+        {
+          "icon": "pen:arm",
+          "via": "pen",
+          "query": "arm"
+        }
+      ],
+      "flags": [
+        "scene"
+      ]
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:finger.noun.body_part",
+      "status": "proposed",
+      "primary": "pen:finger",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:finger",
+          "via": "pen",
+          "query": "finger"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:leg.noun.body_part",
+      "status": "proposed",
+      "primary": "pen:leg",
+      "confidence": "medium",
+      "candidates": [
+        {
+          "icon": "pen:leg",
+          "via": "pen",
+          "query": "leg"
+        }
+      ],
+      "flags": [
+        "scene"
+      ]
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:foot.noun.body_part",
+      "status": "proposed",
+      "primary": "pen:foot",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:foot",
+          "via": "pen",
+          "query": "foot"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:knee.noun.body_part",
+      "status": "proposed",
+      "primary": "pen:knee",
+      "confidence": "medium",
+      "candidates": [
+        {
+          "icon": "pen:knee",
+          "via": "pen",
+          "query": "knee"
+        }
+      ],
+      "flags": [
+        "scene"
+      ]
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:house.noun.building",
+      "status": "proposed",
+      "primary": "pen:house",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:house",
+          "via": "pen",
+          "query": "house"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:door.noun.object",
+      "status": "proposed",
+      "primary": "pen:door",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:door",
+          "via": "pen",
+          "query": "door"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:window.noun.object",
+      "status": "proposed",
+      "primary": "pen:window",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:window",
+          "via": "pen",
+          "query": "window"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:kitchen.noun.room",
+      "status": "proposed",
+      "primary": "pen:kitchen",
+      "confidence": "medium",
+      "candidates": [
+        {
+          "icon": "pen:kitchen",
+          "via": "pen",
+          "query": "kitchen"
+        }
+      ],
+      "flags": [
+        "scene"
+      ]
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:bedroom.noun.room",
+      "status": "proposed",
+      "primary": "pen:bedroom",
+      "confidence": "medium",
+      "candidates": [
+        {
+          "icon": "pen:bedroom",
+          "via": "pen",
+          "query": "bedroom"
+        }
+      ],
+      "flags": [
+        "scene"
+      ]
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:bed.noun.furniture",
+      "status": "proposed",
+      "primary": "pen:bed",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:bed",
+          "via": "pen",
+          "query": "bed"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:chair.noun.furniture",
+      "status": "proposed",
+      "primary": "pen:chair",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:chair",
+          "via": "pen",
+          "query": "chair"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:table.noun.furniture",
+      "status": "proposed",
+      "primary": "pen:table",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:table",
+          "via": "pen",
+          "query": "table"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:sofa.noun.furniture",
+      "status": "proposed",
+      "primary": "pen:sofa",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:sofa",
+          "via": "pen",
+          "query": "sofa"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:lamp.noun.object",
+      "status": "proposed",
+      "primary": "pen:lamp",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:lamp",
+          "via": "pen",
+          "query": "lamp"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:clock.noun.object",
+      "status": "proposed",
+      "primary": "pen:clock",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:clock",
+          "via": "pen",
+          "query": "clock"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:key.noun.object",
+      "status": "proposed",
+      "primary": "pen:key",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:key",
+          "via": "pen",
+          "query": "key"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:tv.noun.object",
+      "status": "proposed",
+      "primary": "pen:TV",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:TV",
+          "via": "pen",
+          "query": "TV"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:fridge.noun.object",
+      "status": "proposed",
+      "primary": "pen:fridge",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:fridge",
+          "via": "pen",
+          "query": "fridge"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:bath.noun.object",
+      "status": "proposed",
+      "primary": "pen:bath",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:bath",
+          "via": "pen",
+          "query": "bath"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:shower.noun.object",
+      "status": "proposed",
+      "primary": "pen:shower",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:shower",
+          "via": "pen",
+          "query": "shower"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:toilet.noun.object",
+      "status": "proposed",
+      "primary": "pen:toilet",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:toilet",
+          "via": "pen",
+          "query": "toilet"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:cup.noun.tableware",
+      "status": "proposed",
+      "primary": "pen:cup",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:cup",
+          "via": "pen",
+          "query": "cup"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:glass.noun.tableware",
+      "status": "proposed",
+      "primary": "pen:glass",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:glass",
+          "via": "pen",
+          "query": "glass"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:bottle.noun.tableware",
+      "status": "proposed",
+      "primary": "pen:bottle",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:bottle",
+          "via": "pen",
+          "query": "bottle"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:bowl.noun.tableware",
+      "status": "proposed",
+      "primary": "pen:bowl",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:bowl",
+          "via": "pen",
+          "query": "bowl"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:plate.noun.tableware",
+      "status": "proposed",
+      "primary": "pen:plate",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:plate",
+          "via": "pen",
+          "query": "plate"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:spoon.noun.cutlery",
+      "status": "proposed",
+      "primary": "pen:spoon",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:spoon",
+          "via": "pen",
+          "query": "spoon"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:fork.noun.cutlery",
+      "status": "proposed",
+      "primary": "pen:fork",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:fork",
+          "via": "pen",
+          "query": "fork"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:knife.noun.cutlery",
+      "status": "proposed",
+      "primary": "pen:knife",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:knife",
+          "via": "pen",
+          "query": "knife"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:book.noun.object",
+      "status": "proposed",
+      "primary": "pen:book",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:book",
+          "via": "pen",
+          "query": "book"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:notebook.noun.object",
+      "status": "proposed",
+      "primary": "pen:notebook",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:notebook",
+          "via": "pen",
+          "query": "notebook"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:paper.noun.material",
+      "status": "proposed",
+      "primary": "pen:paper",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:paper",
+          "via": "pen",
+          "query": "paper"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:map.noun.object",
+      "status": "proposed",
+      "primary": "pen:map",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:map",
+          "via": "pen",
+          "query": "map"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:pen.noun.object",
+      "status": "proposed",
+      "primary": "pen:pen",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:pen",
+          "via": "pen",
+          "query": "pen"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:pencil.noun.object",
+      "status": "proposed",
+      "primary": "pen:pencil",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:pencil",
+          "via": "pen",
+          "query": "pencil"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:ruler.noun.object",
+      "status": "proposed",
+      "primary": "pen:ruler",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:ruler",
+          "via": "pen",
+          "query": "ruler"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:scissors.noun.object",
+      "status": "proposed",
+      "primary": "pen:scissors",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:scissors",
+          "via": "pen",
+          "query": "scissors"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:bag.noun.object",
+      "status": "proposed",
+      "primary": "pen:bag",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:bag",
+          "via": "pen",
+          "query": "bag"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:desk.noun.furniture",
+      "status": "proposed",
+      "primary": "pen:desk",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:desk",
+          "via": "pen",
+          "query": "desk"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:board.noun.classroom",
+      "status": "proposed",
+      "primary": "pen:board",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:board",
+          "via": "pen",
+          "query": "board"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:computer.noun.object",
+      "status": "proposed",
+      "primary": "pen:computer",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:computer",
+          "via": "pen",
+          "query": "computer"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:school.noun.place",
+      "status": "proposed",
+      "primary": "pen:school",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:school",
+          "via": "pen",
+          "query": "school"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:teacher.noun.person",
+      "status": "proposed",
+      "primary": "pen:teacher",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:teacher",
+          "via": "pen",
+          "query": "teacher"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:student.noun.person",
+      "status": "proposed",
+      "primary": "pen:student",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:student",
+          "via": "pen",
+          "query": "student"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:sun.noun.sky",
+      "status": "proposed",
+      "primary": "pen:sun",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:sun",
+          "via": "pen",
+          "query": "sun"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:moon.noun.sky",
+      "status": "proposed",
+      "primary": "pen:moon",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:moon",
+          "via": "pen",
+          "query": "moon"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:star.noun.sky",
+      "status": "proposed",
+      "primary": "pen:star",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:star",
+          "via": "pen",
+          "query": "star"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:cloud.noun.sky",
+      "status": "proposed",
+      "primary": "pen:cloud",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:cloud",
+          "via": "pen",
+          "query": "cloud"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:rainbow.noun.sky",
+      "status": "proposed",
+      "primary": "pen:rainbow",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:rainbow",
+          "via": "pen",
+          "query": "rainbow"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:rain.noun.weather",
+      "status": "proposed",
+      "primary": "pen:rain",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:rain",
+          "via": "pen",
+          "query": "rain"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:snow.noun.weather",
+      "status": "proposed",
+      "primary": "pen:snow",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:snow",
+          "via": "pen",
+          "query": "snow"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:wind.noun.weather",
+      "status": "proposed",
+      "primary": "pen:wind",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:wind",
+          "via": "pen",
+          "query": "wind"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:tree.noun.plant",
+      "status": "proposed",
+      "primary": "pen:tree",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:tree",
+          "via": "pen",
+          "query": "tree"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:flower.noun.plant",
+      "status": "proposed",
+      "primary": "pen:flower",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:flower",
+          "via": "pen",
+          "query": "flower"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:leaf.noun.plant",
+      "status": "proposed",
+      "primary": "pen:leaf",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:leaf",
+          "via": "pen",
+          "query": "leaf"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:grass.noun.plant",
+      "status": "proposed",
+      "primary": "pen:grass",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:grass",
+          "via": "pen",
+          "query": "grass"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:mountain.noun.landscape",
+      "status": "proposed",
+      "primary": "pen:mountain",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:mountain",
+          "via": "pen",
+          "query": "mountain"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:river.noun.landscape",
+      "status": "proposed",
+      "primary": "pen:river",
+      "confidence": "medium",
+      "candidates": [
+        {
+          "icon": "pen:river",
+          "via": "pen",
+          "query": "river"
+        }
+      ],
+      "flags": [
+        "scene"
+      ]
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:sea.noun.landscape",
+      "status": "proposed",
+      "primary": "pen:sea",
+      "confidence": "medium",
+      "candidates": [
+        {
+          "icon": "pen:sea",
+          "via": "pen",
+          "query": "sea"
+        }
+      ],
+      "flags": [
+        "scene"
+      ]
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:beach.noun.landscape",
+      "status": "proposed",
+      "primary": "pen:beach",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:beach",
+          "via": "pen",
+          "query": "beach"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:fire.noun.nature",
+      "status": "proposed",
+      "primary": "pen:fire",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:fire",
+          "via": "pen",
+          "query": "fire"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:car.noun.vehicle",
+      "status": "proposed",
+      "primary": "pen:car",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:car",
+          "via": "pen",
+          "query": "car"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:bus.noun.vehicle",
+      "status": "proposed",
+      "primary": "pen:bus",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:bus",
+          "via": "pen",
+          "query": "bus"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:taxi.noun.vehicle",
+      "status": "proposed",
+      "primary": "pen:taxi",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:taxi",
+          "via": "pen",
+          "query": "taxi"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:truck.noun.vehicle",
+      "status": "proposed",
+      "primary": "pen:truck",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:truck",
+          "via": "pen",
+          "query": "truck"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:van.noun.vehicle",
+      "status": "proposed",
+      "primary": "pen:van",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:van",
+          "via": "pen",
+          "query": "van"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:bike.noun.vehicle",
+      "status": "proposed",
+      "primary": "pen:bike",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:bike",
+          "via": "pen",
+          "query": "bike"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:motorbike.noun.vehicle",
+      "status": "proposed",
+      "primary": "pen:motorbike",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:motorbike",
+          "via": "pen",
+          "query": "motorbike"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:train.noun.vehicle",
+      "status": "proposed",
+      "primary": "pen:train",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:train",
+          "via": "pen",
+          "query": "train"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:station.noun.place",
+      "status": "proposed",
+      "primary": "pen:station",
+      "confidence": "medium",
+      "candidates": [
+        {
+          "icon": "pen:station",
+          "via": "pen",
+          "query": "station"
+        }
+      ],
+      "flags": [
+        "scene"
+      ]
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:plane.noun.vehicle",
+      "status": "proposed",
+      "primary": "pen:plane",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:plane",
+          "via": "pen",
+          "query": "plane"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:helicopter.noun.vehicle",
+      "status": "proposed",
+      "primary": "pen:helicopter",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:helicopter",
+          "via": "pen",
+          "query": "helicopter"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:rocket.noun.vehicle",
+      "status": "proposed",
+      "primary": "pen:rocket",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:rocket",
+          "via": "pen",
+          "query": "rocket"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:airport.noun.place",
+      "status": "proposed",
+      "primary": "pen:airport",
+      "confidence": "medium",
+      "candidates": [
+        {
+          "icon": "pen:airport",
+          "via": "pen",
+          "query": "airport"
+        }
+      ],
+      "flags": [
+        "scene"
+      ]
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:boat.noun.vehicle",
+      "status": "proposed",
+      "primary": "pen:boat",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:boat",
+          "via": "pen",
+          "query": "boat"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:ship.noun.vehicle",
+      "status": "proposed",
+      "primary": "pen:ship",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:ship",
+          "via": "pen",
+          "query": "ship"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:ball.noun.toy",
+      "status": "proposed",
+      "primary": "pen:ball",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:ball",
+          "via": "pen",
+          "query": "ball"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:doll.noun.toy",
+      "status": "proposed",
+      "primary": "pen:doll",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:doll",
+          "via": "pen",
+          "query": "doll"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:toy.noun.toy",
+      "status": "proposed",
+      "primary": "pen:toy",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:toy",
+          "via": "pen",
+          "query": "toy"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:robot.noun.toy",
+      "status": "proposed",
+      "primary": "pen:robot",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:robot",
+          "via": "pen",
+          "query": "robot"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:puzzle.noun.toy",
+      "status": "proposed",
+      "primary": "pen:puzzle",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:puzzle",
+          "via": "pen",
+          "query": "puzzle"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:kite.noun.toy",
+      "status": "proposed",
+      "primary": "pen:kite",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:kite",
+          "via": "pen",
+          "query": "kite"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:balloon.noun.toy",
+      "status": "proposed",
+      "primary": "pen:balloon",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:balloon",
+          "via": "pen",
+          "query": "balloon"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:gift.noun.object",
+      "status": "proposed",
+      "primary": "pen:gift",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:gift",
+          "via": "pen",
+          "query": "gift"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:card.noun.game",
+      "status": "proposed",
+      "primary": "pen:card",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:card",
+          "via": "pen",
+          "query": "card"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:camera.noun.object",
+      "status": "proposed",
+      "primary": "pen:camera",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:camera",
+          "via": "pen",
+          "query": "camera"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:guitar.noun.instrument",
+      "status": "proposed",
+      "primary": "pen:guitar",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:guitar",
+          "via": "pen",
+          "query": "guitar"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:piano.noun.instrument",
+      "status": "proposed",
+      "primary": "pen:piano",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:piano",
+          "via": "pen",
+          "query": "piano"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:drum.noun.instrument",
+      "status": "proposed",
+      "primary": "pen:drum",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:drum",
+          "via": "pen",
+          "query": "drum"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:football.noun.sport",
+      "status": "proposed",
+      "primary": "pen:football",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:football",
+          "via": "pen",
+          "query": "football"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:basketball.noun.sport",
+      "status": "proposed",
+      "primary": "pen:basketball",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:basketball",
+          "via": "pen",
+          "query": "basketball"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:tennis.noun.sport",
+      "status": "proposed",
+      "primary": "pen:tennis",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:tennis",
+          "via": "pen",
+          "query": "tennis"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:baby.noun.person",
+      "status": "proposed",
+      "primary": "pen:baby",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:baby",
+          "via": "pen",
+          "query": "baby"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:child.noun.person",
+      "status": "proposed",
+      "primary": "pen:child",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:child",
+          "via": "pen",
+          "query": "child"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:boy.noun.person",
+      "status": "proposed",
+      "primary": "pen:boy",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:boy",
+          "via": "pen",
+          "query": "boy"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:girl.noun.person",
+      "status": "proposed",
+      "primary": "pen:girl",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:girl",
+          "via": "pen",
+          "query": "girl"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:man.noun.person",
+      "status": "proposed",
+      "primary": "pen:man",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:man",
+          "via": "pen",
+          "query": "man"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:woman.noun.person",
+      "status": "proposed",
+      "primary": "pen:woman",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:woman",
+          "via": "pen",
+          "query": "woman"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:friend.noun.person",
+      "status": "proposed",
+      "primary": "pen:friend",
+      "confidence": "medium",
+      "candidates": [
+        {
+          "icon": "pen:friend",
+          "via": "pen",
+          "query": "friend"
+        }
+      ],
+      "flags": [
+        "scene"
+      ]
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:doctor.noun.person",
+      "status": "proposed",
+      "primary": "pen:doctor",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:doctor",
+          "via": "pen",
+          "query": "doctor"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:family.noun.group",
+      "status": "proposed",
+      "primary": "pen:family",
+      "confidence": "medium",
+      "candidates": [
+        {
+          "icon": "pen:family",
+          "via": "pen",
+          "query": "family"
+        }
+      ],
+      "flags": [
+        "scene"
+      ]
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:mother.noun.family",
+      "status": "proposed",
+      "primary": "pen:mother",
+      "confidence": "medium",
+      "candidates": [
+        {
+          "icon": "pen:mother",
+          "via": "pen",
+          "query": "mother"
+        }
+      ],
+      "flags": [
+        "scene"
+      ]
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:father.noun.family",
+      "status": "proposed",
+      "primary": "pen:father",
+      "confidence": "medium",
+      "candidates": [
+        {
+          "icon": "pen:father",
+          "via": "pen",
+          "query": "father"
+        }
+      ],
+      "flags": [
+        "scene"
+      ]
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:brother.noun.family",
+      "status": "proposed",
+      "primary": "pen:brother",
+      "confidence": "medium",
+      "candidates": [
+        {
+          "icon": "pen:brother",
+          "via": "pen",
+          "query": "brother"
+        }
+      ],
+      "flags": [
+        "scene"
+      ]
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:sister.noun.family",
+      "status": "proposed",
+      "primary": "pen:sister",
+      "confidence": "medium",
+      "candidates": [
+        {
+          "icon": "pen:sister",
+          "via": "pen",
+          "query": "sister"
+        }
+      ],
+      "flags": [
+        "scene"
+      ]
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:grandmother.noun.family",
+      "status": "proposed",
+      "primary": "pen:grandmother",
+      "confidence": "medium",
+      "candidates": [
+        {
+          "icon": "pen:grandmother",
+          "via": "pen",
+          "query": "grandmother"
+        }
+      ],
+      "flags": [
+        "scene"
+      ]
+    },
+    {
+      "key": "ew:stage1-pilot-batch-001:grandfather.noun.family",
+      "status": "proposed",
+      "primary": "pen:grandfather",
+      "confidence": "medium",
+      "candidates": [
+        {
+          "icon": "pen:grandfather",
+          "via": "pen",
+          "query": "grandfather"
+        }
+      ],
+      "flags": [
+        "scene"
+      ]
+    }
+  ]
+}

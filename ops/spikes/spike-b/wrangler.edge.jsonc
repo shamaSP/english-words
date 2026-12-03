@@ -1,0 +1,15 @@
+{
+  // Spike B на справжньому Cloudflare: тимчасовий деплой на час виміру, потім `wrangler delete`.
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "english-words-spike-b",
+  "main": "./src/worker.ts",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "placement": { "region": "aws:eu-central-1" },
+  "observability": { "enabled": true },
+  "vars": {
+    // Публічний ключ Clerk (dev-інстанс) — не секрет; з нього виводиться issuer.
+    "CLERK_PUBLISHABLE_KEY": "pk_test_ZGVzdGluZWQtd2FzcC00ODY5LmNsZXJrLmFjY291bnRzLmRldiQ",
+  },
+}

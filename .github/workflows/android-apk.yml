@@ -1,0 +1,67 @@
+# Збірка Android-застосунку (ADR-0016, D-55): Capacitor-оболонка над сайтом.
+#
+# Публічний репозиторій збирає лише debug-APK — перевірка, що проєкт збирається (без секретів).
+# Release-APK, підписаний ключем власника, збирає приватний репозиторій-штаб (ADR-0017).
+# Результат — артефакт «vyvchennia-sliv-apk-debug» (7 днів).
+name: Android APK
+
+on:
+  pull_request:
+    paths:
+      - 'apps/android/**'
+      - '.github/workflows/android-apk.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'apps/android/**'
+      - '.github/workflows/android-apk.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: android-apk-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      ANDROID_VERSION_CODE: ${{ github.run_number }}
+      ANDROID_VERSION_NAME: 0.1.${{ github.run_number }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+          cache: gradle
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Синхронізувати Capacitor (конфіг і сторінку «немає зв'язку» → Android-проєкт)
+        run: pnpm --filter @ew/android sync
+
+      - name: Зібрати debug-APK
+        working-directory: apps/android/android
+        run: |
+          chmod +x gradlew
+          mkdir -p "$RUNNER_TEMP/apk"
+          ./gradlew --no-daemon assembleDebug
+          cp app/build/outputs/apk/debug/app-debug.apk "$RUNNER_TEMP/apk/vyvchennia-sliv-$ANDROID_VERSION_NAME-debug.apk"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vyvchennia-sliv-apk-debug
+          path: ${{ runner.temp }}/apk/*.apk
+          retention-days: 7
+          if-no-files-found: error

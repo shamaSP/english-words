@@ -1,0 +1,244 @@
+/*
+ * Спільна система руху — Design System v1.3 §10. Патерни спільні для всіх екранів, а не «на екран».
+ * Правила §10: без `transition: all`; рух не володіє станом (клас лише відображає стан, який уже настав);
+ * без «спливаючих» появ (enter/grow починаються з близького до кінцевого стану); reduced-motion обов'язковий.
+ * Тривалості — лише токени `--motion-*` (tokens.css); під `prefers-reduced-motion` вони дорівнюють 0ms,
+ * а зсуви й масштаб нижче вимикаються окремо, тож елемент одразу опиняється в кінцевому стані.
+ */
+@import './tokens.css';
+
+:root {
+  --motion-ease-out: cubic-bezier(0.2, 0, 0, 1);
+  --motion-ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --motion-ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  /* Крок каскаду для списків (картки, пункти навігації): затримка = індекс × крок, не більше 6 кроків. */
+  --motion-stagger-step: 40ms;
+  --motion-enter-shift: 8px;
+}
+
+/* motion.press — натиск: елемент «притискається до паперу». Працює на нативному :active. */
+.ew-motion-press {
+  transition: transform var(--motion-instant) var(--motion-ease-out);
+}
+.ew-motion-press:active:not(:disabled):not([aria-disabled='true']) {
+  transform: translateY(1px) scale(0.99);
+}
+
+/*
+ * Власник 26.11.2026: «позабирай анімацію появи всюди по всьому проєкту» — патерни появи (enter, grow,
+ * levelTransition, поява крапки прогресу, роздача карток) вимкнено: елемент одразу в кінцевому стані.
+ * Keyframes і класи лишились, щоб повернути одним рядком. Натиск, наведення, фідбек відповіді й ігрові ефекти — без змін.
+ */
+/* motion.enter — поява блоку або сторінки (вимкнено 26.11). */
+.ew-motion-enter {
+  animation: none;
+}
+@keyframes ew-enter {
+  from {
+    opacity: 0;
+    transform: translateY(var(--motion-enter-shift));
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* motion.exit — зникнення: швидше за появу, без зсуву вгору (щоб не «стрибало»). */
+.ew-motion-exit {
+  animation: ew-exit var(--motion-fast) var(--motion-ease-in) both;
+  pointer-events: none;
+}
+@keyframes ew-exit {
+  to {
+    opacity: 0;
+    transform: translateY(calc(var(--motion-enter-shift) / 2));
+  }
+}
+
+/* motion.success — підтвердження: один м'який «вдих» масштабу. Не блокує взаємодію. */
+.ew-motion-success {
+  animation: ew-success var(--motion-normal) var(--motion-ease-in-out) both;
+}
+@keyframes ew-success {
+  50% {
+    transform: scale(1.04);
+  }
+}
+
+/* motion.errorShake — лише для навчального/ігрового фідбеку (§12A); не для валідації форм і системних помилок. */
+.ew-motion-error-shake {
+  animation: ew-error-shake var(--motion-slow) var(--motion-ease-in-out) both;
+}
+@keyframes ew-error-shake {
+  20% {
+    transform: translateX(-4px);
+  }
+  40% {
+    transform: translateX(4px);
+  }
+  60% {
+    transform: translateX(-3px);
+  }
+  80% {
+    transform: translateX(2px);
+  }
+}
+
+/* motion.grow — ріст із точки кріплення (листок, брунька, позначка). Точка задається --ew-motion-origin. */
+.ew-motion-grow {
+  transform-origin: var(--ew-motion-origin, 50% 100%);
+  transform-box: fill-box;
+  animation: none;
+}
+@keyframes ew-grow {
+  from {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* motion.morph — споріднені стани одного елемента (обраний ↔ звичайний, замок ↔ «Почати»). */
+.ew-motion-morph {
+  transition:
+    transform var(--motion-normal) var(--motion-ease-in-out),
+    opacity var(--motion-normal) var(--motion-ease-in-out),
+    color var(--motion-normal) var(--motion-ease-in-out);
+}
+
+/* motion.progress — заповнення шкали: анімується лише масштаб по X від лівого краю. */
+.ew-motion-progress {
+  transform-origin: 0 50%;
+  transform-box: fill-box;
+  transition: transform var(--motion-slow) var(--motion-ease-out);
+}
+
+/* motion.levelTransition — перехід між рівнями/етапами (1200–1600ms, §10): повільне проявлення нового шару. */
+.ew-motion-level-transition {
+  animation: none;
+}
+@keyframes ew-level {
+  from {
+    opacity: 0;
+    transform: translateY(calc(var(--motion-enter-shift) * 2));
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/*
+ * Мікровзаємодії (лише вказівні пристрої з наведенням; на дотик — тільки motion.press).
+ * motion.lift — картка ледь підіймається над папером; без тіні (DS v1.4 §5).
+ * motion.trace — ручка ще раз обводить зовнішній контур тонованої картки/кнопки.
+ * motion.nudge — стрілка/шеврон підсувається в напрямку дії.
+ * motion.wiggle — ілюстрація розділу коротко «оживає» (один раз за наведення).
+ */
+.ew-ink-trace {
+  opacity: 0;
+  stroke-dasharray: 1 1;
+  stroke-dashoffset: 1;
+}
+@media (hover: hover) {
+  .ew-navcard,
+  .ew-btn {
+    transition: transform var(--motion-fast) var(--motion-ease-out);
+  }
+  .ew-navcard:hover:not([aria-disabled='true']) {
+    transform: translateY(-2px);
+  }
+  .ew-navcard:hover .ew-ink-trace,
+  .ew-btn:hover:not(:disabled) .ew-ink-trace {
+    opacity: 1;
+    animation: ew-trace var(--motion-slow) var(--motion-ease-in-out) forwards;
+  }
+  .ew-navcard__chevron,
+  .ew-btn > :last-child:not(.ew-btn__label):not(.ew-frame) {
+    transition: transform var(--motion-fast) var(--motion-ease-out);
+  }
+  .ew-navcard:hover .ew-navcard__chevron,
+  .ew-btn:hover:not(:disabled) > :last-child:not(.ew-btn__label):not(.ew-frame) {
+    transform: translateX(4px);
+  }
+  .ew-navcard:hover .ew-navcard__media > * {
+    animation: ew-wiggle calc(var(--motion-slow) * 2) var(--motion-ease-in-out);
+  }
+  .ew-iconbtn > img {
+    transition: transform var(--motion-fast) var(--motion-ease-out);
+  }
+  .ew-iconbtn:hover:not(:disabled) > img {
+    transform: rotate(-8deg) scale(1.06);
+  }
+}
+.ew-dot--on {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: none;
+}
+@keyframes ew-dot-pop {
+  from {
+    transform: scale(0.2);
+    opacity: 0;
+  }
+  70% {
+    transform: scale(1.25);
+    opacity: 1;
+  }
+}
+@keyframes ew-trace {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes ew-wiggle {
+  25% {
+    transform: rotate(-6deg) scale(1.05);
+  }
+  55% {
+    transform: rotate(4deg) scale(1.05);
+  }
+  80% {
+    transform: rotate(-2deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ew-navcard,
+  .ew-btn,
+  .ew-navcard__chevron,
+  .ew-iconbtn > img {
+    transition: none;
+  }
+  .ew-navcard:hover:not([aria-disabled='true']),
+  .ew-navcard:hover .ew-navcard__chevron,
+  .ew-iconbtn:hover:not(:disabled) > img {
+    transform: none;
+  }
+  .ew-dot--on,
+  .ew-navcard:hover .ew-navcard__media > *,
+  .ew-navcard:hover .ew-ink-trace,
+  .ew-btn:hover:not(:disabled) .ew-ink-trace {
+    animation: none;
+  }
+  .ew-motion-enter,
+  .ew-motion-exit,
+  .ew-motion-success,
+  .ew-motion-error-shake,
+  .ew-motion-grow,
+  .ew-motion-level-transition {
+    animation: none;
+  }
+  .ew-motion-press,
+  .ew-motion-morph,
+  .ew-motion-progress {
+    transition: none;
+  }
+  .ew-motion-press:active:not(:disabled):not([aria-disabled='true']) {
+    transform: none;
+  }
+}

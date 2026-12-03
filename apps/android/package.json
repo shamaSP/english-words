@@ -1,0 +1,17 @@
+{
+  "name": "@ew/android",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "sync": "cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "8.3.7",
+    "@capacitor/app": "8.1.2",
+    "@capacitor/core": "8.3.7"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "8.3.7"
+  }
+}

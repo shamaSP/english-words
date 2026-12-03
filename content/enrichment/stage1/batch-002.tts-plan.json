@@ -1,0 +1,912 @@
+[
+  {
+    "text_hash": "3983a471eaced659616fd18135496737da024c8c34be64dcfa5f412d10841247",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "apron",
+    "object_key": "media/audio/en-GB/3983a471eaced659.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:apron.noun.clothing"
+    ]
+  },
+  {
+    "text_hash": "3b91e383fe42914e02cbce8f594bad06cea8030ddc0b1de9b7bb73683a585aed",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "armchair",
+    "object_key": "media/audio/en-GB/3b91e383fe42914e.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:armchair.noun.furniture"
+    ]
+  },
+  {
+    "text_hash": "19b04a6a80e79e3c6ad280864a43908404c4b7d3081e26ec8a90d5a77893cd92",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "bean",
+    "object_key": "media/audio/en-GB/19b04a6a80e79e3c.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:bean.noun.food"
+    ]
+  },
+  {
+    "text_hash": "2f2738d6d357c1855c69ad576c0c956e4ab552bb9446927bb0b6a17c1ea3ae62",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "belt",
+    "object_key": "media/audio/en-GB/2f2738d6d357c185.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:belt.noun.clothing"
+    ]
+  },
+  {
+    "text_hash": "c2b663a0154fad140b548fe267097d8ee0df27506d2ba14377ad91805507d507",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "blanket",
+    "object_key": "media/audio/en-GB/c2b663a0154fad14.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:blanket.noun.home-object"
+    ]
+  },
+  {
+    "text_hash": "98f2fa06e97a32ef25b36c609d9929ed4652e15140e20c0eb9063bc1a9fcc99f",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "bone",
+    "object_key": "media/audio/en-GB/98f2fa06e97a32ef.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:bone.noun.body-part"
+    ]
+  },
+  {
+    "text_hash": "127217cf7848a6b485dc2620e5aa05741895ff1be839a8323182345866f209cf",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "brain",
+    "object_key": "media/audio/en-GB/127217cf7848a6b4.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:brain.noun.body-part"
+    ]
+  },
+  {
+    "text_hash": "0b989eb010700321f6dc48fc5f26e37e719d8c47e679048f454d65c30b66d439",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "bridge",
+    "object_key": "media/audio/en-GB/0b989eb010700321.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:bridge.noun.transport-place"
+    ]
+  },
+  {
+    "text_hash": "7845668613b04af672dc1e73239a9413bde224bb77133d96c1a2ee75f937ca9d",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "butter",
+    "object_key": "media/audio/en-GB/7845668613b04af6.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:butter.noun.food"
+    ]
+  },
+  {
+    "text_hash": "eaab04c08fa97234d967a1166adb02345b5f2fe988ed9865bfc11844c1e1ae82",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "calendar",
+    "object_key": "media/audio/en-GB/eaab04c08fa97234.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:calendar.noun.school-object"
+    ]
+  },
+  {
+    "text_hash": "748f1d8d59df72216e63617950901f5bf88d021bf1eddf424cd73ee52d076819",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "castle",
+    "object_key": "media/audio/en-GB/748f1d8d59df7221.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:castle.noun.place"
+    ]
+  },
+  {
+    "text_hash": "987dd8ed06d704840abc711237e2855af7da0bd7ee739691c28aae103ac68bda",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "cheek",
+    "object_key": "media/audio/en-GB/987dd8ed06d70484.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:cheek.noun.body-part"
+    ]
+  },
+  {
+    "text_hash": "4b9e4c7388fe9834a130574186cb66da36925a9a1828398aba1672bd24b7ebd1",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "chef",
+    "object_key": "media/audio/en-GB/4b9e4c7388fe9834.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:chef.noun.person"
+    ]
+  },
+  {
+    "text_hash": "971599eea3f2cdcd5cc1f5f22790c5a48b1b2fa35f6db093d210f9349963c893",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "corn",
+    "object_key": "media/audio/en-GB/971599eea3f2cdcd.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:corn.noun.food"
+    ]
+  },
+  {
+    "text_hash": "7c0a398fd4c41a82f71c3f33dc4427cc38d04d3f876a88099be90abe15e6e3df",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "crown",
+    "object_key": "media/audio/en-GB/7c0a398fd4c41a82.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:crown.noun.object"
+    ]
+  },
+  {
+    "text_hash": "cfe1013a531b11a552324d43b271c32ae0b13251b396e13d5063443ea1dcae00",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "dictionary",
+    "object_key": "media/audio/en-GB/cfe1013a531b11a5.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:dictionary.noun.school-object"
+    ]
+  },
+  {
+    "text_hash": "3d30056aa4b01e1ee306ef375a3c53668ef46fa217220c5279af701347203c97",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "dinosaur",
+    "object_key": "media/audio/en-GB/3d30056aa4b01e1e.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:dinosaur.noun.animal"
+    ]
+  },
+  {
+    "text_hash": "ca1db9679fddf8714d012f1456e7f37e4189f8e12cb959675459b2efd1f3d3ed",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "envelope",
+    "object_key": "media/audio/en-GB/ca1db9679fddf871.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:envelope.noun.school-object"
+    ]
+  },
+  {
+    "text_hash": "cd9b3fa77aca56030a239c3f3a646d36f9932822a4021ea60d321efe7a20fa52",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "farmer",
+    "object_key": "media/audio/en-GB/cd9b3fa77aca5603.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:farmer.noun.person"
+    ]
+  },
+  {
+    "text_hash": "d41685919c46bb96dbd000bced05f2f8570e62e950de1428ab690fb1304fa9d5",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "feather",
+    "object_key": "media/audio/en-GB/d41685919c46bb96.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:feather.noun.nature-object"
+    ]
+  },
+  {
+    "text_hash": "98469936ca1b7f4004e1cc470d7caaeb5464f7b7283c5a0a3c4ec7d0b3c2232d",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "flag",
+    "object_key": "media/audio/en-GB/98469936ca1b7f40.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:flag.noun.object"
+    ]
+  },
+  {
+    "text_hash": "5cd431f5910c5937c74e66784d47af19f41e5b42c09026451ac92697a8614994",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "forest",
+    "object_key": "media/audio/en-GB/5cd431f5910c5937.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:forest.noun.landscape"
+    ]
+  },
+  {
+    "text_hash": "861195c47a43120b38a79f4ec2808e3363f8cf8bd7c349acf9d9007c737711d6",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "garlic",
+    "object_key": "media/audio/en-GB/861195c47a43120b.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:garlic.noun.food"
+    ]
+  },
+  {
+    "text_hash": "cf8b70836980769597466f86a806638a64a27b8b3d4033c70c0961c59fa5d902",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "glasses",
+    "object_key": "media/audio/en-GB/cf8b708369807695.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:glasses.noun.clothing"
+    ]
+  },
+  {
+    "text_hash": "c826ae65e200030c1d4feb53bf13c85eb9c01d980fade4625462af516ac14184",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "heart",
+    "object_key": "media/audio/en-GB/c826ae65e200030c.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:heart.noun.body-part"
+    ]
+  },
+  {
+    "text_hash": "ca8c029a4a1c126b4288e7696c61b86f8a9cb9a8d06c4424d78be8aa271e2d7b",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "hill",
+    "object_key": "media/audio/en-GB/ca8c029a4a1c126b.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:hill.noun.landscape"
+    ]
+  },
+  {
+    "text_hash": "a83611cfacd2fd925c91a431dbdbf69e83df4bb3526c08ce2962be39c7f9ebdd",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "honey",
+    "object_key": "media/audio/en-GB/a83611cfacd2fd92.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:honey.noun.food"
+    ]
+  },
+  {
+    "text_hash": "92a689bc79009bd1083bb3676133ac4bb87c2a4ebd29676509c6c69a1fbbf8ce",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "island",
+    "object_key": "media/audio/en-GB/92a689bc79009bd1.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:island.noun.landscape"
+    ]
+  },
+  {
+    "text_hash": "fdcb406ae27743756301ff63ca6c17dd8794cccc92f3ccbee809a16345aefb4c",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "jam",
+    "object_key": "media/audio/en-GB/fdcb406ae2774375.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:jam.noun.food"
+    ]
+  },
+  {
+    "text_hash": "603595b0ed409bce5890da9483a01e2c8dd6c0577f3c2d74da8c8228736357b8",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "king",
+    "object_key": "media/audio/en-GB/603595b0ed409bce.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:king.noun.person"
+    ]
+  },
+  {
+    "text_hash": "77a03df93f1376009ad0ca2948cc4a6385cc2b97a6702049f4623b5980bac209",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "lake",
+    "object_key": "media/audio/en-GB/77a03df93f137600.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:lake.noun.landscape"
+    ]
+  },
+  {
+    "text_hash": "9e80708ee14024603d70eff8103e0cb798a5e9ede9447941a53cab6fa161d538",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "lip",
+    "object_key": "media/audio/en-GB/9e80708ee1402460.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:lip.noun.body-part"
+    ]
+  },
+  {
+    "text_hash": "a237706d443537c34573be23d1223acf3f899855b5ff3aeb58e01389d7421948",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "medal",
+    "object_key": "media/audio/en-GB/a237706d443537c3.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:medal.noun.object"
+    ]
+  },
+  {
+    "text_hash": "9f8a531c5ee096dc7f3ee4f0b0ef3096c7d314c40d47d07e55945293d8a0c909",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "melon",
+    "object_key": "media/audio/en-GB/9f8a531c5ee096dc.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:melon.noun.food"
+    ]
+  },
+  {
+    "text_hash": "1e2a62a5aeb5364b56188713e86b53fae7017aa674df64550113ffa8fbd226ad",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "mirror",
+    "object_key": "media/audio/en-GB/1e2a62a5aeb5364b.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:mirror.noun.home-object"
+    ]
+  },
+  {
+    "text_hash": "5e5614a67112adcccbc97e90b8bb04b5edef54c51a37a1d98eb94f16136f6dea",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "mushroom",
+    "object_key": "media/audio/en-GB/5e5614a67112adcc.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:mushroom.noun.food"
+    ]
+  },
+  {
+    "text_hash": "cc7d7fd1b7714a6d7b5c925ee84db3b38fd43b4338cfbe4a92685caf92844491",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "nurse",
+    "object_key": "media/audio/en-GB/cc7d7fd1b7714a6d.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:nurse.noun.person"
+    ]
+  },
+  {
+    "text_hash": "088f5049e401a6ac2d680899b63be1865e08f802b1d40db6153260f8f0cae8ee",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "onion",
+    "object_key": "media/audio/en-GB/088f5049e401a6ac.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:onion.noun.food"
+    ]
+  },
+  {
+    "text_hash": "fd2d7b46dbb0206f375985496109432bcca0b1a27ccf754e7e865dff69207740",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "oven",
+    "object_key": "media/audio/en-GB/fd2d7b46dbb0206f.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:oven.noun.home-object"
+    ]
+  },
+  {
+    "text_hash": "3dac82d5dd5129278b41625df595f0f899a52206c46723706045aeff5e692969",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "pasta",
+    "object_key": "media/audio/en-GB/3dac82d5dd512927.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:pasta.noun.food"
+    ]
+  },
+  {
+    "text_hash": "5a6ec8f2aa35ef77baca8f842c44a40977c8325d3d3f457d703b403572975ec5",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "pear",
+    "object_key": "media/audio/en-GB/5a6ec8f2aa35ef77.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:pear.noun.food"
+    ]
+  },
+  {
+    "text_hash": "35307341bff4c03b735314a5ac8026e08bab2f5f473e83880cdbf7b4f4a252da",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "pilot",
+    "object_key": "media/audio/en-GB/35307341bff4c03b.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:pilot.noun.person"
+    ]
+  },
+  {
+    "text_hash": "333673c0969a91c4e979f6c567398aa19a62edc33ba915ae14f2b1a4eaa5fd3d",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "queen",
+    "object_key": "media/audio/en-GB/333673c0969a91c4.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:queen.noun.person"
+    ]
+  },
+  {
+    "text_hash": "b5de2bc87002f2fb87a3be36689758e6e3902389d46754b4b2b3839242c39c93",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "raincoat",
+    "object_key": "media/audio/en-GB/b5de2bc87002f2fb.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:raincoat.noun.clothing"
+    ]
+  },
+  {
+    "text_hash": "601e199c97333c2725cf2eaa9006cc57a699719a0ce108c92d959b3d14bdb0ae",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "rat",
+    "object_key": "media/audio/en-GB/601e199c97333c27.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:rat.noun.animal"
+    ]
+  },
+  {
+    "text_hash": "ee65be9d086674ac3e64eac242a4e55a6c9362537495cf93b559ac9f4eb8af88",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "road",
+    "object_key": "media/audio/en-GB/ee65be9d086674ac.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:road.noun.transport-place"
+    ]
+  },
+  {
+    "text_hash": "d042b6e5ff6930fcb9480beafff7b84680cea7d33749e687ae88068482c90fc4",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "robin",
+    "object_key": "media/audio/en-GB/d042b6e5ff6930fc.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:robin.noun.animal"
+    ]
+  },
+  {
+    "text_hash": "5a44727ff8cccfb81cd93340c805a06b8f47cde494a3c12b34a0b27df412ca9a",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "rose",
+    "object_key": "media/audio/en-GB/5a44727ff8cccfb8.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:rose.noun.plant"
+    ]
+  },
+  {
+    "text_hash": "14b59e43f727677ba36b037874c1970824418beb898dfdd70610dba86b52565b",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "shelf",
+    "object_key": "media/audio/en-GB/14b59e43f727677b.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:shelf.noun.furniture"
+    ]
+  },
+  {
+    "text_hash": "4bb906ddfb8c62a40e4f31f38a446f202802a47644e266903b02f0d644456d3b",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "shoulder",
+    "object_key": "media/audio/en-GB/4bb906ddfb8c62a4.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:shoulder.noun.body-part"
+    ]
+  },
+  {
+    "text_hash": "bf1936d4cca1fa4e54511bb20378d965c01ca0fa77187ed518536992bfc872f9",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "soap",
+    "object_key": "media/audio/en-GB/bf1936d4cca1fa4e.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:soap.noun.home-object"
+    ]
+  },
+  {
+    "text_hash": "5254a1fe699350bab85ea4b86edc0e58b09fde2775f10480012edd143d6f0424",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "sugar",
+    "object_key": "media/audio/en-GB/5254a1fe699350ba.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:sugar.noun.food"
+    ]
+  },
+  {
+    "text_hash": "d7233f0e3828594b2548a4e07c61b0cbe9360fdefa236a65e516cfeee7079bb4",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "sunglasses",
+    "object_key": "media/audio/en-GB/d7233f0e3828594b.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:sunglasses.noun.clothing"
+    ]
+  },
+  {
+    "text_hash": "fc8319d652dbc8f3082ff87c867cb575b142f96b88e4d51014a2f4deb5f819d5",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "swimsuit",
+    "object_key": "media/audio/en-GB/fc8319d652dbc8f3.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:swimsuit.noun.clothing"
+    ]
+  },
+  {
+    "text_hash": "16d40d24042877efe125947f9601841ffd81017e0536fed0d1d8f8eaf0923963",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "tie",
+    "object_key": "media/audio/en-GB/16d40d24042877ef.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:tie.noun.clothing"
+    ]
+  },
+  {
+    "text_hash": "4f6a1fef34924c3a55f049beb83105fe91db31ad2a9bd8eccea20de020c4f14b",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "toe",
+    "object_key": "media/audio/en-GB/4f6a1fef34924c3a.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:toe.noun.body-part"
+    ]
+  },
+  {
+    "text_hash": "dc8f14d16d0c16de05f097cb8cafdea3a6b6317cded1c70b5b72188b5da9cd4d",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "towel",
+    "object_key": "media/audio/en-GB/dc8f14d16d0c16de.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:towel.noun.home-object"
+    ]
+  },
+  {
+    "text_hash": "5154eaff4cc865fb088d0de791ac79255585fd77a5bbd45fa0e8f5f0e099df25",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "traffic light",
+    "object_key": "media/audio/en-GB/5154eaff4cc865fb.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:traffic_light.noun.transport-place"
+    ]
+  },
+  {
+    "text_hash": "e2b8086a72dd82262495c92e1fed768bb2a59ca2934934aeac232a7a2a53f67f",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "tram",
+    "object_key": "media/audio/en-GB/e2b8086a72dd8226.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:tram.noun.vehicle"
+    ]
+  },
+  {
+    "text_hash": "aaf0bcaadf68e0fc34b0ede9e6b0f0bc526bfa813cbc8e0bcde8689c4536f53c",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "umbrella",
+    "object_key": "media/audio/en-GB/aaf0bcaadf68e0fc.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:umbrella.noun.home-object"
+    ]
+  },
+  {
+    "text_hash": "230d9d224471fce8253a338f3d892055faed5911ad3d6ef8392359356685ff8d",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "vase",
+    "object_key": "media/audio/en-GB/230d9d224471fce8.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:vase.noun.home-object"
+    ]
+  },
+  {
+    "text_hash": "69a494839c4ada4d1bc16ff76a072ddacdd5f4bf1d4801fb275e03945f6c7d24",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "violin",
+    "object_key": "media/audio/en-GB/69a494839c4ada4d.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:violin.noun.instrument"
+    ]
+  },
+  {
+    "text_hash": "ea1bc023adec6d049e26964d003ee591aefa98559e8757316382173cc16be3d1",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "yoghurt",
+    "object_key": "media/audio/en-GB/ea1bc023adec6d04.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:yoghurt.noun.food"
+    ]
+  },
+  {
+    "text_hash": "211f09819bae3eac6e8e9804aefa420cc1b426b770d2e0f47f2e930f7cfbb4e1",
+    "locale": "en-US",
+    "generation_profile_version": "tts-en-us-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "bathing suit",
+    "object_key": "media/audio/en-US/211f09819bae3eac.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:swimsuit.noun.clothing"
+    ]
+  },
+  {
+    "text_hash": "a27034a72e3f331702a321aeea94b7f3fca0e116a71f5a2fa77e2e5d6ba3b50e",
+    "locale": "en-US",
+    "generation_profile_version": "tts-en-us-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "yogurt",
+    "object_key": "media/audio/en-US/a27034a72e3f3317.mp3",
+    "item_keys": [
+      "ew:stage1-batch-002:yoghurt.noun.food"
+    ]
+  }
+]

@@ -1,0 +1,1243 @@
+/*
+ * Екрани учня за затвердженими PNG (DS v1.4). Розміри — з 01…04 mobile (1024 px = 390 LU) і desktop (1536 px).
+ * 320–389 без горизонтального скролу; 390 — еталон; ≥ 720 — desktop-композиція.
+ */
+.st-title {
+  color: var(--ink-primary);
+}
+.st-subtitle {
+  color: var(--ink-primary);
+}
+
+/* ---------------- HOME */
+/* HOME займає всю висоту під шапкою: сцена — у вільному місці, картки — притиснуті до низу (власник 26.11). */
+.ew-shell__main:has(.st-home) {
+  display: flex;
+  flex-direction: column;
+}
+.ew-shell__main:has(.st-home) > * {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+.st-home {
+  flex: 1;
+  display: grid;
+  grid-template-rows: 1fr auto;
+  gap: var(--space-4);
+  min-height: 100%;
+}
+.st-home__stage {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  min-height: 0;
+}
+.st-scene {
+  position: relative;
+  width: 100%;
+}
+.st-scene__img,
+.st-scene__leaves {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.st-scene__leaves {
+  overflow: visible;
+}
+.st-scene__front {
+  pointer-events: none;
+}
+/* пейзаж ширший за сцену й доходить до країв вікна (власник 24.11); зайве обрізає вікно, без горизонтального скролу */
+.st-scene__img.st-scene__land {
+  right: auto;
+  max-width: none;
+}
+html:has(.st-home),
+body:has(.st-home) {
+  overflow-x: clip;
+}
+.st-scene__crown {
+  position: absolute;
+  inset: 0;
+  /* вітер: повільне гойдання крони навколо стовбура; амплітуда мала, щоб гілки не «відривались» */
+  animation: st-sway 7.5s ease-in-out infinite alternate;
+  will-change: transform;
+}
+@keyframes st-sway {
+  0% {
+    transform: rotate(-0.45deg);
+  }
+  45% {
+    transform: rotate(0.2deg);
+  }
+  100% {
+    transform: rotate(0.55deg);
+  }
+}
+.st-leaf__rustle {
+  transform-box: fill-box;
+  transform-origin: 0% 50%;
+  animation: st-rustle var(--st-rustle-dur, 3s) ease-in-out var(--st-rustle-delay, 0s) infinite
+    alternate;
+}
+@keyframes st-rustle {
+  from {
+    transform: rotate(-7deg);
+  }
+  to {
+    transform: rotate(6deg);
+  }
+}
+.st-sky {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.st-sky__track {
+  position: absolute;
+  inset: 0;
+  animation: st-sail var(--st-sail-dur, 160s) linear var(--st-sail-delay, 0s) infinite;
+  will-change: transform;
+}
+@keyframes st-sail {
+  from {
+    transform: translateX(var(--st-sail-from, -20%));
+  }
+  to {
+    transform: translateX(var(--st-sail-to, 100%));
+  }
+}
+.st-cloud {
+  position: absolute;
+  height: auto;
+  /* легке «дихання» хмари вгору-вниз поверх руху небом */
+  animation: st-bob 9s ease-in-out infinite alternate;
+}
+.st-cloud--2 {
+  animation-duration: 11s;
+  animation-delay: -4s;
+}
+.st-cloud--3 {
+  animation-duration: 10s;
+  animation-delay: -7s;
+}
+.st-cloud--4 {
+  animation-duration: 12.5s;
+  animation-delay: -2s;
+}
+@keyframes st-bob {
+  from {
+    transform: translateY(-5%);
+  }
+  to {
+    transform: translateY(5%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .st-scene__crown,
+  .st-leaf__rustle,
+  .st-sky__track,
+  .st-cloud {
+    animation: none;
+  }
+}
+.st-leaf {
+  transform-box: fill-box;
+}
+.st-sign {
+  position: absolute;
+  container-type: inline-size;
+}
+.st-sign__board {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+/* Поле тексту за PNG: «Клас» — підпис, «9-А» — головне, лінія, викладач з аватаром. Розміри в cqw — від ширини вивіски. */
+.st-sign__field {
+  position: absolute;
+  box-sizing: border-box;
+  padding: 1cqw 4cqw 1cqw 7cqw;
+  display: grid;
+  align-content: center;
+  gap: 1.4cqw;
+  color: var(--ink-primary);
+}
+.st-sign__field p {
+  margin: 0;
+}
+.st-sign__label {
+  font-size: 7.4cqw;
+  font-weight: 500;
+  line-height: 1;
+}
+.st-sign__class {
+  font-size: 16.5cqw;
+  font-weight: 800;
+  line-height: 0.95;
+  letter-spacing: -0.005em;
+  padding-left: 1.5cqw;
+}
+.st-sign__rule {
+  display: block;
+  width: 100%;
+  height: 2cqw;
+  margin: 0.6cqw 0;
+  overflow: visible;
+}
+.st-sign__teacher {
+  display: flex;
+  align-items: center;
+  gap: 4.5cqw;
+}
+.st-sign__avatar {
+  flex: none;
+  width: 20cqw;
+  height: 20cqw;
+  overflow: visible;
+}
+.st-sign__initials {
+  font-family: var(--font-family);
+  font-size: 13px;
+  font-weight: 700;
+  fill: var(--ink-primary);
+}
+.st-sign__name {
+  font-size: 8.4cqw;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.st-home__nav {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3);
+}
+.st-home__navitem {
+  display: grid;
+}
+.st-home__navitem:first-child {
+  grid-column: 1 / -1;
+}
+.st-home .ew-navcard {
+  --ew-navcard-media: 46px;
+  min-height: 64px;
+  padding: var(--space-2) var(--space-3);
+  gap: var(--space-3);
+}
+.st-home .ew-navcard .ew-text {
+  color: var(--ink-primary);
+}
+/* 25.11 (власник: «текст і розміри» 5/10): на мобільній — більші іконки й заголовки, без описів */
+.st-home .ew-navcard--large {
+  --ew-navcard-media: 76px;
+  min-height: 96px;
+  padding: var(--space-3) var(--space-5);
+  /* 26.11 (власник: «віддвинути текст від іконок», «ще трішки посунути вправо») */
+  gap: clamp(24px, 9vw, 44px);
+}
+.st-home .ew-navcard--large .ew-text--h1 {
+  font-size: clamp(28px, 8.4vw, 34px);
+  letter-spacing: -0.01em;
+}
+.st-home .ew-navcard--large .ew-text--bodyLarge {
+  font-size: clamp(13px, 4.3vw, 17px);
+}
+.st-home .ew-navcard--regular {
+  --ew-navcard-media: clamp(40px, 12vw, 52px);
+  min-height: 100px;
+  gap: var(--space-3);
+  padding: var(--space-2);
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+.st-home .ew-navcard--regular .ew-text--h3 {
+  font-size: clamp(16px, 5vw, 20px);
+}
+.st-home .ew-navcard--regular .ew-text--body {
+  font-size: clamp(11px, 3.1vw, 13px);
+  line-height: 1.25;
+}
+@media (max-width: 719px) {
+  .st-home .ew-navcard--regular .ew-navcard__chevron {
+    height: 22px !important;
+  }
+  /* власник 24.11: на мобільній — одна велика кнопка згори й дві знизу, без описів */
+  .st-home .ew-navcard__text > .ew-text + .ew-text {
+    display: none;
+  }
+}
+
+/* ---------------- LEARN */
+.st-learn {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+  gap: var(--space-4);
+}
+.st-learn__head {
+  justify-self: start;
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+.st-learn__head p,
+.st-learn__head h1 {
+  margin: 0;
+}
+.st-learn__sprout {
+  width: 56px;
+  height: auto;
+}
+.st-learn__head .ew-text--h1 {
+  font-size: 26px;
+}
+.st-learn__parts {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: var(--space-5);
+  width: 100%;
+}
+.st-learn__part {
+  display: grid;
+  gap: var(--space-2);
+  justify-items: start;
+}
+.st-learn__part + .st-learn__part {
+  position: relative;
+}
+.st-learn__partlabel {
+  color: var(--ink-primary);
+  font-size: 13px;
+  font-weight: 600;
+}
+.st-learn__deck {
+  position: relative;
+  width: 100%;
+  display: grid;
+  justify-items: center;
+}
+/*
+ * D-42 (власник 26.11): на мобільному картка максимально велика — колода на всю ширину вмісту, але не вища за
+ * екран: шапка, частини й кнопка «Почати вивчати» лишаються видимими без прокрутки (≈ 330 px поза колодою).
+ * Стрілки стоять поверх віяла задніх карток (див. .st-learn__nav нижче).
+ */
+.st-learn__stack {
+  position: relative;
+  width: min(100%, calc((100svh - 330px) * 778 / 896));
+  min-width: min(100%, 260px);
+  margin: var(--space-2) 0 var(--space-4);
+  container-type: inline-size;
+}
+.st-deck,
+.st-deck__back,
+.st-card,
+.st-card__frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.st-card {
+  z-index: 1;
+  transform-origin: 50% 100%;
+}
+/*
+ * Зміна картки (13.11.2026, переглянуто 14.11). Рух короткий і в межах колоди — без вильоту за екран:
+ *  вперед — поточна картка відсувається ліворуч із нахилом і тане; наступна піднімається з колоди;
+ *  назад  — поточна опускається в колоду й тане; попередня повертається зліва.
+ * Вихідна й вхідна картки рухаються одночасно, вхідна трохи запізнюється, щоб не «злипатись».
+ * Перша картка «кладеться» на колоду. Клас входу ставиться один раз, при появі картки.
+ */
+/* 26.11: поява карток вимкнена (власник: «позабирай анімацію появи всюди»); відхід поточної картки лишається. */
+.st-card--first {
+  animation: none;
+}
+.st-card--out-next {
+  z-index: 2;
+  pointer-events: none;
+  animation: st-out-left calc(var(--motion-slow) * 0.9) var(--motion-ease-in-out) both;
+}
+.st-card--in-next {
+  animation: none;
+}
+.st-card--out-prev {
+  pointer-events: none;
+  animation: st-into-deck calc(var(--motion-slow) * 0.9) var(--motion-ease-in-out) both;
+}
+.st-card--in-prev {
+  z-index: 2;
+  animation: none;
+}
+@keyframes st-deal {
+  from {
+    opacity: 0;
+    transform: translate(6%, -2%) rotate(4deg);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes st-out-left {
+  from {
+    opacity: 1;
+    transform: none;
+  }
+  to {
+    opacity: 0;
+    transform: translate(-38%, 2%) rotate(-9deg);
+  }
+}
+@keyframes st-from-left {
+  from {
+    opacity: 0;
+    transform: translate(-38%, 2%) rotate(-9deg);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes st-into-deck {
+  from {
+    opacity: 1;
+    transform: none;
+  }
+  to {
+    opacity: 0;
+    transform: translateY(3%) scale(0.95);
+  }
+}
+@keyframes st-from-deck {
+  from {
+    opacity: 0;
+    transform: translateY(3%) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+/* шматочок скотчу на стікері, як на 02_LEARN (власник 13.11.2026) */
+.st-learn__stickerwrap {
+  position: relative;
+  margin-bottom: var(--space-2);
+}
+.st-tape {
+  z-index: 1;
+  position: absolute;
+  top: -10%;
+  left: 50%;
+  width: 46%;
+  height: auto;
+  translate: -50% 0;
+  rotate: -3deg;
+  pointer-events: none;
+}
+.st-learn__field {
+  position: absolute;
+  box-sizing: border-box;
+  padding: 6% 6% 5%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1);
+  text-align: center;
+  color: var(--ink-primary);
+  /* D-42: усі розміри вмісту — від поля картки (cqi/cqh), тож на 320 px і на desktop пропорції однакові */
+  container-type: size;
+}
+.st-learn__field p {
+  margin: 0;
+  flex: none;
+  max-width: 100%;
+}
+/* стікер стискається першим, якщо тексту багато (довгий переклад у 2 рядки, фраза в 2 рядки) — текст не обрізається */
+.st-learn__stickerwrap {
+  flex: 0 1 60cqi;
+  min-height: 40cqi;
+  display: flex;
+  justify-content: center;
+}
+.st-learn__sticker {
+  /* за PNG: майже квадратний стікер, ледь повернутий */
+  height: 100%;
+  aspect-ratio: 66 / 58;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  padding: 9%;
+  rotate: -1.2deg;
+}
+.st-learn__pict {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: contain;
+}
+/*
+ * D-42: три кеглі слова (word-fit.ts): s1 17,4 → s2 14,8 → s3 12,6 cqi вмісту поля, крок ≈ 15 %. Кегль задає inline-стиль
+ * (той самий, що й клас); класи — для тестів і огляду. Слово — в один рядок; фраза, ширша за поле, — у два.
+ */
+.st-learn__word {
+  font-size: 17.4cqi;
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+.st-learn__word--wrap {
+  white-space: normal;
+  text-wrap: balance;
+}
+/* транскрипція IPA en-GB (D-42): найдовша в словнику (/ˌklæsɪkl ˈmjuːzɪk/, 8,3 em) влазить в один рядок */
+.st-learn__ipa {
+  font-size: 10.2cqi;
+  font-weight: 500;
+  line-height: 1.3;
+  white-space: nowrap;
+  color: var(--ink-muted);
+}
+.st-learn__uk {
+  font-size: 11.1cqi;
+  font-weight: 600;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+.st-learn__audio {
+  --ew-iconbtn-size: max(44px, 21cqi);
+  margin-top: var(--space-1);
+  flex: none;
+}
+.st-learn__deck > .st-learn__nav {
+  /* вища специфічність за .ew-iconbtn { position: relative }; D-42: на мобільному — поверх віяла задніх карток */
+  position: absolute;
+  background: var(--paper-primary);
+  border-radius: 50%;
+  top: 50%;
+  translate: 0 -50%;
+  --ew-iconbtn-size: 44px;
+  z-index: 3;
+}
+.st-learn__nav--prev {
+  left: -12px;
+}
+.st-learn__nav--next {
+  right: -12px;
+}
+.st-bigbtn.ew-btn {
+  min-height: 60px;
+  /* напис великої кнопки на PNG — найбільший текст під колодою; .ew-btn має власний кегль */
+  font-size: 21px;
+  padding: 0 var(--space-5);
+  white-space: nowrap;
+}
+.st-more__body .st-bigbtn {
+  font-size: 16px;
+  padding: 0 var(--space-4);
+}
+.st-learn__start {
+  width: 100%;
+  max-width: 360px;
+}
+
+/* ---------------- TESTS */
+.st-tests {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-4);
+}
+.st-tests__grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-3);
+}
+.st-tests__grid > li {
+  display: grid;
+}
+.st-test {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-3) var(--space-3);
+  color: var(--ink-primary);
+}
+.st-test__top {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 48px;
+}
+.st-test__icon {
+  flex: none;
+  width: 34px;
+  height: auto;
+}
+.st-test__title {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  font-size: 17px;
+  color: var(--ink-primary);
+}
+.st-test__done {
+  flex: none;
+  align-self: flex-start;
+  width: 28px;
+  height: 28px;
+}
+.st-test .ew-dots {
+  max-width: 100%;
+  height: auto;
+}
+.st-test__score {
+  margin: 0;
+  text-align: center;
+}
+.st-test__num {
+  font-size: 26px;
+  font-weight: 800;
+}
+.st-test__of {
+  font-size: 16px;
+  font-weight: 500;
+}
+.st-test .ew-btn {
+  margin-top: auto;
+  width: 100%;
+  min-height: 46px;
+  padding: 0 var(--space-3);
+}
+.st-test__desc,
+.st-test__score {
+  display: none;
+}
+.st-results-box {
+  position: relative;
+}
+.st-results-card {
+  padding: var(--space-2) var(--space-4);
+}
+.st-results-box__head {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  min-height: 64px;
+  cursor: pointer;
+}
+.st-results-box__head::-webkit-details-marker {
+  display: none;
+}
+.st-results-box__icon {
+  width: 44px;
+  height: auto;
+}
+.st-results-box__head .st-title {
+  flex: 1;
+  margin: 0;
+}
+.st-results-box[open] .st-results-box__chev {
+  rotate: 90deg;
+}
+.st-results {
+  list-style: none;
+  margin: var(--space-2) 0 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-2);
+  color: var(--ink-primary);
+  font-size: 14px;
+}
+.st-results > li {
+  display: grid;
+  grid-template-columns: 22px minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: var(--space-2);
+}
+.st-results__n {
+  font-weight: 700;
+}
+.st-results__v strong {
+  font-weight: 800;
+}
+.st-tests__more {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+.st-more__art {
+  flex: none;
+  width: 104px;
+  height: auto;
+}
+.st-more__body {
+  display: grid;
+  gap: var(--space-3);
+  justify-items: start;
+  color: var(--ink-primary);
+}
+.st-more__body h2 {
+  margin: 0;
+}
+.st-more__parts {
+  margin: calc(-1 * var(--space-2)) 0 0;
+  font-weight: 600;
+}
+.st-more__reason {
+  margin: 0;
+  color: var(--ink-primary);
+}
+
+/* ---------------- GAMES */
+.st-games {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3);
+}
+.st-games__intro {
+  display: grid;
+  gap: var(--space-2);
+  align-content: start;
+}
+.st-games__intro h1,
+.st-games__intro p {
+  margin: 0;
+}
+.st-games__intro .ew-text--h1 {
+  font-size: 24px;
+}
+.st-games__intro .ew-text--bodyLarge {
+  font-size: 13px;
+}
+.st-games__introart {
+  width: 100%;
+  height: auto;
+}
+/* D-37: ігри закриті до перегляду карток */
+.st-games__gate {
+  display: grid;
+  gap: var(--space-2);
+  justify-items: start;
+}
+.st-games__item {
+  display: grid;
+}
+.st-game {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-2);
+  color: var(--ink-primary);
+}
+.st-game__art {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 1;
+  object-fit: contain;
+}
+.st-game__title {
+  margin: 0;
+  font-size: 14px;
+  color: var(--ink-primary);
+}
+.st-game__desc {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.35;
+}
+.st-game .ew-btn {
+  margin-top: auto;
+  width: 100%;
+  min-height: 44px;
+}
+
+@media (max-width: 419px) {
+  .st-tests__more {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .st-more__art {
+    width: 84px;
+  }
+}
+@media (max-width: 359px) {
+  .st-games {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (min-width: 360px) {
+  .st-tests__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+/*
+ * Мобільна (власник 26.11): дерево й фон більші — крона завширшки як велика кнопка (сцена ~125 % ширини, краї
+ * сцени — небо й пейзаж, що й так виходять за екран), сцена стоїть на картках і не вища за вільне місце.
+ */
+@media (max-width: 719.98px) {
+  .st-home__stage {
+    container-type: size;
+    min-height: 260px;
+    overflow: visible;
+  }
+  .st-home__stage {
+    justify-content: flex-start;
+  }
+  .st-scene {
+    flex: none;
+    /* крона (8.7 %–88.7 % сцени) — по центру над великою кнопкою; 26.11 13:43 (власник): дерево ще на 10 % більше
+       (132 % ширини вмісту) і трохи вище над картками; вивіска на мобільній зсунута ліворуч (home-scene.json), у кадрі */
+    --st-scene-w: min(132cqw, 108cqh * var(--st-scene-ratio));
+    width: var(--st-scene-w);
+    margin-left: calc((100cqw - var(--st-scene-w) * 0.8) / 2 - var(--st-scene-w) * 0.087);
+    margin-bottom: clamp(8px, 2.6vh, 24px);
+  }
+}
+@media (min-width: 720px) {
+  .st-home__stage {
+    align-items: flex-end;
+    /* як на 01_HOME desktop: небо сцени заходить під шапку, крона — між назвою і кнопками */
+    margin-top: -72px;
+  }
+  .st-scene {
+    /* сцена вміщається між шапкою й картками на будь-якій висоті вікна */
+    width: min(100%, calc((100dvh - 230px) * var(--st-scene-ratio)));
+  }
+  .st-home__nav {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-5);
+  }
+  .st-home__navitem:first-child {
+    grid-column: auto;
+  }
+  .st-home .ew-navcard,
+  .st-home .ew-navcard--large {
+    flex-direction: row;
+    justify-content: flex-start;
+    text-align: left;
+    --ew-navcard-media: clamp(40px, 6.5vw, 100px);
+    min-height: 136px;
+    gap: clamp(20px, 3vw, 48px);
+    padding: var(--space-4) clamp(10px, 1.6vw, 24px);
+  }
+  .st-home .ew-navcard--large .ew-text--h1,
+  .st-home .ew-navcard--regular .ew-text--h3 {
+    font-size: clamp(18px, 2.3vw, 30px);
+  }
+  /* опис — завжди рівно 2 рядки (власник 24.11): рядки задано в тексті, автоматичного переносу немає */
+  .st-home .ew-navcard .ew-navcard__text > .ew-text + .ew-text {
+    font-size: clamp(11px, 1.3vw, 19px);
+    line-height: 1.3;
+    white-space: pre;
+  }
+
+  .st-learn__head {
+    justify-self: center;
+  }
+  .st-learn__sprout {
+    width: 72px;
+  }
+  .st-learn__head .ew-text--h1 {
+    font-size: 32px;
+  }
+  .st-learn__deck {
+    max-width: 520px;
+  }
+  /* desktop: стрілки обабіч колоди, як на PNG */
+  .st-learn__stack {
+    width: 76%;
+    min-width: 0;
+  }
+  .st-learn__deck > .st-learn__nav {
+    --ew-iconbtn-size: 48px;
+  }
+  .st-learn__nav--prev {
+    left: 0;
+  }
+  .st-learn__nav--next {
+    right: 0;
+  }
+
+  .st-tests {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    column-gap: var(--space-4);
+    row-gap: var(--space-4);
+  }
+  .st-tests__grid {
+    display: contents;
+  }
+  .st-test {
+    padding: var(--space-4);
+  }
+  .st-test__desc,
+  .st-test__score {
+    display: block;
+  }
+  .st-test__desc {
+    margin: 0;
+    font-size: 13px;
+  }
+  .st-results-box__head {
+    pointer-events: none;
+  }
+  .st-results-box__chev {
+    display: none;
+  }
+  .st-tests__more {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+  }
+  .st-more__body {
+    justify-items: center;
+  }
+
+  .st-games {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-5);
+  }
+  .st-games__intro .ew-text--h1 {
+    font-size: 34px;
+  }
+  .st-games__intro .ew-text--bodyLarge {
+    font-size: 16px;
+  }
+  .st-game {
+    padding: var(--space-4);
+    gap: var(--space-3);
+  }
+  .st-game__title {
+    font-size: 19px;
+  }
+  .st-game__desc {
+    font-size: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .st-cloud {
+    animation: none;
+  }
+}
+
+.st-learn__empty {
+  width: 100%;
+  max-width: 400px;
+  padding: var(--space-5);
+  text-align: center;
+  color: var(--ink-primary);
+}
+
+/* LEARN-гра на словах учня: сцена на весь екран, кнопка виходу над нею.
+   Висота — рівно екран: смужка виходу + гра, що забирає решту. Раніше гра сама брала 100dvh під смужкою,
+   і на телефоні низ сцени (слово-ціль, картка «ЗНАЙДИ») опинявся за краєм екрана. */
+.st-livegame {
+  height: 100vh;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.st-livegame > .ew-root {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+.st-livegame .catch--scene,
+.st-livegame .lr--scene,
+.st-livegame .pop--scene {
+  flex: 1;
+  height: auto;
+  min-height: 0;
+  width: 100%;
+}
+/* Екрани до/після гри (intro, результат) можуть бути довшими за екран — їх прокручуємо всередині. */
+.st-livegame > .ew-root:has(> main:not(.catch--scene, .lr--scene, .pop--scene)) {
+  overflow-y: auto;
+}
+.st-livegame__bar {
+  display: flex;
+  justify-content: flex-start;
+  gap: 8px;
+  padding: 4px 8px 0;
+}
+/* D-34: рекорд гри — між виходом і звуком. Один рядок: на телефоні кожен піксель висоти — сцені. */
+.st-livegame__bar {
+  align-items: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+.st-livegame__record {
+  font-weight: 700;
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+/* Вимкнений звук — гліф перекреслено ручкою (стан не лише кольором). */
+.st-livegame__sound {
+  position: relative;
+  display: inline-flex;
+}
+.st-livegame__strike {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+/* Усередині продукту гра щільніша: менше відступів над сценою, щоб вона не впиралась у minPlayScale (Catch §5.1). */
+.st-livegame .catch--scene,
+.st-livegame .lr--scene,
+.st-livegame .pop--scene {
+  padding-top: 4px;
+  padding-bottom: 8px;
+  gap: 4px;
+}
+/* Перемикач звуку — праворуч, навіть коли кнопку виходу малює сама гра. */
+.st-livegame__bar > :last-child {
+  margin-left: auto;
+}
+
+/* Черга ігор блоку: статус не лише кольором — текст і знак (Shared §11.2). */
+.st-game__status {
+  font-weight: 600;
+}
+
+/* D-43: рекорд гравця на картці гри — до старту. */
+.st-game__record {
+  margin: 0;
+  font-size: 12px;
+}
+
+/* ---- Живі ілюстрації й мікровзаємодії TESTS / GAMES (13.11.2026) ---- */
+.st-games__introart,
+.st-more__art {
+  /* ілюстрація легенько «дихає» — сторінка не мертва */
+  animation: st-float 4.5s ease-in-out infinite alternate;
+}
+@keyframes st-float {
+  from {
+    transform: translateY(-2.5%) rotate(-0.6deg);
+  }
+  to {
+    transform: translateY(2.5%) rotate(0.6deg);
+  }
+}
+@media (hover: hover) {
+  .st-test,
+  .st-game {
+    transition: transform var(--motion-fast) var(--motion-ease-out);
+  }
+  .st-test:hover,
+  .st-game:hover {
+    transform: translateY(-2px);
+  }
+  .st-test:hover .ew-ink-trace,
+  .st-game:hover .ew-ink-trace {
+    opacity: 1;
+    animation: ew-trace var(--motion-slow) var(--motion-ease-in-out) forwards;
+  }
+  .st-test:hover .st-test__icon,
+  .st-game:hover .st-game__art {
+    animation: ew-wiggle calc(var(--motion-slow) * 2) var(--motion-ease-in-out);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .st-card--out-next,
+  .st-card--out-prev {
+    display: none;
+  }
+  .st-card,
+  .st-games__introart,
+  .st-more__art,
+  .st-test:hover .st-test__icon,
+  .st-game:hover .st-game__art,
+  .st-test:hover .ew-ink-trace,
+  .st-game:hover .ew-ink-trace {
+    animation: none;
+  }
+  .st-test,
+  .st-game {
+    transition: none;
+  }
+  .st-test:hover,
+  .st-game:hover {
+    transform: none;
+  }
+}
+
+/* Pen-піктограма слова: SVG як маска, колір — чорнило (DS §9A, word-media.tsx). */
+.ew-pictogram {
+  display: block;
+  background-color: currentColor;
+  color: var(--ink-primary, #1733c6);
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+}
+
+/* Вхідний контроль (ТЗ §10; ADR-0010): картка з питанням і 4 варіантами (EX-01/EX-02 — 2×2 тексти, pre_reader — 2×2 картинки). */
+.st-asmt {
+  width: 100%;
+  max-width: 440px;
+  padding: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  align-items: stretch;
+  text-align: center;
+  color: var(--ink-primary);
+}
+.st-asmt__prompt {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  min-height: 64px;
+}
+.st-asmt__word {
+  margin: 0;
+  font-size: 32px;
+  line-height: 1.2;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.st-asmt__options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3);
+}
+.st-asmt__options--image .ew-choice {
+  min-height: 112px;
+}
+.st-asmt__pict {
+  display: block;
+  width: 72px;
+  height: 72px;
+}
+.st-asmt__known {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 180px;
+  overflow: auto;
+  text-align: left;
+  columns: 2;
+  column-gap: var(--space-4);
+  font-size: 15px;
+}
+/* План 1.11: пара «слово — переклад» не розривається між колонками; на вузькому екрані — одна колонка. */
+.st-asmt__known > li {
+  break-inside: avoid;
+}
+@media (max-width: 479px) {
+  .st-asmt__known {
+    columns: 1;
+  }
+}
+@media (max-width: 360px) {
+  .st-asmt__options:not(.st-asmt__options--image) {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* TEST (ТЗ §9.5–9.10; ADR-0011): питання з картинкою, введення відповіді, аудіо-варіанти. */
+.st-test-q__pict {
+  display: block;
+  width: 112px;
+  height: 112px;
+}
+.st-test-q__typed {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  text-align: left;
+}
+.st-test-q__audio-opt {
+  font-size: 15px;
+  color: var(--ink-secondary);
+}
+
+/* D-39 «Склади з букв»: складене слово згори, плитки знизу (ручка — ChoiceOption) */
+.st-tiles {
+  display: grid;
+  gap: var(--space-3);
+}
+.st-tiles__answer,
+.st-tiles__pool {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: 52px;
+  align-items: center;
+}
+.st-tiles .ew-choice {
+  width: 46px;
+  min-width: 46px;
+  min-height: 48px;
+  padding: 0;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: 700;
+}
+.st-tiles__hint {
+  color: var(--ink-muted);
+}
+
+/* D-41: «Які слова ти щойно вчив?» після гри навчального циклу (як .pop__tags у Pop Rush). */
+.st-livegame--recall {
+  padding: var(--space-4);
+}
+/* План 1.6: «Гру не зараховано» / «Перевіряю вибір…» — по центру екрана, з повітрям усередині картки. */
+.st-livegame--recall > .st-learn__empty {
+  margin: auto;
+  display: grid;
+  gap: var(--space-3);
+  justify-items: center;
+}
+/* План 1.4: підтвердження виходу з навчальної гри — поверх сцени. */
+.st-livegame__confirm {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: grid;
+  place-items: center;
+  padding: var(--space-4);
+  background: color-mix(in srgb, var(--paper-primary) 75%, transparent);
+}
+.st-livegame__confirm > * {
+  width: 100%;
+  max-width: 400px;
+  display: grid;
+  gap: var(--space-3);
+  padding: var(--space-5);
+  text-align: center;
+}
+.st-recall__options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+.st-recall__options .ew-choice {
+  min-height: var(--touch-target);
+  width: auto;
+}

@@ -1,0 +1,100 @@
+.pop {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  padding: var(--space-3) var(--page-margin-mobile) var(--space-4);
+  gap: var(--space-3);
+  max-width: 560px;
+  margin: 0 auto;
+}
+.pop--scene {
+  /* Сцена займає рівно висоту екрана: тоді contain-scale і VIEWPORT_BLOCKED (Catch §5.1) рахуються від реального місця. */
+  height: 100vh;
+  height: 100dvh;
+  min-height: 0;
+  overflow: hidden;
+}
+.pop__bar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+.pop__bar .ew-progress {
+  flex: 1;
+  /* Без цього flex-елемент не стискається нижче ширини свого SVG після звуження вікна. */
+  min-width: 0;
+  overflow: hidden;
+}
+.pop__bar > * {
+  flex-shrink: 0;
+}
+.pop__bar > .ew-progress {
+  flex-shrink: 1;
+}
+.pop__stage {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.pop__stage svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.pop__overlay {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: var(--space-4);
+  padding: var(--space-5);
+  text-align: center;
+  background: rgba(255, 255, 255, 0.92);
+}
+.pop__screen {
+  display: grid;
+  gap: var(--space-4);
+  padding-top: var(--space-4);
+}
+.pop__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+.pop__tags .ew-choice {
+  min-height: var(--touch-target);
+  width: auto;
+}
+.pop__stats {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: var(--space-2) var(--space-4);
+  margin: 0;
+}
+.pop__stats dd {
+  margin: 0;
+  font-weight: 600;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+.pop__plaque {
+  cursor: pointer;
+  outline: none;
+}
+.pop__plaque:focus-visible rect:first-child {
+  stroke: var(--ink-primary);
+  stroke-width: 3;
+  stroke-dasharray: 4 3;
+}

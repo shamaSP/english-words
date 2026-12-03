@@ -1,0 +1,43 @@
+{
+  "name": "@ew/db",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "db:generate": "drizzle-kit generate",
+    "db:drift": "node scripts/check-drift.mjs",
+    "db:migrate": "drizzle-kit migrate"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.5.15",
+    "@types/node": "^22.20.5",
+    "drizzle-kit": "0.31.11",
+    "postgres": "3.4.9",
+    "typescript": "~6.0.3",
+    "vitest": "^5.1.0"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.0",
+    "drizzle-orm": "^0.45.4"
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./schema": "./src/schema.ts",
+    "./sql": "./src/sql.ts",
+    "./commands/practice-answer": "./src/commands/practice-answer.ts",
+    "./queries/user-profile": "./src/queries/user-profile.ts",
+    "./commands/create-profile": "./src/commands/create-profile.ts",
+    "./commands/self-context": "./src/commands/self-context.ts",
+    "./commands/recovery-code": "./src/commands/recovery-code.ts",
+    "./queries/learning": "./src/queries/learning.ts",
+    "./commands/learning-block": "./src/commands/learning-block.ts",
+    "./commands/exposure": "./src/commands/exposure.ts",
+    "./commands/block-recall": "./src/commands/block-recall.ts",
+    "./commands/assessment": "./src/commands/assessment.ts",
+    "./commands/test-cycle": "./src/commands/test-cycle.ts",
+    "./commands/practice-review": "./src/commands/practice-review.ts",
+    "./commands/classroom": "./src/commands/classroom.ts"
+  }
+}

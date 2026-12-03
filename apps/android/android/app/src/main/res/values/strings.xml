@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Вивчення слів</string>
+    <string name="title_activity_main">Вивчення слів</string>
+    <string name="package_name">app.englishwords.student</string>
+    <string name="custom_url_scheme">app.englishwords.student</string>
+</resources>

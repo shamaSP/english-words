@@ -1,0 +1,17 @@
+{
+  // Spike C, кандидат на заміну: статичний промах іде у Worker, а не в SPA-оболонку платформи.
+  // Наявні файли (медіа, JS, index.html) так само віддаються без виклику Worker'а.
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "english-words-spike-c-fb",
+  "main": "./src/worker.ts",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "none",
+    "run_worker_first": ["/api/*"],
+  },
+  "observability": { "enabled": true },
+}

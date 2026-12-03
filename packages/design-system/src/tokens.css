@@ -1,0 +1,53 @@
+/* Design System v1.3 §7, §10. Значення дублюють src/tokens.ts — тест перевіряє збіг. */
+:root {
+  --paper-primary: #ffffff;
+  --ink-primary: #1733c6;
+  --ink-muted: #5e78c4;
+  --grid-primary: #e6f0ff;
+  --state-success: #22c55e;
+  --state-error: #ef4444;
+  --state-warning: #eab308;
+  --state-disabled-opacity: 0.38;
+  --divider-opacity: 0.1;
+
+  /* DS v1.4 (D-16), виміряно з PNG — DS-07 */
+  --paper-note: #fefaf2;
+  --tint-green: #f6fcf4;
+  --tint-yellow: #fefbee;
+  --tint-blue: #f5fafe;
+  --tint-mint: #e0fcef;
+  --radius-card: 8px;
+  --radius-button: 6px;
+
+  --grid-step: 24px; /* 3 × 8 LU, власник 13.11.2026 */
+
+  --space-0: 0px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 40px;
+  --space-8: 48px;
+  --page-margin-mobile: 16px;
+  --touch-target: 44px;
+
+  --font-family: 'Inter Variable', 'Inter', system-ui, sans-serif;
+
+  --motion-instant: 80ms;
+  --motion-fast: 140ms;
+  --motion-normal: 220ms;
+  --motion-slow: 360ms;
+  --motion-level-transition: 1400ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-instant: 0ms;
+    --motion-fast: 0ms;
+    --motion-normal: 0ms;
+    --motion-slow: 0ms;
+    --motion-level-transition: 0ms;
+  }
+}

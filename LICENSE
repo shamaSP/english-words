@@ -1,0 +1,27 @@
+Copyright (c) 2026 Сергій Шама (Serhii Shama, github.com/shamaSP). Усі права захищені.
+
+Вихідний код, тексти, дизайн, піктограми, аудіо та інші матеріали цього репозиторію опубліковано
+лише для ознайомлення. Без попереднього письмового дозволу власника заборонено копіювати, змінювати,
+поширювати, використовувати в інших продуктах чи послугах (зокрема комерційних) або створювати похідні
+твори на їхній основі, крім випадків, прямо дозволених законом.
+
+Перегляд коду на GitHub і створення форку засобами GitHub дозволено в межах Умов користування GitHub
+(GitHub Terms of Service, розділ D.5); це не надає жодних інших прав.
+
+Сторонні складники (бібліотеки, набори даних, голоси синтезу мовлення) поширюються на умовах своїх
+ліцензій — перелік у файлі NOTICE.md. Ці умови мають перевагу для відповідних складників.
+
+---
+
+Copyright (c) 2026 Serhii Shama (github.com/shamaSP). All rights reserved.
+
+The source code, texts, design, pictograms, audio and other materials in this repository are published
+for viewing only. Without the owner's prior written permission you may not copy, modify, distribute,
+use in other products or services (including commercial ones), or create derivative works, except as
+expressly permitted by law.
+
+Viewing the code on GitHub and forking it through GitHub's own features is permitted to the extent
+required by the GitHub Terms of Service (section D.5); this grants no other rights.
+
+Third-party components (libraries, datasets, speech voices) are distributed under their own licenses,
+listed in NOTICE.md; those terms take precedence for the respective components.

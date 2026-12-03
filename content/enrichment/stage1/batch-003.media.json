@@ -1,0 +1,544 @@
+{
+  "report": {
+    "report_version": "media-report-v1",
+    "batch_id": "stage1-batch-003",
+    "items_total": 19,
+    "pictograms": {
+      "not_applicable": 19
+    },
+    "pictograms_shared": 0,
+    "audio": {
+      "en-GB": {
+        "approved": 19
+      },
+      "uk-UA": {
+        "approved": 19
+      }
+    },
+    "approved": {
+      "pictograms": 0,
+      "audio": 38
+    },
+    "categories": {
+      "animals": {
+        "items": 0,
+        "with_image_and_audio": 0,
+        "blocks_with_image_and_audio": 0,
+        "launchable_with_media": false
+      },
+      "food": {
+        "items": 0,
+        "with_image_and_audio": 0,
+        "blocks_with_image_and_audio": 0,
+        "launchable_with_media": false
+      },
+      "clothes": {
+        "items": 0,
+        "with_image_and_audio": 0,
+        "blocks_with_image_and_audio": 0,
+        "launchable_with_media": false
+      },
+      "body": {
+        "items": 3,
+        "with_image_and_audio": 0,
+        "blocks_with_image_and_audio": 0,
+        "launchable_with_media": false
+      },
+      "home": {
+        "items": 0,
+        "with_image_and_audio": 0,
+        "blocks_with_image_and_audio": 0,
+        "launchable_with_media": false
+      },
+      "school": {
+        "items": 1,
+        "with_image_and_audio": 0,
+        "blocks_with_image_and_audio": 0,
+        "launchable_with_media": false
+      },
+      "nature": {
+        "items": 0,
+        "with_image_and_audio": 0,
+        "blocks_with_image_and_audio": 0,
+        "launchable_with_media": false
+      },
+      "transport": {
+        "items": 0,
+        "with_image_and_audio": 0,
+        "blocks_with_image_and_audio": 0,
+        "launchable_with_media": false
+      },
+      "play": {
+        "items": 0,
+        "with_image_and_audio": 0,
+        "blocks_with_image_and_audio": 0,
+        "launchable_with_media": false
+      },
+      "people": {
+        "items": 1,
+        "with_image_and_audio": 0,
+        "blocks_with_image_and_audio": 0,
+        "launchable_with_media": false
+      }
+    },
+    "warnings_by_code": {}
+  },
+  "items": [
+    {
+      "key": "ew:stage1-batch-003:automatic.adjective.machine",
+      "pictogram": {
+        "status": "not_applicable",
+        "icon": null,
+        "approval": null
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/ebf6724a75097e3a.mp3"
+        },
+        "uk-UA": {
+          "status": "approved",
+          "object_key": "media/audio/uk-UA/5acca394fa5e9f34.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": false,
+        "audio_en": true,
+        "audio_uk": true
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-003:basic.adjective.simple",
+      "pictogram": {
+        "status": "not_applicable",
+        "icon": null,
+        "approval": null
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/4037e655b7e0382d.mp3"
+        },
+        "uk-UA": {
+          "status": "approved",
+          "object_key": "media/audio/uk-UA/7ae5bfd870129826.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": false,
+        "audio_en": true,
+        "audio_uk": true
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-003:brilliant.adjective.excellent",
+      "pictogram": {
+        "status": "not_applicable",
+        "icon": null,
+        "approval": null
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/4c18713fffdb75e0.mp3"
+        },
+        "uk-UA": {
+          "status": "approved",
+          "object_key": "media/audio/uk-UA/4b77a88a01349306.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": false,
+        "audio_en": true,
+        "audio_uk": true
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-003:crazy.adjective.mad",
+      "pictogram": {
+        "status": "not_applicable",
+        "icon": null,
+        "approval": null
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/5b767b2d1c974a16.mp3"
+        },
+        "uk-UA": {
+          "status": "approved",
+          "object_key": "media/audio/uk-UA/e367d71fa6cbea50.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": false,
+        "audio_en": true,
+        "audio_uk": true
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-003:difficult.adjective.hard",
+      "pictogram": {
+        "status": "not_applicable",
+        "icon": null,
+        "approval": null
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/99818a9c40344df8.mp3"
+        },
+        "uk-UA": {
+          "status": "approved",
+          "object_key": "media/audio/uk-UA/2bdedf54e941f93b.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": false,
+        "audio_en": true,
+        "audio_uk": true
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-003:embarrassing.adjective.awkward",
+      "pictogram": {
+        "status": "not_applicable",
+        "icon": null,
+        "approval": null
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/92fb749cc12cb7e0.mp3"
+        },
+        "uk-UA": {
+          "status": "approved",
+          "object_key": "media/audio/uk-UA/fe94db27e4485517.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": false,
+        "audio_en": true,
+        "audio_uk": true
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-003:important.adjective.significant",
+      "pictogram": {
+        "status": "not_applicable",
+        "icon": null,
+        "approval": null
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/bb1f44f9b3105e3e.mp3"
+        },
+        "uk-UA": {
+          "status": "approved",
+          "object_key": "media/audio/uk-UA/0f83b1ccd6a36b92.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": false,
+        "audio_en": true,
+        "audio_uk": true
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-003:poor.adjective.no-money",
+      "pictogram": {
+        "status": "not_applicable",
+        "icon": null,
+        "approval": null
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/fd32c6170492ce99.mp3"
+        },
+        "uk-UA": {
+          "status": "approved",
+          "object_key": "media/audio/uk-UA/973fa73f1ebbbc8e.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": false,
+        "audio_en": true,
+        "audio_uk": true
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-003:safe.adjective.not-dangerous",
+      "pictogram": {
+        "status": "not_applicable",
+        "icon": null,
+        "approval": null
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/2def69d1b10ff85a.mp3"
+        },
+        "uk-UA": {
+          "status": "approved",
+          "object_key": "media/audio/uk-UA/609f3d07b2f8269d.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": false,
+        "audio_en": true,
+        "audio_uk": true
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-003:sleepless.adjective.no-sleep",
+      "pictogram": {
+        "status": "not_applicable",
+        "icon": null,
+        "approval": null
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/c364c30eca4df5e4.mp3"
+        },
+        "uk-UA": {
+          "status": "approved",
+          "object_key": "media/audio/uk-UA/7945cb03c286f597.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": false,
+        "audio_en": true,
+        "audio_uk": true
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-003:beg.verb.ask-humbly",
+      "pictogram": {
+        "status": "not_applicable",
+        "icon": null,
+        "approval": null
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/228a468c8398a48d.mp3"
+        },
+        "uk-UA": {
+          "status": "approved",
+          "object_key": "media/audio/uk-UA/b1cd2d17654c187e.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": false,
+        "audio_en": true,
+        "audio_uk": true
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-003:build.verb.construct",
+      "pictogram": {
+        "status": "not_applicable",
+        "icon": null,
+        "approval": null
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/225b33ea61aeeb58.mp3"
+        },
+        "uk-UA": {
+          "status": "approved",
+          "object_key": "media/audio/uk-UA/d480e3fa00b68889.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": false,
+        "audio_en": true,
+        "audio_uk": true
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-003:chat.verb.talk",
+      "pictogram": {
+        "status": "not_applicable",
+        "icon": null,
+        "approval": null
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/be3ab0d564ad6e4c.mp3"
+        },
+        "uk-UA": {
+          "status": "approved",
+          "object_key": "media/audio/uk-UA/ec6359b9ea2cb4d3.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": false,
+        "audio_en": true,
+        "audio_uk": true
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-003:hurt.verb.cause-pain",
+      "pictogram": {
+        "status": "not_applicable",
+        "icon": null,
+        "approval": null
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/619cd45a5f68ee93.mp3"
+        },
+        "uk-UA": {
+          "status": "approved",
+          "object_key": "media/audio/uk-UA/eeecdc90a377bcca.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": false,
+        "audio_en": true,
+        "audio_uk": true
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-003:kill.verb.end-life",
+      "pictogram": {
+        "status": "not_applicable",
+        "icon": null,
+        "approval": null
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/1e6bb587440288eb.mp3"
+        },
+        "uk-UA": {
+          "status": "approved",
+          "object_key": "media/audio/uk-UA/1d7d4a69f39fff60.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": false,
+        "audio_en": true,
+        "audio_uk": true
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-003:lie.verb.say-untrue",
+      "pictogram": {
+        "status": "not_applicable",
+        "icon": null,
+        "approval": null
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/1f63d82df1e08c4c.mp3"
+        },
+        "uk-UA": {
+          "status": "approved",
+          "object_key": "media/audio/uk-UA/9561e44fd81ac3fc.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": false,
+        "audio_en": true,
+        "audio_uk": true
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-003:take.verb.grab",
+      "pictogram": {
+        "status": "not_applicable",
+        "icon": null,
+        "approval": null
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/106ba529c32fe0ea.mp3"
+        },
+        "uk-UA": {
+          "status": "approved",
+          "object_key": "media/audio/uk-UA/1d15c67b0ca1d5de.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": false,
+        "audio_en": true,
+        "audio_uk": true
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-003:weigh.verb.measure-weight",
+      "pictogram": {
+        "status": "not_applicable",
+        "icon": null,
+        "approval": null
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/845dfddda28d0db9.mp3"
+        },
+        "uk-UA": {
+          "status": "approved",
+          "object_key": "media/audio/uk-UA/f22be76bcb6afc37.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": false,
+        "audio_en": true,
+        "audio_uk": true
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-003:wish.verb.want-hope",
+      "pictogram": {
+        "status": "not_applicable",
+        "icon": null,
+        "approval": null
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/9f4114dd6d30eb97.mp3"
+        },
+        "uk-UA": {
+          "status": "approved",
+          "object_key": "media/audio/uk-UA/ef3b5a4d35e2449f.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": false,
+        "audio_en": true,
+        "audio_uk": true
+      },
+      "warnings": []
+    }
+  ]
+}

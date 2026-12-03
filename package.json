@@ -1,0 +1,34 @@
+{
+  "name": "english-words",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "packageManager": "pnpm@10.28.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "verify:sources": "node scripts/verify-sources.mjs",
+    "verify:games": "node scripts/verify-game-fixtures.mjs",
+    "dev": "pnpm --filter @ew/student-web dev",
+    "build": "pnpm -r --if-present build",
+    "typecheck": "pnpm -r --if-present typecheck",
+    "test": "pnpm -r --if-present test",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "db:drift": "pnpm --filter @ew/db db:drift",
+    "assets:audit": "node --experimental-strip-types --no-warnings packages/content-tools/src/asset-audit-cli.ts apps/student-web/dist --manifest apps/student-web/media-manifest.json",
+    "check": "pnpm verify:sources && pnpm verify:games && pnpm lint && pnpm typecheck && pnpm db:drift && pnpm test && pnpm build && pnpm assets:audit"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^22.20.5",
+    "eslint": "^10.14.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.14.0",
+    "prettier": "^3.9.10",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.72.1"
+  }
+}

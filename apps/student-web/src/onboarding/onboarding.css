@@ -1,0 +1,64 @@
+/* Мобільний макет першого запуску (DS v1.3 §7.1, §7.5–7.6A): одна колонка, поля 16 LU, без горизонтального скролу. */
+.ob-root {
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+.ob-page {
+  box-sizing: border-box;
+  max-width: 420px;
+  margin: 0 auto;
+  padding: var(--space-7) var(--page-margin-mobile) var(--space-8);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-5);
+  align-content: start;
+}
+.ob-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-4);
+}
+.ob-fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-1);
+  min-width: 0;
+}
+.ob-fieldset legend {
+  padding: 0;
+  margin-bottom: var(--space-2);
+}
+.ob-stimulus {
+  margin: 0;
+  text-align: center;
+  font-size: 40px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  color: var(--ink-primary);
+  padding: var(--space-4) 0;
+}
+.ob-options {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-3);
+}
+.ob-page :focus {
+  outline: none;
+}
+/* Код відновлення (ТЗ §3.1): моноширинний, великий, переноситься групами — без горизонтального скролу (DS §7.6A). */
+.ob-code {
+  margin: 0;
+  text-align: center;
+  font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.6;
+  letter-spacing: 0.06em;
+  text-wrap: balance;
+  color: var(--ink-primary);
+  overflow-wrap: anywhere;
+  user-select: all;
+  padding: var(--space-3) 0;
+}

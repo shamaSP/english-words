@@ -1,0 +1,93 @@
+# Карта «тема → нормативне джерело». Хеші — у маніфестах, перевірка: `pnpm verify:sources`.
+# Нормою є оригінальний .docx; поруч лежить .md, відтворюваний з нього scripts/docx_to_md.py — його і читаємо.
+# Порядок пріоритету при конфлікті — `precedence` (менше = сильніше).
+# Якщо пріоритет не вирішує конфлікт — СТОП, запис у docs/CONFLICTS.md, рішення власника.
+
+version: 2
+updated: 2026-11-04
+integrity:
+  - manifest: docs/sources/originals/SOURCES_MANIFEST.json
+  - manifest: docs/sources/architecture_delta_v1.6/MANIFEST_SHA256.json
+overrides:
+  - docs/decisions/ERRATA.md          # після затвердження D-12
+  - docs/decisions/adr/*.md           # прийняті ADR
+not_a_source:
+  - docs/sources/_archive/**          # обрізані/застарілі копії — лише історія
+
+precedence:
+  1: owner decisions (accepted ADR) + approved ERRATA
+  2: ТЗ v1.2, Dictionary v1.0, Shared Contract v1.0, FINAL game specs — кожен у своїй сфері
+  3: Architecture v1.4 — контракти (DDL App E, API App F, події App G, інваріанти, FSRS, idempotency, безпека App H)
+  4: дельта v1.5→v1.6 — runtime/хостинг (ADR-0001); runtime-розділи v1.4 (Vercel/Upstash/Sentry) не застосовуються
+  5: HTML-прототипи — поведінка/взаємодія, не production-код
+  6: Design System v1.3 + Lane Runner Mobile v6_7 + 8 PNG — візуал
+  7: майстер-інструкція v3.0, Gap Register (в архіві) — довідка
+
+base: docs/sources/originals
+
+topics:
+  product:                      # ролі, акаунти, класи, контексти, словник, Stage, черга, LEARN→TEST→PRACTICE→TREE, assessment
+    file: product/TZ_English_Words_App_Etap_1_v1.2.md
+    sections: "§1–§17"
+    known_conflicts: [C-01, N-02]
+  backend_contract:             # PART II: enums, state machines, invariants, events, transactions, scheduler, queue, assessment, TEST, FSRS, Stage unlock, config, idempotency, snapshots, API, errors, jobs, test vectors, persistence
+    file: product/TZ_English_Words_App_Etap_1_v1.2.md
+    sections: "§20.1–§20.26"
+  edge_cases:
+    file: product/TZ_English_Words_App_Etap_1_v1.2.md
+    sections: "§21"
+  ui_screen_flow:
+    file: product/TZ_English_Words_App_Etap_1_v1.2.md
+    sections: "§22"
+  alphabet:
+    file: product/TZ_English_Words_App_Etap_1_v1.2.md
+    sections: "§23"
+  content_authoring:
+    file: product/TZ_English_Words_App_Etap_1_v1.2.md
+    sections: "§24, §25 (Stage 3–6 validators), §30 (seed launch gates)"
+  staff_analytics_privacy_a11y:
+    file: product/TZ_English_Words_App_Etap_1_v1.2.md
+    sections: "§26 teacher/admin, §27 analytics, §28 privacy/guardian, §29 accessibility"
+    known_conflicts: [LEGAL]
+  dictionary_data:
+    file: content/English_Words_Dictionary_Data_Spec_v1.0.md
+    known_conflicts: [C-04, C-09, N-04]
+  learn_games_shared:
+    file: games/LEARN_Games_Shared_Runtime_Content_Contract_v1.0.md
+    known_conflicts: [C-09, N-02]
+  game_01_catch:
+    spec: games/GAME-01_Catch_Spec_v1.5_FINAL.md
+    known_conflicts: [C-10, N-07]
+  game_02_pop_rush:
+    spec: games/GAME-02_Pop_Rush_Spec_v1.0_FINAL.md
+  game_03_lane_runner:
+    spec: games/GAME-03_Lane_Runner_Spec_v1.0_FINAL.md
+    prototype: games/GAME-03_Lane_Runner_Prototype_v5.html
+    visual_reference: "Drive 1o0VsOmzP7ItxLCdvpzq-FQktyjMEbbkW (GAME-03_Lane_Runner_Mobile_v6_7.html)"
+  game_04_platform_jump:
+    spec: games/GAME-04_Platform_Jump_Spec_v1.0_FINAL.md
+    prototype: games/GAME-04_Platform_Jump_Prototype_v9_REBUILT.html
+  game_05_word_wheels:
+    spec: games/GAME-05_Word_Wheels_Spec_v1.0_FINAL.md
+    prototype: games/GAME-05_Word_Wheels_Prototype_v14_APPROVED.html
+  entrance_assessment:
+    spec: product/TZ_English_Words_App_Etap_1_v1.2.md
+    sections: "§10, §20.10, §30"
+    prototype: assessment/entrance_assessment_prototype_v4.html
+    status: BLOCKED              # C-01 → D-02
+  architecture_contracts:
+    file: architecture/English_Words_App_Architecture_v1.4.md
+    sections: "§5–8 межі модулів, §10 API, §11 auth, §12 дані, §13 медіа, §14 outbox, §23 безпека, §24 тести, App E DDL, App F API, App G події, App H загрози, App I навантаження, App J моніторинг, App K бекап"
+    ddl: architecture/Architecture_v1.4_AppendixE_baseline_DDL.sql   # витягнуто з App E.2; ще не перевірено на PostgreSQL (N-09)
+  architecture_runtime:
+    options:
+      A_v1_4: architecture/English_Words_App_Architecture_v1.4.md   # §3, §9, §15–20, App B, App L
+      B_v1_6: ../architecture_delta_v1.6/                           # previous_v1.5/ + ARCHITECTURE_v1.6_OPTIMIZED.md + SECURITY/QUOTA/MIGRATION_GATES
+    status: DECIDED_B            # ADR-0001 — v1.5/v1.6 для runtime, v1.4 — контракти
+  visual_design:
+    file: design/ENGLISH_WORDS_DESIGN_SYSTEM_FINAL_AGENT_HANDOFF_v1.3_AI_READY.txt
+    external:
+      - "Drive 1o0VsOmzP7ItxLCdvpzq-FQktyjMEbbkW — GAME-03_Lane_Runner_Mobile_v6_7.html (головний візуальний еталон)"
+      - "Drive folder 16YjF7lbGr_b3x8e0iQjaw9ZIfq9A48i7 — 8 PNG (4 desktop, 4 mobile)"
+      - "Drive folder 1QrnpyGAlNJisYxjPqYlVNcCz33SFps0y — HOME-анімація"
+    known_conflicts: [C-10, N-03, N-05]

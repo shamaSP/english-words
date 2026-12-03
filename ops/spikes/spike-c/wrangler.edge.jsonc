@@ -1,0 +1,17 @@
+{
+  // Spike C на справжньому Cloudflare: тимчасовий деплой двох релізів поспіль, потім `wrangler delete`.
+  // Налаштування маршрутизації — ті самі, що в apps/api-worker (Arch v1.6 §1, gate V16-01).
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "english-words-spike-c",
+  "main": "./src/worker.ts",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"],
+  },
+  "observability": { "enabled": true },
+}

@@ -1,0 +1,18 @@
+{
+  // Тестовий сайт для правок у PR: лише статика student-web (SPA), без коду Worker'а, без секретів і без БД.
+  // Тут працюють сторінки, яким не потрібен сервер: /__test, /demo (API на PGlite у браузері), /__games/*.
+  // Продуктовий вхід «/» тут не працює: /api/* немає, Clerk не налаштований на цей домен — так і задумано.
+  // Окремий Worker, щоб PR ніколи не змінював production (`english-words`, deploy.yml).
+  // Workflow: .github/workflows/preview.yml; інструкція — docs/SETUP.md «Тестовий сайт для PR».
+  "$schema": "../../apps/api-worker/node_modules/wrangler/config-schema.json",
+  "name": "english-words-preview",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  // Окрема адреса для кожного PR: pr-<номер>-english-words-preview.<subdomain>.workers.dev
+  "preview_urls": true,
+  "assets": {
+    "directory": "../../apps/student-web/dist",
+    // Внутрішні маршрути (/__test, /demo, /__games/…) — клієнтські, тож будь-яка навігація віддає SPA.
+    "not_found_handling": "single-page-application",
+  },
+}

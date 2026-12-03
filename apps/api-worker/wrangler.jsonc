@@ -1,0 +1,28 @@
+{
+  // Architecture v1.6 §1 (ADR-0001): один Worker = Static Assets (SPA) + /api/*.
+  // Asset-first: наявні файли — без Worker'а; /api/* — Worker; невідомий /api/* — JSON 404, не SPA HTML.
+  // ADR-0005: промах статики йде у Worker (SPA-оболонка лише для навігації, інакше 404) — без підміни медіа.
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "english-words",
+  "main": "./src/worker.ts",
+  "compatibility_date": "2026-11-01",
+  // Менший бандл → швидший холодний старт ізоляту (zod, драйвер Neon).
+  "minify": true,
+  "assets": {
+    "directory": "../student-web/dist",
+    "binding": "ASSETS",
+    "not_found_handling": "none",
+    // Не вмикати глобально: API ніколи не має падати в SPA HTML (v1.6 D-01, gate V16-01).
+    "run_worker_first": ["/api/*"],
+  },
+  // ADR-0003: Worker поруч із Neon (Франкфурт) — менше звернень через континент.
+  "placement": { "region": "aws:eu-central-1" },
+  "vars": {
+    // Публічний ключ Clerk (dev-інстанс, ADR-0004) — не секрет; з нього виводиться issuer.
+    "CLERK_PUBLISHABLE_KEY": "pk_test_ZGVzdGluZWQtd2FzcC00ODY5LmNsZXJrLmFjY291bnRzLmRldiQ",
+    // Дозволені `azp` сесійних токенів (origin фронтенду), через кому.
+    "AUTH_AUTHORIZED_PARTIES": "https://english-words.sshamap.workers.dev",
+  },
+  // DATABASE_URL — секрет Worker'а (deploy.yml, з RUNTIME_DATABASE_URL environment production).
+  "observability": { "enabled": true },
+}

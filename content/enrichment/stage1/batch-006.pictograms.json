@@ -1,0 +1,2431 @@
+{
+  "matcher_version": "pen-catalog-v1",
+  "renderer_version": "pen-pictogram-v1",
+  "svgs": {},
+  "matches": [
+    {
+      "key": "ew:stage1-batch-006:ability.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:accident.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:account.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:act.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:action.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:activity.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:addition.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:address.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:adjective.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:advantage.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:adventure.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:advertisement.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:advertising.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:advice.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:affair.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:age.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:agency.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:agent.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:air.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:aisle.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:alarm.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:ambition.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:amusement.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:ancestor.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:anniversary.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:answer.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:appearance.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:appointment.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:architecture.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:area.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:argument.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:art.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:article.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:association.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:atom.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:attack.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:attempt.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:attention.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:attitude.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:audience.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:average.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:award.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:back.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:background.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:badminton.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:band.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:banking.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:bargain.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:base.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:batch.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:beauty.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:beer.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:beginner.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:beginning.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:behaviour.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:being.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:bill.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:birth.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:bit.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:bloom.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:blow.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:bonus.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:bottom.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:brainstorm.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:brand.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:break.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:budget.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:business.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:bye.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:call.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:campus.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:capital.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:capital_letter.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:care.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:case.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:celebration.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:centre.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:century.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:chairman.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:challenge.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:champagne.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:championship.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:chance.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:change.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:chapter.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:character.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:chart.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:check.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:cheque.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:childhood.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:chirp.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:choice.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:cigarette.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:classical_music.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:club.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:clue.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:code.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:cold.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:collection.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:colour.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:column.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:commitment.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:committee.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:communication.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:company.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:comparative.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:competition.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:complaint.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:concern.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:condition.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:consequence.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:contact.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:context.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:continent.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:contrast.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:control.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:convenience.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:conversation.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:copy.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:corner.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:cost.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:country.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:course.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:cover.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:creativity.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:creature.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:credit.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:crisp.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:cross.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:culture.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:curse.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:custom.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:danger.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:date.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:day.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:deal.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:death.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:debate.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:degree.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:delay.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:description.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:design.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:detail.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:diet.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:difference.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:difficulty.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:dig.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:direction.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:disadvantage.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:disco.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:discussion.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:dislike.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:doubt.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:drama.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:draw.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:drink.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:driving_licence.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:drug.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:earth.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:east.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:education.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:effect.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:effort.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:email.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:emergency.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:end.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:ending.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:entertainment.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:entrance.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:envy.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:episode.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:error.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:escape.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:essay.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:event.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:evidence.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:exam.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:example.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:exchange.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:excuse.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:exhibition.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:experience.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:expert.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:explanation.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:express.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:expression.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:fact.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:fan.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:fare.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:fashion.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:fault.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:favour.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:favourite.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:fear.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:feature.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:fee.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:feed.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:feel.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:feeling.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:fever.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:fiction.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:fighter.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:figure.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:file.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:final.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:finish.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:first_name.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:fix.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:flight.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:float.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:fly.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:fool.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:force.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:form.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:fortune.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:freedom.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:friendship.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:front.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:fry.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:fun.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:future.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:gallery.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:gas.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:gender.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:generation.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:goal.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:government.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:grace.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:grade.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:grammar.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:group.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:guidebook.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:gun.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:habit.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:half.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:happiness.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:harmony.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:harvest.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:health.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:heating.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:hello.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:help.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:hero.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:high_school.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:hip_hop.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:history.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:hobby.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:hold.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:home.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:hometown.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:honour.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:hope.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:horror.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:host.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:hurry.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:id.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:id_card.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:idea.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:image.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:imagination.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:impact.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:importance.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:independence.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:influence.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:information.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:inspiration.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:intelligence.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:interest.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:internet.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:interviewer.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:invention.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:issue.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:it.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:item.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:job.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:joke.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:journey.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:joy.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:junk.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:killer.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:kind.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:knock.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:knowledge.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:labour.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:lack.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:language.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:last_name.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:law.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:laziness.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:lead.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:learner.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:leather.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:left.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:leisure.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:letter.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:level.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:liberty.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:life.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:lifestyle.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:line.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:list.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:load.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-006:look.noun.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    }
+  ]
+}

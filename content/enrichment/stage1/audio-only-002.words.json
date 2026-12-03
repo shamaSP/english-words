@@ -1,0 +1,2589 @@
+{
+  "batch_id": "audio-only-002",
+  "note": "Слова без зображення (A1/A2): службові слова, прислівники, прийменники, займенники, місяці й дні. Лише озвучка, без публікації й БД. Наголоси в uk — U+0301.",
+  "items": [
+    {
+      "en": "a",
+      "us": [],
+      "pos": "determiner",
+      "cefr": "A1",
+      "uk": "арти́кль",
+      "head": "a",
+      "ipa": "/ə/"
+    },
+    {
+      "en": "an",
+      "us": [],
+      "pos": "determiner",
+      "cefr": "A1",
+      "uk": "арти́кль",
+      "head": "an",
+      "ipa": "/ən/"
+    },
+    {
+      "en": "the",
+      "us": [],
+      "pos": "determiner",
+      "cefr": "A1",
+      "uk": "озна́чений арти́кль",
+      "head": "the",
+      "ipa": "/ðə/"
+    },
+    {
+      "en": "all",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "усі́",
+      "head": "all",
+      "ipa": "/ɔːl/"
+    },
+    {
+      "en": "another",
+      "us": [],
+      "pos": "determiner",
+      "cefr": "A1",
+      "uk": "ще оди́н",
+      "head": "another",
+      "ipa": "/əˈnʌðə/"
+    },
+    {
+      "en": "any",
+      "us": [],
+      "pos": "determiner",
+      "cefr": "A1",
+      "uk": "будь-яки́й",
+      "head": "any",
+      "ipa": "/ˈeni/"
+    },
+    {
+      "en": "both",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "обидва́",
+      "head": "both",
+      "ipa": "/bəʊθ/"
+    },
+    {
+      "en": "each",
+      "us": [],
+      "pos": "determiner",
+      "cefr": "A1",
+      "uk": "кожни́й",
+      "head": "each",
+      "ipa": "/iːtʃ/"
+    },
+    {
+      "en": "enough",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "доста́тньо",
+      "head": "enough",
+      "ipa": "/ɪˈnʌf/"
+    },
+    {
+      "en": "every",
+      "us": [],
+      "pos": "determiner",
+      "cefr": "A1",
+      "uk": "ко́жен",
+      "head": "every",
+      "ipa": "/ˈevri/"
+    },
+    {
+      "en": "few",
+      "us": [],
+      "pos": "determiner",
+      "cefr": "A2",
+      "uk": "кі́лька",
+      "head": "few",
+      "ipa": "/fjuː/"
+    },
+    {
+      "en": "half",
+      "us": [],
+      "pos": "determiner",
+      "cefr": "A2",
+      "uk": "полови́на",
+      "head": "half",
+      "ipa": "/hɑːf/"
+    },
+    {
+      "en": "her",
+      "us": [],
+      "pos": "determiner",
+      "cefr": "A1",
+      "uk": "її́",
+      "head": "her",
+      "ipa": "/hɜː/"
+    },
+    {
+      "en": "his",
+      "us": [],
+      "pos": "determiner",
+      "cefr": "A1",
+      "uk": "його́",
+      "head": "his",
+      "ipa": "/hɪz/"
+    },
+    {
+      "en": "its",
+      "us": [],
+      "pos": "determiner",
+      "cefr": "A1",
+      "uk": "його́ (про предме́т)",
+      "head": "its",
+      "ipa": "/ɪts/"
+    },
+    {
+      "en": "last",
+      "us": [],
+      "pos": "determiner",
+      "cefr": "A2",
+      "uk": "оста́нній",
+      "head": "last",
+      "ipa": "/lɑːst/"
+    },
+    {
+      "en": "least",
+      "us": [],
+      "pos": "determiner",
+      "cefr": "A2",
+      "uk": "найме́нше",
+      "head": "least",
+      "ipa": "/liːst/"
+    },
+    {
+      "en": "less",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "ме́нше",
+      "head": "less",
+      "ipa": "/les/"
+    },
+    {
+      "en": "many",
+      "us": [],
+      "pos": "determiner",
+      "cefr": "A1",
+      "uk": "бага́то",
+      "head": "many",
+      "ipa": "/ˈmeni/"
+    },
+    {
+      "en": "more",
+      "us": [],
+      "pos": "determiner",
+      "cefr": "A1",
+      "uk": "бі́льше",
+      "head": "more",
+      "ipa": "/mɔː/"
+    },
+    {
+      "en": "most",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "найбі́льше",
+      "head": "most",
+      "ipa": "/məʊst/"
+    },
+    {
+      "en": "much",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "бага́то",
+      "head": "much",
+      "ipa": "/mʌtʃ/"
+    },
+    {
+      "en": "my",
+      "us": [],
+      "pos": "determiner",
+      "cefr": "A1",
+      "uk": "мій",
+      "head": "my",
+      "ipa": "/maɪ/"
+    },
+    {
+      "en": "next",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "насту́пний",
+      "head": "next",
+      "ipa": "/nekst/"
+    },
+    {
+      "en": "no",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "ні́",
+      "head": "no",
+      "ipa": "/nəʊ/"
+    },
+    {
+      "en": "one",
+      "us": [],
+      "pos": "determiner",
+      "cefr": "A1",
+      "uk": "оди́н",
+      "head": "one",
+      "ipa": "/wʌn/"
+    },
+    {
+      "en": "other",
+      "us": [],
+      "pos": "determiner",
+      "cefr": "A1",
+      "uk": "і́нший",
+      "head": "other",
+      "ipa": "/ˈʌðə/"
+    },
+    {
+      "en": "our",
+      "us": [],
+      "pos": "determiner",
+      "cefr": "A1",
+      "uk": "на́ш",
+      "head": "our",
+      "ipa": "/ˈaʊə/"
+    },
+    {
+      "en": "several",
+      "us": [],
+      "pos": "determiner",
+      "cefr": "A2",
+      "uk": "кі́лька",
+      "head": "several",
+      "ipa": "/ˈsevrəl/"
+    },
+    {
+      "en": "some",
+      "us": [],
+      "pos": "determiner",
+      "cefr": "A1",
+      "uk": "де́який",
+      "head": "some",
+      "ipa": "/sʌm/"
+    },
+    {
+      "en": "such",
+      "us": [],
+      "pos": "determiner",
+      "cefr": "A2",
+      "uk": "таки́й",
+      "head": "such",
+      "ipa": "/sʌtʃ/"
+    },
+    {
+      "en": "that",
+      "us": [],
+      "pos": "conjunction",
+      "cefr": "A1",
+      "uk": "той",
+      "head": "that",
+      "ipa": "/ðæt/"
+    },
+    {
+      "en": "their",
+      "us": [],
+      "pos": "determiner",
+      "cefr": "A1",
+      "uk": "їх",
+      "head": "their",
+      "ipa": "/ðeə/"
+    },
+    {
+      "en": "these",
+      "us": [],
+      "pos": "determiner",
+      "cefr": "A1",
+      "uk": "ці",
+      "head": "these",
+      "ipa": "/ðiːz/"
+    },
+    {
+      "en": "this",
+      "us": [],
+      "pos": "determiner",
+      "cefr": "A1",
+      "uk": "цей",
+      "head": "this",
+      "ipa": "/ðɪs/"
+    },
+    {
+      "en": "those",
+      "us": [],
+      "pos": "determiner",
+      "cefr": "A1",
+      "uk": "ті",
+      "head": "those",
+      "ipa": "/ðəʊz/"
+    },
+    {
+      "en": "what",
+      "us": [],
+      "pos": "determiner",
+      "cefr": "A1",
+      "uk": "що́",
+      "head": "what",
+      "ipa": "/wɒt/"
+    },
+    {
+      "en": "whatever",
+      "us": [],
+      "pos": "determiner",
+      "cefr": "A2",
+      "uk": "що́ завго́дно",
+      "head": "whatever",
+      "ipa": "/wɒtˈevə/"
+    },
+    {
+      "en": "which",
+      "us": [],
+      "pos": "determiner",
+      "cefr": "A1",
+      "uk": "яки́й",
+      "head": "which",
+      "ipa": "/wɪtʃ/"
+    },
+    {
+      "en": "whose",
+      "us": [],
+      "pos": "determiner",
+      "cefr": "A1",
+      "uk": "чий",
+      "head": "whose",
+      "ipa": "/huːz/"
+    },
+    {
+      "en": "your",
+      "us": [],
+      "pos": "determiner",
+      "cefr": "A1",
+      "uk": "ваш",
+      "head": "your",
+      "ipa": "/jɔː/"
+    },
+    {
+      "en": "about",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "про́",
+      "head": "about",
+      "ipa": "/əˈbaʊt/"
+    },
+    {
+      "en": "abroad",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "за кордо́ном",
+      "head": "abroad",
+      "ipa": "/əˈbrɔːd/"
+    },
+    {
+      "en": "actually",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "насправжді́",
+      "head": "actually",
+      "ipa": "/ˈæktʃuəli/"
+    },
+    {
+      "en": "after",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "по́тім",
+      "head": "after",
+      "ipa": "/ˈɑːftə/"
+    },
+    {
+      "en": "again",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "зно́ву",
+      "head": "again",
+      "ipa": "/əˈɡen/"
+    },
+    {
+      "en": "ago",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "тому́ (нази́д)",
+      "head": "ago",
+      "ipa": "/əˈɡəʊ/"
+    },
+    {
+      "en": "ahead",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "упере́д",
+      "head": "ahead",
+      "ipa": "/əˈhed/"
+    },
+    {
+      "en": "almost",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "майже́",
+      "head": "almost",
+      "ipa": "/ˈɔːlməʊst/"
+    },
+    {
+      "en": "already",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "вже",
+      "head": "already",
+      "ipa": "/ɔːlˈredi/"
+    },
+    {
+      "en": "also",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "також",
+      "head": "also",
+      "ipa": "/ˈɔːlsəʊ/"
+    },
+    {
+      "en": "always",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "за́вжди",
+      "head": "always",
+      "ipa": "/ˈɔːlweɪz/"
+    },
+    {
+      "en": "angrily",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "зло́",
+      "head": "angrily",
+      "ipa": "/ˈæŋɡrɪli/"
+    },
+    {
+      "en": "anymore",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "бі́льше не",
+      "head": "anymore",
+      "ipa": "/ˌeniˈmɔː/"
+    },
+    {
+      "en": "anyway",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "в будь-яко́му ви́падку",
+      "head": "anyway",
+      "ipa": "/ˈeniweɪ/"
+    },
+    {
+      "en": "anywhere",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "будь-де́",
+      "head": "anywhere",
+      "ipa": "/ˈeniweə/"
+    },
+    {
+      "en": "apart",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "окре́мо",
+      "head": "apart",
+      "ipa": "/əˈpɑːt/"
+    },
+    {
+      "en": "apparently",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "очеви́дно",
+      "head": "apparently",
+      "ipa": "/əˈpærəntli/"
+    },
+    {
+      "en": "automatically",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "автомати́чно",
+      "head": "automatically",
+      "ipa": "/ˌɔːtəˈmætɪkli/"
+    },
+    {
+      "en": "badly",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "пога́но",
+      "head": "badly",
+      "ipa": "/ˈbædli/"
+    },
+    {
+      "en": "basically",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "в основно́му",
+      "head": "basically",
+      "ipa": "/ˈbeɪsɪkli/"
+    },
+    {
+      "en": "before",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "ра́ніше",
+      "head": "before",
+      "ipa": "/bɪˈfɔː/"
+    },
+    {
+      "en": "besides",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "крі́м того́",
+      "head": "besides",
+      "ipa": "/bɪˈsaɪdz/"
+    },
+    {
+      "en": "carefully",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "обере́жно",
+      "head": "carefully",
+      "ipa": "/ˈkeəfəli/"
+    },
+    {
+      "en": "certainly",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "звича́йно",
+      "head": "certainly",
+      "ipa": "/ˈsɜːtnli/"
+    },
+    {
+      "en": "clearly",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "я́сно",
+      "head": "clearly",
+      "ipa": "/ˈklɪəli/"
+    },
+    {
+      "en": "correctly",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "пра́вильно",
+      "head": "correctly",
+      "ipa": "/kəˈrektli/"
+    },
+    {
+      "en": "deep",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "глибо́ко",
+      "head": "deep",
+      "ipa": "/diːp/"
+    },
+    {
+      "en": "deeply",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "глибо́ко",
+      "head": "deeply",
+      "ipa": "/ˈdiːpli/"
+    },
+    {
+      "en": "differently",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "по-і́ншому",
+      "head": "differently",
+      "ipa": "/ˈdɪfrəntli/"
+    },
+    {
+      "en": "downstairs",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "вни́зу",
+      "head": "downstairs",
+      "ipa": "/ˌdaʊnˈsteəz/"
+    },
+    {
+      "en": "downtown",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "у це́нтрі мі́ста",
+      "head": "downtown",
+      "ipa": "/ˌdaʊnˈtaʊn/"
+    },
+    {
+      "en": "easily",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "легко́",
+      "head": "easily",
+      "ipa": "/ˈiːzɪli/"
+    },
+    {
+      "en": "either",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "або́",
+      "head": "either",
+      "ipa": "/ˈaɪðə/"
+    },
+    {
+      "en": "else",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "ще",
+      "head": "else",
+      "ipa": "/els/"
+    },
+    {
+      "en": "elsewhere",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "десь і́нде",
+      "head": "elsewhere",
+      "ipa": "/ˌelsˈweə/"
+    },
+    {
+      "en": "especially",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "особли́во",
+      "head": "especially",
+      "ipa": "/ɪˈspeʃəli/"
+    },
+    {
+      "en": "even",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "на́віть",
+      "head": "even",
+      "ipa": "/ˈiːvn/"
+    },
+    {
+      "en": "ever",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "коли́-не́будь",
+      "head": "ever",
+      "ipa": "/ˈevə/"
+    },
+    {
+      "en": "everywhere",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "скрізь",
+      "head": "everywhere",
+      "ipa": "/ˈevriweə/"
+    },
+    {
+      "en": "exactly",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "то́чно",
+      "head": "exactly",
+      "ipa": "/ɪɡˈzæktli/"
+    },
+    {
+      "en": "extremely",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "надзвича́йно",
+      "head": "extremely",
+      "ipa": "/ɪkˈstriːmli/"
+    },
+    {
+      "en": "fairly",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "дос́ить",
+      "head": "fairly",
+      "ipa": "/ˈfeəli/"
+    },
+    {
+      "en": "far",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "далеко́",
+      "head": "far",
+      "ipa": "/fɑː/"
+    },
+    {
+      "en": "finally",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "нарешті́",
+      "head": "finally",
+      "ipa": "/ˈfaɪnəli/"
+    },
+    {
+      "en": "forever",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "назавжди́",
+      "head": "forever",
+      "ipa": "/fərˈevə/"
+    },
+    {
+      "en": "fortunately",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "на щастя́",
+      "head": "fortunately",
+      "ipa": "/ˈfɔːtʃənətli/"
+    },
+    {
+      "en": "forward",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "упере́д",
+      "head": "forward",
+      "ipa": "/ˈfɔːwəd/"
+    },
+    {
+      "en": "fully",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "по́вністю",
+      "head": "fully",
+      "ipa": "/ˈfʊli/"
+    },
+    {
+      "en": "gradually",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "поступо́во",
+      "head": "gradually",
+      "ipa": "/ˈɡrædʒuəli/"
+    },
+    {
+      "en": "greatly",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "ду́же",
+      "head": "greatly",
+      "ipa": "/ˈɡreɪtli/"
+    },
+    {
+      "en": "happily",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "ра́дісно",
+      "head": "happily",
+      "ipa": "/ˈhæpɪli/"
+    },
+    {
+      "en": "hardly",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "ле́две",
+      "head": "hardly",
+      "ipa": "/ˈhɑːdli/"
+    },
+    {
+      "en": "heavily",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "важко́",
+      "head": "heavily",
+      "ipa": "/ˈhevɪli/"
+    },
+    {
+      "en": "home",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "додо́му",
+      "head": "home",
+      "ipa": "/həʊm/"
+    },
+    {
+      "en": "how",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "я́к",
+      "head": "how",
+      "ipa": "/haʊ/"
+    },
+    {
+      "en": "however",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "одна́к",
+      "head": "however",
+      "ipa": "/haʊˈevə/"
+    },
+    {
+      "en": "importantly",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "важли́во",
+      "head": "importantly",
+      "ipa": "/ɪmˈpɔːtntli/"
+    },
+    {
+      "en": "indeed",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "справді́",
+      "head": "indeed",
+      "ipa": "/ɪnˈdiːd/"
+    },
+    {
+      "en": "instead",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "замість",
+      "head": "instead",
+      "ipa": "/ɪnˈsted/"
+    },
+    {
+      "en": "just",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "ті́льки що́",
+      "head": "just",
+      "ipa": "/dʒʌst/"
+    },
+    {
+      "en": "later",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "пізні́ше",
+      "head": "later",
+      "ipa": "/ˈleɪtə/"
+    },
+    {
+      "en": "latter",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "оста́нній із двох",
+      "head": "latter",
+      "ipa": "/ˈlætə/"
+    },
+    {
+      "en": "loudly",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "гу́чно",
+      "head": "loudly",
+      "ipa": "/ˈlaʊdli/"
+    },
+    {
+      "en": "lot",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "бага́то",
+      "head": "lot",
+      "ipa": "/lɒt/"
+    },
+    {
+      "en": "luckily",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "на щастя́",
+      "head": "luckily",
+      "ipa": "/ˈlʌkɪli/"
+    },
+    {
+      "en": "mainly",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "головни́м чи́ном",
+      "head": "mainly",
+      "ipa": "/ˈmeɪnli/"
+    },
+    {
+      "en": "maybe",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "мо́же",
+      "head": "maybe",
+      "ipa": "/ˈmeɪbi/"
+    },
+    {
+      "en": "mostly",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "переважно́",
+      "head": "mostly",
+      "ipa": "/ˈməʊstli/"
+    },
+    {
+      "en": "nearly",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "майже́",
+      "head": "nearly",
+      "ipa": "/ˈnɪəli/"
+    },
+    {
+      "en": "never",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "ніко́ли",
+      "head": "never",
+      "ipa": "/ˈnevə/"
+    },
+    {
+      "en": "not",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "не",
+      "head": "not",
+      "ipa": "/nɒt/"
+    },
+    {
+      "en": "now",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "за́раз",
+      "head": "now",
+      "ipa": "/naʊ/"
+    },
+    {
+      "en": "nowadays",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "ни́ні",
+      "head": "nowadays",
+      "ipa": "/ˈnaʊədeɪz/"
+    },
+    {
+      "en": "often",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "ча́сто",
+      "head": "often",
+      "ipa": "/ˈɒfn/"
+    },
+    {
+      "en": "once",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "одно́го ра́зу",
+      "head": "once",
+      "ipa": "/wʌns/"
+    },
+    {
+      "en": "overseas",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "за мо́рем",
+      "head": "overseas",
+      "ipa": "/ˌəʊvəˈsiːz/"
+    },
+    {
+      "en": "partly",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "части́ново",
+      "head": "partly",
+      "ipa": "/ˈpɑːtli/"
+    },
+    {
+      "en": "past",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "повз",
+      "head": "past",
+      "ipa": "/pɑːst/"
+    },
+    {
+      "en": "perfectly",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "ідеа́льно",
+      "head": "perfectly",
+      "ipa": "/ˈpɜːfɪktli/"
+    },
+    {
+      "en": "perhaps",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "мо́жливо",
+      "head": "perhaps",
+      "ipa": "/pəˈhæps/"
+    },
+    {
+      "en": "physically",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "фізи́чно",
+      "head": "physically",
+      "ipa": "/ˈfɪzɪkli/"
+    },
+    {
+      "en": "please",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "будь ла́ска",
+      "head": "please",
+      "ipa": "/pliːz/"
+    },
+    {
+      "en": "possibly",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "мо́жливо",
+      "head": "possibly",
+      "ipa": "/ˈpɒsəbli/"
+    },
+    {
+      "en": "pretty",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "дос́ить",
+      "head": "pretty",
+      "ipa": "/ˈprɪti/"
+    },
+    {
+      "en": "probably",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "ймові́рно",
+      "head": "probably",
+      "ipa": "/ˈprɒbəbli/"
+    },
+    {
+      "en": "quickly",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "шви́дко",
+      "head": "quickly",
+      "ipa": "/ˈkwɪkli/"
+    },
+    {
+      "en": "quietly",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "ти́хо",
+      "head": "quietly",
+      "ipa": "/ˈkwaɪətli/"
+    },
+    {
+      "en": "quite",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "цілко́м",
+      "head": "quite",
+      "ipa": "/kwaɪt/"
+    },
+    {
+      "en": "rather",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "ско́ріше",
+      "head": "rather",
+      "ipa": "/ˈrɑːðə/"
+    },
+    {
+      "en": "really",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "спра́вді",
+      "head": "really",
+      "ipa": "/ˈrɪəli/"
+    },
+    {
+      "en": "recently",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "неда́вно",
+      "head": "recently",
+      "ipa": "/ˈriːsntli/"
+    },
+    {
+      "en": "regularly",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "регуля́рно",
+      "head": "regularly",
+      "ipa": "/ˈreɡjələli/"
+    },
+    {
+      "en": "roughly",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "приблизно́",
+      "head": "roughly",
+      "ipa": "/ˈrʌfli/"
+    },
+    {
+      "en": "round",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "навко́ло",
+      "head": "round",
+      "ipa": "/raʊnd/"
+    },
+    {
+      "en": "sadly",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "су́мно",
+      "head": "sadly",
+      "ipa": "/ˈsædli/"
+    },
+    {
+      "en": "seriously",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "серйо́зно",
+      "head": "seriously",
+      "ipa": "/ˈsɪəriəsli/"
+    },
+    {
+      "en": "silently",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "мовча́зно",
+      "head": "silently",
+      "ipa": "/ˈsaɪləntli/"
+    },
+    {
+      "en": "simply",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "про́сто",
+      "head": "simply",
+      "ipa": "/ˈsɪmpli/"
+    },
+    {
+      "en": "slowly",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "повіль́но",
+      "head": "slowly",
+      "ipa": "/ˈsləʊli/"
+    },
+    {
+      "en": "smoothly",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "гла́денько",
+      "head": "smoothly",
+      "ipa": "/ˈsmuːðli/"
+    },
+    {
+      "en": "so",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "та́к",
+      "head": "so",
+      "ipa": "/səʊ/"
+    },
+    {
+      "en": "softly",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "м'я́ко",
+      "head": "softly",
+      "ipa": "/ˈsɒftli/"
+    },
+    {
+      "en": "someday",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "коли́сь",
+      "head": "someday",
+      "ipa": "/ˈsʌmdeɪ/"
+    },
+    {
+      "en": "somewhere",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "десь",
+      "head": "somewhere",
+      "ipa": "/ˈsʌmweə/"
+    },
+    {
+      "en": "soon",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "ско́ро",
+      "head": "soon",
+      "ipa": "/suːn/"
+    },
+    {
+      "en": "then",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "тоді́",
+      "head": "then",
+      "ipa": "/ðen/"
+    },
+    {
+      "en": "therefore",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "тому́",
+      "head": "therefore",
+      "ipa": "/ˈðeəfɔː/"
+    },
+    {
+      "en": "today",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "сьогодні́",
+      "head": "today",
+      "ipa": "/təˈdeɪ/"
+    },
+    {
+      "en": "together",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "ра́зом",
+      "head": "together",
+      "ipa": "/təˈɡeðə/"
+    },
+    {
+      "en": "tomorrow",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "за́втра",
+      "head": "tomorrow",
+      "ipa": "/təˈmɒrəʊ/"
+    },
+    {
+      "en": "tonight",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "сього́дні ввечері́",
+      "head": "tonight",
+      "ipa": "/təˈnaɪt/"
+    },
+    {
+      "en": "too",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "та́кож",
+      "head": "too",
+      "ipa": "/tuː/"
+    },
+    {
+      "en": "truly",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "спра́вді",
+      "head": "truly",
+      "ipa": "/ˈtruːli/"
+    },
+    {
+      "en": "twice",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "двічі́",
+      "head": "twice",
+      "ipa": "/twaɪs/"
+    },
+    {
+      "en": "unfortunately",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "на жаль",
+      "head": "unfortunately",
+      "ipa": "/ʌnˈfɔːtʃənətli/"
+    },
+    {
+      "en": "upstairs",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "нагорі́",
+      "head": "upstairs",
+      "ipa": "/ˌʌpˈsteəz/"
+    },
+    {
+      "en": "usually",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "зазви́чай",
+      "head": "usually",
+      "ipa": "/ˈjuːʒuəli/"
+    },
+    {
+      "en": "very",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "ду́же",
+      "head": "very",
+      "ipa": "/ˈveri/"
+    },
+    {
+      "en": "when",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "коли́",
+      "head": "when",
+      "ipa": "/wen/"
+    },
+    {
+      "en": "where",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "де",
+      "head": "where",
+      "ipa": "/weə/"
+    },
+    {
+      "en": "why",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "чому́",
+      "head": "why",
+      "ipa": "/waɪ/"
+    },
+    {
+      "en": "widely",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "широ́ко",
+      "head": "widely",
+      "ipa": "/ˈwaɪdli/"
+    },
+    {
+      "en": "worldwide",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "по всьо́му сві́ту",
+      "head": "worldwide",
+      "ipa": "/ˌwɜːldˈwaɪd/"
+    },
+    {
+      "en": "yeah",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A2",
+      "uk": "та́к",
+      "head": "yeah",
+      "ipa": "/jeə/"
+    },
+    {
+      "en": "yes",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "так",
+      "head": "yes",
+      "ipa": "/jes/"
+    },
+    {
+      "en": "yesterday",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "вчо́ра",
+      "head": "yesterday",
+      "ipa": "/ˈjestədeɪ/"
+    },
+    {
+      "en": "yet",
+      "us": [],
+      "pos": "adverb",
+      "cefr": "A1",
+      "uk": "ще",
+      "head": "yet",
+      "ipa": "/jet/"
+    },
+    {
+      "en": "against",
+      "us": [],
+      "pos": "preposition",
+      "cefr": "A2",
+      "uk": "про́ти",
+      "head": "against",
+      "ipa": "/əˈɡenst/"
+    },
+    {
+      "en": "among",
+      "us": [],
+      "pos": "preposition",
+      "cefr": "A2",
+      "uk": "се́ред",
+      "head": "among",
+      "ipa": "/əˈmʌŋ/"
+    },
+    {
+      "en": "as",
+      "us": [],
+      "pos": "conjunction",
+      "cefr": "A2",
+      "uk": "я́к",
+      "head": "as",
+      "ipa": "/æz/"
+    },
+    {
+      "en": "at",
+      "us": [],
+      "pos": "preposition",
+      "cefr": "A1",
+      "uk": "бі́ля",
+      "head": "at",
+      "ipa": "/æt/"
+    },
+    {
+      "en": "beside",
+      "us": [],
+      "pos": "preposition",
+      "cefr": "A1",
+      "uk": "пора́ч",
+      "head": "beside",
+      "ipa": "/bɪˈsaɪd/"
+    },
+    {
+      "en": "beyond",
+      "us": [],
+      "pos": "preposition",
+      "cefr": "A2",
+      "uk": "за ме́жами",
+      "head": "beyond",
+      "ipa": "/bɪˈjɒnd/"
+    },
+    {
+      "en": "by",
+      "us": [],
+      "pos": "preposition",
+      "cefr": "A1",
+      "uk": "бі́ля",
+      "head": "by",
+      "ipa": "/baɪ/"
+    },
+    {
+      "en": "during",
+      "us": [],
+      "pos": "preposition",
+      "cefr": "A2",
+      "uk": "під час",
+      "head": "during",
+      "ipa": "/ˈdjʊərɪŋ/"
+    },
+    {
+      "en": "except",
+      "us": [],
+      "pos": "conjunction",
+      "cefr": "A2",
+      "uk": "крі́м",
+      "head": "except",
+      "ipa": "/ɪkˈsept/"
+    },
+    {
+      "en": "for",
+      "us": [],
+      "pos": "conjunction",
+      "cefr": "A2",
+      "uk": "для",
+      "head": "for",
+      "ipa": "/fɔː/"
+    },
+    {
+      "en": "from",
+      "us": [],
+      "pos": "preposition",
+      "cefr": "A1",
+      "uk": "від",
+      "head": "from",
+      "ipa": "/frɒm/"
+    },
+    {
+      "en": "of",
+      "us": [],
+      "pos": "preposition",
+      "cefr": "A1",
+      "uk": "з",
+      "head": "of",
+      "ipa": "/ɒv/"
+    },
+    {
+      "en": "plus",
+      "us": [],
+      "pos": "preposition",
+      "cefr": "A2",
+      "uk": "плюс",
+      "head": "plus",
+      "ipa": "/plʌs/"
+    },
+    {
+      "en": "since",
+      "us": [],
+      "pos": "preposition",
+      "cefr": "A2",
+      "uk": "відто́ді",
+      "head": "since",
+      "ipa": "/sɪns/"
+    },
+    {
+      "en": "than",
+      "us": [],
+      "pos": "conjunction",
+      "cefr": "A1",
+      "uk": "ні́ж",
+      "head": "than",
+      "ipa": "/ðæn/"
+    },
+    {
+      "en": "till",
+      "us": [],
+      "pos": "preposition",
+      "cefr": "A2",
+      "uk": "до",
+      "head": "till",
+      "ipa": "/tɪl/"
+    },
+    {
+      "en": "to",
+      "us": [],
+      "pos": "infinitive-to",
+      "cefr": "A1",
+      "uk": "до",
+      "head": "to",
+      "ipa": "/tuː/"
+    },
+    {
+      "en": "towards",
+      "us": [],
+      "pos": "misc",
+      "cefr": "A1",
+      "uk": "до",
+      "head": "towards",
+      "ipa": "/təˈwɔːdz/"
+    },
+    {
+      "en": "until",
+      "us": [],
+      "pos": "preposition",
+      "cefr": "A1",
+      "uk": "до",
+      "head": "until",
+      "ipa": "/ənˈtɪl/"
+    },
+    {
+      "en": "upon",
+      "us": [],
+      "pos": "preposition",
+      "cefr": "A2",
+      "uk": "на",
+      "head": "upon",
+      "ipa": "/əˈpɒn/"
+    },
+    {
+      "en": "with",
+      "us": [],
+      "pos": "preposition",
+      "cefr": "A1",
+      "uk": "з",
+      "head": "with",
+      "ipa": "/wɪð/"
+    },
+    {
+      "en": "within",
+      "us": [],
+      "pos": "preposition",
+      "cefr": "A2",
+      "uk": "всере́дині",
+      "head": "within",
+      "ipa": "/wɪˈðɪn/"
+    },
+    {
+      "en": "without",
+      "us": [],
+      "pos": "preposition",
+      "cefr": "A2",
+      "uk": "без",
+      "head": "without",
+      "ipa": "/wɪˈðaʊt/"
+    },
+    {
+      "en": "anybody",
+      "us": [],
+      "pos": "pronoun",
+      "cefr": "A1",
+      "uk": "будь-хто́",
+      "head": "anybody",
+      "ipa": "/ˈenibɒdi/"
+    },
+    {
+      "en": "anyone",
+      "us": [],
+      "pos": "pronoun",
+      "cefr": "A1",
+      "uk": "будь-хто́",
+      "head": "anyone",
+      "ipa": "/ˈeniwʌn/"
+    },
+    {
+      "en": "anything",
+      "us": [],
+      "pos": "pronoun",
+      "cefr": "A1",
+      "uk": "будь-що́",
+      "head": "anything",
+      "ipa": "/ˈeniθɪŋ/"
+    },
+    {
+      "en": "each other",
+      "us": [],
+      "pos": "pronoun",
+      "cefr": "A1",
+      "uk": "оди́н о́дного",
+      "head": "each other",
+      "ipa": "/ˌiːtʃ ˈʌðə/"
+    },
+    {
+      "en": "everybody",
+      "us": [],
+      "pos": "pronoun",
+      "cefr": "A1",
+      "uk": "усі́",
+      "head": "everybody",
+      "ipa": "/ˈevribɒdi/"
+    },
+    {
+      "en": "everyone",
+      "us": [],
+      "pos": "pronoun",
+      "cefr": "A1",
+      "uk": "кожен",
+      "head": "everyone",
+      "ipa": "/ˈevriwʌn/"
+    },
+    {
+      "en": "everything",
+      "us": [],
+      "pos": "pronoun",
+      "cefr": "A1",
+      "uk": "все",
+      "head": "everything",
+      "ipa": "/ˈevriθɪŋ/"
+    },
+    {
+      "en": "he",
+      "us": [],
+      "pos": "pronoun",
+      "cefr": "A1",
+      "uk": "він",
+      "head": "he",
+      "ipa": "/hiː/"
+    },
+    {
+      "en": "hers",
+      "us": [],
+      "pos": "pronoun",
+      "cefr": "A1",
+      "uk": "її́",
+      "head": "hers",
+      "ipa": "/hɜːz/"
+    },
+    {
+      "en": "herself",
+      "us": [],
+      "pos": "pronoun",
+      "cefr": "A2",
+      "uk": "се́бе",
+      "head": "herself",
+      "ipa": "/həˈself/"
+    },
+    {
+      "en": "him",
+      "us": [],
+      "pos": "pronoun",
+      "cefr": "A1",
+      "uk": "його́",
+      "head": "him",
+      "ipa": "/hɪm/"
+    },
+    {
+      "en": "himself",
+      "us": [],
+      "pos": "pronoun",
+      "cefr": "A2",
+      "uk": "се́бе",
+      "head": "himself",
+      "ipa": "/hɪmˈself/"
+    },
+    {
+      "en": "I",
+      "us": [],
+      "pos": "pronoun",
+      "cefr": "A1",
+      "uk": "я",
+      "head": "I",
+      "ipa": "/aɪ/"
+    },
+    {
+      "en": "it",
+      "us": [],
+      "pos": "pronoun",
+      "cefr": "A1",
+      "uk": "воно́",
+      "head": "it",
+      "ipa": "/ɪt/"
+    },
+    {
+      "en": "itself",
+      "us": [],
+      "pos": "pronoun",
+      "cefr": "A2",
+      "uk": "се́бе",
+      "head": "itself",
+      "ipa": "/ɪtˈself/"
+    },
+    {
+      "en": "me",
+      "us": [],
+      "pos": "pronoun",
+      "cefr": "A1",
+      "uk": "ме́не",
+      "head": "me",
+      "ipa": "/miː/"
+    },
+    {
+      "en": "mine",
+      "us": [],
+      "pos": "pronoun",
+      "cefr": "A1",
+      "uk": "мій",
+      "head": "mine",
+      "ipa": "/maɪn/"
+    },
+    {
+      "en": "myself",
+      "us": [],
+      "pos": "pronoun",
+      "cefr": "A2",
+      "uk": "се́бе",
+      "head": "myself",
+      "ipa": "/maɪˈself/"
+    },
+    {
+      "en": "no one",
+      "us": [],
+      "pos": "pronoun",
+      "cefr": "A2",
+      "uk": "ніхто́",
+      "head": "no one",
+      "ipa": "/ˈnəʊ wʌn/"
+    },
+    {
+      "en": "nobody",
+      "us": [],
+      "pos": "pronoun",
+      "cefr": "A2",
+      "uk": "ніхто́",
+      "head": "nobody",
+      "ipa": "/ˈnəʊbədi/"
+    },
+    {
+      "en": "nothing",
+      "us": [],
+      "pos": "pronoun",
+      "cefr": "A1",
+      "uk": "ніщо́",
+      "head": "nothing",
+      "ipa": "/ˈnʌθɪŋ/"
+    },
+    {
+      "en": "ours",
+      "us": [],
+      "pos": "pronoun",
+      "cefr": "A1",
+      "uk": "на́ш",
+      "head": "ours",
+      "ipa": "/ˈaʊəz/"
+    },
+    {
+      "en": "ourselves",
+      "us": [],
+      "pos": "pronoun",
+      "cefr": "A2",
+      "uk": "нас са́мих",
+      "head": "ourselves",
+      "ipa": "/ˌaʊəˈselvz/"
+    },
+    {
+      "en": "she",
+      "us": [],
+      "pos": "pronoun",
+      "cefr": "A1",
+      "uk": "вона́",
+      "head": "she",
+      "ipa": "/ʃiː/"
+    },
+    {
+      "en": "somebody",
+      "us": [],
+      "pos": "pronoun",
+      "cefr": "A2",
+      "uk": "хтось",
+      "head": "somebody",
+      "ipa": "/ˈsʌmbədi/"
+    },
+    {
+      "en": "someone",
+      "us": [],
+      "pos": "pronoun",
+      "cefr": "A1",
+      "uk": "хтось",
+      "head": "someone",
+      "ipa": "/ˈsʌmwʌn/"
+    },
+    {
+      "en": "something",
+      "us": [],
+      "pos": "pronoun",
+      "cefr": "A1",
+      "uk": "щось",
+      "head": "something",
+      "ipa": "/ˈsʌmθɪŋ/"
+    },
+    {
+      "en": "theirs",
+      "us": [],
+      "pos": "pronoun",
+      "cefr": "A2",
+      "uk": "їхній",
+      "head": "theirs",
+      "ipa": "/ðeəz/"
+    },
+    {
+      "en": "them",
+      "us": [],
+      "pos": "pronoun",
+      "cefr": "A1",
+      "uk": "їх",
+      "head": "them",
+      "ipa": "/ðem/"
+    },
+    {
+      "en": "themselves",
+      "us": [],
+      "pos": "pronoun",
+      "cefr": "A2",
+      "uk": "себе́",
+      "head": "themselves",
+      "ipa": "/ðəmˈselvz/"
+    },
+    {
+      "en": "they",
+      "us": [],
+      "pos": "pronoun",
+      "cefr": "A1",
+      "uk": "вони́",
+      "head": "they",
+      "ipa": "/ðeɪ/"
+    },
+    {
+      "en": "us",
+      "us": [],
+      "pos": "pronoun",
+      "cefr": "A1",
+      "uk": "нас",
+      "head": "us",
+      "ipa": "/ʌs/"
+    },
+    {
+      "en": "we",
+      "us": [],
+      "pos": "pronoun",
+      "cefr": "A1",
+      "uk": "ми",
+      "head": "we",
+      "ipa": "/wiː/"
+    },
+    {
+      "en": "who",
+      "us": [],
+      "pos": "pronoun",
+      "cefr": "A1",
+      "uk": "хто",
+      "head": "who",
+      "ipa": "/huː/"
+    },
+    {
+      "en": "whom",
+      "us": [],
+      "pos": "pronoun",
+      "cefr": "A2",
+      "uk": "кого́",
+      "head": "whom",
+      "ipa": "/huːm/"
+    },
+    {
+      "en": "yours",
+      "us": [],
+      "pos": "pronoun",
+      "cefr": "A1",
+      "uk": "ваш",
+      "head": "yours",
+      "ipa": "/jɔːz/"
+    },
+    {
+      "en": "yourself",
+      "us": [],
+      "pos": "pronoun",
+      "cefr": "A1",
+      "uk": "себе́",
+      "head": "yourself",
+      "ipa": "/jɔːˈself/"
+    },
+    {
+      "en": "you",
+      "us": [],
+      "pos": "pronoun",
+      "cefr": "A1",
+      "uk": "ти",
+      "head": "you",
+      "ipa": "/juː/"
+    },
+    {
+      "en": "although",
+      "us": [],
+      "pos": "conjunction",
+      "cefr": "A2",
+      "uk": "хо́ча",
+      "head": "although",
+      "ipa": "/ɔːlˈðəʊ/"
+    },
+    {
+      "en": "and",
+      "us": [],
+      "pos": "conjunction",
+      "cefr": "A1",
+      "uk": "і",
+      "head": "and",
+      "ipa": "/ænd/"
+    },
+    {
+      "en": "because",
+      "us": [],
+      "pos": "conjunction",
+      "cefr": "A1",
+      "uk": "бо",
+      "head": "because",
+      "ipa": "/bɪˈkɒz/"
+    },
+    {
+      "en": "but",
+      "us": [],
+      "pos": "conjunction",
+      "cefr": "A1",
+      "uk": "але́",
+      "head": "but",
+      "ipa": "/bʌt/"
+    },
+    {
+      "en": "if",
+      "us": [],
+      "pos": "conjunction",
+      "cefr": "A1",
+      "uk": "якщо́",
+      "head": "if",
+      "ipa": "/ɪf/"
+    },
+    {
+      "en": "or",
+      "us": [],
+      "pos": "conjunction",
+      "cefr": "A1",
+      "uk": "або́",
+      "head": "or",
+      "ipa": "/ɔː/"
+    },
+    {
+      "en": "though",
+      "us": [],
+      "pos": "conjunction",
+      "cefr": "A2",
+      "uk": "хоч",
+      "head": "though",
+      "ipa": "/ðəʊ/"
+    },
+    {
+      "en": "while",
+      "us": [],
+      "pos": "conjunction",
+      "cefr": "A2",
+      "uk": "поки́",
+      "head": "while",
+      "ipa": "/waɪl/"
+    },
+    {
+      "en": "am",
+      "us": [],
+      "pos": "be-verb",
+      "cefr": "A1",
+      "uk": "є́ (я)",
+      "head": "am",
+      "ipa": "/æm/"
+    },
+    {
+      "en": "are",
+      "us": [],
+      "pos": "be-verb",
+      "cefr": "A1",
+      "uk": "є́ (ми)",
+      "head": "are",
+      "ipa": "/ɑː/"
+    },
+    {
+      "en": "be",
+      "us": [],
+      "pos": "be-verb",
+      "cefr": "A1",
+      "uk": "бу́ти",
+      "head": "be",
+      "ipa": "/biː/"
+    },
+    {
+      "en": "been",
+      "us": [],
+      "pos": "be-verb",
+      "cefr": "A2",
+      "uk": "був",
+      "head": "been",
+      "ipa": "/biːn/"
+    },
+    {
+      "en": "is",
+      "us": [],
+      "pos": "be-verb",
+      "cefr": "A1",
+      "uk": "є́",
+      "head": "is",
+      "ipa": "/ɪz/"
+    },
+    {
+      "en": "was",
+      "us": [],
+      "pos": "be-verb",
+      "cefr": "A1",
+      "uk": "був",
+      "head": "was",
+      "ipa": "/wɒz/"
+    },
+    {
+      "en": "were",
+      "us": [],
+      "pos": "be-verb",
+      "cefr": "A1",
+      "uk": "були́",
+      "head": "were",
+      "ipa": "/wɜː/"
+    },
+    {
+      "en": "can",
+      "us": [],
+      "pos": "modal auxiliary",
+      "cefr": "A1",
+      "uk": "могти́",
+      "head": "can",
+      "ipa": "/kæn/"
+    },
+    {
+      "en": "could",
+      "us": [],
+      "pos": "modal auxiliary",
+      "cefr": "A1",
+      "uk": "міг би",
+      "head": "could",
+      "ipa": "/kʊd/"
+    },
+    {
+      "en": "have to",
+      "us": [],
+      "pos": "modal auxiliary",
+      "cefr": "A1",
+      "uk": "мати́ змо́гу",
+      "head": "have to",
+      "ipa": "/ˈhæv tə/"
+    },
+    {
+      "en": "may",
+      "us": [],
+      "pos": "modal auxiliary",
+      "cefr": "A1",
+      "uk": "мо́жна",
+      "head": "may",
+      "ipa": "/meɪ/"
+    },
+    {
+      "en": "might",
+      "us": [],
+      "pos": "modal auxiliary",
+      "cefr": "A2",
+      "uk": "міг би",
+      "head": "might",
+      "ipa": "/maɪt/"
+    },
+    {
+      "en": "must",
+      "us": [],
+      "pos": "modal auxiliary",
+      "cefr": "A1",
+      "uk": "му́сити",
+      "head": "must",
+      "ipa": "/mʌst/"
+    },
+    {
+      "en": "shall",
+      "us": [],
+      "pos": "modal auxiliary",
+      "cefr": "A2",
+      "uk": "ма́ти",
+      "head": "shall",
+      "ipa": "/ʃæl/"
+    },
+    {
+      "en": "should",
+      "us": [],
+      "pos": "modal auxiliary",
+      "cefr": "A1",
+      "uk": "слід",
+      "head": "should",
+      "ipa": "/ʃʊd/"
+    },
+    {
+      "en": "will",
+      "us": [],
+      "pos": "modal auxiliary",
+      "cefr": "A1",
+      "uk": "ма́ти зро́бити",
+      "head": "will",
+      "ipa": "/wɪl/"
+    },
+    {
+      "en": "would",
+      "us": [],
+      "pos": "modal auxiliary",
+      "cefr": "A1",
+      "uk": "став би",
+      "head": "would",
+      "ipa": "/wʊd/"
+    },
+    {
+      "en": "did",
+      "us": [],
+      "pos": "do-verb",
+      "cefr": "A1",
+      "uk": "зро́бив",
+      "head": "did",
+      "ipa": "/dɪd/"
+    },
+    {
+      "en": "do",
+      "us": [],
+      "pos": "do-verb",
+      "cefr": "A1",
+      "uk": "роби́ти",
+      "head": "do",
+      "ipa": "/duː/"
+    },
+    {
+      "en": "does",
+      "us": [],
+      "pos": "do-verb",
+      "cefr": "A1",
+      "uk": "робить",
+      "head": "does",
+      "ipa": "/dʌz/"
+    },
+    {
+      "en": "doing",
+      "us": [],
+      "pos": "do-verb",
+      "cefr": "A1",
+      "uk": "роблячи́",
+      "head": "doing",
+      "ipa": "/ˈduːɪŋ/"
+    },
+    {
+      "en": "done",
+      "us": [],
+      "pos": "do-verb",
+      "cefr": "A2",
+      "uk": "зро́блено",
+      "head": "done",
+      "ipa": "/dʌn/"
+    },
+    {
+      "en": "good afternoon",
+      "us": [],
+      "pos": "interjection",
+      "cefr": "A1",
+      "uk": "до́брий день",
+      "head": "good afternoon",
+      "ipa": "/ˌɡʊd ɑːftəˈnuːn/"
+    },
+    {
+      "en": "good morning",
+      "us": [],
+      "pos": "interjection",
+      "cefr": "A1",
+      "uk": "до́брий ра́нок",
+      "head": "good morning",
+      "ipa": "/ˌɡʊd ˈmɔːnɪŋ/"
+    },
+    {
+      "en": "good night",
+      "us": [],
+      "pos": "interjection",
+      "cefr": "A1",
+      "uk": "на добра́ніч",
+      "head": "good night",
+      "ipa": "/ˌɡʊd ˈnaɪt/"
+    },
+    {
+      "en": "hey",
+      "us": [],
+      "pos": "interjection",
+      "cefr": "A2",
+      "uk": "гей",
+      "head": "hey",
+      "ipa": "/heɪ/"
+    },
+    {
+      "en": "hi",
+      "us": [],
+      "pos": "interjection",
+      "cefr": "A1",
+      "uk": "привіт",
+      "head": "hi",
+      "ipa": "/haɪ/"
+    },
+    {
+      "en": "welcome",
+      "us": [],
+      "pos": "interjection",
+      "cefr": "A1",
+      "uk": "ла́ска про́симо",
+      "head": "welcome",
+      "ipa": "/ˈwelkəm/"
+    },
+    {
+      "en": "had",
+      "us": [],
+      "pos": "have-verb",
+      "cefr": "A1",
+      "uk": "мав",
+      "head": "had",
+      "ipa": "/hæd/"
+    },
+    {
+      "en": "has",
+      "us": [],
+      "pos": "have-verb",
+      "cefr": "A1",
+      "uk": "ма́є",
+      "head": "has",
+      "ipa": "/hæz/"
+    },
+    {
+      "en": "have",
+      "us": [],
+      "pos": "have-verb",
+      "cefr": "A1",
+      "uk": "ма́ти",
+      "head": "have",
+      "ipa": "/hæv/"
+    },
+    {
+      "en": "April",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "кві́тень",
+      "head": "April",
+      "ipa": "/ˈeɪprəl/"
+    },
+    {
+      "en": "August",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "се́рпень",
+      "head": "August",
+      "ipa": "/ˈɔːɡəst/"
+    },
+    {
+      "en": "December",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "гру́день",
+      "head": "December",
+      "ipa": "/dɪˈsembə/"
+    },
+    {
+      "en": "February",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "лю́тий",
+      "head": "February",
+      "ipa": "/ˈfebruəri/"
+    },
+    {
+      "en": "Friday",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "п'я́тниця",
+      "head": "Friday",
+      "ipa": "/ˈfraɪdeɪ/"
+    },
+    {
+      "en": "January",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "сі́чень",
+      "head": "January",
+      "ipa": "/ˈdʒænjuəri/"
+    },
+    {
+      "en": "July",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "ли́пень",
+      "head": "July",
+      "ipa": "/dʒuˈlaɪ/"
+    },
+    {
+      "en": "June",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "че́рвень",
+      "head": "June",
+      "ipa": "/dʒuːn/"
+    },
+    {
+      "en": "March",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "бере́зень",
+      "head": "March",
+      "ipa": "/mɑːtʃ/"
+    },
+    {
+      "en": "May",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "тра́вень",
+      "head": "May",
+      "ipa": "/meɪ/"
+    },
+    {
+      "en": "Monday",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "понеді́лок",
+      "head": "Monday",
+      "ipa": "/ˈmʌndeɪ/"
+    },
+    {
+      "en": "November",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "листопа́д",
+      "head": "November",
+      "ipa": "/nəʊˈvembə/"
+    },
+    {
+      "en": "October",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "жо́втень",
+      "head": "October",
+      "ipa": "/ɒkˈtəʊbə/"
+    },
+    {
+      "en": "Saturday",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "субо́та",
+      "head": "Saturday",
+      "ipa": "/ˈsætədeɪ/"
+    },
+    {
+      "en": "September",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "вересе́нь",
+      "head": "September",
+      "ipa": "/sepˈtembə/"
+    },
+    {
+      "en": "Sunday",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "неді́ля",
+      "head": "Sunday",
+      "ipa": "/ˈsʌndeɪ/"
+    },
+    {
+      "en": "Thursday",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "четве́р",
+      "head": "Thursday",
+      "ipa": "/ˈθɜːzdeɪ/"
+    },
+    {
+      "en": "Tuesday",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "вівто́рок",
+      "head": "Tuesday",
+      "ipa": "/ˈtjuːzdeɪ/"
+    },
+    {
+      "en": "Wednesday",
+      "us": [],
+      "pos": "noun",
+      "cefr": "A1",
+      "uk": "середа́",
+      "head": "Wednesday",
+      "ipa": "/ˈwenzdeɪ/"
+    }
+  ]
+}

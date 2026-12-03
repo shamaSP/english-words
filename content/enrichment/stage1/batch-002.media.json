@@ -1,0 +1,1356 @@
+{
+  "report": {
+    "report_version": "media-report-v1",
+    "batch_id": "stage1-batch-002",
+    "items_total": 63,
+    "pictograms": {
+      "proposed": 63
+    },
+    "pictograms_shared": 0,
+    "audio": {
+      "en-GB": {
+        "approved": 63
+      },
+      "en-US": {
+        "approved": 2
+      }
+    },
+    "approved": {
+      "pictograms": 48,
+      "audio": 65
+    },
+    "categories": {
+      "animals": {
+        "items": 3,
+        "with_image_and_audio": 3,
+        "blocks_with_image_and_audio": 0,
+        "launchable_with_media": false
+      },
+      "food": {
+        "items": 13,
+        "with_image_and_audio": 13,
+        "blocks_with_image_and_audio": 1,
+        "launchable_with_media": false
+      },
+      "clothes": {
+        "items": 7,
+        "with_image_and_audio": 7,
+        "blocks_with_image_and_audio": 0,
+        "launchable_with_media": false
+      },
+      "body": {
+        "items": 7,
+        "with_image_and_audio": 7,
+        "blocks_with_image_and_audio": 1,
+        "launchable_with_media": false
+      },
+      "home": {
+        "items": 9,
+        "with_image_and_audio": 9,
+        "blocks_with_image_and_audio": 1,
+        "launchable_with_media": false
+      },
+      "school": {
+        "items": 3,
+        "with_image_and_audio": 3,
+        "blocks_with_image_and_audio": 0,
+        "launchable_with_media": false
+      },
+      "nature": {
+        "items": 6,
+        "with_image_and_audio": 6,
+        "blocks_with_image_and_audio": 1,
+        "launchable_with_media": false
+      },
+      "transport": {
+        "items": 4,
+        "with_image_and_audio": 4,
+        "blocks_with_image_and_audio": 0,
+        "launchable_with_media": false
+      },
+      "play": {
+        "items": 5,
+        "with_image_and_audio": 5,
+        "blocks_with_image_and_audio": 0,
+        "launchable_with_media": false
+      },
+      "people": {
+        "items": 6,
+        "with_image_and_audio": 6,
+        "blocks_with_image_and_audio": 0,
+        "launchable_with_media": false
+      }
+    },
+    "warnings_by_code": {}
+  },
+  "items": [
+    {
+      "key": "ew:stage1-batch-002:rat.noun.animal",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:rat",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/601e199c97333c27.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:dinosaur.noun.animal",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:dinosaur",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/3d30056aa4b01e1e.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:robin.noun.animal",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:robin",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/d042b6e5ff6930fc.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:butter.noun.food",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:butter",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/7845668613b04af6.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:bean.noun.food",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:bean",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/19b04a6a80e79e3c.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:corn.noun.food",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:corn",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/971599eea3f2cdcd.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:garlic.noun.food",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:garlic",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/861195c47a43120b.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:onion.noun.food",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:onion",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/088f5049e401a6ac.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:mushroom.noun.food",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:mushroom",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/5e5614a67112adcc.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:pear.noun.food",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:pear",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/5a6ec8f2aa35ef77.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:melon.noun.food",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:melon",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/9f8a531c5ee096dc.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:yoghurt.noun.food",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:yoghurt",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/ea1bc023adec6d04.mp3"
+        },
+        "en-US": {
+          "status": "approved",
+          "object_key": "media/audio/en-US/a27034a72e3f3317.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:honey.noun.food",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:honey",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/a83611cfacd2fd92.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:pasta.noun.food",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:pasta",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/3dac82d5dd512927.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:jam.noun.food",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:jam",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/fdcb406ae2774375.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:sugar.noun.food",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:sugar",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/5254a1fe699350ba.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:apron.noun.clothing",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:apron",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/3983a471eaced659.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:belt.noun.clothing",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:belt",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/2f2738d6d357c185.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:tie.noun.clothing",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:tie",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/16d40d24042877ef.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:raincoat.noun.clothing",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:raincoat",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/b5de2bc87002f2fb.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:sunglasses.noun.clothing",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:sunglasses",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/d7233f0e3828594b.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:glasses.noun.clothing",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:glasses",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/cf8b708369807695.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:swimsuit.noun.clothing",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:swimsuit",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/fc8319d652dbc8f3.mp3"
+        },
+        "en-US": {
+          "status": "approved",
+          "object_key": "media/audio/en-US/211f09819bae3eac.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:heart.noun.body-part",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:heart",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/c826ae65e200030c.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:brain.noun.body-part",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:brain",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/127217cf7848a6b4.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:bone.noun.body-part",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:bone",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/98f2fa06e97a32ef.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:shoulder.noun.body-part",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:shoulder",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/4bb906ddfb8c62a4.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:cheek.noun.body-part",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:cheek",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/987dd8ed06d70484.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:lip.noun.body-part",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:lip",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/9e80708ee1402460.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:toe.noun.body-part",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:toe",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/4f6a1fef34924c3a.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:armchair.noun.furniture",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:armchair",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/3b91e383fe42914e.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:shelf.noun.furniture",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:shelf",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/14b59e43f727677b.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:mirror.noun.home-object",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:mirror",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/1e2a62a5aeb5364b.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:towel.noun.home-object",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:towel",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/dc8f14d16d0c16de.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:blanket.noun.home-object",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:blanket",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/c2b663a0154fad14.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:oven.noun.home-object",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:oven",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/fd2d7b46dbb0206f.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:vase.noun.home-object",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:vase",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/230d9d224471fce8.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:soap.noun.home-object",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:soap",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/bf1936d4cca1fa4e.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:umbrella.noun.home-object",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:umbrella",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/aaf0bcaadf68e0fc.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:calendar.noun.school-object",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:calendar",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/eaab04c08fa97234.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:dictionary.noun.school-object",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:dictionary",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/cfe1013a531b11a5.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:envelope.noun.school-object",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:envelope",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/ca1db9679fddf871.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:lake.noun.landscape",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:lake",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/77a03df93f137600.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:forest.noun.landscape",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:forest",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/5cd431f5910c5937.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:island.noun.landscape",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:island",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/92a689bc79009bd1.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:hill.noun.landscape",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:hill",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/ca8c029a4a1c126b.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:rose.noun.plant",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:rose",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/5a44727ff8cccfb8.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:feather.noun.nature-object",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:feather",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/d41685919c46bb96.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:tram.noun.vehicle",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:tram",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/e2b8086a72dd8226.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:bridge.noun.transport-place",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:bridge",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/0b989eb010700321.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:road.noun.transport-place",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:road",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/ee65be9d086674ac.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:traffic_light.noun.transport-place",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:traffic light",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/5154eaff4cc865fb.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:violin.noun.instrument",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:violin",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/69a494839c4ada4d.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:flag.noun.object",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:flag",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/98469936ca1b7f40.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:medal.noun.object",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:medal",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/a237706d443537c3.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:crown.noun.object",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:crown",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/7c0a398fd4c41a82.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:castle.noun.place",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:castle",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/748f1d8d59df7221.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:nurse.noun.person",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:nurse",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/cc7d7fd1b7714a6d.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:farmer.noun.person",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:farmer",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/cd9b3fa77aca5603.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:chef.noun.person",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:chef",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/4b9e4c7388fe9834.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:pilot.noun.person",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:pilot",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/35307341bff4c03b.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:king.noun.person",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:king",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/603595b0ed409bce.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-002:queen.noun.person",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:queen",
+        "approval": "approved"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "approved",
+          "object_key": "media/audio/en-GB/333673c0969a91c4.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    }
+  ]
+}

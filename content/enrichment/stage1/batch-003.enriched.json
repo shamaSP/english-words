@@ -1,0 +1,857 @@
+[
+  {
+    "candidate_key": "ew:stage1-batch-003:automatic.adjective.machine",
+    "item_type": "single_word",
+    "english_form": "automatic",
+    "pos": "adjective",
+    "sense_key": "automatic.adjective.machine",
+    "gloss_uk": "який працює сам, без людини",
+    "ukrainian_meaning": "автоматичний",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "автоматичний",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "automatic",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "qualities"
+    ],
+    "semantic_group": "qual-kind",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:automatic|adjective",
+      "row_number": 469,
+      "batch_id": "stage1-batch-003",
+      "enrichment_run_id": "agent-2026-11-17-b3",
+      "enrichment_model": "claude-sonnet-5.5",
+      "prompt_version": "noimage-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-003:basic.adjective.simple",
+    "item_type": "single_word",
+    "english_form": "basic",
+    "pos": "adjective",
+    "sense_key": "basic.adjective.simple",
+    "gloss_uk": "найпростіший, основний",
+    "ukrainian_meaning": "базовий",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "базовий",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "basic",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "qualities"
+    ],
+    "semantic_group": "qual-kind",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:basic|adjective",
+      "row_number": 568,
+      "batch_id": "stage1-batch-003",
+      "enrichment_run_id": "agent-2026-11-17-b3",
+      "enrichment_model": "claude-sonnet-5.5",
+      "prompt_version": "noimage-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-003:brilliant.adjective.excellent",
+    "item_type": "single_word",
+    "english_form": "brilliant",
+    "pos": "adjective",
+    "sense_key": "brilliant.adjective.excellent",
+    "gloss_uk": "дуже чудовий, блискучий",
+    "ukrainian_meaning": "блискучий",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "блискучий",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "brilliant",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "qualities"
+    ],
+    "semantic_group": "qual-judgement",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:brilliant|adjective",
+      "row_number": 849,
+      "batch_id": "stage1-batch-003",
+      "enrichment_run_id": "agent-2026-11-17-b3",
+      "enrichment_model": "claude-sonnet-5.5",
+      "prompt_version": "noimage-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-003:crazy.adjective.mad",
+    "item_type": "single_word",
+    "english_form": "crazy",
+    "pos": "adjective",
+    "sense_key": "crazy.adjective.mad",
+    "gloss_uk": "божевільний, дивний",
+    "ukrainian_meaning": "божевільний",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "божевільний",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "crazy",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "feelings"
+    ],
+    "semantic_group": "feel-state",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:crazy|adjective",
+      "row_number": 1555,
+      "batch_id": "stage1-batch-003",
+      "enrichment_run_id": "agent-2026-11-17-b3",
+      "enrichment_model": "claude-sonnet-5.5",
+      "prompt_version": "noimage-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-003:difficult.adjective.hard",
+    "item_type": "single_word",
+    "english_form": "difficult",
+    "pos": "adjective",
+    "sense_key": "difficult.adjective.hard",
+    "gloss_uk": "складний, важкий для виконання",
+    "ukrainian_meaning": "важкий",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "важкий",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "difficult",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "school"
+    ],
+    "semantic_group": "school-task",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:difficult|adjective",
+      "row_number": 1869,
+      "batch_id": "stage1-batch-003",
+      "enrichment_run_id": "agent-2026-11-17-b3",
+      "enrichment_model": "claude-sonnet-5.5",
+      "prompt_version": "noimage-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-003:embarrassing.adjective.awkward",
+    "item_type": "single_word",
+    "english_form": "embarrassing",
+    "pos": "adjective",
+    "sense_key": "embarrassing.adjective.awkward",
+    "gloss_uk": "від чого ніяково",
+    "ukrainian_meaning": "бентежний",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "бентежний",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "embarrassing",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "feelings"
+    ],
+    "semantic_group": "feel-state",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:embarrassing|adjective",
+      "row_number": 2208,
+      "batch_id": "stage1-batch-003",
+      "enrichment_run_id": "agent-2026-11-17-b3",
+      "enrichment_model": "claude-sonnet-5.5",
+      "prompt_version": "noimage-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-003:important.adjective.significant",
+    "item_type": "single_word",
+    "english_form": "important",
+    "pos": "adjective",
+    "sense_key": "important.adjective.significant",
+    "gloss_uk": "вагомий, який має значення",
+    "ukrainian_meaning": "важливий",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "важливий",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "important",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "qualities"
+    ],
+    "semantic_group": "qual-judgement",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:important|adjective",
+      "row_number": 3409,
+      "batch_id": "stage1-batch-003",
+      "enrichment_run_id": "agent-2026-11-17-b3",
+      "enrichment_model": "claude-sonnet-5.5",
+      "prompt_version": "noimage-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-003:poor.adjective.no-money",
+    "item_type": "single_word",
+    "english_form": "poor",
+    "pos": "adjective",
+    "sense_key": "poor.adjective.no-money",
+    "gloss_uk": "бідний, без грошей",
+    "ukrainian_meaning": "бідний",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "бідний",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "poor",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "people"
+    ],
+    "semantic_group": "people-state",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:poor|adjective",
+      "row_number": 5128,
+      "batch_id": "stage1-batch-003",
+      "enrichment_run_id": "agent-2026-11-17-b3",
+      "enrichment_model": "claude-sonnet-5.5",
+      "prompt_version": "noimage-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-003:safe.adjective.not-dangerous",
+    "item_type": "single_word",
+    "english_form": "safe",
+    "pos": "adjective",
+    "sense_key": "safe.adjective.not-dangerous",
+    "gloss_uk": "безпечний, без небезпеки",
+    "ukrainian_meaning": "безпечний",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "безпечний",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "safe",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "qualities"
+    ],
+    "semantic_group": "qual-kind",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:safe|adjective",
+      "row_number": 5873,
+      "batch_id": "stage1-batch-003",
+      "enrichment_run_id": "agent-2026-11-17-b3",
+      "enrichment_model": "claude-sonnet-5.5",
+      "prompt_version": "noimage-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-003:sleepless.adjective.no-sleep",
+    "item_type": "single_word",
+    "english_form": "sleepless",
+    "pos": "adjective",
+    "sense_key": "sleepless.adjective.no-sleep",
+    "gloss_uk": "безсонний, без сну",
+    "ukrainian_meaning": "безсонний",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "безсонний",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "sleepless",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "body"
+    ],
+    "semantic_group": "body-state",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:sleepless|adjective",
+      "row_number": 6256,
+      "batch_id": "stage1-batch-003",
+      "enrichment_run_id": "agent-2026-11-17-b3",
+      "enrichment_model": "claude-sonnet-5.5",
+      "prompt_version": "noimage-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-003:beg.verb.ask-humbly",
+    "item_type": "single_word",
+    "english_form": "beg",
+    "pos": "verb",
+    "sense_key": "beg.verb.ask-humbly",
+    "gloss_uk": "слізно просити",
+    "ukrainian_meaning": "благати",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "благати",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "beg",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "actions"
+    ],
+    "semantic_group": "act-speech",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:beg|verb",
+      "row_number": 616,
+      "batch_id": "stage1-batch-003",
+      "enrichment_run_id": "agent-2026-11-17-b3",
+      "enrichment_model": "claude-sonnet-5.5",
+      "prompt_version": "noimage-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-003:build.verb.construct",
+    "item_type": "single_word",
+    "english_form": "build",
+    "pos": "verb",
+    "sense_key": "build.verb.construct",
+    "gloss_uk": "споруджувати, будувати",
+    "ukrainian_meaning": "будувати",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "будувати",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "build",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "actions"
+    ],
+    "semantic_group": "act-make",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:build|verb",
+      "row_number": 880,
+      "batch_id": "stage1-batch-003",
+      "enrichment_run_id": "agent-2026-11-17-b3",
+      "enrichment_model": "claude-sonnet-5.5",
+      "prompt_version": "noimage-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-003:chat.verb.talk",
+    "item_type": "single_word",
+    "english_form": "chat",
+    "pos": "verb",
+    "sense_key": "chat.verb.talk",
+    "gloss_uk": "невимушено розмовляти",
+    "ukrainian_meaning": "балакати",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "балакати",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "chat",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "language"
+    ],
+    "semantic_group": "lang-talk",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:chat|verb",
+      "row_number": 1103,
+      "batch_id": "stage1-batch-003",
+      "enrichment_run_id": "agent-2026-11-17-b3",
+      "enrichment_model": "claude-sonnet-5.5",
+      "prompt_version": "noimage-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-003:hurt.verb.cause-pain",
+    "item_type": "single_word",
+    "english_form": "hurt",
+    "pos": "verb",
+    "sense_key": "hurt.verb.cause-pain",
+    "gloss_uk": "завдавати болю або боліти",
+    "ukrainian_meaning": "боліти",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "боліти",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "hurt",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "body"
+    ],
+    "semantic_group": "body-state",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:hurt|verb",
+      "row_number": 3335,
+      "batch_id": "stage1-batch-003",
+      "enrichment_run_id": "agent-2026-11-17-b3",
+      "enrichment_model": "claude-sonnet-5.5",
+      "prompt_version": "noimage-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-003:kill.verb.end-life",
+    "item_type": "single_word",
+    "english_form": "kill",
+    "pos": "verb",
+    "sense_key": "kill.verb.end-life",
+    "gloss_uk": "позбавити життя",
+    "ukrainian_meaning": "вбивати",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "вбивати",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "kill",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "actions"
+    ],
+    "semantic_group": "act-harm",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:kill|verb",
+      "row_number": 3733,
+      "batch_id": "stage1-batch-003",
+      "enrichment_run_id": "agent-2026-11-17-b3",
+      "enrichment_model": "claude-sonnet-5.5",
+      "prompt_version": "noimage-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-003:lie.verb.say-untrue",
+    "item_type": "single_word",
+    "english_form": "lie",
+    "pos": "verb",
+    "sense_key": "lie.verb.say-untrue",
+    "gloss_uk": "казати неправду",
+    "ukrainian_meaning": "брехати",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "брехати",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "lie",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "language"
+    ],
+    "semantic_group": "lang-talk",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:lie|verb",
+      "row_number": 3904,
+      "batch_id": "stage1-batch-003",
+      "enrichment_run_id": "agent-2026-11-17-b3",
+      "enrichment_model": "claude-sonnet-5.5",
+      "prompt_version": "noimage-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-003:take.verb.grab",
+    "item_type": "single_word",
+    "english_form": "take",
+    "pos": "verb",
+    "sense_key": "take.verb.grab",
+    "gloss_uk": "брати в руки або з собою",
+    "ukrainian_meaning": "брати",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "брати",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "take",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 1,
+    "frequency_rank": null,
+    "categories": [
+      "actions"
+    ],
+    "semantic_group": "act-give-take",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:take|verb",
+      "row_number": 6802,
+      "batch_id": "stage1-batch-003",
+      "enrichment_run_id": "agent-2026-11-17-b3",
+      "enrichment_model": "claude-sonnet-5.5",
+      "prompt_version": "noimage-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-003:weigh.verb.measure-weight",
+    "item_type": "single_word",
+    "english_form": "weigh",
+    "pos": "verb",
+    "sense_key": "weigh.verb.measure-weight",
+    "gloss_uk": "мати вагу, зважувати",
+    "ukrainian_meaning": "важити",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "важити",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "weigh",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "body"
+    ],
+    "semantic_group": "body-measure",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:weigh|verb",
+      "row_number": 7593,
+      "batch_id": "stage1-batch-003",
+      "enrichment_run_id": "agent-2026-11-17-b3",
+      "enrichment_model": "claude-sonnet-5.5",
+      "prompt_version": "noimage-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-003:wish.verb.want-hope",
+    "item_type": "single_word",
+    "english_form": "wish",
+    "pos": "verb",
+    "sense_key": "wish.verb.want-hope",
+    "gloss_uk": "бажати, хотіти щось",
+    "ukrainian_meaning": "бажати",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "бажати",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "wish",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "feelings"
+    ],
+    "semantic_group": "feel-want",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:wish|verb",
+      "row_number": 7694,
+      "batch_id": "stage1-batch-003",
+      "enrichment_run_id": "agent-2026-11-17-b3",
+      "enrichment_model": "claude-sonnet-5.5",
+      "prompt_version": "noimage-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  }
+]

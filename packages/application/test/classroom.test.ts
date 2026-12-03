@@ -1,0 +1,373 @@
+/**
+ * Класи (ADR-0014, D-40, ТЗ §4–5) на PGlite: службове створення класу «Дизайнери Д-21» (class-setup), вступ учня
+ * за посиланням без вибору ролі, класний контекст лише зі словами категорії класу, кабінет викладача, ротація
+ * посилання. Лише синтетичні акаунти.
+ */
+import { readFileSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import type { PGlite } from '@electric-sql/pglite';
+import {
+  type ClassConfig,
+  classIdFor,
+  classSetupSql,
+  joinCredentialSeed,
+  loadClassConfig,
+} from '@ew/content-tools/class-setup';
+import type { EnrichedItem, Taxonomy } from '@ew/content-tools/enrich';
+import { seedStatements } from '@ew/content-tools/seed-stage1';
+import { ContextSummaryList, JoinOutcome, TeacherClassList } from '@ew/contracts/classes';
+import { createBaselineDb } from '@ew/db';
+import { readGameInput, readQueueCandidates } from '@ew/db/queries/learning';
+import type { SqlClient } from '@ew/db/sql';
+import { afterAll, beforeAll, describe, expect, it } from 'vitest';
+import {
+  createProfile,
+  ensureSelfContext,
+  generateJoinToken,
+  getMe,
+  getTeacherClassAnalytics,
+  joinClass,
+  listContexts,
+  listTeacherClasses,
+  rotateClassJoinCredential,
+  uuidv7,
+} from '../src';
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '../../..');
+const read = (p: string) => readFileSync(join(root, p), 'utf8');
+const T0 = Date.UTC(2026, 10, 26, 12);
+const KEY = { version: 'v1', keyB64: Buffer.alloc(32, 7).toString('base64') };
+let pg: PGlite;
+let sql: SqlClient;
+const cfg = JSON.parse(read('content/classes/d21-designers.json')) as ClassConfig;
+const design = JSON.parse(
+  read('content/enrichment/stage1/batch-design-001.enriched.json'),
+) as EnrichedItem[];
+
+beforeAll(async () => {
+  pg = await createBaselineDb();
+  sql = { query: async (text, params) => (await pg.query(text, params)).rows as never[] };
+  const taxonomy = JSON.parse(read('content/taxonomy/categories.v2.json')) as Taxonomy;
+  const at = new Date(T0).toISOString();
+  // Основна база (частина) + новий пакет термінів класу.
+  const base = ['006', '007'].flatMap(
+    (b) => JSON.parse(read(`content/enrichment/stage1/batch-${b}.enriched.json`)) as EnrichedItem[],
+  );
+  for (const items of [base, design])
+    for (const s of seedStatements(items, taxonomy, { publishedAt: at, reason: 't', target: 't' }))
+      await pg.exec(s);
+}, 300_000);
+afterAll(() => pg.close());
+
+const deps = {
+  get sql() {
+    return sql;
+  },
+  now: () => T0,
+  newId: () => uuidv7(T0),
+  joinKeys: () => ({ current: KEY, byVersion: (v: string) => (v === 'v1' ? KEY : null) }),
+};
+let seq = 0;
+async function profile(role: 'student' | 'teacher', username: string, displayName?: string) {
+  const s = `cls_subject_${++seq}`;
+  const r = await createProfile(
+    { ...deps, providerUsername: async () => username },
+    {
+      authSubject: s,
+      idempotencyKey: `cls-prof-${seq}`,
+      body:
+        role === 'student'
+          ? { role, birth_year: 2005, profile_timezone: 'Europe/Kyiv' }
+          : { role, profile_timezone: 'Europe/Kyiv', display_name: displayName ?? null },
+    },
+  );
+  if (!r.ok) throw new Error(r.code);
+  return s;
+}
+
+let teacher = '';
+let token = '';
+const classId = classIdFor(cfg);
+
+describe('class setup (ops, D-40)', () => {
+  it('fails while the teacher has not registered', async () => {
+    const sqlText = classSetupSql(cfg, {
+      teacherUsername: 'shama_s',
+      reason: 'test',
+      now: new Date(T0).toISOString(),
+      credential: null,
+    });
+    await expect(pg.exec(sqlText)).rejects.toThrow(/teacher shama_s not found/);
+    await pg.exec('ROLLBACK');
+  });
+
+  it('pending teacher has no cabinet; setup activates him and creates the class with a link', async () => {
+    teacher = await profile('teacher', 'shama_s', 'Шама Сергій');
+    expect(await listTeacherClasses(deps, teacher)).toEqual({ ok: false, code: 'FORBIDDEN' });
+
+    token = generateJoinToken();
+    const sqlText = classSetupSql(cfg, {
+      teacherUsername: 'Shama_S',
+      reason: 'test: owner 26.11',
+      now: new Date(T0).toISOString(),
+      credential: joinCredentialSeed(KEY.keyB64, token, uuidv7(T0)),
+    });
+    await pg.exec(sqlText);
+    await pg.exec(sqlText); // ідемпотентно: другий запуск нічого не дублює
+
+    const me = await getMe({ sql }, teacher);
+    expect(me.ok && me.profile.teacher_status).toBe('active');
+    const r = await listTeacherClasses(deps, teacher);
+    expect(r.ok).toBe(true);
+    if (!r.ok) return;
+    TeacherClassList.parse(r.body);
+    expect(r.body).toHaveLength(1);
+    const c = r.body[0];
+    expect(c).toMatchObject({
+      class_id: classId,
+      name: 'Д-21',
+      status: 'active',
+      student_count: 0,
+      categories: [{ slug: 'design', name_uk: 'Дизайн' }],
+    });
+    // Новий пакет + слова основної бази з пакетів 006–007, що є у списку класу.
+    expect(c.word_count).toBeGreaterThan(design.length);
+    expect(c.join_credential?.join_token).toBe(token);
+    const n = await pg.query<{ n: number }>(
+      `SELECT count(*)::int AS n FROM class_join_credentials WHERE class_id = $1`,
+      [classId],
+    );
+    expect(n.rows[0].n).toBe(1);
+    const ev = await pg.query<{ event_type: string }>(
+      `SELECT event_type FROM domain_events WHERE system_actor = 'ops:class-setup' ORDER BY event_type`,
+    );
+    expect(ev.rows.map((e) => e.event_type)).toEqual([
+      'CLASS_CREATED',
+      'JOIN_CREDENTIAL_ROTATED',
+      'TEACHER_APPLICATION_DECIDED',
+    ]);
+  });
+});
+
+describe('second group with the same words and teacher (Д-11)', () => {
+  it('words_from reuses the word list; both classes are in the cabinet with equal word counts', async () => {
+    const d11 = await loadClassConfig(root, 'content/classes/d11-designers.json');
+    expect(d11.existing_words).toEqual(cfg.existing_words);
+    await pg.exec(
+      classSetupSql(d11, {
+        teacherUsername: 'shama_s',
+        reason: 'test: owner 26.11 20:35',
+        now: new Date(T0).toISOString(),
+        credential: joinCredentialSeed(KEY.keyB64, generateJoinToken(), uuidv7(T0)),
+      }),
+    );
+    const r = await listTeacherClasses(deps, teacher);
+    if (!r.ok) throw new Error(r.code);
+    expect(r.body.map((c) => c.name).sort()).toEqual(['Д-11', 'Д-21']);
+    expect(r.body[0].word_count).toBe(r.body[1].word_count);
+    expect(r.body.every((c) => c.join_credential?.join_token)).toBe(true);
+    expect(new Set(r.body.map((c) => c.join_credential?.join_token)).size).toBe(2);
+  });
+});
+
+describe('teacher bootstrap (owner 26.11 20:54)', () => {
+  it('creates an active teacher profile for an existing Clerk account; rerun is a no-op', async () => {
+    const other = { ...cfg, class_key: 'bootstrap-test', name: 'Тест bootstrap' };
+    const sqlText = classSetupSql(other, {
+      teacherUsername: 'owner_teacher',
+      bootstrap: {
+        userId: uuidv7(T0),
+        authSubject: 'user_2bootstrapTestSubject',
+        timezone: 'Europe/Kyiv',
+      },
+      reason: 'test',
+      now: new Date(T0).toISOString(),
+      credential: null,
+    });
+    await pg.exec(sqlText);
+    await pg.exec(sqlText);
+    const me = await getMe({ sql }, 'user_2bootstrapTestSubject');
+    expect(me.ok && me.profile).toMatchObject({
+      username: 'owner_teacher',
+      role: 'teacher',
+      teacher_status: 'active',
+      display_name: 'Шама Сергій',
+    });
+    const r = await listTeacherClasses(deps, 'user_2bootstrapTestSubject');
+    expect(r.ok && r.body.map((c) => c.name)).toEqual(['Тест bootstrap']);
+  });
+});
+
+describe('joinClass (ТЗ §4.3, §5)', () => {
+  let student = '';
+  let contextId = '';
+
+  it('student joins by link → active membership, class context with class words only, last_active', async () => {
+    student = await profile('student', 'designer_1');
+    const r = await joinClass(deps, {
+      authSubject: student,
+      idempotencyKey: 'join-key-0001',
+      body: { join_token: token },
+    });
+    expect(r.ok).toBe(true);
+    if (!r.ok) return;
+    JoinOutcome.parse(r.body);
+    expect(r.body).toMatchObject({
+      outcome: 'active',
+      class: { class_id: classId, name: 'Д-21', teacher_name: 'Шама Сергій' },
+      context: { context_type: 'class', class_id: classId, literacy_mode: 'independent_reader' },
+    });
+    contextId = r.body.context!.context_id;
+    const me = await getMe({ sql }, student);
+    expect(me.ok && me.profile.last_active_context_id).toBe(contextId);
+
+    const list = await listContexts({ sql }, student);
+    expect(list.ok).toBe(true);
+    if (!list.ok) return;
+    ContextSummaryList.parse(list.body);
+    expect(list.body).toEqual([
+      expect.objectContaining({
+        last_active: true,
+        class: { class_id: classId, name: 'Д-21', teacher_name: 'Шама Сергій' },
+      }),
+    ]);
+
+    // Окрема база: кандидати нових слів класу — лише з категорії design.
+    const designCat = (
+      await pg.query<{ category_id: string }>(
+        `SELECT category_id FROM categories WHERE slug = 'design'`,
+      )
+    ).rows[0].category_id;
+    const cands = await readQueueCandidates(sql, 1, contextId);
+    expect(cands.length).toBe(
+      (await listTeacherClasses(deps, teacher)).ok
+        ? ((await listTeacherClasses(deps, teacher)) as { body: { word_count: number }[] }).body[0]
+            .word_count
+        : -1,
+    );
+    expect(cands.every((c) => c.category_ids.includes(designCat))).toBe(true);
+    const extra = await readGameInput(sql, {
+      contextId,
+      blockId: null,
+      openedStage: 1,
+      knownLimit: 0,
+      extraLimit: 500,
+      timezone: 'Europe/Kyiv',
+      now: new Date(T0).toISOString(),
+    });
+    const ids = new Set(cands.map((c) => c.learning_item_id));
+    expect(extra.length).toBeGreaterThan(0);
+    expect(extra.every((g) => ids.has(g.learning_item_id))).toBe(true);
+  });
+
+  it('Self context of another student still sees the whole dictionary', async () => {
+    const s = await profile('student', 'self_kid');
+    const ctx = await ensureSelfContext(deps, {
+      authSubject: s,
+      idempotencyKey: 'self-ctx-0001',
+      body: { literacy_check: { step_a: [true, true, true], step_b: [true, true, true] } },
+    });
+    if (!ctx.ok) throw new Error(ctx.code);
+    const all = await readQueueCandidates(sql, 1, ctx.context.context_id);
+    const cls = await readQueueCandidates(sql, 1, contextId);
+    expect(all.length).toBeGreaterThan(cls.length);
+  });
+
+  it('replay with the same key returns the same outcome; rejoin with a new key keeps one context', async () => {
+    const a = await joinClass(deps, {
+      authSubject: student,
+      idempotencyKey: 'join-key-0001',
+      body: { join_token: token },
+    });
+    expect(a).toMatchObject({ ok: true, replayed: true });
+    const b = await joinClass(deps, {
+      authSubject: student,
+      idempotencyKey: 'join-key-0002',
+      body: { join_token: token },
+    });
+    expect(b.ok && b.body.context?.context_id).toBe(contextId);
+    const n = await pg.query<{ n: number }>(
+      `SELECT count(*)::int AS n FROM learning_contexts WHERE student_id = (SELECT user_id FROM user_profiles WHERE username = 'designer_1')`,
+    );
+    expect(n.rows[0].n).toBe(1);
+  });
+
+  it('unknown token → JOIN_CREDENTIAL_REVOKED; teacher cannot join as a student', async () => {
+    const s = await profile('student', 'designer_2');
+    expect(
+      await joinClass(deps, {
+        authSubject: s,
+        idempotencyKey: 'join-key-0003',
+        body: { join_token: generateJoinToken() },
+      }),
+    ).toMatchObject({ ok: false, code: 'JOIN_CREDENTIAL_REVOKED' });
+    expect(
+      await joinClass(deps, {
+        authSubject: teacher,
+        idempotencyKey: 'join-key-0004',
+        body: { join_token: token },
+      }),
+    ).toMatchObject({ ok: false, code: 'FORBIDDEN' });
+  });
+
+  it('rotation: new link works, the old one stops creating joins (ТЗ §4.2); analytics shows the class', async () => {
+    const before = await listTeacherClasses(deps, teacher);
+    if (!before.ok) throw new Error('teacher');
+    const d21 = before.body.find((c) => c.class_id === classId)!;
+    const r = await rotateClassJoinCredential(deps, {
+      authSubject: teacher,
+      classId,
+      idempotencyKey: 'rotate-0001',
+      body: { expected_state_version: d21.state_version },
+    });
+    expect(r.ok).toBe(true);
+    if (!r.ok) return;
+    expect(r.body.join_token).not.toBe(token);
+    const stale = await rotateClassJoinCredential(deps, {
+      authSubject: teacher,
+      classId,
+      idempotencyKey: 'rotate-0002',
+      body: { expected_state_version: d21.state_version },
+    });
+    expect(stale).toMatchObject({ ok: false, code: 'STATE_VERSION_CONFLICT' });
+
+    const late = await profile('student', 'designer_3');
+    expect(
+      await joinClass(deps, {
+        authSubject: late,
+        idempotencyKey: 'join-key-0005',
+        body: { join_token: token },
+      }),
+    ).toMatchObject({ ok: false, code: 'JOIN_CREDENTIAL_REVOKED' });
+    expect(
+      await joinClass(deps, {
+        authSubject: late,
+        idempotencyKey: 'join-key-0006',
+        body: { join_token: r.body.join_token },
+      }),
+    ).toMatchObject({ ok: true });
+
+    const after = await listTeacherClasses(deps, teacher);
+    expect(
+      after.ok && after.body.find((c) => c.class_id === classId)?.join_credential?.join_token,
+    ).toBe(r.body.join_token);
+    const cred = await pg.query<{ status: string; has_ct: boolean }>(
+      `SELECT status, token_ciphertext IS NOT NULL AS has_ct FROM class_join_credentials WHERE class_id = $1 ORDER BY created_at, status`,
+      [classId],
+    );
+    expect(cred.rows.filter((c) => c.status === 'active')).toHaveLength(1);
+    expect(cred.rows.filter((c) => c.status === 'revoked').every((c) => !c.has_ct)).toBe(true);
+
+    const a = await getTeacherClassAnalytics({ sql }, teacher, classId);
+    expect(a.ok).toBe(true);
+    if (!a.ok) return;
+    expect(a.body.students.map((s) => s.username)).toEqual(['designer_1', 'designer_3']);
+    // Інший викладач не бачить чужого класу.
+    const other = await profile('teacher', 'other_t');
+    expect(await getTeacherClassAnalytics({ sql }, other, classId)).toMatchObject({
+      ok: false,
+      code: 'FORBIDDEN',
+    });
+  });
+});

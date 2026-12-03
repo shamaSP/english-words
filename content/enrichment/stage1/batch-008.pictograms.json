@@ -1,0 +1,728 @@
+{
+  "matcher_version": "pen-catalog-v1",
+  "renderer_version": "pen-pictogram-v1",
+  "svgs": {
+    "pen:basket": {
+      "path": "media/pictograms/186b49744441fd9f.svg",
+      "sha256": "186b49744441fd9f9bf2150ee4c7812a66cd4d54c96175622547d8e19569c04e"
+    },
+    "pen:battery": {
+      "path": "media/pictograms/c78104edfe7b8038.svg",
+      "sha256": "c78104edfe7b8038fb3bb8008a9012193ab9ab2e580b08cc91678caa1fcf9bb2"
+    },
+    "pen:bell": {
+      "path": "media/pictograms/7bc15c5de6539ff6.svg",
+      "sha256": "7bc15c5de6539ff60850345e0178286183df62b33700a670f8b97b410a2c87da"
+    },
+    "pen:bench": {
+      "path": "media/pictograms/db3a4a05f090b4d2.svg",
+      "sha256": "db3a4a05f090b4d24edcf4e27785e3692f197d74079fc3f761612b1d6f44170b"
+    },
+    "pen:bicycle": {
+      "path": "media/pictograms/6bdd9ec41d42be4d.svg",
+      "sha256": "6bdd9ec41d42be4d3bef7fafa3accb54fbeedf9204c1bfa4c89caefaacf7e047"
+    },
+    "pen:bookcase": {
+      "path": "media/pictograms/01af5294196ef294.svg",
+      "sha256": "01af5294196ef294263018818dd5a511111ac2eda8eaa09648e010a3dc1035b9"
+    },
+    "pen:box": {
+      "path": "media/pictograms/269c0540dd54005c.svg",
+      "sha256": "269c0540dd54005c10a58c7c86876b43f8d46cbd040b167e80310c5d04286bb6"
+    },
+    "pen:brush": {
+      "path": "media/pictograms/55334ba41b270fb1.svg",
+      "sha256": "55334ba41b270fb112c91e39bc7502444faaef2222acf022d74e8bbe1ae1d5f9"
+    },
+    "pen:bucket": {
+      "path": "media/pictograms/b6b5576453b06f58.svg",
+      "sha256": "b6b5576453b06f58a57cc7a581be708bc01ea0b6b25ad13f0bdbfbc154983f05"
+    },
+    "pen:bulb": {
+      "path": "media/pictograms/c5c7d28b8a0a27ff.svg",
+      "sha256": "c5c7d28b8a0a27ffa46b9c6f5188a462947b2eeeccd5c247c0b7aa124c7cdb6f"
+    },
+    "pen:button": {
+      "path": "media/pictograms/21577f5885da6b38.svg",
+      "sha256": "21577f5885da6b387a8f9fd80792106cf73b2431eba32e3692eaee38da42ba4a"
+    },
+    "pen:church": {
+      "path": "media/pictograms/735e46f4c267effe.svg",
+      "sha256": "735e46f4c267effe639f432fcfd84ebfce1e83d24dcc382cb640667fa48cbd33"
+    },
+    "pen:coin": {
+      "path": "media/pictograms/2decd4a51e3aa576.svg",
+      "sha256": "2decd4a51e3aa57671c1ca8f6a365706bbf3236dec39e15da80bdd8d95a9b771"
+    },
+    "pen:comb": {
+      "path": "media/pictograms/150726d0163feabf.svg",
+      "sha256": "150726d0163feabf7b0c8547da6f2697332646bed70635c46c8cb5dc8edd0bca"
+    },
+    "pen:cupboard": {
+      "path": "media/pictograms/1bf3047980b15587.svg",
+      "sha256": "1bf3047980b155876bbbc4201779a59a9d3ca9359e1cc33fa6c7d979b4b26972"
+    },
+    "pen:diamond": {
+      "path": "media/pictograms/3ca0595c8599d02b.svg",
+      "sha256": "3ca0595c8599d02b57b5192c143750284c26f23047e9b652ad34efc5e425c539"
+    },
+    "pen:drawer": {
+      "path": "media/pictograms/85d4d2c7376b37d6.svg",
+      "sha256": "85d4d2c7376b37d6c7e95b65679c1216f7a0d5bdf0f08d34029027ea630de152"
+    },
+    "pen:earring": {
+      "path": "media/pictograms/bd9ff4b3f0b15345.svg",
+      "sha256": "bd9ff4b3f0b15345e2373529f3d52f04b8b292b3090ac0c1ddf5173a043125ad"
+    },
+    "pen:fence": {
+      "path": "media/pictograms/e0a959c0650728a8.svg",
+      "sha256": "e0a959c0650728a89d4a4e7562e69ff47bc5b9584c3398d64f502a92c7af0da8"
+    },
+    "pen:gate": {
+      "path": "media/pictograms/9e10fbca90a6ddfc.svg",
+      "sha256": "9e10fbca90a6ddfcfc64b9050f4a8711dac0e673d54112e106b371b7a599ddba"
+    },
+    "pen:globe": {
+      "path": "media/pictograms/54df0ec229022751.svg",
+      "sha256": "54df0ec22902275164db654bea9aea46587a783e82d45dd3fccd898e26d8c742"
+    },
+    "pen:handbag": {
+      "path": "media/pictograms/bdad5beb8724eeef.svg",
+      "sha256": "bdad5beb8724eeef1832dd6385e51d2ecd9c6142690fa5d283d06089e764f573"
+    },
+    "pen:lock": {
+      "path": "media/pictograms/4b391ff2e8a7de58.svg",
+      "sha256": "4b391ff2e8a7de58038e0a5993530aae7d68b7d7809a912f0f5bffafab6d7c1f"
+    },
+    "pen:magazine": {
+      "path": "media/pictograms/1588efc56bde253c.svg",
+      "sha256": "1588efc56bde253c2131f4e56cb22c66cc03c938abe5cfcc8704cf4cfcaa08c1"
+    },
+    "pen:mug": {
+      "path": "media/pictograms/2b2a550e21a0b5f8.svg",
+      "sha256": "2b2a550e21a0b5f87219b724763851aa57bbf3170642925a9ea2e81d840ce29b"
+    },
+    "pen:napkin": {
+      "path": "media/pictograms/584bd66db70335f2.svg",
+      "sha256": "584bd66db70335f20b1ecda27cc4cdd137179aac1c8e6f0467fc6b817e5b16b2"
+    },
+    "pen:newspaper": {
+      "path": "media/pictograms/206a7311de759f4c.svg",
+      "sha256": "206a7311de759f4c3954c250a872b6768ba6e7dfc8aa7040a14899d22063f747"
+    },
+    "pen:pan": {
+      "path": "media/pictograms/5fc33c0b233f01c4.svg",
+      "sha256": "5fc33c0b233f01c4c9f8ebdcfd624a0c4c4c38dfbe69e4ae6f58152b4ff42485"
+    },
+    "pen:pocket": {
+      "path": "media/pictograms/31d3fdf4976970f7.svg",
+      "sha256": "31d3fdf4976970f7bbf0e9aecaeca370ebfd47ad18cdb29a29c7a9f9a0316725"
+    },
+    "pen:ring": {
+      "path": "media/pictograms/64d154dc1f0349c5.svg",
+      "sha256": "64d154dc1f0349c518cb0653bfc76abecb7e6e4080fa72d5425452321776e039"
+    },
+    "pen:rope": {
+      "path": "media/pictograms/523e4f8c46c1b323.svg",
+      "sha256": "523e4f8c46c1b32301fbd0cfb2db85cf96fe3745cfbece735d8ef2493443d89a"
+    },
+    "pen:screw": {
+      "path": "media/pictograms/87b0395b80db0510.svg",
+      "sha256": "87b0395b80db0510675d43a01e2aa106832b038d3624429cde7bf6df10fd1eda"
+    },
+    "pen:stamp": {
+      "path": "media/pictograms/9775afc4dbf547f3.svg",
+      "sha256": "9775afc4dbf547f3e4609815a11092f7cb8d17495730625e577bb0293de6ae88"
+    },
+    "pen:suitcase": {
+      "path": "media/pictograms/f5c97f22833b0493.svg",
+      "sha256": "f5c97f22833b04935f20b6676d01fcd6e17ba4bc410a358bc4b19f9ef03f9885"
+    },
+    "pen:ticket": {
+      "path": "media/pictograms/12d1a07cfa582fd0.svg",
+      "sha256": "12d1a07cfa582fd06e3c7158c5fe4987a3cb3aa621a9d7f5efa045025718b550"
+    },
+    "pen:toothbrush": {
+      "path": "media/pictograms/fca0eb4536a4ecb4.svg",
+      "sha256": "fca0eb4536a4ecb49918e9e1c239398c239c38ba884e11c7baa6cbff9a03d2d1"
+    },
+    "pen:tower": {
+      "path": "media/pictograms/46b66b2fa4775e90.svg",
+      "sha256": "46b66b2fa4775e90ccaef5d1ee810012e0ee3891e2094f1c32f0053fcd3a15d8"
+    },
+    "pen:trousers": {
+      "path": "media/pictograms/d810a1f94f8d781f.svg",
+      "sha256": "d810a1f94f8d781f765d369a0bfe12eccd18082c72e2c42ac733aa9d6507df23"
+    },
+    "pen:wallet": {
+      "path": "media/pictograms/512af536d464d8e4.svg",
+      "sha256": "512af536d464d8e495743f3b8d5336b8df976a11b398859e4abc55858dc7117d"
+    },
+    "pen:wheel": {
+      "path": "media/pictograms/dec2c959adbdf113.svg",
+      "sha256": "dec2c959adbdf113d42c8e899a529d6c971168653b595899e3f5001e77cf5b8c"
+    }
+  },
+  "matches": [
+    {
+      "key": "ew:stage1-batch-008:bench.noun.general",
+      "status": "proposed",
+      "primary": "pen:bench",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:bench",
+          "via": "pen",
+          "query": "bench"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-008:bell.noun.general",
+      "status": "proposed",
+      "primary": "pen:bell",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:bell",
+          "via": "pen",
+          "query": "bell"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-008:button.noun.general",
+      "status": "proposed",
+      "primary": "pen:button",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:button",
+          "via": "pen",
+          "query": "button"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-008:comb.noun.general",
+      "status": "proposed",
+      "primary": "pen:comb",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:comb",
+          "via": "pen",
+          "query": "comb"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-008:brush.noun.general",
+      "status": "proposed",
+      "primary": "pen:brush",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:brush",
+          "via": "pen",
+          "query": "brush"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-008:bucket.noun.general",
+      "status": "proposed",
+      "primary": "pen:bucket",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:bucket",
+          "via": "pen",
+          "query": "bucket"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-008:cupboard.noun.general",
+      "status": "proposed",
+      "primary": "pen:cupboard",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:cupboard",
+          "via": "pen",
+          "query": "cupboard"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-008:drawer.noun.general",
+      "status": "proposed",
+      "primary": "pen:drawer",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:drawer",
+          "via": "pen",
+          "query": "drawer"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-008:fence.noun.general",
+      "status": "proposed",
+      "primary": "pen:fence",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:fence",
+          "via": "pen",
+          "query": "fence"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-008:gate.noun.general",
+      "status": "proposed",
+      "primary": "pen:gate",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:gate",
+          "via": "pen",
+          "query": "gate"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-008:globe.noun.general",
+      "status": "proposed",
+      "primary": "pen:globe",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:globe",
+          "via": "pen",
+          "query": "globe"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-008:lock.noun.general",
+      "status": "proposed",
+      "primary": "pen:lock",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:lock",
+          "via": "pen",
+          "query": "lock"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-008:mug.noun.general",
+      "status": "proposed",
+      "primary": "pen:mug",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:mug",
+          "via": "pen",
+          "query": "mug"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-008:napkin.noun.general",
+      "status": "proposed",
+      "primary": "pen:napkin",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:napkin",
+          "via": "pen",
+          "query": "napkin"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-008:pan.noun.general",
+      "status": "proposed",
+      "primary": "pen:pan",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:pan",
+          "via": "pen",
+          "query": "pan"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-008:rope.noun.general",
+      "status": "proposed",
+      "primary": "pen:rope",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:rope",
+          "via": "pen",
+          "query": "rope"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-008:screw.noun.general",
+      "status": "proposed",
+      "primary": "pen:screw",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:screw",
+          "via": "pen",
+          "query": "screw"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-008:battery.noun.general",
+      "status": "proposed",
+      "primary": "pen:battery",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:battery",
+          "via": "pen",
+          "query": "battery"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-008:bulb.noun.general",
+      "status": "proposed",
+      "primary": "pen:bulb",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:bulb",
+          "via": "pen",
+          "query": "bulb"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-008:basket.noun.general",
+      "status": "proposed",
+      "primary": "pen:basket",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:basket",
+          "via": "pen",
+          "query": "basket"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-008:box.noun.general",
+      "status": "proposed",
+      "primary": "pen:box",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:box",
+          "via": "pen",
+          "query": "box"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-008:bookcase.noun.general",
+      "status": "proposed",
+      "primary": "pen:bookcase",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:bookcase",
+          "via": "pen",
+          "query": "bookcase"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-008:toothbrush.noun.general",
+      "status": "proposed",
+      "primary": "pen:toothbrush",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:toothbrush",
+          "via": "pen",
+          "query": "toothbrush"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-008:wheel.noun.general",
+      "status": "proposed",
+      "primary": "pen:wheel",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:wheel",
+          "via": "pen",
+          "query": "wheel"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-008:handbag.noun.general",
+      "status": "proposed",
+      "primary": "pen:handbag",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:handbag",
+          "via": "pen",
+          "query": "handbag"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-008:wallet.noun.general",
+      "status": "proposed",
+      "primary": "pen:wallet",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:wallet",
+          "via": "pen",
+          "query": "wallet"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-008:suitcase.noun.general",
+      "status": "proposed",
+      "primary": "pen:suitcase",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:suitcase",
+          "via": "pen",
+          "query": "suitcase"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-008:trousers.noun.general",
+      "status": "proposed",
+      "primary": "pen:trousers",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:trousers",
+          "via": "pen",
+          "query": "trousers"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-008:earring.noun.general",
+      "status": "proposed",
+      "primary": "pen:earring",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:earring",
+          "via": "pen",
+          "query": "earring"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-008:pocket.noun.general",
+      "status": "proposed",
+      "primary": "pen:pocket",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:pocket",
+          "via": "pen",
+          "query": "pocket"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-008:ring.noun.general",
+      "status": "proposed",
+      "primary": "pen:ring",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:ring",
+          "via": "pen",
+          "query": "ring"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-008:coin.noun.general",
+      "status": "proposed",
+      "primary": "pen:coin",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:coin",
+          "via": "pen",
+          "query": "coin"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-008:ticket.noun.general",
+      "status": "proposed",
+      "primary": "pen:ticket",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:ticket",
+          "via": "pen",
+          "query": "ticket"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-008:stamp.noun.general",
+      "status": "proposed",
+      "primary": "pen:stamp",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:stamp",
+          "via": "pen",
+          "query": "stamp"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-008:newspaper.noun.general",
+      "status": "proposed",
+      "primary": "pen:newspaper",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:newspaper",
+          "via": "pen",
+          "query": "newspaper"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-008:magazine.noun.general",
+      "status": "proposed",
+      "primary": "pen:magazine",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:magazine",
+          "via": "pen",
+          "query": "magazine"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-008:diamond.noun.general",
+      "status": "proposed",
+      "primary": "pen:diamond",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:diamond",
+          "via": "pen",
+          "query": "diamond"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-008:bicycle.noun.general",
+      "status": "proposed",
+      "primary": "pen:bicycle",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:bicycle",
+          "via": "pen",
+          "query": "bicycle"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-008:tower.noun.general",
+      "status": "proposed",
+      "primary": "pen:tower",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:tower",
+          "via": "pen",
+          "query": "tower"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-008:church.noun.general",
+      "status": "proposed",
+      "primary": "pen:church",
+      "confidence": "high",
+      "candidates": [
+        {
+          "icon": "pen:church",
+          "via": "pen",
+          "query": "church"
+        }
+      ],
+      "flags": []
+    }
+  ]
+}

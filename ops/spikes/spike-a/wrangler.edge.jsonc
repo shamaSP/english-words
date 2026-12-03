@@ -1,0 +1,16 @@
+{
+  // Spike A на справжньому Cloudflare: лише на час виміру (workflow «Spike A edge»), потім `wrangler delete`.
+  // Placement hint: Worker виконується в дата-центрі Cloudflare, найближчому до Neon (AWS eu-central-1),
+  // бо формальна відповідь робить 12 послідовних звернень до БД (Cloudflare docs: Workers Placement).
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "english-words-spike-a",
+  "main": "./src/worker.ts",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat"],
+  // ID підставляє workflow (тимчасова конфігурація Hyperdrive з --caching-disabled).
+  "hyperdrive": [{ "binding": "HYPERDRIVE", "id": "__HYPERDRIVE_ID__" }],
+  "workers_dev": true,
+  "preview_urls": false,
+  "placement": { "region": "aws:eu-central-1" },
+  "observability": { "enabled": true },
+}

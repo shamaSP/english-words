@@ -1,0 +1,1010 @@
+[
+  {
+    "text_hash": "6d01ceebf4f32c1051e53bb60c473868ef504c8312c3b222302627040e6f2759",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "angle",
+    "object_key": "media/audio/en-GB/6d01ceebf4f32c10.mp3",
+    "item_keys": [
+      "ew:class-design-001:angle.noun.geometry"
+    ]
+  },
+  {
+    "text_hash": "41be1290db179f0459507b995b70a0a08dd9f35a25712b131df434ac36dabef6",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "app",
+    "object_key": "media/audio/en-GB/41be1290db179f04.mp3",
+    "item_keys": [
+      "ew:class-design-001:app.noun.software"
+    ]
+  },
+  {
+    "text_hash": "be0557056b2d02e31eb24e79149f671059dc8bb804376c052989eb9bb1f41d4b",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "approve",
+    "object_key": "media/audio/en-GB/be0557056b2d02e3.mp3",
+    "item_keys": [
+      "ew:class-design-001:approve.verb.work"
+    ]
+  },
+  {
+    "text_hash": "69b7092bb0912538b85d03755faf43dcf82a67b65ed21d61d5a4d001a2e997ae",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "beautiful",
+    "object_key": "media/audio/en-GB/69b7092bb0912538.mp3",
+    "item_keys": [
+      "ew:class-design-001:beautiful.adjective.look"
+    ]
+  },
+  {
+    "text_hash": "27589227704416739d84edb645fe6a8f6d8a9b50b28d98fae168fabad44586e1",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "bright",
+    "object_key": "media/audio/en-GB/2758922770441673.mp3",
+    "item_keys": [
+      "ew:class-design-001:bright.adjective.colour"
+    ]
+  },
+  {
+    "text_hash": "04becd9c283c1d4f3018b69766d273e35247b317e7c89ec37479888f384c9a73",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "brochure",
+    "object_key": "media/audio/en-GB/04becd9c283c1d4f.mp3",
+    "item_keys": [
+      "ew:class-design-001:brochure.noun.print"
+    ]
+  },
+  {
+    "text_hash": "c031b0dea8c99d9bb78207bf88a171d2158df73a830af172ac03cd49113688cd",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "brush",
+    "object_key": "media/audio/en-GB/c031b0dea8c99d9b.mp3",
+    "item_keys": [
+      "ew:class-design-001:brush.noun.paint"
+    ]
+  },
+  {
+    "text_hash": "ded16e6d68b1e5fe40129a38f826f9fba68d840653467994ec48823c98416cf4",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "campaign",
+    "object_key": "media/audio/en-GB/ded16e6d68b1e5fe.mp3",
+    "item_keys": [
+      "ew:class-design-001:campaign.noun.marketing"
+    ]
+  },
+  {
+    "text_hash": "b8d27c0c6eae61b8cd6b0270efa2db27f7740b2028558cf395302e3f52c2218b",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "canvas",
+    "object_key": "media/audio/en-GB/b8d27c0c6eae61b8.mp3",
+    "item_keys": [
+      "ew:class-design-001:canvas.noun.art"
+    ]
+  },
+  {
+    "text_hash": "30d2daf538089ff5c000d0d52eaf2f74bc62aba764b69c09ba7673fc280916e1",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "cardboard",
+    "object_key": "media/audio/en-GB/30d2daf538089ff5.mp3",
+    "item_keys": [
+      "ew:class-design-001:cardboard.noun.material"
+    ]
+  },
+  {
+    "text_hash": "de0f170d29dcd836d569e5ec525abb5ffbfbd46494aac6c3084986d557b8208d",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "circle",
+    "object_key": "media/audio/en-GB/de0f170d29dcd836.mp3",
+    "item_keys": [
+      "ew:class-design-001:circle.noun.shape"
+    ]
+  },
+  {
+    "text_hash": "91dc0ba211a23c6c79d8e33e9312169999d86f3881b93270418b7237a04a5060",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "click",
+    "object_key": "media/audio/en-GB/91dc0ba211a23c6c.mp3",
+    "item_keys": [
+      "ew:class-design-001:click.verb.mouse"
+    ]
+  },
+  {
+    "text_hash": "d41b70fe8f543c4d402934dbb171ff7504337aa4086754b849c6e5dd6930e392",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "colourful",
+    "object_key": "media/audio/en-GB/d41b70fe8f543c4d.mp3",
+    "item_keys": [
+      "ew:class-design-001:colourful.adjective.colour"
+    ]
+  },
+  {
+    "text_hash": "19157850906e56a286bf174da8c4088d9c31c3d2db627c1c6228fcba30aa802f",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "concept",
+    "object_key": "media/audio/en-GB/19157850906e56a2.mp3",
+    "item_keys": [
+      "ew:class-design-001:concept.noun.idea"
+    ]
+  },
+  {
+    "text_hash": "de2ac915df204311423b1e0f5a970efdfde440776f9480c3417603ca49c90ece",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "crop",
+    "object_key": "media/audio/en-GB/de2ac915df204311.mp3",
+    "item_keys": [
+      "ew:class-design-001:crop.verb.image"
+    ]
+  },
+  {
+    "text_hash": "634b23446c2dd5bdaa77c098856b4eb8e9355c6cfc481902ca8c6c6d067d745d",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "curve",
+    "object_key": "media/audio/en-GB/634b23446c2dd5bd.mp3",
+    "item_keys": [
+      "ew:class-design-001:curve.noun.line"
+    ]
+  },
+  {
+    "text_hash": "083b6aec81629981662449c252ad01b1c848074aeee614e67113f72842b0e445",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "dark",
+    "object_key": "media/audio/en-GB/083b6aec81629981.mp3",
+    "item_keys": [
+      "ew:class-design-001:dark.adjective.colour"
+    ]
+  },
+  {
+    "text_hash": "812a5abdb8b52f15e9e71824c7aaf280a1075db976333d209f362d4a9822c625",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "deadline",
+    "object_key": "media/audio/en-GB/812a5abdb8b52f15.mp3",
+    "item_keys": [
+      "ew:class-design-001:deadline.noun.time"
+    ]
+  },
+  {
+    "text_hash": "feb9184e0edd05ff2a4e2819c9e7806bd2daf40ec1ba40c4ff368ad61f246e4c",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "digital",
+    "object_key": "media/audio/en-GB/feb9184e0edd05ff.mp3",
+    "item_keys": [
+      "ew:class-design-001:digital.adjective.technology"
+    ]
+  },
+  {
+    "text_hash": "da94cdc7b031d4520e4789b1c32f2631b3e0a5cdf56aee0fe358a0e5958f8ab1",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "dot",
+    "object_key": "media/audio/en-GB/da94cdc7b031d452.mp3",
+    "item_keys": [
+      "ew:class-design-001:dot.noun.mark"
+    ]
+  },
+  {
+    "text_hash": "151bbdc209c8d5060b83ab81b5f66214c6683ae0b31ba867e561d281f7728281",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "draw",
+    "object_key": "media/audio/en-GB/151bbdc209c8d506.mp3",
+    "item_keys": [
+      "ew:class-design-001:draw.verb.picture"
+    ]
+  },
+  {
+    "text_hash": "654bf89c4b6fee8c2e590538119ffe27bada33162f1e72f3f762af700c06130e",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "drawing",
+    "object_key": "media/audio/en-GB/654bf89c4b6fee8c.mp3",
+    "item_keys": [
+      "ew:class-design-001:drawing.noun.picture"
+    ]
+  },
+  {
+    "text_hash": "9aa93ce797f75917ce3d6e05939ffd327a036b7e2edd8aaf820673ddaf8520c0",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "edge",
+    "object_key": "media/audio/en-GB/9aa93ce797f75917.mp3",
+    "item_keys": [
+      "ew:class-design-001:edge.noun.side"
+    ]
+  },
+  {
+    "text_hash": "14f11c7aeab0e2d8dfbc366bcd0cbaf56b8416f543f1c5ac24065f339203819c",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "gradient",
+    "object_key": "media/audio/en-GB/14f11c7aeab0e2d8.mp3",
+    "item_keys": [
+      "ew:class-design-001:gradient.noun.colour"
+    ]
+  },
+  {
+    "text_hash": "14ca63e0bc8055e3dd8634c5cb633bb47d59f1298177b9ebfc1020981c8ed7ce",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "graphic designer",
+    "object_key": "media/audio/en-GB/14ca63e0bc8055e3.mp3",
+    "item_keys": [
+      "ew:class-design-001:graphic_designer.noun.person"
+    ]
+  },
+  {
+    "text_hash": "40e2ba2fa092816f84975fb43aaf4299a614003ab88e0d1e3b9baa2d95f02a0c",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "horizontal",
+    "object_key": "media/audio/en-GB/40e2ba2fa092816f.mp3",
+    "item_keys": [
+      "ew:class-design-001:horizontal.adjective.direction"
+    ]
+  },
+  {
+    "text_hash": "e1413902756b3daa25395ed5c866b8b316aefedec1865f4d702183017f721e44",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "hue",
+    "object_key": "media/audio/en-GB/e1413902756b3daa.mp3",
+    "item_keys": [
+      "ew:class-design-001:hue.noun.colour"
+    ]
+  },
+  {
+    "text_hash": "2954aba241163ebe195f34c8453989c6fcdc501431f318273f27eaa7f154c98a",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "icon",
+    "object_key": "media/audio/en-GB/2954aba241163ebe.mp3",
+    "item_keys": [
+      "ew:class-design-001:icon.noun.ui"
+    ]
+  },
+  {
+    "text_hash": "a27759011dd9cc527d00ba096bd9311ad6a1d36961e5413a09c781d2cbfe0022",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "identity",
+    "object_key": "media/audio/en-GB/a27759011dd9cc52.mp3",
+    "item_keys": [
+      "ew:class-design-001:identity.noun.brand"
+    ]
+  },
+  {
+    "text_hash": "3cab34a6c14257d559b9fcbb3a24ca639670c85777ab3bfa4a98d0ecaa28cf9c",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "ink",
+    "object_key": "media/audio/en-GB/3cab34a6c14257d5.mp3",
+    "item_keys": [
+      "ew:class-design-001:ink.noun.print"
+    ]
+  },
+  {
+    "text_hash": "0f18302931a34a993d9c99f18f7ea61f835a7d217e70b3a2805c209efc972fe3",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "interface",
+    "object_key": "media/audio/en-GB/0f18302931a34a99.mp3",
+    "item_keys": [
+      "ew:class-design-001:interface.noun.ui"
+    ]
+  },
+  {
+    "text_hash": "4eec0a6f713f1bf3e845fcaadae99406706d9a97722e3a7c657d66e5942aa908",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "layer",
+    "object_key": "media/audio/en-GB/4eec0a6f713f1bf3.mp3",
+    "item_keys": [
+      "ew:class-design-001:layer.noun.graphics"
+    ]
+  },
+  {
+    "text_hash": "96df9dd8a458b5896b87481b984542cee100bf7f34b8d3c95b61541e745292fe",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "link",
+    "object_key": "media/audio/en-GB/96df9dd8a458b589.mp3",
+    "item_keys": [
+      "ew:class-design-001:link.noun.internet"
+    ]
+  },
+  {
+    "text_hash": "21d8bc3fc52000f17a9e6b3ffdfa577d67e349160d385bb11b43ca70c5f800a3",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "meeting",
+    "object_key": "media/audio/en-GB/21d8bc3fc52000f1.mp3",
+    "item_keys": [
+      "ew:class-design-001:meeting.noun.work"
+    ]
+  },
+  {
+    "text_hash": "c262e2a0fc3a6f23a159d1c548a3c7802159986c6e6e8c1e6d30328d671e742a",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "minimal",
+    "object_key": "media/audio/en-GB/c262e2a0fc3a6f23.mp3",
+    "item_keys": [
+      "ew:class-design-001:minimal.adjective.style"
+    ]
+  },
+  {
+    "text_hash": "872a610f8b5bb830baab169f21e3a353054255c7ab117e2d1820e3fe226353b3",
+    "locale": "en-GB",
+    "generation_profile_version": "tts-en-gb-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "mockup",
+    "object_key": "media/audio/en-GB/872a610f8b5bb830.mp3",
+    "item_keys": [
+      "ew:class-design-001:mockup.noun.design"
+    ]
+  },
+  {
+    "text_hash": "52866b6c69c0c3572a73b5646ce77334b66d6fa355d1e2ab54d60d07b92881fc",
+    "locale": "uk-UA",
+    "generation_profile_version": "tts-uk-ua-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "айдентика",
+    "object_key": "media/audio/uk-UA/52866b6c69c0c357.mp3",
+    "item_keys": [
+      "ew:class-design-001:identity.noun.brand"
+    ]
+  },
+  {
+    "text_hash": "f624821e4038108e6a199259405e5e37a673ec0ac0f4c81ccd15337c4b353087",
+    "locale": "uk-UA",
+    "generation_profile_version": "tts-uk-ua-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "барвистий",
+    "object_key": "media/audio/uk-UA/f624821e4038108e.mp3",
+    "item_keys": [
+      "ew:class-design-001:colourful.adjective.colour"
+    ]
+  },
+  {
+    "text_hash": "a815d09ac68ba87041380cff962f4bffa83bfadd2cb844511fb7c9210291707e",
+    "locale": "uk-UA",
+    "generation_profile_version": "tts-uk-ua-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "брошура",
+    "object_key": "media/audio/uk-UA/a815d09ac68ba870.mp3",
+    "item_keys": [
+      "ew:class-design-001:brochure.noun.print"
+    ]
+  },
+  {
+    "text_hash": "1b24196263ca9be4f4745042905719c9e911cafb90e2cdfabcae07a29e56cfd6",
+    "locale": "uk-UA",
+    "generation_profile_version": "tts-uk-ua-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "га́рний",
+    "object_key": "media/audio/uk-UA/1b24196263ca9be4.mp3",
+    "item_keys": [
+      "ew:class-design-001:beautiful.adjective.look"
+    ]
+  },
+  {
+    "text_hash": "5870f754b2e48bc0836b164ea74e9b67b81fee59a122eca1a5ec1f56db8d2f57",
+    "locale": "uk-UA",
+    "generation_profile_version": "tts-uk-ua-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "горизонтальний",
+    "object_key": "media/audio/uk-UA/5870f754b2e48bc0.mp3",
+    "item_keys": [
+      "ew:class-design-001:horizontal.adjective.direction"
+    ]
+  },
+  {
+    "text_hash": "a852709217b497450d16e63a0a3da8a0f377b7412058eda94ef8253d787eecd0",
+    "locale": "uk-UA",
+    "generation_profile_version": "tts-uk-ua-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "градієнт",
+    "object_key": "media/audio/uk-UA/a852709217b49745.mp3",
+    "item_keys": [
+      "ew:class-design-001:gradient.noun.colour"
+    ]
+  },
+  {
+    "text_hash": "134a4c3dbedfa46321c1504c1dc1801c5b2a3e84fd28620165039f04a64246d7",
+    "locale": "uk-UA",
+    "generation_profile_version": "tts-uk-ua-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "графічний дизайнер",
+    "object_key": "media/audio/uk-UA/134a4c3dbedfa463.mp3",
+    "item_keys": [
+      "ew:class-design-001:graphic_designer.noun.person"
+    ]
+  },
+  {
+    "text_hash": "d54b8bac6ee0f65ca8f43cf98a1bf53df123772aeae56a522ea33eeae0c74069",
+    "locale": "uk-UA",
+    "generation_profile_version": "tts-uk-ua-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "дедлайн",
+    "object_key": "media/audio/uk-UA/d54b8bac6ee0f65c.mp3",
+    "item_keys": [
+      "ew:class-design-001:deadline.noun.time"
+    ]
+  },
+  {
+    "text_hash": "9c89d6edb3a9edd9dda6cf27810a9871b4f5153521efea59f36cf76cf5502128",
+    "locale": "uk-UA",
+    "generation_profile_version": "tts-uk-ua-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "застосунок",
+    "object_key": "media/audio/uk-UA/9c89d6edb3a9edd9.mp3",
+    "item_keys": [
+      "ew:class-design-001:app.noun.software"
+    ]
+  },
+  {
+    "text_hash": "395d706577cbc817ee6e301db55e42f4b778f46ab2c0d83eb5c812887f336f69",
+    "locale": "uk-UA",
+    "generation_profile_version": "tts-uk-ua-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "затверджувати",
+    "object_key": "media/audio/uk-UA/395d706577cbc817.mp3",
+    "item_keys": [
+      "ew:class-design-001:approve.verb.work"
+    ]
+  },
+  {
+    "text_hash": "d0fb5c6872248dbc820f8880fb7506a5b1c98e4f51caa6776cb19f115be4530c",
+    "locale": "uk-UA",
+    "generation_profile_version": "tts-uk-ua-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "зу́стріч",
+    "object_key": "media/audio/uk-UA/d0fb5c6872248dbc.mp3",
+    "item_keys": [
+      "ew:class-design-001:meeting.noun.work"
+    ]
+  },
+  {
+    "text_hash": "a4d39e769305a3331b5a01ec25d72bc4db8fff8bc77af0b83c77774311599ee2",
+    "locale": "uk-UA",
+    "generation_profile_version": "tts-uk-ua-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "іконка",
+    "object_key": "media/audio/uk-UA/a4d39e769305a333.mp3",
+    "item_keys": [
+      "ew:class-design-001:icon.noun.ui"
+    ]
+  },
+  {
+    "text_hash": "4ff48a4ce5d5a732a5d48eb1ae0c978c5b52756840640207b94a1d8f2d0dc294",
+    "locale": "uk-UA",
+    "generation_profile_version": "tts-uk-ua-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "інтерфейс",
+    "object_key": "media/audio/uk-UA/4ff48a4ce5d5a732.mp3",
+    "item_keys": [
+      "ew:class-design-001:interface.noun.ui"
+    ]
+  },
+  {
+    "text_hash": "b379ee3b78de8127c39008c709dfd5b3e52bb60b920d451b64169330a65b186a",
+    "locale": "uk-UA",
+    "generation_profile_version": "tts-uk-ua-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "кампанія",
+    "object_key": "media/audio/uk-UA/b379ee3b78de8127.mp3",
+    "item_keys": [
+      "ew:class-design-001:campaign.noun.marketing"
+    ]
+  },
+  {
+    "text_hash": "18fa181b18d41f42faa5fa2e7a3630e4682367d5970b61b8bd5296531647ced8",
+    "locale": "uk-UA",
+    "generation_profile_version": "tts-uk-ua-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "картон",
+    "object_key": "media/audio/uk-UA/18fa181b18d41f42.mp3",
+    "item_keys": [
+      "ew:class-design-001:cardboard.noun.material"
+    ]
+  },
+  {
+    "text_hash": "586c2d020e3627b6a8061467a59177ebfc02fbcb909eb2bff0f599927e23f0f4",
+    "locale": "uk-UA",
+    "generation_profile_version": "tts-uk-ua-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "клацати",
+    "object_key": "media/audio/uk-UA/586c2d020e3627b6.mp3",
+    "item_keys": [
+      "ew:class-design-001:click.verb.mouse"
+    ]
+  },
+  {
+    "text_hash": "12025e9e1aca0f9a0ca2263c1b6d33a994c952e55fbddf447a1051fcc35eabff",
+    "locale": "uk-UA",
+    "generation_profile_version": "tts-uk-ua-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "колірний тон",
+    "object_key": "media/audio/uk-UA/12025e9e1aca0f9a.mp3",
+    "item_keys": [
+      "ew:class-design-001:hue.noun.colour"
+    ]
+  },
+  {
+    "text_hash": "c03a12f7e7943fd45c3c4fd9ac28540da9ac5361f17e2b219e588026b3f702d9",
+    "locale": "uk-UA",
+    "generation_profile_version": "tts-uk-ua-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "коло",
+    "object_key": "media/audio/uk-UA/c03a12f7e7943fd4.mp3",
+    "item_keys": [
+      "ew:class-design-001:circle.noun.shape"
+    ]
+  },
+  {
+    "text_hash": "6b93c94d106b2f25c82f5b1a6cd7071a36d1a055d533d94c14c5dad20936ef34",
+    "locale": "uk-UA",
+    "generation_profile_version": "tts-uk-ua-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "концепція",
+    "object_key": "media/audio/uk-UA/6b93c94d106b2f25.mp3",
+    "item_keys": [
+      "ew:class-design-001:concept.noun.idea"
+    ]
+  },
+  {
+    "text_hash": "2cfce8bfd140eb3b06fbac26aa50ecb2fc45d6cde97121da257e47e2b400329e",
+    "locale": "uk-UA",
+    "generation_profile_version": "tts-uk-ua-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "край",
+    "object_key": "media/audio/uk-UA/2cfce8bfd140eb3b.mp3",
+    "item_keys": [
+      "ew:class-design-001:edge.noun.side"
+    ]
+  },
+  {
+    "text_hash": "ca1b666b787a29c19fad1514195d07acbc1689625e8523106e6b992e47417af7",
+    "locale": "uk-UA",
+    "generation_profile_version": "tts-uk-ua-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "крапка",
+    "object_key": "media/audio/uk-UA/ca1b666b787a29c1.mp3",
+    "item_keys": [
+      "ew:class-design-001:dot.noun.mark"
+    ]
+  },
+  {
+    "text_hash": "dbfe5d0adf70d1f4cf641f526b50007f6c444c8c323b2609c037bf6ab155e2c1",
+    "locale": "uk-UA",
+    "generation_profile_version": "tts-uk-ua-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "крива",
+    "object_key": "media/audio/uk-UA/dbfe5d0adf70d1f4.mp3",
+    "item_keys": [
+      "ew:class-design-001:curve.noun.line"
+    ]
+  },
+  {
+    "text_hash": "99a9a242f83452f8c8c7114cc1d1c0aa859cee1d79c2541ab496ad469ffa49a5",
+    "locale": "uk-UA",
+    "generation_profile_version": "tts-uk-ua-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "кут",
+    "object_key": "media/audio/uk-UA/99a9a242f83452f8.mp3",
+    "item_keys": [
+      "ew:class-design-001:angle.noun.geometry"
+    ]
+  },
+  {
+    "text_hash": "a540a05c52a5be67322017be37c3e0af86cc80034d48121d54416823f14036df",
+    "locale": "uk-UA",
+    "generation_profile_version": "tts-uk-ua-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "малювати",
+    "object_key": "media/audio/uk-UA/a540a05c52a5be67.mp3",
+    "item_keys": [
+      "ew:class-design-001:draw.verb.picture"
+    ]
+  },
+  {
+    "text_hash": "cad68627c6258dd629111444fe4aba791d45e97db206440a3865419738eefeb5",
+    "locale": "uk-UA",
+    "generation_profile_version": "tts-uk-ua-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "малюнок",
+    "object_key": "media/audio/uk-UA/cad68627c6258dd6.mp3",
+    "item_keys": [
+      "ew:class-design-001:drawing.noun.picture"
+    ]
+  },
+  {
+    "text_hash": "cc330b851dab7178f3ab827f36b6b98c6b71bb25166a0c51e78fdaef498ed1c3",
+    "locale": "uk-UA",
+    "generation_profile_version": "tts-uk-ua-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "мінімалістичний",
+    "object_key": "media/audio/uk-UA/cc330b851dab7178.mp3",
+    "item_keys": [
+      "ew:class-design-001:minimal.adjective.style"
+    ]
+  },
+  {
+    "text_hash": "3134df12e29f51c25f282f2a67cf2e3e84490810c102eaa5dd3b533f52889cb8",
+    "locale": "uk-UA",
+    "generation_profile_version": "tts-uk-ua-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "мокап",
+    "object_key": "media/audio/uk-UA/3134df12e29f51c2.mp3",
+    "item_keys": [
+      "ew:class-design-001:mockup.noun.design"
+    ]
+  },
+  {
+    "text_hash": "6fec050ee876a8ba2eda49aabc4b8e3b5d9aa352c8684bc4ae6477816d02e502",
+    "locale": "uk-UA",
+    "generation_profile_version": "tts-uk-ua-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "обрізати",
+    "object_key": "media/audio/uk-UA/6fec050ee876a8ba.mp3",
+    "item_keys": [
+      "ew:class-design-001:crop.verb.image"
+    ]
+  },
+  {
+    "text_hash": "fba0e2d9b727fd26780de9846f655851bb2b7f590fe98b010ecae1a12202cbac",
+    "locale": "uk-UA",
+    "generation_profile_version": "tts-uk-ua-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "пензель",
+    "object_key": "media/audio/uk-UA/fba0e2d9b727fd26.mp3",
+    "item_keys": [
+      "ew:class-design-001:brush.noun.paint"
+    ]
+  },
+  {
+    "text_hash": "1034424368539d0afcbf7acb93d3d7e4d51772b3322a47b9aea1035d1709f6ad",
+    "locale": "uk-UA",
+    "generation_profile_version": "tts-uk-ua-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "полотно",
+    "object_key": "media/audio/uk-UA/1034424368539d0a.mp3",
+    "item_keys": [
+      "ew:class-design-001:canvas.noun.art"
+    ]
+  },
+  {
+    "text_hash": "4752d348e4e2f569bd0c14e3f5a0840340f40f36755539032dba7bec2037f826",
+    "locale": "uk-UA",
+    "generation_profile_version": "tts-uk-ua-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "посилання",
+    "object_key": "media/audio/uk-UA/4752d348e4e2f569.mp3",
+    "item_keys": [
+      "ew:class-design-001:link.noun.internet"
+    ]
+  },
+  {
+    "text_hash": "aadbddcacd7b0d08049d29bd8232a95ff9500c9f8986241c493fbd6a2844d404",
+    "locale": "uk-UA",
+    "generation_profile_version": "tts-uk-ua-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "темний",
+    "object_key": "media/audio/uk-UA/aadbddcacd7b0d08.mp3",
+    "item_keys": [
+      "ew:class-design-001:dark.adjective.colour"
+    ]
+  },
+  {
+    "text_hash": "878e4ce8a3f622d93dc360f8609f0793c2c34444819d885e79a0980459f2bd21",
+    "locale": "uk-UA",
+    "generation_profile_version": "tts-uk-ua-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "цифровий",
+    "object_key": "media/audio/uk-UA/878e4ce8a3f622d9.mp3",
+    "item_keys": [
+      "ew:class-design-001:digital.adjective.technology"
+    ]
+  },
+  {
+    "text_hash": "9693ab46566fd40794b728cd64a38c91ebf6a75442636a7bbe3f35a57b7d318a",
+    "locale": "uk-UA",
+    "generation_profile_version": "tts-uk-ua-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "чорнило",
+    "object_key": "media/audio/uk-UA/9693ab46566fd407.mp3",
+    "item_keys": [
+      "ew:class-design-001:ink.noun.print"
+    ]
+  },
+  {
+    "text_hash": "f7c3209f972fdb7606c982e668a312455a5c642815383408a0419150312222ce",
+    "locale": "uk-UA",
+    "generation_profile_version": "tts-uk-ua-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "шар",
+    "object_key": "media/audio/uk-UA/f7c3209f972fdb76.mp3",
+    "item_keys": [
+      "ew:class-design-001:layer.noun.graphics"
+    ]
+  },
+  {
+    "text_hash": "df9c9568e9fef46200df46908716d5d19fc5f38754e77f52c7a9942caa1dddc8",
+    "locale": "uk-UA",
+    "generation_profile_version": "tts-uk-ua-v3",
+    "model": "gemini-3.1-flash-tts-preview",
+    "speaker_id": null,
+    "length_scale": 1,
+    "bitrate_kbps": 64,
+    "input_text": "яскравий",
+    "object_key": "media/audio/uk-UA/df9c9568e9fef462.mp3",
+    "item_keys": [
+      "ew:class-design-001:bright.adjective.colour"
+    ]
+  }
+]

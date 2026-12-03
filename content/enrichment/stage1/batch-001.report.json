@@ -1,0 +1,101 @@
+{
+  "batch_id": "stage1-pilot-batch-001",
+  "taxonomy_version": "categories-v1",
+  "items_total": 185,
+  "needs_review": 185,
+  "blocked": 0,
+  "publish_ready": 0,
+  "missing_pictogram": 185,
+  "missing_audio": 185,
+  "missing_translation": 0,
+  "missing_source": 0,
+  "duplicate_candidates": 0,
+  "answer_collisions": {
+    "en": 0,
+    "uk": 3
+  },
+  "coverage": {
+    "by_cefr": {
+      "A1": 156,
+      "A2": 17,
+      "B1": 8,
+      "B2": 4
+    },
+    "by_difficulty": {
+      "1": 76,
+      "2": 83,
+      "3": 23,
+      "4": 3
+    },
+    "by_image_mode": {
+      "direct": 167,
+      "scene": 18
+    },
+    "by_category": {
+      "animals": {
+        "items": 22,
+        "semantic_groups": 6,
+        "max_new_blocks": 4,
+        "launchable": true
+      },
+      "food": {
+        "items": 30,
+        "semantic_groups": 7,
+        "max_new_blocks": 6,
+        "launchable": true
+      },
+      "clothes": {
+        "items": 15,
+        "semantic_groups": 6,
+        "max_new_blocks": 3,
+        "launchable": true
+      },
+      "body": {
+        "items": 15,
+        "semantic_groups": 11,
+        "max_new_blocks": 3,
+        "launchable": true
+      },
+      "home": {
+        "items": 25,
+        "semantic_groups": 8,
+        "max_new_blocks": 5,
+        "launchable": true
+      },
+      "school": {
+        "items": 15,
+        "semantic_groups": 11,
+        "max_new_blocks": 3,
+        "launchable": true
+      },
+      "nature": {
+        "items": 17,
+        "semantic_groups": 11,
+        "max_new_blocks": 3,
+        "launchable": true
+      },
+      "transport": {
+        "items": 15,
+        "semantic_groups": 7,
+        "max_new_blocks": 3,
+        "launchable": true
+      },
+      "play": {
+        "items": 16,
+        "semantic_groups": 6,
+        "max_new_blocks": 3,
+        "launchable": true
+      },
+      "people": {
+        "items": 16,
+        "semantic_groups": 8,
+        "max_new_blocks": 3,
+        "launchable": true
+      }
+    }
+  },
+  "issues_by_code": {
+    "WARN:source_variant_candidates": 2,
+    "WARN:uk_answer_overlap": 6
+  }
+}

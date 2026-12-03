@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#2563eb" />
+    <title>Вивчення англійських слів</title>
+    <style>
+      /* Прелоадер (власник 26.11: «на початку зробити прелоадер, щоб спочатку все завантажилося»).
+         Інлайн, щоб з'явився одразу, до JS; прибирає src/preload.ts, коли шрифт і ілюстрації готові. */
+      #ew-preloader {
+        position: fixed;
+        inset: 0;
+        z-index: 1000;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 18px;
+        background-color: #fff;
+        background-image:
+          linear-gradient(#e6f0ff 1px, transparent 1px),
+          linear-gradient(90deg, #e6f0ff 1px, transparent 1px);
+        background-size: 24px 24px;
+        color: #1733c6;
+        font-family: 'Inter Variable', Inter, system-ui, sans-serif;
+      }
+      #ew-preloader[hidden] {
+        display: none;
+      }
+      #ew-preloader .ew-pl__mark {
+        margin: 0;
+        font-size: 28px;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+      }
+      #ew-preloader svg {
+        width: min(240px, 64vw);
+        height: 24px;
+        overflow: visible;
+      }
+      #ew-preloader .ew-pl__track {
+        stroke: #1733c6;
+        stroke-opacity: 0.18;
+      }
+      /* Довжина лінії ~240 одиниць; поступ — stroke-dashoffset у тих самих одиницях (без pathLength: Safari). */
+      #ew-preloader .ew-pl__ink,
+      #ew-preloader .ew-pl__hl {
+        stroke-dasharray: 250 500;
+        stroke-dashoffset: 250;
+        /* поки JS ще вантажиться — лінія повільно «пишеться» сама */
+        animation: ew-pl-creep 4s cubic-bezier(0.2, 0.7, 0.3, 1) forwards;
+      }
+      #ew-preloader .ew-pl__ink {
+        stroke: #1733c6;
+      }
+      #ew-preloader .ew-pl__hl {
+        stroke: #2fbf71;
+        stroke-opacity: 0.3;
+      }
+      #ew-preloader[data-js] .ew-pl__ink,
+      #ew-preloader[data-js] .ew-pl__hl {
+        animation: none;
+      }
+      @keyframes ew-pl-creep {
+        to {
+          stroke-dashoffset: 175;
+        }
+      }
+      #ew-preloader .ew-pl__text {
+        margin: 0;
+        font-size: 14px;
+        font-weight: 500;
+        color: #5e78c4;
+      }
+      #ew-preloader .ew-pl__pct {
+        display: inline-block;
+        min-width: 3.2em;
+        font-weight: 700;
+        color: #1733c6;
+        font-variant-numeric: tabular-nums;
+        text-align: left;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #ew-preloader .ew-pl__ink,
+        #ew-preloader .ew-pl__hl {
+          animation: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="ew-preloader" role="status" aria-live="polite">
+      <p class="ew-pl__mark">Вивчення слів</p>
+      <svg viewBox="0 0 240 24" aria-hidden="true">
+        <path
+          class="ew-pl__hl"
+          d="M4 13 C 60 8, 120 17, 236 11"
+          fill="none"
+          stroke-width="14"
+          stroke-linecap="round"
+        />
+        <path
+          class="ew-pl__track"
+          d="M4 12 C 50 9, 110 15, 160 11 S 220 10, 236 12"
+          fill="none"
+          stroke-width="2.2"
+          stroke-linecap="round"
+        />
+        <path
+          class="ew-pl__ink"
+          d="M4 12 C 50 9, 110 15, 160 11 S 220 10, 236 12"
+          fill="none"
+          stroke-width="2.4"
+          stroke-linecap="round"
+        />
+      </svg>
+      <p class="ew-pl__text">Завантажуємо… <span class="ew-pl__pct"></span></p>
+    </div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

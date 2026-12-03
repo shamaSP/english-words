@@ -1,0 +1,4380 @@
+{
+  "batch_id": "audio-only-001",
+  "note": "Слова без зображення (A1/A2, прикметники й дієслова): лише озвучка, без публікації й без БД. Наголоси в uk — U+0301.",
+  "items": [
+    {
+      "en": "acceptable",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "прийня́тний",
+      "head": "acceptable",
+      "ipa": "/əkˈseptəbl/"
+    },
+    {
+      "en": "additional",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "додатко́вий",
+      "head": "additional",
+      "ipa": "/əˈdɪʃənl/"
+    },
+    {
+      "en": "adult",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "доро́слий",
+      "head": "adult",
+      "ipa": "/ˈædʌlt/"
+    },
+    {
+      "en": "advanced",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "просуну́тий",
+      "head": "advanced",
+      "ipa": "/ədˈvɑːnst/"
+    },
+    {
+      "en": "aged",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "лі́тній",
+      "head": "aged",
+      "ipa": "/eɪdʒd/"
+    },
+    {
+      "en": "all right",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "гара́зд",
+      "head": "all right",
+      "ipa": "/ˌɔːl ˈraɪt/"
+    },
+    {
+      "en": "alone",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "на самоті́",
+      "head": "alone",
+      "ipa": "/əˈləʊn/"
+    },
+    {
+      "en": "alright",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "до́бре",
+      "head": "alright",
+      "ipa": "/ɔːlˈraɪt/"
+    },
+    {
+      "en": "amused",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "потіше́ний",
+      "head": "amused",
+      "ipa": "/əˈmjuːzd/"
+    },
+    {
+      "en": "ancient",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "да́вній",
+      "head": "ancient",
+      "ipa": "/ˈeɪnʃənt/"
+    },
+    {
+      "en": "annoying",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "дратівли́вий",
+      "head": "annoying",
+      "ipa": "/əˈnɔɪɪŋ/"
+    },
+    {
+      "en": "anxious",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "стриво́жений",
+      "head": "anxious",
+      "ipa": "/ˈæŋkʃəs/"
+    },
+    {
+      "en": "appropriate",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "доре́чний",
+      "head": "appropriate",
+      "ipa": "/əˈprəʊpriət/"
+    },
+    {
+      "en": "armed",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "озбро́єний",
+      "head": "armed",
+      "ipa": "/ɑːmd/"
+    },
+    {
+      "en": "artificial",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "шту́чний",
+      "head": "artificial",
+      "ipa": "/ˌɑːtɪˈfɪʃl/"
+    },
+    {
+      "en": "assistant",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "помічни́к",
+      "head": "assistant",
+      "ipa": "/əˈsɪstənt/"
+    },
+    {
+      "en": "attractive",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "прива́бливий",
+      "head": "attractive",
+      "ipa": "/əˈtræktɪv/"
+    },
+    {
+      "en": "audio",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "звуко́вий",
+      "head": "audio",
+      "ipa": "/ˈɔːdiəʊ/"
+    },
+    {
+      "en": "automatic",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "автомати́чний",
+      "head": "automatic",
+      "ipa": "/ˌɔːtəˈmætɪk/"
+    },
+    {
+      "en": "average",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "пересі́чний",
+      "head": "average",
+      "ipa": "/ˈævərɪdʒ/"
+    },
+    {
+      "en": "awful",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "жахли́вий",
+      "head": "awful",
+      "ipa": "/ˈɔːfl/"
+    },
+    {
+      "en": "back",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "за́дній",
+      "head": "back",
+      "ipa": "/bæk/"
+    },
+    {
+      "en": "bad",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "пога́ний",
+      "head": "bad",
+      "ipa": "/bæd/"
+    },
+    {
+      "en": "basic",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "базо́вий",
+      "head": "basic",
+      "ipa": "/ˈbeɪsɪk/"
+    },
+    {
+      "en": "best",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "найкра́щий",
+      "head": "best",
+      "ipa": "/best/"
+    },
+    {
+      "en": "better",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "кра́щий",
+      "head": "better",
+      "ipa": "/ˈbetə/"
+    },
+    {
+      "en": "blank",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "поро́жній",
+      "head": "blank",
+      "ipa": "/blæŋk/"
+    },
+    {
+      "en": "brilliant",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "блиску́чий",
+      "head": "brilliant",
+      "ipa": "/ˈbrɪliənt/"
+    },
+    {
+      "en": "careful",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "обере́жний",
+      "head": "careful",
+      "ipa": "/ˈkeəfl/"
+    },
+    {
+      "en": "certain",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "де́який",
+      "head": "certain",
+      "ipa": "/ˈsɜːtn/"
+    },
+    {
+      "en": "cheap",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "деше́вий",
+      "head": "cheap",
+      "ipa": "/tʃiːp/"
+    },
+    {
+      "en": "chemical",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "хімі́чний",
+      "head": "chemical",
+      "ipa": "/ˈkemɪkl/"
+    },
+    {
+      "en": "classic",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "класи́чний",
+      "head": "classic",
+      "ipa": "/ˈklæsɪk/"
+    },
+    {
+      "en": "clear",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "я́сний",
+      "head": "clear",
+      "ipa": "/klɪə/"
+    },
+    {
+      "en": "clever",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "кмітли́вий",
+      "head": "clever",
+      "ipa": "/ˈklevə/"
+    },
+    {
+      "en": "close",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "бли́зький",
+      "head": "close",
+      "ipa": "/kləʊs/"
+    },
+    {
+      "en": "comic",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "комі́чний",
+      "head": "comic",
+      "ipa": "/ˈkɒmɪk/"
+    },
+    {
+      "en": "common",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "зви́чайний",
+      "head": "common",
+      "ipa": "/ˈkɒmən/"
+    },
+    {
+      "en": "complete",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "по́вний",
+      "head": "complete",
+      "ipa": "/kəmˈpliːt/"
+    },
+    {
+      "en": "confident",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "впе́внений",
+      "head": "confident",
+      "ipa": "/ˈkɒnfɪdənt/"
+    },
+    {
+      "en": "convenient",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "зру́чний",
+      "head": "convenient",
+      "ipa": "/kənˈviːniənt/"
+    },
+    {
+      "en": "correct",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "ві́рний",
+      "head": "correct",
+      "ipa": "/kəˈrekt/"
+    },
+    {
+      "en": "crazy",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "боже́вільний",
+      "head": "crazy",
+      "ipa": "/ˈkreɪzi/"
+    },
+    {
+      "en": "creative",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "тво́рчий",
+      "head": "creative",
+      "ipa": "/kriˈeɪtɪv/"
+    },
+    {
+      "en": "daily",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "щоде́нний",
+      "head": "daily",
+      "ipa": "/ˈdeɪli/"
+    },
+    {
+      "en": "dangerous",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "небезпе́чний",
+      "head": "dangerous",
+      "ipa": "/ˈdeɪndʒərəs/"
+    },
+    {
+      "en": "dear",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "лю́бий",
+      "head": "dear",
+      "ipa": "/dɪə/"
+    },
+    {
+      "en": "developed",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "розви́нений",
+      "head": "developed",
+      "ipa": "/dɪˈveləpt/"
+    },
+    {
+      "en": "different",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "рі́зний",
+      "head": "different",
+      "ipa": "/ˈdɪfrənt/"
+    },
+    {
+      "en": "difficult",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "важки́й",
+      "head": "difficult",
+      "ipa": "/ˈdɪfɪkəlt/"
+    },
+    {
+      "en": "direct",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "пря́мий",
+      "head": "direct",
+      "ipa": "/dəˈrekt/"
+    },
+    {
+      "en": "disappointed",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "розчаро́ваний",
+      "head": "disappointed",
+      "ipa": "/ˌdɪsəˈpɔɪntɪd/"
+    },
+    {
+      "en": "disappointing",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "невті́шний",
+      "head": "disappointing",
+      "ipa": "/ˌdɪsəˈpɔɪntɪŋ/"
+    },
+    {
+      "en": "dishonest",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "нече́сний",
+      "head": "dishonest",
+      "ipa": "/dɪsˈɒnɪst/"
+    },
+    {
+      "en": "double",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "по́двійний",
+      "head": "double",
+      "ipa": "/ˈdʌbl/"
+    },
+    {
+      "en": "dressed",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "одя́гнений",
+      "head": "dressed",
+      "ipa": "/drest/"
+    },
+    {
+      "en": "due",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "нале́жний",
+      "head": "due",
+      "ipa": "/djuː/"
+    },
+    {
+      "en": "early",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "ра́нній",
+      "head": "early",
+      "ipa": "/ˈɜːli/"
+    },
+    {
+      "en": "east",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "схі́дний",
+      "head": "east",
+      "ipa": "/iːst/"
+    },
+    {
+      "en": "easy",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "легки́й",
+      "head": "easy",
+      "ipa": "/ˈiːzi/"
+    },
+    {
+      "en": "educational",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "осві́тній",
+      "head": "educational",
+      "ipa": "/ˌedʒuˈkeɪʃənl/"
+    },
+    {
+      "en": "elderly",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "похи́лий",
+      "head": "elderly",
+      "ipa": "/ˈeldəli/"
+    },
+    {
+      "en": "elementary",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "початко́вий",
+      "head": "elementary",
+      "ipa": "/ˌelɪˈmentri/"
+    },
+    {
+      "en": "embarrassing",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "бенте́жний",
+      "head": "embarrassing",
+      "ipa": "/ɪmˈbærəsɪŋ/"
+    },
+    {
+      "en": "endangered",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "зника́ючий",
+      "head": "endangered",
+      "ipa": "/ɪnˈdeɪndʒəd/"
+    },
+    {
+      "en": "energetic",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "енергі́йний",
+      "head": "energetic",
+      "ipa": "/ˌenəˈdʒetɪk/"
+    },
+    {
+      "en": "enormous",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "величе́зний",
+      "head": "enormous",
+      "ipa": "/ɪˈnɔːməs/"
+    },
+    {
+      "en": "everyday",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "повсякде́нний",
+      "head": "everyday",
+      "ipa": "/ˈevrideɪ/"
+    },
+    {
+      "en": "excellent",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "відмі́нний",
+      "head": "excellent",
+      "ipa": "/ˈeksələnt/"
+    },
+    {
+      "en": "expensive",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "доро́гий",
+      "head": "expensive",
+      "ipa": "/ɪkˈspensɪv/"
+    },
+    {
+      "en": "extra",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "за́йвий",
+      "head": "extra",
+      "ipa": "/ˈekstrə/"
+    },
+    {
+      "en": "fair",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "справедли́вий",
+      "head": "fair",
+      "ipa": "/feə/"
+    },
+    {
+      "en": "false",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "хи́бний",
+      "head": "false",
+      "ipa": "/fɔːls/"
+    },
+    {
+      "en": "familiar",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "знайо́мий",
+      "head": "familiar",
+      "ipa": "/fəˈmɪliə/"
+    },
+    {
+      "en": "famous",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "відо́мий",
+      "head": "famous",
+      "ipa": "/ˈfeɪməs/"
+    },
+    {
+      "en": "fancy",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "вишука́ний",
+      "head": "fancy",
+      "ipa": "/ˈfænsi/"
+    },
+    {
+      "en": "fantastic",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "фантасти́чний",
+      "head": "fantastic",
+      "ipa": "/fænˈtæstɪk/"
+    },
+    {
+      "en": "fascinating",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "захопли́вий",
+      "head": "fascinating",
+      "ipa": "/ˈfæsɪneɪtɪŋ/"
+    },
+    {
+      "en": "favourite",
+      "us": ["favorite"],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "улю́блений",
+      "head": "favorite/favourite",
+      "ipa": "/ˈfeɪvərɪt/"
+    },
+    {
+      "en": "female",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "жіно́чий",
+      "head": "female",
+      "ipa": "/ˈfiːmeɪl/"
+    },
+    {
+      "en": "final",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "оста́точний",
+      "head": "final",
+      "ipa": "/ˈfaɪnl/"
+    },
+    {
+      "en": "fine",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "га́рний",
+      "head": "fine",
+      "ipa": "/faɪn/"
+    },
+    {
+      "en": "first",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "пе́рший",
+      "head": "first",
+      "ipa": "/fɜːst/"
+    },
+    {
+      "en": "fit",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "у фо́рмі",
+      "head": "fit",
+      "ipa": "/fɪt/"
+    },
+    {
+      "en": "following",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "насту́пний",
+      "head": "following",
+      "ipa": "/ˈfɒləʊɪŋ/"
+    },
+    {
+      "en": "foreign",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "інозе́мний",
+      "head": "foreign",
+      "ipa": "/ˈfɒrən/"
+    },
+    {
+      "en": "frank",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "щи́рий",
+      "head": "frank",
+      "ipa": "/fræŋk/"
+    },
+    {
+      "en": "free",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "ві́льний",
+      "head": "free",
+      "ipa": "/friː/"
+    },
+    {
+      "en": "front",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "пере́дній",
+      "head": "front",
+      "ipa": "/frʌnt/"
+    },
+    {
+      "en": "fun",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "заба́вний",
+      "head": "fun",
+      "ipa": "/fʌn/"
+    },
+    {
+      "en": "further",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "да́льший",
+      "head": "further",
+      "ipa": "/ˈfɜːðə/"
+    },
+    {
+      "en": "given",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "да́ний",
+      "head": "given",
+      "ipa": "/ˈɡɪvn/"
+    },
+    {
+      "en": "good",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "хоро́ший",
+      "head": "good",
+      "ipa": "/ɡʊd/"
+    },
+    {
+      "en": "good-looking",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "вро́дливий",
+      "head": "good-looking",
+      "ipa": "/ˌɡʊd ˈlʊkɪŋ/"
+    },
+    {
+      "en": "grateful",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "вдя́чний",
+      "head": "grateful",
+      "ipa": "/ˈɡreɪtfl/"
+    },
+    {
+      "en": "great",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "чудо́вий",
+      "head": "great",
+      "ipa": "/ɡreɪt/"
+    },
+    {
+      "en": "greedy",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "жа́дібний",
+      "head": "greedy",
+      "ipa": "/ˈɡriːdi/"
+    },
+    {
+      "en": "half-price",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "за півці́ни",
+      "head": "half-price",
+      "ipa": "/ˌhɑːf ˈpraɪs/"
+    },
+    {
+      "en": "handicapped",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "з інвалі́дністю",
+      "head": "handicapped",
+      "ipa": "/ˈhændikæpt/"
+    },
+    {
+      "en": "hard",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "тве́рдий",
+      "head": "hard",
+      "ipa": "/hɑːd/"
+    },
+    {
+      "en": "harmful",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "шкідли́вий",
+      "head": "harmful",
+      "ipa": "/ˈhɑːmfl/"
+    },
+    {
+      "en": "healthy",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "здоро́вий",
+      "head": "healthy",
+      "ipa": "/ˈhelθi/"
+    },
+    {
+      "en": "helpful",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "послу́жливий",
+      "head": "helpful",
+      "ipa": "/ˈhelpfl/"
+    },
+    {
+      "en": "human",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "лю́дський",
+      "head": "human",
+      "ipa": "/ˈhjuːmən/"
+    },
+    {
+      "en": "ideal",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "ідеа́льний",
+      "head": "ideal",
+      "ipa": "/aɪˈdɪəl/"
+    },
+    {
+      "en": "illegal",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "незако́нний",
+      "head": "illegal",
+      "ipa": "/ɪˈliːɡl/"
+    },
+    {
+      "en": "impatient",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "нетерпля́чий",
+      "head": "impatient",
+      "ipa": "/ɪmˈpeɪʃnt/"
+    },
+    {
+      "en": "important",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "важли́вий",
+      "head": "important",
+      "ipa": "/ɪmˈpɔːtnt/"
+    },
+    {
+      "en": "impossible",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "немо́жливий",
+      "head": "impossible",
+      "ipa": "/ɪmˈpɒsəbl/"
+    },
+    {
+      "en": "indoor",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "кімна́тний",
+      "head": "indoor",
+      "ipa": "/ˈɪndɔː/"
+    },
+    {
+      "en": "inexpensive",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "недо́рогий",
+      "head": "inexpensive",
+      "ipa": "/ˌɪnɪkˈspensɪv/"
+    },
+    {
+      "en": "inner",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "вну́трішній",
+      "head": "inner",
+      "ipa": "/ˈɪnə/"
+    },
+    {
+      "en": "instant",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "миттє́вий",
+      "head": "instant",
+      "ipa": "/ˈɪnstənt/"
+    },
+    {
+      "en": "intelligent",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "розу́мний",
+      "head": "intelligent",
+      "ipa": "/ɪnˈtelɪdʒənt/"
+    },
+    {
+      "en": "interested",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "зацікавле́ний",
+      "head": "interested",
+      "ipa": "/ˈɪntrəstɪd/"
+    },
+    {
+      "en": "international",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "міжнаро́дний",
+      "head": "international",
+      "ipa": "/ˌɪntəˈnæʃnəl/"
+    },
+    {
+      "en": "junior",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "мо́лодший",
+      "head": "junior",
+      "ipa": "/ˈdʒuːniə/"
+    },
+    {
+      "en": "kind",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "до́брий",
+      "head": "kind",
+      "ipa": "/kaɪnd/"
+    },
+    {
+      "en": "kindly",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "люб'я́зний",
+      "head": "kindly",
+      "ipa": "/ˈkaɪndli/"
+    },
+    {
+      "en": "late",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "пі́зній",
+      "head": "late",
+      "ipa": "/leɪt/"
+    },
+    {
+      "en": "latest",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "найнові́щий",
+      "head": "latest",
+      "ipa": "/ˈleɪtɪst/"
+    },
+    {
+      "en": "left",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "лі́вий",
+      "head": "left",
+      "ipa": "/left/"
+    },
+    {
+      "en": "left-hand",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "лівобі́чний",
+      "head": "left-hand",
+      "ipa": "/ˌleft ˈhænd/"
+    },
+    {
+      "en": "light",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "сві́тлий",
+      "head": "light",
+      "ipa": "/laɪt/"
+    },
+    {
+      "en": "likely",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "ймові́рний",
+      "head": "likely",
+      "ipa": "/ˈlaɪkli/"
+    },
+    {
+      "en": "lively",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "жва́вий",
+      "head": "lively",
+      "ipa": "/ˈlaɪvli/"
+    },
+    {
+      "en": "living",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "жи́вий",
+      "head": "living",
+      "ipa": "/ˈlɪvɪŋ/"
+    },
+    {
+      "en": "local",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "місце́вий",
+      "head": "local",
+      "ipa": "/ˈləʊkl/"
+    },
+    {
+      "en": "logical",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "логі́чний",
+      "head": "logical",
+      "ipa": "/ˈlɒdʒɪkl/"
+    },
+    {
+      "en": "lucky",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "везу́чий",
+      "head": "lucky",
+      "ipa": "/ˈlʌki/"
+    },
+    {
+      "en": "lyric",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "ліри́чний",
+      "head": "lyric",
+      "ipa": "/ˈlɪrɪk/"
+    },
+    {
+      "en": "major",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "голо́вний",
+      "head": "major",
+      "ipa": "/ˈmeɪdʒə/"
+    },
+    {
+      "en": "marvellous",
+      "us": ["marvelous"],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "чуде́сний",
+      "head": "marvelous/marvellous",
+      "ipa": "/ˈmɑːvələs/"
+    },
+    {
+      "en": "mean",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "пі́длий",
+      "head": "mean",
+      "ipa": "/miːn/"
+    },
+    {
+      "en": "medical",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "меди́чний",
+      "head": "medical",
+      "ipa": "/ˈmedɪkl/"
+    },
+    {
+      "en": "merry",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "ра́дісний",
+      "head": "merry",
+      "ipa": "/ˈmeri/"
+    },
+    {
+      "en": "middle",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "середи́нний",
+      "head": "middle",
+      "ipa": "/ˈmɪdl/"
+    },
+    {
+      "en": "military",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "військо́вий",
+      "head": "military",
+      "ipa": "/ˈmɪlətri/"
+    },
+    {
+      "en": "mobile",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "мобі́льний",
+      "head": "mobile",
+      "ipa": "/ˈməʊbaɪl/"
+    },
+    {
+      "en": "modern",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "суча́сний",
+      "head": "modern",
+      "ipa": "/ˈmɒdn/"
+    },
+    {
+      "en": "musical",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "музи́чний",
+      "head": "musical",
+      "ipa": "/ˈmjuːzɪkl/"
+    },
+    {
+      "en": "mysterious",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "таємни́чий",
+      "head": "mysterious",
+      "ipa": "/mɪˈstɪəriəs/"
+    },
+    {
+      "en": "national",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "націона́льний",
+      "head": "national",
+      "ipa": "/ˈnæʃnəl/"
+    },
+    {
+      "en": "native",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "рі́дний",
+      "head": "native",
+      "ipa": "/ˈneɪtɪv/"
+    },
+    {
+      "en": "natural",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "приро́дний",
+      "head": "natural",
+      "ipa": "/ˈnætʃrəl/"
+    },
+    {
+      "en": "necessary",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "необхі́дний",
+      "head": "necessary",
+      "ipa": "/ˈnesəsəri/"
+    },
+    {
+      "en": "negative",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "негати́вний",
+      "head": "negative",
+      "ipa": "/ˈneɡətɪv/"
+    },
+    {
+      "en": "net",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "чи́стий",
+      "head": "net",
+      "ipa": "/net/"
+    },
+    {
+      "en": "new",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "но́вий",
+      "head": "new",
+      "ipa": "/njuː/"
+    },
+    {
+      "en": "nice",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "ми́лий",
+      "head": "nice",
+      "ipa": "/naɪs/"
+    },
+    {
+      "en": "normal",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "норма́льний",
+      "head": "normal",
+      "ipa": "/ˈnɔːml/"
+    },
+    {
+      "en": "north",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "пі́вничний",
+      "head": "north",
+      "ipa": "/nɔːθ/"
+    },
+    {
+      "en": "off",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "вимкне́ний",
+      "head": "off",
+      "ipa": "/ɒf/"
+    },
+    {
+      "en": "official",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "офіці́йний",
+      "head": "official",
+      "ipa": "/əˈfɪʃl/"
+    },
+    {
+      "en": "okay",
+      "us": ["OK"],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "до́бре",
+      "head": "OK/okay",
+      "ipa": "/ˌəʊˈkeɪ/"
+    },
+    {
+      "en": "Olympic",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "олімпі́йський",
+      "head": "Olympic",
+      "ipa": "/əˈlɪmpɪk/"
+    },
+    {
+      "en": "online",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "онла́йн",
+      "head": "online",
+      "ipa": "/ˌɒnˈlaɪn/"
+    },
+    {
+      "en": "only",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "єди́ний",
+      "head": "only",
+      "ipa": "/ˈəʊnli/"
+    },
+    {
+      "en": "opposite",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "протиле́жний",
+      "head": "opposite",
+      "ipa": "/ˈɒpəzɪt/"
+    },
+    {
+      "en": "organised",
+      "us": ["organized"],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "організо́ваний",
+      "head": "organized/organised",
+      "ipa": "/ˈɔːɡənaɪzd/"
+    },
+    {
+      "en": "original",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "оригіна́льний",
+      "head": "original",
+      "ipa": "/əˈrɪdʒənl/"
+    },
+    {
+      "en": "overweight",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "з надмі́рною ва́гою",
+      "head": "overweight",
+      "ipa": "/ˌəʊvəˈweɪt/"
+    },
+    {
+      "en": "own",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "вла́сний",
+      "head": "own",
+      "ipa": "/əʊn/"
+    },
+    {
+      "en": "pacific",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "тихооке́анський",
+      "head": "pacific",
+      "ipa": "/pəˈsɪfɪk/"
+    },
+    {
+      "en": "perfect",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "доскона́лий",
+      "head": "perfect",
+      "ipa": "/ˈpɜːfɪkt/"
+    },
+    {
+      "en": "personal",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "особи́стий",
+      "head": "personal",
+      "ipa": "/ˈpɜːsənl/"
+    },
+    {
+      "en": "physical",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "фізи́чний",
+      "head": "physical",
+      "ipa": "/ˈfɪzɪkl/"
+    },
+    {
+      "en": "pleasant",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "прия́тний",
+      "head": "pleasant",
+      "ipa": "/ˈpleznt/"
+    },
+    {
+      "en": "pleased",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "задово́лений",
+      "head": "pleased",
+      "ipa": "/pliːzd/"
+    },
+    {
+      "en": "pleasing",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "вті́шний",
+      "head": "pleasing",
+      "ipa": "/ˈpliːzɪŋ/"
+    },
+    {
+      "en": "polite",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "вві́чливий",
+      "head": "polite",
+      "ipa": "/pəˈlaɪt/"
+    },
+    {
+      "en": "political",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "полі́тичний",
+      "head": "political",
+      "ipa": "/pəˈlɪtɪkl/"
+    },
+    {
+      "en": "poor",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "бі́дний",
+      "head": "poor",
+      "ipa": "/pɔː/"
+    },
+    {
+      "en": "popular",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "популя́рний",
+      "head": "popular",
+      "ipa": "/ˈpɒpjələ/"
+    },
+    {
+      "en": "possible",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "мо́жливий",
+      "head": "possible",
+      "ipa": "/ˈpɒsəbl/"
+    },
+    {
+      "en": "powerful",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "поту́жний",
+      "head": "powerful",
+      "ipa": "/ˈpaʊəfl/"
+    },
+    {
+      "en": "precise",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "то́чний",
+      "head": "precise",
+      "ipa": "/prɪˈsaɪs/"
+    },
+    {
+      "en": "principal",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "прові́дний",
+      "head": "principal",
+      "ipa": "/ˈprɪnsəpl/"
+    },
+    {
+      "en": "private",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "прива́тний",
+      "head": "private",
+      "ipa": "/ˈpraɪvət/"
+    },
+    {
+      "en": "professional",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "професі́йний",
+      "head": "professional",
+      "ipa": "/prəˈfeʃənl/"
+    },
+    {
+      "en": "progressive",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "прогреси́вний",
+      "head": "progressive",
+      "ipa": "/prəˈɡresɪv/"
+    },
+    {
+      "en": "proper",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "прави́льний",
+      "head": "proper",
+      "ipa": "/ˈprɒpə/"
+    },
+    {
+      "en": "quick",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "ху́ткий",
+      "head": "quick",
+      "ipa": "/kwɪk/"
+    },
+    {
+      "en": "ready",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "гото́вий",
+      "head": "ready",
+      "ipa": "/ˈredi/"
+    },
+    {
+      "en": "real",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "спра́вжній",
+      "head": "real",
+      "ipa": "/ˈrɪəl/"
+    },
+    {
+      "en": "recent",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "неда́вній",
+      "head": "recent",
+      "ipa": "/ˈriːsnt/"
+    },
+    {
+      "en": "regular",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "регуля́рний",
+      "head": "regular",
+      "ipa": "/ˈreɡjələ/"
+    },
+    {
+      "en": "remote",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "віддале́ний",
+      "head": "remote",
+      "ipa": "/rɪˈməʊt/"
+    },
+    {
+      "en": "retired",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "на пе́нсії",
+      "head": "retired",
+      "ipa": "/rɪˈtaɪəd/"
+    },
+    {
+      "en": "right",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "пра́вий",
+      "head": "right",
+      "ipa": "/raɪt/"
+    },
+    {
+      "en": "right-hand",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "правобі́чний",
+      "head": "right-hand",
+      "ipa": "/ˌraɪt ˈhænd/"
+    },
+    {
+      "en": "romantic",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "романти́чний",
+      "head": "romantic",
+      "ipa": "/rəʊˈmæntɪk/"
+    },
+    {
+      "en": "rude",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "гру́бий",
+      "head": "rude",
+      "ipa": "/ruːd/"
+    },
+    {
+      "en": "safe",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "безпе́чний",
+      "head": "safe",
+      "ipa": "/seɪf/"
+    },
+    {
+      "en": "same",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "той са́мий",
+      "head": "same",
+      "ipa": "/seɪm/"
+    },
+    {
+      "en": "scientific",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "нау́ковий",
+      "head": "scientific",
+      "ipa": "/ˌsaɪənˈtɪfɪk/"
+    },
+    {
+      "en": "second",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "дру́гий",
+      "head": "second",
+      "ipa": "/ˈsekənd/"
+    },
+    {
+      "en": "senior",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "ста́рший",
+      "head": "senior",
+      "ipa": "/ˈsiːniə/"
+    },
+    {
+      "en": "separate",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "окре́мий",
+      "head": "separate",
+      "ipa": "/ˈseprət/"
+    },
+    {
+      "en": "significant",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "зна́чний",
+      "head": "significant",
+      "ipa": "/sɪɡˈnɪfɪkənt/"
+    },
+    {
+      "en": "similar",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "схо́жий",
+      "head": "similar",
+      "ipa": "/ˈsɪmələ/"
+    },
+    {
+      "en": "simple",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "про́стий",
+      "head": "simple",
+      "ipa": "/ˈsɪmpl/"
+    },
+    {
+      "en": "single",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "неодру́жений",
+      "head": "single",
+      "ipa": "/ˈsɪŋɡl/"
+    },
+    {
+      "en": "singular",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "одини́чний",
+      "head": "singular",
+      "ipa": "/ˈsɪŋɡjələ/"
+    },
+    {
+      "en": "sleepless",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "безсо́нний",
+      "head": "sleepless",
+      "ipa": "/ˈsliːpləs/"
+    },
+    {
+      "en": "smart",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "оша́тний",
+      "head": "smart",
+      "ipa": "/smɑːt/"
+    },
+    {
+      "en": "social",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "соціа́льний",
+      "head": "social",
+      "ipa": "/ˈsəʊʃl/"
+    },
+    {
+      "en": "sorry",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "перепро́шую",
+      "head": "sorry",
+      "ipa": "/ˈsɒri/"
+    },
+    {
+      "en": "south",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "пі́вденний",
+      "head": "south",
+      "ipa": "/saʊθ/"
+    },
+    {
+      "en": "special",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "осо́бливий",
+      "head": "special",
+      "ipa": "/ˈspeʃl/"
+    },
+    {
+      "en": "specific",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "конкре́тний",
+      "head": "specific",
+      "ipa": "/spəˈsɪfɪk/"
+    },
+    {
+      "en": "split",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "розді́лений",
+      "head": "split",
+      "ipa": "/splɪt/"
+    },
+    {
+      "en": "still",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "нерухо́мий",
+      "head": "still",
+      "ipa": "/stɪl/"
+    },
+    {
+      "en": "strange",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "ди́вний",
+      "head": "strange",
+      "ipa": "/streɪndʒ/"
+    },
+    {
+      "en": "strict",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "суво́рий",
+      "head": "strict",
+      "ipa": "/strɪkt/"
+    },
+    {
+      "en": "successful",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "успі́шний",
+      "head": "successful",
+      "ipa": "/səkˈsesfl/"
+    },
+    {
+      "en": "sudden",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "рапто́вий",
+      "head": "sudden",
+      "ipa": "/ˈsʌdn/"
+    },
+    {
+      "en": "suitable",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "прида́тний",
+      "head": "suitable",
+      "ipa": "/ˈsuːtəbl/"
+    },
+    {
+      "en": "super",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "су́пер",
+      "head": "super",
+      "ipa": "/ˈsuːpə/"
+    },
+    {
+      "en": "sure",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "переко́наний",
+      "head": "sure",
+      "ipa": "/ʃɔː/"
+    },
+    {
+      "en": "surprising",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "несподі́ваний",
+      "head": "surprising",
+      "ipa": "/səˈpraɪzɪŋ/"
+    },
+    {
+      "en": "teenage",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "підлі́тковий",
+      "head": "teenage",
+      "ipa": "/ˈtiːneɪdʒ/"
+    },
+    {
+      "en": "terrible",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "стра́шний",
+      "head": "terrible",
+      "ipa": "/ˈterəbl/"
+    },
+    {
+      "en": "terrorist",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "терористи́чний",
+      "head": "terrorist",
+      "ipa": "/ˈterərɪst/"
+    },
+    {
+      "en": "third",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "тре́тій",
+      "head": "third",
+      "ipa": "/θɜːd/"
+    },
+    {
+      "en": "traditional",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "традиці́йний",
+      "head": "traditional",
+      "ipa": "/trəˈdɪʃənl/"
+    },
+    {
+      "en": "true",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "правди́вий",
+      "head": "true",
+      "ipa": "/truː/"
+    },
+    {
+      "en": "uncertain",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "непе́вний",
+      "head": "uncertain",
+      "ipa": "/ʌnˈsɜːtn/"
+    },
+    {
+      "en": "uncomfortable",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "незру́чний",
+      "head": "uncomfortable",
+      "ipa": "/ʌnˈkʌmftəbl/"
+    },
+    {
+      "en": "underwater",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "підво́дний",
+      "head": "underwater",
+      "ipa": "/ˌʌndəˈwɔːtə/"
+    },
+    {
+      "en": "uneasy",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "неспо́кійний",
+      "head": "uneasy",
+      "ipa": "/ʌnˈiːzi/"
+    },
+    {
+      "en": "unfair",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "несправедли́вий",
+      "head": "unfair",
+      "ipa": "/ʌnˈfeə/"
+    },
+    {
+      "en": "unforgettable",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "незабу́тній",
+      "head": "unforgettable",
+      "ipa": "/ˌʌnfəˈɡetəbl/"
+    },
+    {
+      "en": "unhappy",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "неща́сний",
+      "head": "unhappy",
+      "ipa": "/ʌnˈhæpi/"
+    },
+    {
+      "en": "unhealthy",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "нездоро́вий",
+      "head": "unhealthy",
+      "ipa": "/ʌnˈhelθi/"
+    },
+    {
+      "en": "unimportant",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "неважли́вий",
+      "head": "unimportant",
+      "ipa": "/ˌʌnɪmˈpɔːtnt/"
+    },
+    {
+      "en": "unknown",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "невідо́мий",
+      "head": "unknown",
+      "ipa": "/ʌnˈnəʊn/"
+    },
+    {
+      "en": "unlike",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "несхо́жий",
+      "head": "unlike",
+      "ipa": "/ˌʌnˈlaɪk/"
+    },
+    {
+      "en": "unnecessary",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "непотрі́бний",
+      "head": "unnecessary",
+      "ipa": "/ʌnˈnesəsəri/"
+    },
+    {
+      "en": "unpleasant",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "непри́ємний",
+      "head": "unpleasant",
+      "ipa": "/ʌnˈpleznt/"
+    },
+    {
+      "en": "unusual",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "незви́чайний",
+      "head": "unusual",
+      "ipa": "/ʌnˈjuːʒuəl/"
+    },
+    {
+      "en": "used",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "вжива́ний",
+      "head": "used",
+      "ipa": "/juːzd/"
+    },
+    {
+      "en": "useful",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "кори́сний",
+      "head": "useful",
+      "ipa": "/ˈjuːsfl/"
+    },
+    {
+      "en": "usual",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "зви́чний",
+      "head": "usual",
+      "ipa": "/ˈjuːʒuəl/"
+    },
+    {
+      "en": "violent",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "жорсто́кий",
+      "head": "violent",
+      "ipa": "/ˈvaɪələnt/"
+    },
+    {
+      "en": "weekly",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "щотижне́вий",
+      "head": "weekly",
+      "ipa": "/ˈwiːkli/"
+    },
+    {
+      "en": "well",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "до́бре",
+      "head": "well",
+      "ipa": "/wel/"
+    },
+    {
+      "en": "well-known",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "загальновідо́мий",
+      "head": "well-known",
+      "ipa": "/ˌwel ˈnəʊn/"
+    },
+    {
+      "en": "west",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "за́хідний",
+      "head": "west",
+      "ipa": "/west/"
+    },
+    {
+      "en": "whole",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "ці́лий",
+      "head": "whole",
+      "ipa": "/həʊl/"
+    },
+    {
+      "en": "wise",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "му́дрий",
+      "head": "wise",
+      "ipa": "/waɪz/"
+    },
+    {
+      "en": "worse",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "гі́рший",
+      "head": "worse",
+      "ipa": "/wɜːs/"
+    },
+    {
+      "en": "worst",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "найгі́рший",
+      "head": "worst",
+      "ipa": "/wɜːst/"
+    },
+    {
+      "en": "wrong",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "непра́вильний",
+      "head": "wrong",
+      "ipa": "/rɒŋ/"
+    },
+    {
+      "en": "wonderful",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A1",
+      "uk": "дивови́жний",
+      "head": "wonderful",
+      "ipa": "/ˈwʌndəfl/"
+    },
+    {
+      "en": "accept",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "прийма́ти",
+      "head": "accept",
+      "ipa": "/əkˈsept/"
+    },
+    {
+      "en": "achieve",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "досяга́ти",
+      "head": "achieve",
+      "ipa": "/əˈtʃiːv/"
+    },
+    {
+      "en": "add",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "дода́вати",
+      "head": "add",
+      "ipa": "/æd/"
+    },
+    {
+      "en": "adjust",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "налашто́вувати",
+      "head": "adjust",
+      "ipa": "/əˈdʒʌst/"
+    },
+    {
+      "en": "admire",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "захо́плюватися",
+      "head": "admire",
+      "ipa": "/ədˈmaɪə/"
+    },
+    {
+      "en": "admit",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "визнава́ти",
+      "head": "admit",
+      "ipa": "/ədˈmɪt/"
+    },
+    {
+      "en": "advise",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "ра́дити",
+      "head": "advise",
+      "ipa": "/ədˈvaɪz/"
+    },
+    {
+      "en": "agree",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "погоджува́тися",
+      "head": "agree",
+      "ipa": "/əˈɡriː/"
+    },
+    {
+      "en": "allow",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "дозволя́ти",
+      "head": "allow",
+      "ipa": "/əˈlaʊ/"
+    },
+    {
+      "en": "annoy",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "дра́тувати",
+      "head": "annoy",
+      "ipa": "/əˈnɔɪ/"
+    },
+    {
+      "en": "answer",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "відповіда́ти",
+      "head": "answer",
+      "ipa": "/ˈɑːnsə/"
+    },
+    {
+      "en": "apologise",
+      "us": ["apologize"],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "вибача́тися",
+      "head": "apologize/apologise",
+      "ipa": "/əˈpɒlədʒaɪz/"
+    },
+    {
+      "en": "appear",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "з'явля́тися",
+      "head": "appear",
+      "ipa": "/əˈpɪə/"
+    },
+    {
+      "en": "apply",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "застосо́вувати",
+      "head": "apply",
+      "ipa": "/əˈplaɪ/"
+    },
+    {
+      "en": "appreciate",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "ціни́ти",
+      "head": "appreciate",
+      "ipa": "/əˈpriːʃieɪt/"
+    },
+    {
+      "en": "argue",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "спереча́тися",
+      "head": "argue",
+      "ipa": "/ˈɑːɡjuː/"
+    },
+    {
+      "en": "arrive",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "прибува́ти",
+      "head": "arrive",
+      "ipa": "/əˈraɪv/"
+    },
+    {
+      "en": "ask",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "пита́ти",
+      "head": "ask",
+      "ipa": "/ɑːsk/"
+    },
+    {
+      "en": "attack",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "напада́ти",
+      "head": "attack",
+      "ipa": "/əˈtæk/"
+    },
+    {
+      "en": "avoid",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "уника́ти",
+      "head": "avoid",
+      "ipa": "/əˈvɔɪd/"
+    },
+    {
+      "en": "become",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "става́ти",
+      "head": "become",
+      "ipa": "/bɪˈkʌm/"
+    },
+    {
+      "en": "beg",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "блага́ти",
+      "head": "beg",
+      "ipa": "/beɡ/"
+    },
+    {
+      "en": "begin",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "почина́ти",
+      "head": "begin",
+      "ipa": "/bɪˈɡɪn/"
+    },
+    {
+      "en": "believe",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "ві́рити",
+      "head": "believe",
+      "ipa": "/bɪˈliːv/"
+    },
+    {
+      "en": "belong",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "нале́жати",
+      "head": "belong",
+      "ipa": "/bɪˈlɒŋ/"
+    },
+    {
+      "en": "blame",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "звинува́чувати",
+      "head": "blame",
+      "ipa": "/bleɪm/"
+    },
+    {
+      "en": "borrow",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "позича́ти",
+      "head": "borrow",
+      "ipa": "/ˈbɒrəʊ/"
+    },
+    {
+      "en": "bother",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "турбува́ти",
+      "head": "bother",
+      "ipa": "/ˈbɒðə/"
+    },
+    {
+      "en": "break",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "лама́ти",
+      "head": "break",
+      "ipa": "/breɪk/"
+    },
+    {
+      "en": "breathe",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "диха́ти",
+      "head": "breathe",
+      "ipa": "/briːð/"
+    },
+    {
+      "en": "bring",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "прино́сити",
+      "head": "bring",
+      "ipa": "/brɪŋ/"
+    },
+    {
+      "en": "build",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "будува́ти",
+      "head": "build",
+      "ipa": "/bɪld/"
+    },
+    {
+      "en": "buy",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "купува́ти",
+      "head": "buy",
+      "ipa": "/baɪ/"
+    },
+    {
+      "en": "call",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "кли́кати",
+      "head": "call",
+      "ipa": "/kɔːl/"
+    },
+    {
+      "en": "cause",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "спричиня́ти",
+      "head": "cause",
+      "ipa": "/kɔːz/"
+    },
+    {
+      "en": "celebrate",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "святкува́ти",
+      "head": "celebrate",
+      "ipa": "/ˈselɪbreɪt/"
+    },
+    {
+      "en": "change",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "змінюва́ти",
+      "head": "change",
+      "ipa": "/tʃeɪndʒ/"
+    },
+    {
+      "en": "chat",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "бала́кати",
+      "head": "chat",
+      "ipa": "/tʃæt/"
+    },
+    {
+      "en": "check",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "перевіря́ти",
+      "head": "check",
+      "ipa": "/tʃek/"
+    },
+    {
+      "en": "choose",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "вибира́ти",
+      "head": "choose",
+      "ipa": "/tʃuːz/"
+    },
+    {
+      "en": "claim",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "стверджува́ти",
+      "head": "claim",
+      "ipa": "/kleɪm/"
+    },
+    {
+      "en": "clone",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "клонува́ти",
+      "head": "clone",
+      "ipa": "/kləʊn/"
+    },
+    {
+      "en": "collect",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "збира́ти",
+      "head": "collect",
+      "ipa": "/kəˈlekt/"
+    },
+    {
+      "en": "colour",
+      "us": ["color"],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "фарбува́ти",
+      "head": "color/colour",
+      "ipa": "/ˈkʌlə/"
+    },
+    {
+      "en": "come",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "приходи́ти",
+      "head": "come",
+      "ipa": "/kʌm/"
+    },
+    {
+      "en": "communicate",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "спілкува́тися",
+      "head": "communicate",
+      "ipa": "/kəˈmjuːnɪkeɪt/"
+    },
+    {
+      "en": "compare",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "порівнюва́ти",
+      "head": "compare",
+      "ipa": "/kəmˈpeə/"
+    },
+    {
+      "en": "complain",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "ска́ржитися",
+      "head": "complain",
+      "ipa": "/kəmˈpleɪn/"
+    },
+    {
+      "en": "concentrate",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "зосереджува́тися",
+      "head": "concentrate",
+      "ipa": "/ˈkɒnsntreɪt/"
+    },
+    {
+      "en": "confuse",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "плу́тати",
+      "head": "confuse",
+      "ipa": "/kənˈfjuːz/"
+    },
+    {
+      "en": "consider",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "зважа́ти",
+      "head": "consider",
+      "ipa": "/kənˈsɪdə/"
+    },
+    {
+      "en": "consist",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "склада́тися",
+      "head": "consist",
+      "ipa": "/kənˈsɪst/"
+    },
+    {
+      "en": "contact",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "зв'язува́тися",
+      "head": "contact",
+      "ipa": "/ˈkɒntækt/"
+    },
+    {
+      "en": "continue",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "продо́вжувати",
+      "head": "continue",
+      "ipa": "/kənˈtɪnjuː/"
+    },
+    {
+      "en": "cost",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "коштува́ти",
+      "head": "cost",
+      "ipa": "/kɒst/"
+    },
+    {
+      "en": "create",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "створюва́ти",
+      "head": "create",
+      "ipa": "/kriˈeɪt/"
+    },
+    {
+      "en": "criticise",
+      "us": ["criticize"],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "критикува́ти",
+      "head": "criticize/criticise",
+      "ipa": "/ˈkrɪtɪsaɪz/"
+    },
+    {
+      "en": "decide",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "вирішува́ти",
+      "head": "decide",
+      "ipa": "/dɪˈsaɪd/"
+    },
+    {
+      "en": "depend",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "зале́жати",
+      "head": "depend",
+      "ipa": "/dɪˈpend/"
+    },
+    {
+      "en": "describe",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "опи́сувати",
+      "head": "describe",
+      "ipa": "/dɪˈskraɪb/"
+    },
+    {
+      "en": "destroy",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "руйнува́ти",
+      "head": "destroy",
+      "ipa": "/dɪˈstrɔɪ/"
+    },
+    {
+      "en": "develop",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "розвива́ти",
+      "head": "develop",
+      "ipa": "/dɪˈveləp/"
+    },
+    {
+      "en": "die",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "помира́ти",
+      "head": "die",
+      "ipa": "/daɪ/"
+    },
+    {
+      "en": "disagree",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "не погоджува́тися",
+      "head": "disagree",
+      "ipa": "/ˌdɪsəˈɡriː/"
+    },
+    {
+      "en": "disappear",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "зни́кати",
+      "head": "disappear",
+      "ipa": "/ˌdɪsəˈpɪə/"
+    },
+    {
+      "en": "discover",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "відкрива́ти",
+      "head": "discover",
+      "ipa": "/dɪˈskʌvə/"
+    },
+    {
+      "en": "discuss",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "обгово́рювати",
+      "head": "discuss",
+      "ipa": "/dɪˈskʌs/"
+    },
+    {
+      "en": "disturb",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "заважа́ти",
+      "head": "disturb",
+      "ipa": "/dɪˈstɜːb/"
+    },
+    {
+      "en": "divide",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "діли́ти",
+      "head": "divide",
+      "ipa": "/dɪˈvaɪd/"
+    },
+    {
+      "en": "download",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "завантажува́ти",
+      "head": "download",
+      "ipa": "/ˌdaʊnˈləʊd/"
+    },
+    {
+      "en": "dream",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "мрі́яти",
+      "head": "dream",
+      "ipa": "/driːm/"
+    },
+    {
+      "en": "earn",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "заробля́ти",
+      "head": "earn",
+      "ipa": "/ɜːn/"
+    },
+    {
+      "en": "encourage",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "підбадьо́рювати",
+      "head": "encourage",
+      "ipa": "/ɪnˈkʌrɪdʒ/"
+    },
+    {
+      "en": "end",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "закінчува́ти",
+      "head": "end",
+      "ipa": "/end/"
+    },
+    {
+      "en": "enjoy",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "насоло́джуватися",
+      "head": "enjoy",
+      "ipa": "/ɪnˈdʒɔɪ/"
+    },
+    {
+      "en": "enter",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "входи́ти",
+      "head": "enter",
+      "ipa": "/ˈentə/"
+    },
+    {
+      "en": "establish",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "засно́вувати",
+      "head": "establish",
+      "ipa": "/ɪˈstæblɪʃ/"
+    },
+    {
+      "en": "exercise",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "тренува́тися",
+      "head": "exercise",
+      "ipa": "/ˈeksəsaɪz/"
+    },
+    {
+      "en": "exist",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "існува́ти",
+      "head": "exist",
+      "ipa": "/ɪɡˈzɪst/"
+    },
+    {
+      "en": "expect",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "очікува́ти",
+      "head": "expect",
+      "ipa": "/ɪkˈspekt/"
+    },
+    {
+      "en": "explain",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "пояснюва́ти",
+      "head": "explain",
+      "ipa": "/ɪkˈspleɪn/"
+    },
+    {
+      "en": "explore",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "дослі́джувати",
+      "head": "explore",
+      "ipa": "/ɪkˈsplɔː/"
+    },
+    {
+      "en": "fail",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "провалю́ватися",
+      "head": "fail",
+      "ipa": "/feɪl/"
+    },
+    {
+      "en": "feel",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "відчува́ти",
+      "head": "feel",
+      "ipa": "/fiːl/"
+    },
+    {
+      "en": "figure",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "з'ясо́вувати",
+      "head": "figure",
+      "ipa": "/ˈfɪɡə/"
+    },
+    {
+      "en": "find",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "знаходи́ти",
+      "head": "find",
+      "ipa": "/faɪnd/"
+    },
+    {
+      "en": "finish",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "завершува́ти",
+      "head": "finish",
+      "ipa": "/ˈfɪnɪʃ/"
+    },
+    {
+      "en": "focus",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "фокусува́тися",
+      "head": "focus",
+      "ipa": "/ˈfəʊkəs/"
+    },
+    {
+      "en": "forbid",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "забороня́ти",
+      "head": "forbid",
+      "ipa": "/fəˈbɪd/"
+    },
+    {
+      "en": "forget",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "забува́ти",
+      "head": "forget",
+      "ipa": "/fəˈɡet/"
+    },
+    {
+      "en": "frighten",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "ляка́ти",
+      "head": "frighten",
+      "ipa": "/ˈfraɪtn/"
+    },
+    {
+      "en": "function",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "функціонува́ти",
+      "head": "function",
+      "ipa": "/ˈfʌŋkʃn/"
+    },
+    {
+      "en": "get",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "отримува́ти",
+      "head": "get",
+      "ipa": "/ɡet/"
+    },
+    {
+      "en": "give",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "дава́ти",
+      "head": "give",
+      "ipa": "/ɡɪv/"
+    },
+    {
+      "en": "go",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "іти́",
+      "head": "go",
+      "ipa": "/ɡəʊ/"
+    },
+    {
+      "en": "graduate",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "закінчи́ти навча́ння",
+      "head": "graduate",
+      "ipa": "/ˈɡrædʒueɪt/"
+    },
+    {
+      "en": "greet",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "віта́ти",
+      "head": "greet",
+      "ipa": "/ɡriːt/"
+    },
+    {
+      "en": "grow",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "рости́",
+      "head": "grow",
+      "ipa": "/ɡrəʊ/"
+    },
+    {
+      "en": "guess",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "здога́дуватися",
+      "head": "guess",
+      "ipa": "/ɡes/"
+    },
+    {
+      "en": "happen",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "тра́плятися",
+      "head": "happen",
+      "ipa": "/ˈhæpən/"
+    },
+    {
+      "en": "harm",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "шкоди́ти",
+      "head": "harm",
+      "ipa": "/hɑːm/"
+    },
+    {
+      "en": "hate",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "ненави́діти",
+      "head": "hate",
+      "ipa": "/heɪt/"
+    },
+    {
+      "en": "hear",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "чу́ти",
+      "head": "hear",
+      "ipa": "/hɪə/"
+    },
+    {
+      "en": "help",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "допомага́ти",
+      "head": "help",
+      "ipa": "/help/"
+    },
+    {
+      "en": "hurt",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "болі́ти",
+      "head": "hurt",
+      "ipa": "/hɜːt/"
+    },
+    {
+      "en": "imagine",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "уявля́ти",
+      "head": "imagine",
+      "ipa": "/ɪˈmædʒɪn/"
+    },
+    {
+      "en": "impress",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "вража́ти",
+      "head": "impress",
+      "ipa": "/ɪmˈpres/"
+    },
+    {
+      "en": "improve",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "покращува́ти",
+      "head": "improve",
+      "ipa": "/ɪmˈpruːv/"
+    },
+    {
+      "en": "include",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "включа́ти",
+      "head": "include",
+      "ipa": "/ɪnˈkluːd/"
+    },
+    {
+      "en": "increase",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "збі́льшувати",
+      "head": "increase",
+      "ipa": "/ɪnˈkriːs/"
+    },
+    {
+      "en": "indicate",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "вказува́ти",
+      "head": "indicate",
+      "ipa": "/ˈɪndɪkeɪt/"
+    },
+    {
+      "en": "injure",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "пора́нити",
+      "head": "injure",
+      "ipa": "/ˈɪndʒə/"
+    },
+    {
+      "en": "introduce",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "представля́ти",
+      "head": "introduce",
+      "ipa": "/ˌɪntrəˈdjuːs/"
+    },
+    {
+      "en": "invade",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "вторга́тися",
+      "head": "invade",
+      "ipa": "/ɪnˈveɪd/"
+    },
+    {
+      "en": "invent",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "винахо́дити",
+      "head": "invent",
+      "ipa": "/ɪnˈvent/"
+    },
+    {
+      "en": "invite",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "запрошува́ти",
+      "head": "invite",
+      "ipa": "/ɪnˈvaɪt/"
+    },
+    {
+      "en": "join",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "приєдну́ватися",
+      "head": "join",
+      "ipa": "/dʒɔɪn/"
+    },
+    {
+      "en": "judge",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "суди́ти",
+      "head": "judge",
+      "ipa": "/dʒʌdʒ/"
+    },
+    {
+      "en": "keep",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "трима́ти",
+      "head": "keep",
+      "ipa": "/kiːp/"
+    },
+    {
+      "en": "kill",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "вбива́ти",
+      "head": "kill",
+      "ipa": "/kɪl/"
+    },
+    {
+      "en": "know",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "зна́ти",
+      "head": "know",
+      "ipa": "/nəʊ/"
+    },
+    {
+      "en": "learn",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "вчи́ти",
+      "head": "learn",
+      "ipa": "/lɜːn/"
+    },
+    {
+      "en": "leave",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "залиша́ти",
+      "head": "leave",
+      "ipa": "/liːv/"
+    },
+    {
+      "en": "lend",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "дава́ти в бо́рг",
+      "head": "lend",
+      "ipa": "/lend/"
+    },
+    {
+      "en": "let",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "не́хай",
+      "head": "let",
+      "ipa": "/let/"
+    },
+    {
+      "en": "licence",
+      "us": ["license"],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "ліцензува́ти",
+      "head": "license/licence",
+      "ipa": "/ˈlaɪsns/"
+    },
+    {
+      "en": "lie",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "бреха́ти",
+      "head": "lie",
+      "ipa": "/laɪ/"
+    },
+    {
+      "en": "like",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "подо́батися",
+      "head": "like",
+      "ipa": "/laɪk/"
+    },
+    {
+      "en": "live",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "жи́ти",
+      "head": "live",
+      "ipa": "/lɪv/"
+    },
+    {
+      "en": "lose",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "губи́ти",
+      "head": "lose",
+      "ipa": "/luːz/"
+    },
+    {
+      "en": "love",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "коха́ти",
+      "head": "love",
+      "ipa": "/lʌv/"
+    },
+    {
+      "en": "make",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "роби́ти",
+      "head": "make",
+      "ipa": "/meɪk/"
+    },
+    {
+      "en": "manage",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "керува́ти",
+      "head": "manage",
+      "ipa": "/ˈmænɪdʒ/"
+    },
+    {
+      "en": "mark",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "познача́ти",
+      "head": "mark",
+      "ipa": "/mɑːk/"
+    },
+    {
+      "en": "marry",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "одру́жуватися",
+      "head": "marry",
+      "ipa": "/ˈmæri/"
+    },
+    {
+      "en": "matter",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "ма́ти значе́ння",
+      "head": "matter",
+      "ipa": "/ˈmætə/"
+    },
+    {
+      "en": "mean",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "означа́ти",
+      "head": "mean",
+      "ipa": "/miːn/"
+    },
+    {
+      "en": "meet",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "зустріча́ти",
+      "head": "meet",
+      "ipa": "/miːt/"
+    },
+    {
+      "en": "mind",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "заперечува́ти",
+      "head": "mind",
+      "ipa": "/maɪnd/"
+    },
+    {
+      "en": "miss",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "сумува́ти",
+      "head": "miss",
+      "ipa": "/mɪs/"
+    },
+    {
+      "en": "need",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "потре́бувати",
+      "head": "need",
+      "ipa": "/niːd/"
+    },
+    {
+      "en": "note",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "поміча́ти",
+      "head": "note",
+      "ipa": "/nəʊt/"
+    },
+    {
+      "en": "offer",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "пропонува́ти",
+      "head": "offer",
+      "ipa": "/ˈɒfə/"
+    },
+    {
+      "en": "operate",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "ді́яти",
+      "head": "operate",
+      "ipa": "/ˈɒpəreɪt/"
+    },
+    {
+      "en": "oppose",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "протисто́яти",
+      "head": "oppose",
+      "ipa": "/əˈpəʊz/"
+    },
+    {
+      "en": "organise",
+      "us": ["organize"],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "організо́вувати",
+      "head": "organize/organise",
+      "ipa": "/ˈɔːɡənaɪz/"
+    },
+    {
+      "en": "pay",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "плати́ти",
+      "head": "pay",
+      "ipa": "/peɪ/"
+    },
+    {
+      "en": "perform",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "викону́вати",
+      "head": "perform",
+      "ipa": "/pəˈfɔːm/"
+    },
+    {
+      "en": "pollute",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "забруднюва́ти",
+      "head": "pollute",
+      "ipa": "/pəˈluːt/"
+    },
+    {
+      "en": "post",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "розміща́ти",
+      "head": "post",
+      "ipa": "/pəʊst/"
+    },
+    {
+      "en": "practise",
+      "us": ["practice"],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "практикува́ти",
+      "head": "practice/practise",
+      "ipa": "/ˈpræktɪs/"
+    },
+    {
+      "en": "pray",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "моли́тися",
+      "head": "pray",
+      "ipa": "/preɪ/"
+    },
+    {
+      "en": "predict",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "передбача́ти",
+      "head": "predict",
+      "ipa": "/prɪˈdɪkt/"
+    },
+    {
+      "en": "prefer",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "віддава́ти перева́гу",
+      "head": "prefer",
+      "ipa": "/prɪˈfɜː/"
+    },
+    {
+      "en": "prepare",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "готува́ти",
+      "head": "prepare",
+      "ipa": "/prɪˈpeə/"
+    },
+    {
+      "en": "pretend",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "вдава́ти",
+      "head": "pretend",
+      "ipa": "/prɪˈtend/"
+    },
+    {
+      "en": "prevent",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "запобіга́ти",
+      "head": "prevent",
+      "ipa": "/prɪˈvent/"
+    },
+    {
+      "en": "produce",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "виробля́ти",
+      "head": "produce",
+      "ipa": "/prəˈdjuːs/"
+    },
+    {
+      "en": "pronounce",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "вимовля́ти",
+      "head": "pronounce",
+      "ipa": "/prəˈnaʊns/"
+    },
+    {
+      "en": "provide",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "забезпечува́ти",
+      "head": "provide",
+      "ipa": "/prəˈvaɪd/"
+    },
+    {
+      "en": "publish",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "публікува́ти",
+      "head": "publish",
+      "ipa": "/ˈpʌblɪʃ/"
+    },
+    {
+      "en": "pursue",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "переслі́дувати",
+      "head": "pursue",
+      "ipa": "/pəˈsjuː/"
+    },
+    {
+      "en": "put",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "кла́сти",
+      "head": "put",
+      "ipa": "/pʊt/"
+    },
+    {
+      "en": "quit",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "кида́ти",
+      "head": "quit",
+      "ipa": "/kwɪt/"
+    },
+    {
+      "en": "realise",
+      "us": ["realize"],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "усвідо́млювати",
+      "head": "realize/realise",
+      "ipa": "/ˈrɪəlaɪz/"
+    },
+    {
+      "en": "receive",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "одержува́ти",
+      "head": "receive",
+      "ipa": "/rɪˈsiːv/"
+    },
+    {
+      "en": "record",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "запи́сувати",
+      "head": "record",
+      "ipa": "/rɪˈkɔːd/"
+    },
+    {
+      "en": "recycle",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "переробля́ти",
+      "head": "recycle",
+      "ipa": "/ˌriːˈsaɪkl/"
+    },
+    {
+      "en": "refer",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "посила́тися",
+      "head": "refer",
+      "ipa": "/rɪˈfɜː/"
+    },
+    {
+      "en": "reflect",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "відобража́ти",
+      "head": "reflect",
+      "ipa": "/rɪˈflekt/"
+    },
+    {
+      "en": "regret",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "шкоду́вати",
+      "head": "regret",
+      "ipa": "/rɪˈɡret/"
+    },
+    {
+      "en": "relax",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "відпочива́ти",
+      "head": "relax",
+      "ipa": "/rɪˈlæks/"
+    },
+    {
+      "en": "remain",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "залиша́тися",
+      "head": "remain",
+      "ipa": "/rɪˈmeɪn/"
+    },
+    {
+      "en": "remember",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "пам'ята́ти",
+      "head": "remember",
+      "ipa": "/rɪˈmembə/"
+    },
+    {
+      "en": "remind",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "нагаду́вати",
+      "head": "remind",
+      "ipa": "/rɪˈmaɪnd/"
+    },
+    {
+      "en": "rent",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "орендува́ти",
+      "head": "rent",
+      "ipa": "/rent/"
+    },
+    {
+      "en": "repeat",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "повторюва́ти",
+      "head": "repeat",
+      "ipa": "/rɪˈpiːt/"
+    },
+    {
+      "en": "replace",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "замінюва́ти",
+      "head": "replace",
+      "ipa": "/rɪˈpleɪs/"
+    },
+    {
+      "en": "represent",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "репрезентува́ти",
+      "head": "represent",
+      "ipa": "/ˌreprɪˈzent/"
+    },
+    {
+      "en": "retire",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "виходи́ти на пе́нсію",
+      "head": "retire",
+      "ipa": "/rɪˈtaɪə/"
+    },
+    {
+      "en": "return",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "поверта́тися",
+      "head": "return",
+      "ipa": "/rɪˈtɜːn/"
+    },
+    {
+      "en": "reveal",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "розкрива́ти",
+      "head": "reveal",
+      "ipa": "/rɪˈviːl/"
+    },
+    {
+      "en": "ruin",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "псува́ти",
+      "head": "ruin",
+      "ipa": "/ˈruːɪn/"
+    },
+    {
+      "en": "satisfy",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "задовольня́ти",
+      "head": "satisfy",
+      "ipa": "/ˈsætɪsfaɪ/"
+    },
+    {
+      "en": "save",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "рятува́ти",
+      "head": "save",
+      "ipa": "/seɪv/"
+    },
+    {
+      "en": "say",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "каза́ти",
+      "head": "say",
+      "ipa": "/seɪ/"
+    },
+    {
+      "en": "seek",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "шука́ти",
+      "head": "seek",
+      "ipa": "/siːk/"
+    },
+    {
+      "en": "seem",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "здава́тися",
+      "head": "seem",
+      "ipa": "/siːm/"
+    },
+    {
+      "en": "sell",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "продава́ти",
+      "head": "sell",
+      "ipa": "/sel/"
+    },
+    {
+      "en": "send",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "надсила́ти",
+      "head": "send",
+      "ipa": "/send/"
+    },
+    {
+      "en": "serve",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "обслугову́вати",
+      "head": "serve",
+      "ipa": "/sɜːv/"
+    },
+    {
+      "en": "set",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "ста́вити",
+      "head": "set",
+      "ipa": "/set/"
+    },
+    {
+      "en": "show",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "пока́зувати",
+      "head": "show",
+      "ipa": "/ʃəʊ/"
+    },
+    {
+      "en": "solve",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "розв'я́зувати",
+      "head": "solve",
+      "ipa": "/sɒlv/"
+    },
+    {
+      "en": "speak",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "говори́ти",
+      "head": "speak",
+      "ipa": "/spiːk/"
+    },
+    {
+      "en": "spell",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "вимовля́ти по лі́терах",
+      "head": "spell",
+      "ipa": "/spel/"
+    },
+    {
+      "en": "spend",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "витра́чати",
+      "head": "spend",
+      "ipa": "/spend/"
+    },
+    {
+      "en": "start",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "розпочина́ти",
+      "head": "start",
+      "ipa": "/stɑːt/"
+    },
+    {
+      "en": "stay",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "перебува́ти",
+      "head": "stay",
+      "ipa": "/steɪ/"
+    },
+    {
+      "en": "step",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "ступа́ти",
+      "head": "step",
+      "ipa": "/step/"
+    },
+    {
+      "en": "stop",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "зупиня́ти",
+      "head": "stop",
+      "ipa": "/stɒp/"
+    },
+    {
+      "en": "study",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "вивча́ти",
+      "head": "study",
+      "ipa": "/ˈstʌdi/"
+    },
+    {
+      "en": "succeed",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "досяга́ти успі́ху",
+      "head": "succeed",
+      "ipa": "/səkˈsiːd/"
+    },
+    {
+      "en": "suggest",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "вно́сити пропози́цію",
+      "head": "suggest",
+      "ipa": "/səˈdʒest/"
+    },
+    {
+      "en": "suit",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "пасува́ти",
+      "head": "suit",
+      "ipa": "/suːt/"
+    },
+    {
+      "en": "survive",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "вижива́ти",
+      "head": "survive",
+      "ipa": "/səˈvaɪv/"
+    },
+    {
+      "en": "take",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "бра́ти",
+      "head": "take",
+      "ipa": "/teɪk/"
+    },
+    {
+      "en": "talk",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "розмовля́ти",
+      "head": "talk",
+      "ipa": "/tɔːk/"
+    },
+    {
+      "en": "teach",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "навча́ти",
+      "head": "teach",
+      "ipa": "/tiːtʃ/"
+    },
+    {
+      "en": "telephone",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "телефонува́ти",
+      "head": "telephone",
+      "ipa": "/ˈtelɪfəʊn/"
+    },
+    {
+      "en": "tell",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "розповіда́ти",
+      "head": "tell",
+      "ipa": "/tel/"
+    },
+    {
+      "en": "terrify",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "жаха́ти",
+      "head": "terrify",
+      "ipa": "/ˈterɪfaɪ/"
+    },
+    {
+      "en": "thank",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "дя́кувати",
+      "head": "thank",
+      "ipa": "/θæŋk/"
+    },
+    {
+      "en": "think",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "ду́мати",
+      "head": "think",
+      "ipa": "/θɪŋk/"
+    },
+    {
+      "en": "travel",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "подорожува́ти",
+      "head": "travel",
+      "ipa": "/ˈtrævl/"
+    },
+    {
+      "en": "trust",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "дові́ряти",
+      "head": "trust",
+      "ipa": "/trʌst/"
+    },
+    {
+      "en": "try",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "намага́тися",
+      "head": "try",
+      "ipa": "/traɪ/"
+    },
+    {
+      "en": "turn",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "поверта́ти",
+      "head": "turn",
+      "ipa": "/tɜːn/"
+    },
+    {
+      "en": "understand",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "розумі́ти",
+      "head": "understand",
+      "ipa": "/ˌʌndəˈstænd/"
+    },
+    {
+      "en": "use",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "використо́вувати",
+      "head": "use",
+      "ipa": "/juːz/"
+    },
+    {
+      "en": "visit",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "відві́дувати",
+      "head": "visit",
+      "ipa": "/ˈvɪzɪt/"
+    },
+    {
+      "en": "want",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "хоті́ти",
+      "head": "want",
+      "ipa": "/wɒnt/"
+    },
+    {
+      "en": "weigh",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "важи́ти",
+      "head": "weigh",
+      "ipa": "/weɪ/"
+    },
+    {
+      "en": "welcome",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "ра́до зустріча́ти",
+      "head": "welcome",
+      "ipa": "/ˈwelkəm/"
+    },
+    {
+      "en": "win",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "вигра́вати",
+      "head": "win",
+      "ipa": "/wɪn/"
+    },
+    {
+      "en": "wish",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "бажа́ти",
+      "head": "wish",
+      "ipa": "/wɪʃ/"
+    },
+    {
+      "en": "wonder",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "дивува́тися",
+      "head": "wonder",
+      "ipa": "/ˈwʌndə/"
+    },
+    {
+      "en": "work",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "працюва́ти",
+      "head": "work",
+      "ipa": "/wɜːk/"
+    },
+    {
+      "en": "worry",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A2",
+      "uk": "хвилю́ватися",
+      "head": "worry",
+      "ipa": "/ˈwʌri/"
+    },
+    {
+      "en": "uniform",
+      "us": [],
+      "pos": "adjective",
+      "cefr": "A2",
+      "uk": "однорі́дний",
+      "head": "uniform",
+      "ipa": "/ˈjuːnɪfɔːm/"
+    },
+    {
+      "en": "share",
+      "us": [],
+      "pos": "verb",
+      "cefr": "A1",
+      "uk": "ді́литися",
+      "head": "share",
+      "ipa": "/ʃeə/"
+    }
+  ]
+}

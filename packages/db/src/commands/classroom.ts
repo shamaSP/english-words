@@ -1,0 +1,379 @@
+import type { SqlClient } from '../sql';
+import type { LearningContextRow } from './self-context';
+
+/**
+ * Класи (ТЗ v1.2 §4–5, Arch v1.4 App E «classroom», ADR-0014). Кожна функція — один оператор (ADR-0003).
+ * Plaintext токена приєднання в БД не потрапляє: лише hash, fingerprint і ciphertext (ТЗ §4.2).
+ */
+
+export interface IdempotencyWrite {
+  readonly actorSubject: string;
+  readonly key: string;
+  readonly routeFingerprint: string;
+  readonly requestHash: string;
+  readonly expiresAt: string;
+  readonly responseBody: unknown;
+}
+
+// ---------------------------------------------------------------- join
+
+export interface JoinTargetRow {
+  credential_id: string;
+  class_id: string;
+  name: string;
+  status: 'active' | 'archived';
+  enrollment_open: boolean;
+  enrollment_mode: 'automatic' | 'approval';
+  teacher_name: string;
+}
+
+/** Клас за hash активного токена (ТЗ §4.2: відкликаний токен нового вступу не створює). */
+export async function readJoinTarget(
+  sql: SqlClient,
+  tokenHash: string,
+): Promise<JoinTargetRow | null> {
+  const rows = await sql.query<JoinTargetRow>(
+    `SELECT j.credential_id, k.class_id, k.name, k.status, k.enrollment_open, k.enrollment_mode,
+            COALESCE(t.display_name, t.username) AS teacher_name
+       FROM class_join_credentials j
+       JOIN classes k ON k.class_id = j.class_id AND k.deleted_at IS NULL AND k.anonymized_at IS NULL
+       JOIN user_profiles t ON t.user_id = k.teacher_id
+      WHERE j.token_hash = $1 AND j.status = 'active'`,
+    [tokenHash],
+  );
+  return rows[0] ?? null;
+}
+
+export async function readStudentMemberships(
+  sql: SqlClient,
+  studentId: string,
+): Promise<{ class_id: string; state: 'active' | 'left' | 'removed' | 'archived' }[]> {
+  return sql.query(`SELECT class_id, state FROM class_memberships WHERE student_id = $1`, [
+    studentId,
+  ]);
+}
+
+export async function readClassContext(
+  sql: SqlClient,
+  studentId: string,
+  classId: string,
+): Promise<LearningContextRow | null> {
+  const rows = await sql.query<LearningContextRow>(
+    `SELECT context_id, context_type, class_id, status, literacy_mode, placement_difficulty, opened_stage, state_version
+       FROM learning_contexts WHERE student_id = $1 AND class_id = $2 AND context_type = 'class'`,
+    [studentId, classId],
+  );
+  return rows[0] ?? null;
+}
+
+export interface JoinClassCommand {
+  readonly membershipId: string;
+  readonly classId: string;
+  readonly studentId: string;
+  readonly credentialId: string;
+  /** Попередній стан членства в цьому класі (null — вступ уперше), для MEMBERSHIP_CHANGED. */
+  readonly fromState: string | null;
+  readonly contextId: string;
+  readonly literacyMode: LearningContextRow['literacy_mode'];
+  readonly now: string;
+  readonly membershipEventId: string;
+  readonly contextEventId: string;
+  readonly literacyEventId: string;
+  readonly idempotency: IdempotencyWrite;
+}
+
+/**
+ * Автоматичний вступ (ТЗ §4.3) одним атомарним оператором: Membership → Active (новий або відновлений з left/archived),
+ * класний LearningContext (якщо ще немає, ТЗ §5 «кожен реальний клас має окремий контекст»), події
+ * MEMBERSHIP_CHANGED / CONTEXT_CREATED / LITERACY_MODE_SET (Arch App G), last_active_context_id → класний контекст,
+ * idempotency-запис. Повертає id класного контексту.
+ */
+export async function joinClassActive(
+  sql: SqlClient,
+  c: JoinClassCommand,
+): Promise<{ context_id: string | null; created_context: number; membership_changed: number }> {
+  const rows = await sql.query<{
+    context_id: string | null;
+    created_context: number;
+    membership_changed: number;
+  }>(
+    `WITH m AS (
+       INSERT INTO class_memberships (membership_id, class_id, student_id, state, joined_at)
+       VALUES ($1, $2, $3, 'active', $4)
+       ON CONFLICT (class_id, student_id) DO UPDATE SET state = 'active', joined_at = EXCLUDED.joined_at,
+         ended_at = NULL, end_reason = NULL, state_version = class_memberships.state_version + 1
+         WHERE class_memberships.state IN ('left', 'archived')
+       RETURNING membership_id, state_version),
+     em AS (
+       INSERT INTO domain_events (event_id, event_type, schema_version, occurred_at, actor_kind, actor_user_id,
+         idempotency_key, aggregate_type, aggregate_id, state_version_after, payload)
+       SELECT $6, 'MEMBERSHIP_CHANGED', 1, $4, 'user', $3, $9, 'class_membership', m.membership_id, m.state_version,
+         jsonb_build_object('class_id', $2::uuid, 'student_id', $3::uuid, 'from_state', $16::text, 'to_state', 'active',
+                            'reason', 'join_link', 'credential_id', $15::uuid)
+       FROM m RETURNING 1),
+     c AS (
+       INSERT INTO learning_contexts (context_id, student_id, context_type, class_id, literacy_mode, created_at, updated_at)
+       VALUES ($5, $3, 'class', $2, $17, $4, $4)
+       ON CONFLICT DO NOTHING
+       RETURNING context_id),
+     e1 AS (
+       INSERT INTO domain_events (event_id, event_type, schema_version, occurred_at, actor_kind, actor_user_id, context_id,
+         idempotency_key, aggregate_type, aggregate_id, state_version_after, payload)
+       SELECT $7, 'CONTEXT_CREATED', 1, $4, 'user', $3, context_id, $9, 'learning_context', context_id, 1,
+         jsonb_build_object('context_id', context_id, 'student_id', $3::uuid, 'context_type', 'class', 'class_id', $2::uuid)
+       FROM c RETURNING 1),
+     e2 AS (
+       INSERT INTO domain_events (event_id, event_type, schema_version, occurred_at, actor_kind, actor_user_id, context_id,
+         idempotency_key, aggregate_type, aggregate_id, state_version_after, payload)
+       SELECT $8, 'LITERACY_MODE_SET', 1, $4, 'user', $3, context_id, $9, 'learning_context', context_id, 1,
+         jsonb_build_object('context_id', context_id, 'mode', $17::text, 'source', 'class_default')
+       FROM c RETURNING 1),
+     cx AS (
+       SELECT context_id FROM c
+       UNION ALL
+       SELECT context_id FROM learning_contexts WHERE student_id = $3 AND class_id = $2 AND context_type = 'class'),
+     u AS (
+       UPDATE user_profiles SET last_active_context_id = (SELECT context_id FROM cx LIMIT 1),
+         state_version = state_version + 1, updated_at = $4
+       WHERE user_id = $3 AND last_active_context_id IS DISTINCT FROM (SELECT context_id FROM cx LIMIT 1)
+       RETURNING 1),
+     i AS (
+       INSERT INTO idempotency_records (actor_subject, idempotency_key, route_fingerprint, request_hash, response_status,
+         response_body, created_at, expires_at)
+       VALUES ($10, $9, $11, $12, 200, $13::jsonb, $4, $14)
+       ON CONFLICT (actor_subject, idempotency_key) DO UPDATE SET route_fingerprint = EXCLUDED.route_fingerprint,
+         request_hash = EXCLUDED.request_hash, response_status = EXCLUDED.response_status,
+         response_body = EXCLUDED.response_body, created_at = EXCLUDED.created_at, expires_at = EXCLUDED.expires_at
+         WHERE idempotency_records.expires_at <= $4::timestamptz
+       RETURNING 1)
+     SELECT (SELECT context_id FROM cx LIMIT 1) AS context_id,
+            (SELECT count(*) FROM c)::int AS created_context,
+            (SELECT count(*) FROM m)::int AS membership_changed`,
+    [
+      c.membershipId,
+      c.classId,
+      c.studentId,
+      c.now,
+      c.contextId,
+      c.membershipEventId,
+      c.contextEventId,
+      c.literacyEventId,
+      c.idempotency.key,
+      c.idempotency.actorSubject,
+      c.idempotency.routeFingerprint,
+      c.idempotency.requestHash,
+      JSON.stringify(c.idempotency.responseBody),
+      c.idempotency.expiresAt,
+      c.credentialId,
+      c.fromState,
+      c.literacyMode,
+    ],
+  );
+  const r = rows[0];
+  return {
+    context_id: r?.context_id ?? null,
+    created_context: Number(r?.created_context ?? 0),
+    membership_changed: Number(r?.membership_changed ?? 0),
+  };
+}
+
+// ---------------------------------------------------------------- contexts
+
+export interface ContextSummaryRow extends LearningContextRow {
+  class_name: string | null;
+  teacher_name: string | null;
+  last_active: boolean;
+}
+
+/** Контексти учня з назвою класу й викладачем (listContexts, ТЗ §5). */
+export async function readStudentContexts(
+  sql: SqlClient,
+  studentId: string,
+): Promise<ContextSummaryRow[]> {
+  return sql.query<ContextSummaryRow>(
+    `SELECT c.context_id, c.context_type, c.class_id, c.status, c.literacy_mode, c.placement_difficulty, c.opened_stage,
+            c.state_version, k.name AS class_name, COALESCE(t.display_name, t.username) AS teacher_name,
+            (p.last_active_context_id IS NOT DISTINCT FROM c.context_id) AS last_active
+       FROM learning_contexts c
+       JOIN user_profiles p ON p.user_id = c.student_id
+       LEFT JOIN classes k ON k.class_id = c.class_id
+       LEFT JOIN user_profiles t ON t.user_id = k.teacher_id
+      WHERE c.student_id = $1
+      ORDER BY c.created_at, c.context_id`,
+    [studentId],
+  );
+}
+
+// ---------------------------------------------------------------- teacher
+
+export interface TeacherClassRow {
+  class_id: string;
+  name: string;
+  description: string | null;
+  academic_year: string | null;
+  status: 'active' | 'archived';
+  enrollment_open: boolean;
+  state_version: string | number;
+  student_count: number;
+  word_count: number;
+  categories: { slug: string; name_uk: string }[] | string;
+  credential_id: string | null;
+  credential_created_at: string | Date | null;
+  token_ciphertext_b64: string | null;
+  encryption_key_version: string | null;
+}
+
+/** Класи викладача з кількістю учнів і слів та активним credential (ciphertext — лише для показу викладачу, ТЗ §4.2). */
+export async function readTeacherClasses(
+  sql: SqlClient,
+  teacherId: string,
+  classId: string | null = null,
+): Promise<TeacherClassRow[]> {
+  return sql.query<TeacherClassRow>(
+    `SELECT k.class_id, k.name, k.description, k.academic_year, k.status, k.enrollment_open, k.state_version,
+            (SELECT count(*)::int FROM class_memberships m WHERE m.class_id = k.class_id AND m.state = 'active') AS student_count,
+            (SELECT count(DISTINCT v.learning_item_id)::int
+               FROM class_category_selections cs
+               JOIN learning_item_categories lc ON lc.category_id = cs.category_id
+               JOIN learning_item_versions v ON v.content_version_id = lc.content_version_id AND v.content_status = 'published'
+              WHERE cs.class_id = k.class_id AND cs.active) AS word_count,
+            COALESCE((SELECT jsonb_agg(jsonb_build_object('slug', c.slug, 'name_uk', c.name_uk) ORDER BY c.slug)
+                        FROM class_category_selections cs JOIN categories c ON c.category_id = cs.category_id
+                       WHERE cs.class_id = k.class_id AND cs.active), '[]'::jsonb) AS categories,
+            j.credential_id, j.created_at AS credential_created_at,
+            encode(j.token_ciphertext, 'base64') AS token_ciphertext_b64, j.encryption_key_version
+       FROM classes k
+       LEFT JOIN class_join_credentials j ON j.class_id = k.class_id AND j.status = 'active'
+      WHERE k.teacher_id = $1 AND k.deleted_at IS NULL AND k.anonymized_at IS NULL
+        AND ($2::uuid IS NULL OR k.class_id = $2::uuid)
+      ORDER BY k.created_at, k.class_id`,
+    [teacherId, classId],
+  );
+}
+
+export interface RotateJoinCredentialCommand {
+  readonly classId: string;
+  readonly teacherId: string;
+  readonly expectedStateVersion: number;
+  readonly credentialId: string;
+  readonly tokenHash: string;
+  readonly tokenFingerprint: string;
+  readonly ciphertextB64: string;
+  readonly keyVersion: string;
+  readonly now: string;
+  readonly eventId: string;
+  readonly auditId: string;
+  readonly idempotency: IdempotencyWrite;
+}
+
+/**
+ * Ротація посилання (ТЗ §4.2) одним оператором: клас +1 state_version (перевірка expected), старий active credential →
+ * revoked з витертим ciphertext, новий active credential, JOIN_CREDENTIAL_ROTATED, audit, idempotency.
+ * Вставка читає `old`, тож відкликання відбувається раніше за вставку (partial UNIQUE uq_class_active_join_credential).
+ */
+export async function rotateJoinCredential(
+  sql: SqlClient,
+  c: RotateJoinCredentialCommand,
+): Promise<{ created: number; class_state_version: number | null }> {
+  const rows = await sql.query<{ created: number; class_state_version: string | number | null }>(
+    `WITH k AS (
+       UPDATE classes SET state_version = state_version + 1, updated_at = $9
+        WHERE class_id = $1 AND teacher_id = $2 AND state_version = $3 AND status = 'active'
+          AND deleted_at IS NULL AND anonymized_at IS NULL
+       RETURNING class_id, state_version),
+     old AS (
+       UPDATE class_join_credentials j SET status = 'revoked', token_ciphertext = NULL, encryption_key_version = NULL,
+         revoked_at = $9, revoked_by = $2, state_version = j.state_version + 1
+         FROM k WHERE j.class_id = k.class_id AND j.status = 'active'
+       RETURNING j.credential_id),
+     ins AS (
+       INSERT INTO class_join_credentials (credential_id, class_id, token_hash, token_fingerprint, token_ciphertext,
+         encryption_key_version, status, created_by, created_at)
+       SELECT $4, k.class_id, $5, $6, decode($7, 'base64'), $8, 'active', $2, $9 FROM k LEFT JOIN old ON true
+       RETURNING credential_id),
+     ev AS (
+       INSERT INTO domain_events (event_id, event_type, schema_version, occurred_at, actor_kind, actor_user_id,
+         idempotency_key, aggregate_type, aggregate_id, state_version_before, state_version_after, payload)
+       SELECT $10, 'JOIN_CREDENTIAL_ROTATED', 1, $9, 'user', $2, $12, 'class', k.class_id, $3, k.state_version,
+         jsonb_build_object('class_id', k.class_id, 'old_credential_id', (SELECT credential_id FROM old LIMIT 1),
+                            'new_credential_id', $4::uuid)
+       FROM k JOIN ins ON true RETURNING 1),
+     au AS (
+       INSERT INTO audit_events (audit_event_id, actor_user_id, action, target_type, target_id, occurred_at, metadata)
+       SELECT $11, $2, 'class.join_credential_rotated', 'class', k.class_id, $9,
+         jsonb_build_object('old_credential_id', (SELECT credential_id FROM old LIMIT 1), 'new_credential_id', $4::uuid)
+       FROM k JOIN ins ON true RETURNING 1),
+     i AS (
+       INSERT INTO idempotency_records (actor_subject, idempotency_key, route_fingerprint, request_hash, response_status,
+         response_body, created_at, expires_at)
+       SELECT $13, $12, $14, $15, 200, $16::jsonb, $9, $17 FROM ins
+       ON CONFLICT (actor_subject, idempotency_key) DO UPDATE SET route_fingerprint = EXCLUDED.route_fingerprint,
+         request_hash = EXCLUDED.request_hash, response_status = EXCLUDED.response_status,
+         response_body = EXCLUDED.response_body, created_at = EXCLUDED.created_at, expires_at = EXCLUDED.expires_at
+         WHERE idempotency_records.expires_at <= $9::timestamptz
+       RETURNING 1)
+     SELECT (SELECT count(*) FROM ins)::int AS created, (SELECT state_version FROM k) AS class_state_version`,
+    [
+      c.classId,
+      c.teacherId,
+      c.expectedStateVersion,
+      c.credentialId,
+      c.tokenHash,
+      c.tokenFingerprint,
+      c.ciphertextB64,
+      c.keyVersion,
+      c.now,
+      c.eventId,
+      c.auditId,
+      c.idempotency.key,
+      c.idempotency.actorSubject,
+      c.idempotency.routeFingerprint,
+      c.idempotency.requestHash,
+      JSON.stringify(c.idempotency.responseBody),
+      c.idempotency.expiresAt,
+    ],
+  );
+  const r = rows[0];
+  return {
+    created: Number(r?.created ?? 0),
+    class_state_version: r?.class_state_version == null ? null : Number(r.class_state_version),
+  };
+}
+
+export interface ClassStudentRow {
+  student_id: string;
+  username: string;
+  display_name: string | null;
+  joined_at: string | Date;
+  last_seen_at: string | Date | null;
+  introduced: number;
+  learning: number;
+  green: number;
+  needs_review: number;
+}
+
+/**
+ * Прогрес активних учасників класу лише в класному контексті (ТЗ §5: Self-прогрес викладач не бачить).
+ * Стани — ТЗ §9 (student_word_states.current_state).
+ */
+export async function readClassStudents(
+  sql: SqlClient,
+  classId: string,
+): Promise<ClassStudentRow[]> {
+  return sql.query<ClassStudentRow>(
+    `SELECT p.user_id AS student_id, p.username, p.display_name, m.joined_at,
+            max(s.last_seen) AS last_seen_at,
+            count(s.learning_item_id)::int AS introduced,
+            count(*) FILTER (WHERE s.current_state IN ('learning', 'ready_for_test', 'relearning', 'ready_for_retest'))::int AS learning,
+            count(*) FILTER (WHERE s.current_state = 'green')::int AS green,
+            count(*) FILTER (WHERE s.current_state IN ('suspect', 'yellow', 'fallen'))::int AS needs_review
+       FROM class_memberships m
+       JOIN user_profiles p ON p.user_id = m.student_id AND p.deleted_at IS NULL AND p.anonymized_at IS NULL
+       LEFT JOIN learning_contexts c ON c.student_id = m.student_id AND c.class_id = m.class_id AND c.context_type = 'class'
+       LEFT JOIN student_word_states s ON s.context_id = c.context_id AND s.current_state <> 'new'
+      WHERE m.class_id = $1 AND m.state = 'active'
+      GROUP BY p.user_id, p.username, p.display_name, m.joined_at
+      ORDER BY lower(COALESCE(p.display_name, p.username)), p.user_id`,
+    [classId],
+  );
+}

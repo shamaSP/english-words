@@ -1,0 +1,14 @@
+{
+  "class_key": "d11-designers",
+  "name": "Д-11",
+  "description": "Професійна англійська для дизайнерів: слова з основної бази й терміни дизайну",
+  "academic_year": "2026/2027",
+  "teacher_display_name": "Шама Сергій",
+  "enrollment_mode": "automatic",
+  "category": {
+    "slug": "design",
+    "name_uk": "Дизайн"
+  },
+  "note": "Рішення власника 26.11.2026 20:35: «потрібно ще створити групу Д-11 з тіми самими словами і тім самим викладачем». Слова — ті самі, що в d21-designers.json (поле words_from), категорія та сама (design).",
+  "words_from": "content/classes/d21-designers.json"
+}

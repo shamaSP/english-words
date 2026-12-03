@@ -1,0 +1,3735 @@
+{
+  "matcher_version": "pen-catalog-v1",
+  "renderer_version": "pen-pictogram-v1",
+  "svgs": {},
+  "matches": [
+    {
+      "key": "ew:stage1-batch-004:acceptable.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:additional.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:adult.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:advanced.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:aged.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:all_right.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:alone.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:alright.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:amused.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:ancient.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:annoying.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:anxious.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:appropriate.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:armed.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:artificial.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:assistant.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:attractive.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:audio.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:average.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:awful.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:back.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:bad.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:best.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:better.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:blank.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:careful.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:certain.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:cheap.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:chemical.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:classic.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:clear.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:clever.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:close.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:comic.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:common.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:complete.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:confident.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:convenient.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:correct.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:creative.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:daily.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:dangerous.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:dear.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:developed.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:different.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:direct.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:disappointed.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:disappointing.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:dishonest.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:double.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:dressed.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:due.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:early.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:east.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:easy.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:educational.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:elderly.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:elementary.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:endangered.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:energetic.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:enormous.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:everyday.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:excellent.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:expensive.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:extra.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:fair.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:false.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:familiar.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:famous.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:fancy.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:fantastic.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:fascinating.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:favourite.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:female.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:final.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:fine.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:first.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:fit.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:following.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:foreign.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:frank.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:free.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:front.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:fun.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:further.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:given.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:good.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:good_looking.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:grateful.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:great.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:greedy.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:half_price.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:handicapped.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:hard.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:harmful.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:healthy.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:helpful.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:human.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:ideal.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:illegal.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:impatient.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:impossible.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:indoor.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:inexpensive.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:inner.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:instant.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:intelligent.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:interested.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:international.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:junior.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:kind.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:kindly.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:late.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:latest.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:left.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:left_hand.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:light.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:likely.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:lively.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:living.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:local.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:logical.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:lucky.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:lyric.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:major.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:marvellous.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:medical.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:merry.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:middle.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:military.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:mobile.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:modern.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:musical.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:mysterious.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:national.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:native.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:natural.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:necessary.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:negative.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:net.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:new.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:nice.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:normal.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:north.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:off.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:official.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:okay.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:olympic.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:online.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:only.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:opposite.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:organised.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:original.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:overweight.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:own.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:pacific.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:perfect.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:personal.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:physical.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:pleasant.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:pleased.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:pleasing.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:polite.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:political.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:popular.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:possible.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:powerful.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:precise.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:principal.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:private.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:professional.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:progressive.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:proper.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:quick.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:ready.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:real.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:recent.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:regular.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:remote.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:retired.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:right.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:right_hand.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:romantic.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:rude.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:same.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:scientific.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:second.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:senior.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:separate.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:significant.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:similar.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:simple.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:single.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:singular.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:smart.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:social.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:sorry.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:south.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:special.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:specific.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:split.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:still.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:strange.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:strict.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:successful.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:sudden.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:suitable.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:super.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:sure.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:surprising.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:teenage.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:terrible.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:terrorist.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:third.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:traditional.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:true.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:uncertain.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:uncomfortable.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:underwater.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:uneasy.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:unfair.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:unforgettable.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:unhappy.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:unhealthy.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:unimportant.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:unknown.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:unlike.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:unnecessary.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:unpleasant.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:unusual.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:used.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:useful.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:usual.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:violent.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:weekly.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:well.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:well_known.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:west.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:whole.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:wise.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:worse.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:worst.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:wrong.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:wonderful.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:accept.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:achieve.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:add.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:adjust.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:admire.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:admit.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:advise.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:agree.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:allow.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:annoy.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:answer.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:apologise.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:appear.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:apply.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:appreciate.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:argue.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:arrive.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:ask.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:attack.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:avoid.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:become.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:begin.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:believe.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:belong.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:blame.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:borrow.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:bother.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:break.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:breathe.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:bring.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:buy.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:call.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:cause.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:celebrate.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:change.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:check.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:choose.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:claim.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:clone.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:collect.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:colour.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:come.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:communicate.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:compare.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:complain.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:concentrate.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:confuse.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:consider.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:consist.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:contact.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:continue.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:cost.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:create.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:criticise.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:decide.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:depend.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:describe.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:destroy.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:develop.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:die.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:disagree.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:disappear.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:discover.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:discuss.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:disturb.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:divide.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:download.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:dream.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:earn.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:encourage.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:end.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:enjoy.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:enter.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:establish.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:exercise.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:exist.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:expect.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:explain.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:explore.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:fail.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:feel.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:figure.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:find.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:finish.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:focus.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:forbid.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:forget.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:frighten.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:function.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:get.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:give.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:go.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:graduate.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:greet.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:grow.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:guess.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:happen.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:harm.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:hate.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:hear.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:help.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:imagine.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:impress.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:improve.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:include.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:increase.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:indicate.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:injure.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:introduce.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:invade.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:invent.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:invite.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:join.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:judge.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:keep.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:know.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:learn.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:leave.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:lend.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:let.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:licence.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:like.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:live.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:lose.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:love.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:make.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:manage.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:mark.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:marry.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:matter.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:mean.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:meet.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:mind.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:miss.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:need.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:note.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:offer.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:operate.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:oppose.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:organise.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:pay.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:perform.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:pollute.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:post.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:practise.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:pray.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:predict.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:prefer.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:prepare.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:pretend.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:prevent.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:produce.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:pronounce.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:provide.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:publish.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:pursue.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:put.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:quit.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:realise.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:receive.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:record.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:recycle.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:refer.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:reflect.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:regret.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:relax.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:remain.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:remember.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:remind.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:rent.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:repeat.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:replace.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:represent.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:retire.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:return.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:reveal.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:ruin.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:satisfy.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:save.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:say.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:seek.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:seem.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:sell.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:send.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:serve.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:set.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:show.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:solve.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:speak.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:spell.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:spend.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:start.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:stay.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:step.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:stop.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:study.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:succeed.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:suggest.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:suit.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:survive.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:talk.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:teach.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:telephone.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:tell.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:terrify.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:thank.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:think.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:travel.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:trust.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:try.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:turn.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:understand.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:use.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:visit.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:want.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:welcome.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:win.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:wonder.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:work.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:worry.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:uniform.adjective.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    },
+    {
+      "key": "ew:stage1-batch-004:share.verb.general",
+      "status": "not_applicable",
+      "primary": null,
+      "confidence": null,
+      "candidates": [],
+      "flags": []
+    }
+  ]
+}

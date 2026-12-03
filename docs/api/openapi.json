@@ -1,0 +1,4219 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "English Words API",
+    "version": "1.0.0-catalog",
+    "description": "Згенеровано з packages/contracts (Arch v1.4 App F, ТЗ v1.2 §20.17–20.18, §20.23). Не редагувати вручну. x-schema-status: pending — поля ще не специфіковані нормативно."
+  },
+  "servers": [
+    {
+      "url": "/api/v1"
+    }
+  ],
+  "paths": {
+    "/me": {
+      "get": {
+        "operationId": "getMe",
+        "tags": [
+          "Identity"
+        ],
+        "x-auth": "session",
+        "x-write-contract": "—",
+        "responses": {
+          "200": {
+            "description": "200 UserProfile",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UserProfile"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "patch": {
+        "operationId": "updateMe",
+        "tags": [
+          "Identity"
+        ],
+        "x-auth": "session",
+        "x-write-contract": "Idempotency-Key + expected_state_version",
+        "parameters": [
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [
+                  "expected_state_version"
+                ],
+                "properties": {
+                  "expected_state_version": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "200 UserProfile",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UserProfile"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "operationId": "createProfile",
+        "tags": [
+          "Identity"
+        ],
+        "x-auth": "session",
+        "x-write-contract": "Idempotency-Key",
+        "parameters": [
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [],
+                "properties": {}
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "201/200 UserProfile",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UserProfile"
+                }
+              }
+            }
+          },
+          "201": {
+            "description": "201/200 UserProfile",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UserProfile"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/contexts": {
+      "get": {
+        "operationId": "listContexts",
+        "tags": [
+          "Context"
+        ],
+        "x-auth": "session",
+        "x-write-contract": "—",
+        "responses": {
+          "200": {
+            "description": "200 ContextSummary[]",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ContextSummary"
+                  }
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/contexts/self": {
+      "post": {
+        "operationId": "ensureSelfContext",
+        "tags": [
+          "Context"
+        ],
+        "x-auth": "student",
+        "x-write-contract": "Idempotency-Key",
+        "parameters": [
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [],
+                "properties": {}
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "200/201 LearningContext",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LearningContext"
+                }
+              }
+            }
+          },
+          "201": {
+            "description": "200/201 LearningContext",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LearningContext"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/contexts/{id}/activate": {
+      "post": {
+        "operationId": "activateContext",
+        "tags": [
+          "Context"
+        ],
+        "x-auth": "student owner",
+        "x-write-contract": "Idempotency-Key + expected_state_version",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [
+                  "expected_state_version"
+                ],
+                "properties": {
+                  "expected_state_version": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "200 LearningContext",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LearningContext"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/classes": {
+      "post": {
+        "operationId": "createClass",
+        "tags": [
+          "Class"
+        ],
+        "x-auth": "active teacher",
+        "x-write-contract": "Idempotency-Key",
+        "parameters": [
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [],
+                "properties": {}
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "201 Class",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Class"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/classes/{id}": {
+      "get": {
+        "operationId": "getClass",
+        "tags": [
+          "Class"
+        ],
+        "x-auth": "member/teacher/admin",
+        "x-write-contract": "—",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "200 Class",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Class"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "patch": {
+        "operationId": "updateClass",
+        "tags": [
+          "Class"
+        ],
+        "x-auth": "teacher/admin",
+        "x-write-contract": "Idempotency-Key + expected_state_version",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [
+                  "expected_state_version"
+                ],
+                "properties": {
+                  "expected_state_version": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "200 Class",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Class"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/classes/{id}/archive": {
+      "post": {
+        "operationId": "archiveClass",
+        "tags": [
+          "Class"
+        ],
+        "x-auth": "teacher/admin",
+        "x-write-contract": "Idempotency-Key + expected_state_version",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [
+                  "expected_state_version"
+                ],
+                "properties": {
+                  "expected_state_version": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "200 Class",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Class"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/classes/{id}/restore": {
+      "post": {
+        "operationId": "restoreClass",
+        "tags": [
+          "Class"
+        ],
+        "x-auth": "admin",
+        "x-write-contract": "Idempotency-Key + expected_state_version",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [
+                  "expected_state_version"
+                ],
+                "properties": {
+                  "expected_state_version": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "200 Class",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Class"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/class-joins": {
+      "post": {
+        "operationId": "joinClass",
+        "tags": [
+          "Join"
+        ],
+        "x-auth": "student",
+        "x-write-contract": "Idempotency-Key",
+        "parameters": [
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [],
+                "properties": {}
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "200 JoinOutcome(active|pending)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/JoinOutcome"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/join-requests/{id}/approve": {
+      "post": {
+        "operationId": "approveJoinRequest",
+        "tags": [
+          "Join"
+        ],
+        "x-auth": "target teacher/admin",
+        "x-write-contract": "Idempotency-Key + expected_versions",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [],
+                "properties": {
+                  "expected_versions": {
+                    "type": "object",
+                    "additionalProperties": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "200 JoinOutcome + resource_versions",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/JoinOutcome"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/join-requests/{id}/reject": {
+      "post": {
+        "operationId": "rejectJoinRequest",
+        "tags": [
+          "Join"
+        ],
+        "x-auth": "target teacher/admin",
+        "x-write-contract": "Idempotency-Key + expected_state_version",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [
+                  "expected_state_version"
+                ],
+                "properties": {
+                  "expected_state_version": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "200 JoinRequest",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/JoinRequest"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/join-requests/{id}/cancel": {
+      "post": {
+        "operationId": "cancelJoinRequest",
+        "tags": [
+          "Join"
+        ],
+        "x-auth": "requesting student/admin",
+        "x-write-contract": "Idempotency-Key + expected_state_version",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [
+                  "expected_state_version"
+                ],
+                "properties": {
+                  "expected_state_version": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "200 JoinRequest",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/JoinRequest"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/classes/{id}/join-credential/rotate": {
+      "post": {
+        "operationId": "rotateJoinCredential",
+        "tags": [
+          "Join"
+        ],
+        "x-auth": "teacher/admin",
+        "x-write-contract": "Idempotency-Key + expected_state_version",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [
+                  "expected_state_version"
+                ],
+                "properties": {
+                  "expected_state_version": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "200 JoinCredentialDisplay",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/JoinCredentialDisplay"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/classes/{id}/members": {
+      "get": {
+        "operationId": "listClassMembers",
+        "tags": [
+          "Roster"
+        ],
+        "x-auth": "teacher/admin",
+        "x-write-contract": "cursor",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "200 Page<ClassMember>",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "items"
+                  ],
+                  "properties": {
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/ClassMember"
+                      }
+                    },
+                    "next_cursor": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/classes/{id}/members/{studentId}/remove": {
+      "post": {
+        "operationId": "removeClassMember",
+        "tags": [
+          "Roster"
+        ],
+        "x-auth": "teacher/admin",
+        "x-write-contract": "Idempotency-Key + expected_versions",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "studentId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [],
+                "properties": {
+                  "expected_versions": {
+                    "type": "object",
+                    "additionalProperties": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "200 Membership",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Membership"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/contexts/{id}/next-activity": {
+      "get": {
+        "operationId": "getNextActivity",
+        "tags": [
+          "Learning"
+        ],
+        "x-auth": "context owner",
+        "x-write-contract": "—",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "200 NextActivitySnapshot",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/NextActivitySnapshot"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/contexts/{id}/learning-blocks": {
+      "post": {
+        "operationId": "createLearningBlock",
+        "tags": [
+          "Learning"
+        ],
+        "x-auth": "context owner",
+        "x-write-contract": "Idempotency-Key + expected_state_version",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [
+                  "expected_state_version"
+                ],
+                "properties": {
+                  "expected_state_version": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "201 LearningBlock",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LearningBlock"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/learning-blocks/{id}/exposures": {
+      "post": {
+        "operationId": "recordExposure",
+        "tags": [
+          "Learning"
+        ],
+        "x-auth": "context owner",
+        "x-write-contract": "Idempotency-Key + interaction_token",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [
+                  "interaction_token"
+                ],
+                "properties": {
+                  "interaction_token": {
+                    "type": "string",
+                    "format": "uuid"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "200 ExposureResult",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ExposureResult"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/contexts/{id}/assessment-sessions": {
+      "post": {
+        "operationId": "startAssessment",
+        "tags": [
+          "Assessment"
+        ],
+        "x-auth": "context owner",
+        "x-write-contract": "Idempotency-Key",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [],
+                "properties": {}
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "201 AssessmentSession",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AssessmentSession"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/assessment-sessions/{id}/answers": {
+      "post": {
+        "operationId": "answerAssessment",
+        "tags": [
+          "Assessment"
+        ],
+        "x-auth": "context owner",
+        "x-write-contract": "Idempotency-Key + question_token + expected_state_version",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [
+                  "expected_state_version",
+                  "question_token"
+                ],
+                "properties": {
+                  "expected_state_version": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "question_token": {
+                    "type": "string",
+                    "format": "uuid"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "200 AssessmentStep",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AssessmentStep"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/assessment-sessions/{id}/abort": {
+      "post": {
+        "operationId": "abortAssessment",
+        "tags": [
+          "Assessment"
+        ],
+        "x-auth": "context owner",
+        "x-write-contract": "Idempotency-Key + expected_state_version",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [
+                  "expected_state_version"
+                ],
+                "properties": {
+                  "expected_state_version": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "200 AssessmentSession",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AssessmentSession"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/contexts/{id}/test-cycles": {
+      "post": {
+        "operationId": "startTestCycle",
+        "tags": [
+          "Test"
+        ],
+        "x-auth": "context owner",
+        "x-write-contract": "Idempotency-Key",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [],
+                "properties": {}
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "201 TestCycle",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TestCycle"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/test-cycles/{id}/answers": {
+      "post": {
+        "operationId": "answerTestQuestion",
+        "tags": [
+          "Test"
+        ],
+        "x-auth": "context owner",
+        "x-write-contract": "Idempotency-Key + question_token + expected_state_version",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [
+                  "expected_state_version",
+                  "question_token"
+                ],
+                "properties": {
+                  "expected_state_version": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "question_token": {
+                    "type": "string",
+                    "format": "uuid"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "200 TestStepResult",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TestStepResult"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/contexts/{id}/practice/next": {
+      "get": {
+        "operationId": "getPracticeNext",
+        "tags": [
+          "Practice"
+        ],
+        "x-auth": "context owner",
+        "x-write-contract": "—",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "200 PracticeCandidate (read-only; no authoritative review created)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PracticeCandidate"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/practice-reviews/{id}/answers": {
+      "post": {
+        "operationId": "answerPractice",
+        "tags": [
+          "Practice"
+        ],
+        "x-auth": "context owner",
+        "x-write-contract": "Idempotency-Key + question_token + expected_state_version; requires active PracticeReview",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [
+                  "expected_state_version",
+                  "question_token"
+                ],
+                "properties": {
+                  "expected_state_version": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "question_token": {
+                    "type": "string",
+                    "format": "uuid"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "200 PracticeResult + review_state",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PracticeResult"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/contexts/{id}/progress": {
+      "get": {
+        "operationId": "getContextProgress",
+        "tags": [
+          "Progress"
+        ],
+        "x-auth": "owner/authorized teacher/admin",
+        "x-write-contract": "—",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "200 ProgressView",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProgressView"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/contexts/{id}/alphabet/progress": {
+      "get": {
+        "operationId": "getAlphabetProgress",
+        "tags": [
+          "Alphabet"
+        ],
+        "x-auth": "owner/authorized teacher",
+        "x-write-contract": "—",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "200 AlphabetProgress",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AlphabetProgress"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/contexts/{id}/alphabet/sessions": {
+      "post": {
+        "operationId": "startAlphabetSession",
+        "tags": [
+          "Alphabet"
+        ],
+        "x-auth": "context owner",
+        "x-write-contract": "Idempotency-Key; session_kind=learn|review|relearn only (formal check uses AlphabetCheckCycle)",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [],
+                "properties": {}
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "201 AlphabetSession (learn/relearn/review only)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AlphabetSession"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/alphabet-sessions/{id}/answers": {
+      "post": {
+        "operationId": "answerAlphabet",
+        "tags": [
+          "Alphabet"
+        ],
+        "x-auth": "context owner",
+        "x-write-contract": "Idempotency-Key + question_token + expected_state_version",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [
+                  "expected_state_version",
+                  "question_token"
+                ],
+                "properties": {
+                  "expected_state_version": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "question_token": {
+                    "type": "string",
+                    "format": "uuid"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "200 AlphabetStepResult (non-check session)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AlphabetStepResult"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/teacher/classes/{id}/analytics": {
+      "get": {
+        "operationId": "getTeacherClassAnalytics",
+        "tags": [
+          "Teacher"
+        ],
+        "x-auth": "class teacher",
+        "x-write-contract": "cursor/period",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "200 ClassAnalytics",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ClassAnalytics"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/teacher/classes/{id}/learning-settings": {
+      "patch": {
+        "operationId": "updateClassLearningSettings",
+        "tags": [
+          "Teacher"
+        ],
+        "x-auth": "class teacher/admin",
+        "x-write-contract": "Idempotency-Key + expected_state_version",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [
+                  "expected_state_version"
+                ],
+                "properties": {
+                  "expected_state_version": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "200 ClassLearningSettings + category version",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ClassLearningSettings"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/admin/teacher-applications": {
+      "get": {
+        "operationId": "listTeacherApplications",
+        "tags": [
+          "Admin"
+        ],
+        "x-auth": "admin",
+        "x-write-contract": "cursor/status",
+        "parameters": [
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "200 Page<TeacherApplication>",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "items"
+                  ],
+                  "properties": {
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/TeacherApplication"
+                      }
+                    },
+                    "next_cursor": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/admin/teacher-applications/{id}/decision": {
+      "post": {
+        "operationId": "decideTeacherApplication",
+        "tags": [
+          "Admin"
+        ],
+        "x-auth": "admin",
+        "x-write-contract": "Idempotency-Key + expected_state_version",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [
+                  "expected_state_version"
+                ],
+                "properties": {
+                  "expected_state_version": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "200 TeacherApplication",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TeacherApplication"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/admin/audit-events": {
+      "get": {
+        "operationId": "listAuditEvents",
+        "tags": [
+          "Admin"
+        ],
+        "x-auth": "admin",
+        "x-write-contract": "cursor/filters",
+        "parameters": [
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "200 Page<AuditEvent>",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "items"
+                  ],
+                  "properties": {
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/AuditEvent"
+                      }
+                    },
+                    "next_cursor": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/admin/users/{id}/suspend": {
+      "post": {
+        "operationId": "suspendUser",
+        "tags": [
+          "Admin"
+        ],
+        "x-auth": "admin",
+        "x-write-contract": "Idempotency-Key + expected_state_version",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [
+                  "expected_state_version"
+                ],
+                "properties": {
+                  "expected_state_version": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "200 UserProfile",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UserProfile"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/admin/users/{id}/delete-request": {
+      "post": {
+        "operationId": "requestDeletion",
+        "tags": [
+          "Admin"
+        ],
+        "x-auth": "admin/self policy",
+        "x-write-contract": "Idempotency-Key",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [],
+                "properties": {}
+              }
+            }
+          }
+        },
+        "responses": {
+          "202": {
+            "description": "202 DeletionJob",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DeletionJob"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/admin/content/items": {
+      "get": {
+        "operationId": "listContentItems",
+        "tags": [
+          "Content"
+        ],
+        "x-auth": "content role/admin",
+        "x-write-contract": "cursor/filters",
+        "parameters": [
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "200 Page<ContentItem>",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "items"
+                  ],
+                  "properties": {
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/ContentItem"
+                      }
+                    },
+                    "next_cursor": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "operationId": "createContentItem",
+        "tags": [
+          "Content"
+        ],
+        "x-auth": "active content_editor/content_reviewer capability as applicable",
+        "x-write-contract": "Idempotency-Key",
+        "parameters": [
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [],
+                "properties": {}
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "201 ContentItemVersion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ContentItemVersion"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/admin/content/versions/{id}": {
+      "patch": {
+        "operationId": "updateContentDraft",
+        "tags": [
+          "Content"
+        ],
+        "x-auth": "active content_editor/content_reviewer capability as applicable",
+        "x-write-contract": "Idempotency-Key + expected_state_version",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [
+                  "expected_state_version"
+                ],
+                "properties": {
+                  "expected_state_version": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "200 ContentItemVersion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ContentItemVersion"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/admin/content/versions/{id}/submit-review": {
+      "post": {
+        "operationId": "submitContentReview",
+        "tags": [
+          "Content"
+        ],
+        "x-auth": "active content_editor",
+        "x-write-contract": "Idempotency-Key + expected_state_version",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [
+                  "expected_state_version"
+                ],
+                "properties": {
+                  "expected_state_version": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "200 ContentItemVersion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ContentItemVersion"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/admin/content/versions/{id}/publish": {
+      "post": {
+        "operationId": "publishContentVersion",
+        "tags": [
+          "Content"
+        ],
+        "x-auth": "active content_publisher; super_admin only for audited override",
+        "x-write-contract": "Idempotency-Key + expected_state_version",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [
+                  "expected_state_version"
+                ],
+                "properties": {
+                  "expected_state_version": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "200 ContentItemVersion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ContentItemVersion"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/admin/content/versions/{id}/deprecate": {
+      "post": {
+        "operationId": "deprecateContentVersion",
+        "tags": [
+          "Content"
+        ],
+        "x-auth": "active content_publisher; super_admin only for audited override",
+        "x-write-contract": "Idempotency-Key + expected_state_version",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [
+                  "expected_state_version"
+                ],
+                "properties": {
+                  "expected_state_version": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "200 ContentItemVersion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ContentItemVersion"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/contexts/{id}/practice-reviews": {
+      "post": {
+        "operationId": "startPracticeReview",
+        "tags": [
+          "Practice"
+        ],
+        "x-auth": "context owner",
+        "x-write-contract": "Idempotency-Key + expected context/state preconditions",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [],
+                "properties": {}
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "200/201 PracticeReview",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PracticeReview"
+                }
+              }
+            }
+          },
+          "201": {
+            "description": "200/201 PracticeReview",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PracticeReview"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/teacher/contexts/{id}/accommodations": {
+      "patch": {
+        "operationId": "updateContextAccommodation",
+        "tags": [
+          "Teacher"
+        ],
+        "x-auth": "class teacher/admin",
+        "x-write-contract": "Idempotency-Key + expected_state_version",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [
+                  "expected_state_version"
+                ],
+                "properties": {
+                  "expected_state_version": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "200 ContextAccommodation",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ContextAccommodation"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/contexts/{id}/alphabet/check-cycles": {
+      "post": {
+        "operationId": "startAlphabetCheckCycle",
+        "tags": [
+          "Alphabet"
+        ],
+        "x-auth": "context owner",
+        "x-write-contract": "Idempotency-Key",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [],
+                "properties": {}
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "200/201 AlphabetCheckCycle",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AlphabetCheckCycle"
+                }
+              }
+            }
+          },
+          "201": {
+            "description": "200/201 AlphabetCheckCycle",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AlphabetCheckCycle"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/alphabet-check-cycles/{id}/answers": {
+      "post": {
+        "operationId": "answerAlphabetCheck",
+        "tags": [
+          "Alphabet"
+        ],
+        "x-auth": "context owner",
+        "x-write-contract": "Idempotency-Key + question_token + expected_state_version",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [
+                  "expected_state_version",
+                  "question_token"
+                ],
+                "properties": {
+                  "expected_state_version": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "question_token": {
+                    "type": "string",
+                    "format": "uuid"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "200 AlphabetCheckResult",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AlphabetCheckResult"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/admin/staff-role-assignments": {
+      "get": {
+        "operationId": "listStaffRoleAssignments",
+        "tags": [
+          "Admin"
+        ],
+        "x-auth": "super_admin",
+        "x-write-contract": "cursor/filters",
+        "parameters": [
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "200 Page<StaffRoleAssignment>",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "items"
+                  ],
+                  "properties": {
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/StaffRoleAssignment"
+                      }
+                    },
+                    "next_cursor": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "operationId": "grantStaffRole",
+        "tags": [
+          "Admin"
+        ],
+        "x-auth": "super_admin",
+        "x-write-contract": "Idempotency-Key + reason",
+        "parameters": [
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [],
+                "properties": {}
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "201 StaffRoleAssignment",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StaffRoleAssignment"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/admin/staff-role-assignments/{id}/revoke": {
+      "post": {
+        "operationId": "revokeStaffRole",
+        "tags": [
+          "Admin"
+        ],
+        "x-auth": "super_admin",
+        "x-write-contract": "Idempotency-Key + expected_state_version + reason",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [
+                  "expected_state_version"
+                ],
+                "properties": {
+                  "expected_state_version": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "200 StaffRoleAssignment",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StaffRoleAssignment"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/admin/content/versions/{id}/review-decision": {
+      "post": {
+        "operationId": "reviewContentVersion",
+        "tags": [
+          "Content"
+        ],
+        "x-auth": "active content_reviewer",
+        "x-write-contract": "Idempotency-Key + expected_state_version + decision",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [
+                  "expected_state_version"
+                ],
+                "properties": {
+                  "expected_state_version": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "200 ContentItemVersion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ContentItemVersion"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/me/recovery-code": {
+      "post": {
+        "operationId": "issueRecoveryCode",
+        "tags": [
+          "Identity"
+        ],
+        "x-auth": "student",
+        "x-write-contract": "Idempotency-Key",
+        "parameters": [
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [],
+                "properties": {}
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "201 RecoveryCodeIssued",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RecoveryCodeIssued"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/recovery/redeem": {
+      "post": {
+        "operationId": "redeemRecoveryCode",
+        "tags": [
+          "Identity"
+        ],
+        "x-auth": "public (rate-limited)",
+        "x-write-contract": "—",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [],
+                "properties": {}
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "200 RecoveryRedeemed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RecoveryRedeemed"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/teacher/classes": {
+      "get": {
+        "operationId": "listTeacherClasses",
+        "tags": [
+          "Teacher"
+        ],
+        "x-auth": "active teacher",
+        "x-write-contract": "—",
+        "responses": {
+          "200": {
+            "description": "200 TeacherClass[]",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/TeacherClass"
+                  }
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/contexts/{id}/check-plan": {
+      "get": {
+        "operationId": "getCheckPlan",
+        "tags": [
+          "Learning"
+        ],
+        "x-auth": "context owner",
+        "x-write-contract": "—",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "200 CheckPlan",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CheckPlan"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/learning-blocks/{id}/recall": {
+      "post": {
+        "operationId": "recordBlockRecall",
+        "tags": [
+          "Learning"
+        ],
+        "x-auth": "context owner",
+        "x-write-contract": "Idempotency-Key",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [],
+                "properties": {}
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "200 BlockRecallResult",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BlockRecallResult"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AlphabetCheckCycle": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "required": [
+          "alphabet_check_cycle_id",
+          "context_id",
+          "required_channels",
+          "weak_channels",
+          "state",
+          "expires_at",
+          "state_version"
+        ],
+        "description": "Arch v1.4 F.1/F.2: AlphabetCheckCycle. Поля ще не специфіковані нормативно."
+      },
+      "AlphabetCheckResult": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "description": "Arch v1.4 F.1/F.2: AlphabetCheckResult. Поля ще не специфіковані нормативно."
+      },
+      "AlphabetProgress": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "description": "Arch v1.4 F.1/F.2: AlphabetProgress. Поля ще не специфіковані нормативно."
+      },
+      "AlphabetSession": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "description": "Arch v1.4 F.1/F.2: AlphabetSession. Поля ще не специфіковані нормативно."
+      },
+      "AlphabetStepResult": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "description": "Arch v1.4 F.1/F.2: AlphabetStepResult. Поля ще не специфіковані нормативно."
+      },
+      "AssessmentSession": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "description": "Arch v1.4 F.1/F.2: AssessmentSession. Поля ще не специфіковані нормативно."
+      },
+      "AssessmentStep": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "description": "Arch v1.4 F.1/F.2: AssessmentStep. Поля ще не специфіковані нормативно."
+      },
+      "AuditEvent": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "description": "Arch v1.4 F.1/F.2: AuditEvent. Поля ще не специфіковані нормативно."
+      },
+      "BlockRecallResult": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "description": "Arch v1.4 F.1/F.2: BlockRecallResult. Поля ще не специфіковані нормативно."
+      },
+      "CheckPlan": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "description": "Arch v1.4 F.1/F.2: CheckPlan. Поля ще не специфіковані нормативно."
+      },
+      "Class": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "description": "Arch v1.4 F.1/F.2: Class. Поля ще не специфіковані нормативно."
+      },
+      "ClassAnalytics": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "description": "Arch v1.4 F.1/F.2: ClassAnalytics. Поля ще не специфіковані нормативно."
+      },
+      "ClassLearningSettings": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "required": [
+          "class_id",
+          "daily_target_new_items",
+          "maximum_stage",
+          "category_ids",
+          "state_version",
+          "effective_at"
+        ],
+        "description": "Arch v1.4 F.1/F.2: ClassLearningSettings. Поля ще не специфіковані нормативно."
+      },
+      "ClassMember": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "description": "Arch v1.4 F.1/F.2: ClassMember. Поля ще не специфіковані нормативно."
+      },
+      "ContentItem": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "description": "Arch v1.4 F.1/F.2: ContentItem. Поля ще не специфіковані нормативно."
+      },
+      "ContentItemVersion": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "description": "Arch v1.4 F.1/F.2: ContentItemVersion. Поля ще не специфіковані нормативно."
+      },
+      "ContextAccommodation": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "required": [
+          "context_id",
+          "timer_mode",
+          "state_version",
+          "updated_at"
+        ],
+        "description": "Arch v1.4 F.1/F.2: ContextAccommodation. Поля ще не специфіковані нормативно."
+      },
+      "ContextSummary": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "description": "Arch v1.4 F.1/F.2: ContextSummary. Поля ще не специфіковані нормативно."
+      },
+      "DeletionJob": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "description": "Arch v1.4 F.1/F.2: DeletionJob. Поля ще не специфіковані нормативно."
+      },
+      "ErrorResponse": {
+        "type": "object",
+        "properties": {
+          "request_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "code": {
+            "type": "string",
+            "enum": [
+              "VALIDATION_ERROR",
+              "UNAUTHENTICATED",
+              "FORBIDDEN",
+              "CAPABILITY_REQUIRED",
+              "RESOURCE_NOT_FOUND",
+              "STATE_VERSION_CONFLICT",
+              "DUPLICATE_ACTIVE_MEMBERSHIP",
+              "ACTIVE_ASSESSMENT_EXISTS",
+              "ACTIVE_PRACTICE_REVIEW_EXISTS",
+              "ACTIVE_ALPHABET_CHECK_EXISTS",
+              "JOIN_CREDENTIAL_REVOKED",
+              "IDEMPOTENCY_KEY_REUSED_WITH_DIFFERENT_PAYLOAD",
+              "ACTIVITY_EXPIRED",
+              "COMMAND_STALE_OR_EXPIRED",
+              "STATE_TRANSITION_NOT_ALLOWED",
+              "ITEM_NOT_ELIGIBLE",
+              "SNAPSHOT_INVALIDATED",
+              "CONTENT_NOT_TESTABLE",
+              "RATE_LIMITED",
+              "DEPENDENCY_UNAVAILABLE"
+            ]
+          },
+          "message_key": {
+            "type": "string",
+            "minLength": 1
+          },
+          "retryable": {
+            "type": "boolean"
+          },
+          "details": {
+            "type": "object",
+            "propertyNames": {
+              "type": "string"
+            },
+            "additionalProperties": {}
+          },
+          "current_state_version": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 9007199254740991
+          },
+          "resource_versions": {
+            "type": "object",
+            "propertyNames": {
+              "type": "string"
+            },
+            "additionalProperties": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9007199254740991
+            }
+          }
+        },
+        "required": [
+          "request_id",
+          "code",
+          "message_key",
+          "retryable"
+        ],
+        "additionalProperties": false
+      },
+      "ExpectedVersion": {
+        "type": "object",
+        "properties": {
+          "expected_state_version": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 9007199254740991
+          },
+          "expected_versions": {
+            "type": "object",
+            "propertyNames": {
+              "type": "string"
+            },
+            "additionalProperties": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9007199254740991
+            }
+          }
+        },
+        "required": [
+          "expected_state_version"
+        ],
+        "additionalProperties": false
+      },
+      "ExposureResult": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "description": "Arch v1.4 F.1/F.2: ExposureResult. Поля ще не специфіковані нормативно."
+      },
+      "JoinCredentialDisplay": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "description": "Arch v1.4 F.1/F.2: JoinCredentialDisplay. Поля ще не специфіковані нормативно."
+      },
+      "JoinOutcome": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "description": "Arch v1.4 F.1/F.2: JoinOutcome. Поля ще не специфіковані нормативно."
+      },
+      "JoinRequest": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "description": "Arch v1.4 F.1/F.2: JoinRequest. Поля ще не специфіковані нормативно."
+      },
+      "LearningBlock": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "description": "Arch v1.4 F.1/F.2: LearningBlock. Поля ще не специфіковані нормативно."
+      },
+      "LearningContext": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "description": "Arch v1.4 F.1/F.2: LearningContext. Поля ще не специфіковані нормативно."
+      },
+      "Membership": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "description": "Arch v1.4 F.1/F.2: Membership. Поля ще не специфіковані нормативно."
+      },
+      "MutationMeta": {
+        "type": "object",
+        "properties": {
+          "request_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "state_version": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 9007199254740991
+          },
+          "resource_versions": {
+            "type": "object",
+            "propertyNames": {
+              "type": "string"
+            },
+            "additionalProperties": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9007199254740991
+            }
+          },
+          "correlation_id": {
+            "type": "string",
+            "format": "uuid",
+            "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-7[0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12})$"
+          },
+          "server_time": {
+            "type": "string",
+            "format": "date-time",
+            "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z|([+-](?:[01]\\d|2[0-3]):[0-5]\\d)))$"
+          },
+          "domain_events": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "next_action": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "request_id",
+          "state_version",
+          "resource_versions",
+          "correlation_id",
+          "server_time",
+          "domain_events"
+        ],
+        "additionalProperties": false
+      },
+      "NextActivitySnapshot": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "required": [
+          "activity_type",
+          "context_id",
+          "snapshot_id",
+          "state_version",
+          "payload"
+        ],
+        "description": "Arch v1.4 F.1/F.2: NextActivitySnapshot. Поля ще не специфіковані нормативно."
+      },
+      "PracticeCandidate": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "description": "Arch v1.4 F.1/F.2: PracticeCandidate. Поля ще не специфіковані нормативно."
+      },
+      "PracticeResult": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "description": "Arch v1.4 F.1/F.2: PracticeResult. Поля ще не специфіковані нормативно."
+      },
+      "PracticeReview": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "required": [
+          "practice_review_id",
+          "context_id",
+          "review_kind",
+          "state",
+          "expires_at",
+          "state_version"
+        ],
+        "description": "Arch v1.4 F.1/F.2: PracticeReview. Поля ще не специфіковані нормативно."
+      },
+      "ProgressView": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "description": "Arch v1.4 F.1/F.2: ProgressView. Поля ще не специфіковані нормативно."
+      },
+      "RecoveryCodeIssued": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "description": "Arch v1.4 F.1/F.2: RecoveryCodeIssued. Поля ще не специфіковані нормативно."
+      },
+      "RecoveryRedeemed": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "description": "Arch v1.4 F.1/F.2: RecoveryRedeemed. Поля ще не специфіковані нормативно."
+      },
+      "StaffRoleAssignment": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "required": [
+          "assignment_id",
+          "user_id",
+          "staff_role",
+          "status",
+          "granted_by",
+          "granted_at",
+          "state_version"
+        ],
+        "description": "Arch v1.4 F.1/F.2: StaffRoleAssignment. Поля ще не специфіковані нормативно."
+      },
+      "TeacherApplication": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "description": "Arch v1.4 F.1/F.2: TeacherApplication. Поля ще не специфіковані нормативно."
+      },
+      "TeacherClass": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "description": "Arch v1.4 F.1/F.2: TeacherClass. Поля ще не специфіковані нормативно."
+      },
+      "TestCycle": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "description": "Arch v1.4 F.1/F.2: TestCycle. Поля ще не специфіковані нормативно."
+      },
+      "TestStepResult": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "description": "Arch v1.4 F.1/F.2: TestStepResult. Поля ще не специфіковані нормативно."
+      },
+      "UserProfile": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "description": "Arch v1.4 F.1/F.2: UserProfile. Поля ще не специфіковані нормативно."
+      }
+    }
+  },
+  "x-error-catalog": {
+    "VALIDATION_ERROR": {
+      "status": 400,
+      "retryable": false,
+      "source": "ТЗ §20.18 = Arch F.3"
+    },
+    "UNAUTHENTICATED": {
+      "status": 401,
+      "retryable": false,
+      "source": "ТЗ §20.18"
+    },
+    "FORBIDDEN": {
+      "status": 403,
+      "retryable": false,
+      "source": "ТЗ §20.18 = Arch F.3"
+    },
+    "CAPABILITY_REQUIRED": {
+      "status": 403,
+      "retryable": false,
+      "source": "Arch F.3"
+    },
+    "RESOURCE_NOT_FOUND": {
+      "status": 404,
+      "retryable": false,
+      "source": "ТЗ §20.18 = Arch F.3"
+    },
+    "STATE_VERSION_CONFLICT": {
+      "status": 409,
+      "retryable": false,
+      "source": "ТЗ §20.18 = Arch F.3"
+    },
+    "DUPLICATE_ACTIVE_MEMBERSHIP": {
+      "status": 409,
+      "retryable": false,
+      "source": "ТЗ §20.18"
+    },
+    "ACTIVE_ASSESSMENT_EXISTS": {
+      "status": 409,
+      "retryable": false,
+      "source": "ТЗ §20.18"
+    },
+    "ACTIVE_PRACTICE_REVIEW_EXISTS": {
+      "status": 409,
+      "retryable": false,
+      "source": "Arch F.3"
+    },
+    "ACTIVE_ALPHABET_CHECK_EXISTS": {
+      "status": 409,
+      "retryable": false,
+      "source": "Arch F.3"
+    },
+    "JOIN_CREDENTIAL_REVOKED": {
+      "status": 409,
+      "retryable": false,
+      "source": "ТЗ §20.18"
+    },
+    "IDEMPOTENCY_KEY_REUSED_WITH_DIFFERENT_PAYLOAD": {
+      "status": 409,
+      "retryable": false,
+      "source": "ТЗ §20.18"
+    },
+    "ACTIVITY_EXPIRED": {
+      "status": 410,
+      "retryable": false,
+      "source": "ТЗ §20.18 = Arch F.3"
+    },
+    "COMMAND_STALE_OR_EXPIRED": {
+      "status": 410,
+      "retryable": false,
+      "source": "ТЗ §20.18"
+    },
+    "STATE_TRANSITION_NOT_ALLOWED": {
+      "status": 422,
+      "retryable": false,
+      "source": "ТЗ §20.18"
+    },
+    "ITEM_NOT_ELIGIBLE": {
+      "status": 422,
+      "retryable": false,
+      "source": "ТЗ §20.18"
+    },
+    "SNAPSHOT_INVALIDATED": {
+      "status": 422,
+      "retryable": false,
+      "source": "ТЗ §20.18"
+    },
+    "CONTENT_NOT_TESTABLE": {
+      "status": 422,
+      "retryable": false,
+      "source": "Arch F.3"
+    },
+    "RATE_LIMITED": {
+      "status": 429,
+      "retryable": true,
+      "source": "ТЗ §20.18 = Arch F.3"
+    },
+    "DEPENDENCY_UNAVAILABLE": {
+      "status": 503,
+      "retryable": true,
+      "source": "Arch F.3"
+    }
+  }
+}

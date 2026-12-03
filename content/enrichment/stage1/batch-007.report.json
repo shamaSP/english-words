@@ -1,0 +1,144 @@
+{
+  "batch_id": "stage1-batch-007",
+  "taxonomy_version": "categories-v2",
+  "items_total": 302,
+  "needs_review": 302,
+  "blocked": 0,
+  "publish_ready": 0,
+  "missing_pictogram": 0,
+  "missing_audio": 302,
+  "missing_translation": 0,
+  "missing_source": 0,
+  "duplicate_candidates": 0,
+  "answer_collisions": {
+    "en": 0,
+    "uk": 12
+  },
+  "coverage": {
+    "by_cefr": {
+      "A1": 109,
+      "A2": 193
+    },
+    "by_difficulty": {
+      "1": 110,
+      "2": 192
+    },
+    "by_image_mode": {
+      "none": 302
+    },
+    "by_category": {
+      "animals": {
+        "items": 0,
+        "semantic_groups": 0,
+        "max_new_blocks": 0,
+        "launchable": false
+      },
+      "food": {
+        "items": 2,
+        "semantic_groups": 2,
+        "max_new_blocks": 0,
+        "launchable": false
+      },
+      "clothes": {
+        "items": 0,
+        "semantic_groups": 0,
+        "max_new_blocks": 0,
+        "launchable": false
+      },
+      "body": {
+        "items": 1,
+        "semantic_groups": 1,
+        "max_new_blocks": 0,
+        "launchable": false
+      },
+      "home": {
+        "items": 3,
+        "semantic_groups": 2,
+        "max_new_blocks": 0,
+        "launchable": false
+      },
+      "school": {
+        "items": 8,
+        "semantic_groups": 3,
+        "max_new_blocks": 0,
+        "launchable": false
+      },
+      "nature": {
+        "items": 6,
+        "semantic_groups": 4,
+        "max_new_blocks": 0,
+        "launchable": false
+      },
+      "transport": {
+        "items": 3,
+        "semantic_groups": 2,
+        "max_new_blocks": 0,
+        "launchable": false
+      },
+      "play": {
+        "items": 5,
+        "semantic_groups": 4,
+        "max_new_blocks": 0,
+        "launchable": false
+      },
+      "people": {
+        "items": 13,
+        "semantic_groups": 7,
+        "max_new_blocks": 2,
+        "launchable": false
+      },
+      "actions": {
+        "items": 0,
+        "semantic_groups": 0,
+        "max_new_blocks": 0,
+        "launchable": false
+      },
+      "qualities": {
+        "items": 0,
+        "semantic_groups": 0,
+        "max_new_blocks": 0,
+        "launchable": false
+      },
+      "feelings": {
+        "items": 12,
+        "semantic_groups": 5,
+        "max_new_blocks": 1,
+        "launchable": false
+      },
+      "language": {
+        "items": 24,
+        "semantic_groups": 10,
+        "max_new_blocks": 4,
+        "launchable": true
+      },
+      "ideas": {
+        "items": 210,
+        "semantic_groups": 13,
+        "max_new_blocks": 35,
+        "launchable": true
+      },
+      "time": {
+        "items": 15,
+        "semantic_groups": 7,
+        "max_new_blocks": 2,
+        "launchable": false
+      },
+      "grammar": {
+        "items": 0,
+        "semantic_groups": 0,
+        "max_new_blocks": 0,
+        "launchable": false
+      },
+      "design": {
+        "items": 0,
+        "semantic_groups": 0,
+        "max_new_blocks": 0,
+        "launchable": false
+      }
+    }
+  },
+  "issues_by_code": {
+    "WARN:source_variant_candidates": 6,
+    "WARN:uk_meaning_collision": 25
+  }
+}

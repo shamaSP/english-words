@@ -1,0 +1,26 @@
+{
+  "name": "@ew/application",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@ew/contracts": "workspace:*",
+    "@ew/db": "workspace:*",
+    "@ew/domain": "workspace:*",
+    "@ew/learn-runtime": "workspace:*"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.5.15",
+    "@types/node": "^22.20.5",
+    "typescript": "~6.0.3",
+    "vitest": "^5.1.0",
+    "@ew/content-tools": "workspace:*"
+  }
+}

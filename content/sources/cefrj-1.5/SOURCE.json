@@ -1,0 +1,13 @@
+{
+  "source_dataset": "cefrj-vocabulary-profile",
+  "source_version": "1.5",
+  "file": "cefrj-vocabulary-profile-1.5.csv",
+  "sha256": "b0dd3c635f1c9a4fdf1490c7e5b7c48e8bbe55b652ad0c9860a95f98e10ae498",
+  "upstream": "https://github.com/openlanguageprofiles/olp-en-cefrj",
+  "upstream_commit": "d4e45b75b38f27b30dfc5c44d8c571aec7e7092f",
+  "rows": 7799,
+  "license": "Research and commercial use without charge, provided the dataset is cited properly. Copyright: Tono Laboratory, Tokyo University of Foreign Studies (TUFS).",
+  "citation": "The CEFR-J Wordlist Version 1.5. Compiled by Yukio Tono, Tokyo University of Foreign Studies. Retrieved from http://www.cefr-j.org/download.html; distributed via Open Language Profiles (olp-en-cefrj).",
+  "spec": "Dictionary Data Spec v1.0 §4.1, §9.1, §20",
+  "retrieved_at": "2026-11-05"
+}

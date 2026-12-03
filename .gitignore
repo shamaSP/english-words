@@ -1,0 +1,14 @@
+node_modules
+dist
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+packages/db/.drift-check/
+apps/student-web/.generated/
+.wrangler/
+**/.wrangler/
+ops/spikes/spike-a/wrangler.edge.gen.jsonc
+content/enrichment/**/*.media-review.html
+__pycache__/

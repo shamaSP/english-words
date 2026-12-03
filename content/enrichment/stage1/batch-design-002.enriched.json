@@ -1,0 +1,5507 @@
+[
+  {
+    "candidate_key": "ew:class-design-001:designer.noun.person",
+    "item_type": "single_word",
+    "english_form": "designer",
+    "pos": "noun",
+    "sense_key": "designer.noun.person",
+    "gloss_uk": "людина, яка створює дизайн",
+    "ukrainian_meaning": "дизайнер",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "дизайнер",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "дизайнерка",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "designer",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:designer|noun",
+      "row_number": 1,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:font.noun.type",
+    "item_type": "single_word",
+    "english_form": "font",
+    "pos": "noun",
+    "sense_key": "font.noun.type",
+    "gloss_uk": "набір літер одного стилю",
+    "ukrainian_meaning": "шрифт",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "шрифт",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "font",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:font|noun",
+      "row_number": 3,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:typography.noun.design",
+    "item_type": "single_word",
+    "english_form": "typography",
+    "pos": "noun",
+    "sense_key": "typography.noun.design",
+    "gloss_uk": "мистецтво оформлення тексту шрифтами",
+    "ukrainian_meaning": "типографіка",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "типографіка",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "типографія",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "typography",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B2",
+    "difficulty_level": 4,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:typography|noun",
+      "row_number": 4,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:layout.noun.design",
+    "item_type": "single_word",
+    "english_form": "layout",
+    "pos": "noun",
+    "sense_key": "layout.noun.design",
+    "gloss_uk": "розташування елементів на сторінці чи екрані",
+    "ukrainian_meaning": "макет",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "макет",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "компонування",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "верстка",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "layout",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:layout|noun",
+      "row_number": 5,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:prototype.noun.design",
+    "item_type": "single_word",
+    "english_form": "prototype",
+    "pos": "noun",
+    "sense_key": "prototype.noun.design",
+    "gloss_uk": "робоча модель продукту для перевірки",
+    "ukrainian_meaning": "прототип",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "прототип",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "prototype",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:prototype|noun",
+      "row_number": 7,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:logo.noun.brand",
+    "item_type": "single_word",
+    "english_form": "logo",
+    "pos": "noun",
+    "sense_key": "logo.noun.brand",
+    "gloss_uk": "знак бренду чи компанії",
+    "ukrainian_meaning": "логотип",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "логотип",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "лого",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "logo",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:logo|noun",
+      "row_number": 8,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:sketch.noun.drawing",
+    "item_type": "single_word",
+    "english_form": "sketch",
+    "pos": "noun",
+    "sense_key": "sketch.noun.drawing",
+    "gloss_uk": "швидкий попередній малюнок",
+    "ukrainian_meaning": "ескіз",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "ескіз",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "начерк",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "скетч",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "sketch",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:sketch|noun",
+      "row_number": 10,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:picture.noun.image",
+    "item_type": "single_word",
+    "english_form": "picture",
+    "pos": "noun",
+    "sense_key": "picture.noun.image",
+    "gloss_uk": "зображення на папері чи екрані",
+    "ukrainian_meaning": "картинка",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "картинка",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "picture",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 1,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:picture|noun",
+      "row_number": 13,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:photo.noun.image",
+    "item_type": "single_word",
+    "english_form": "photo",
+    "pos": "noun",
+    "sense_key": "photo.noun.image",
+    "gloss_uk": "зображення, зроблене фотоапаратом",
+    "ukrainian_meaning": "фото",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "фото",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "фотографія",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "світлина",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "photo",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 1,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:photo|noun",
+      "row_number": 14,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:illustration.noun.picture",
+    "item_type": "single_word",
+    "english_form": "illustration",
+    "pos": "noun",
+    "sense_key": "illustration.noun.picture",
+    "gloss_uk": "малюнок до тексту чи книжки",
+    "ukrainian_meaning": "ілюстрація",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "ілюстрація",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "illustration",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:illustration|noun",
+      "row_number": 15,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:poster.noun.print",
+    "item_type": "single_word",
+    "english_form": "poster",
+    "pos": "noun",
+    "sense_key": "poster.noun.print",
+    "gloss_uk": "великий друкований аркуш з зображенням",
+    "ukrainian_meaning": "плакат",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "плакат",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "постер",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "poster",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:poster|noun",
+      "row_number": 16,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:banner.noun.ad",
+    "item_type": "single_word",
+    "english_form": "banner",
+    "pos": "noun",
+    "sense_key": "banner.noun.ad",
+    "gloss_uk": "рекламне зображення на сайті чи вулиці",
+    "ukrainian_meaning": "банер",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "банер",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "banner",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:banner|noun",
+      "row_number": 17,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:packaging.noun.product",
+    "item_type": "single_word",
+    "english_form": "packaging",
+    "pos": "noun",
+    "sense_key": "packaging.noun.product",
+    "gloss_uk": "оформлення коробки чи обгортки товару",
+    "ukrainian_meaning": "упаковка",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "упаковка",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "пакування",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "packaging",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:packaging|noun",
+      "row_number": 19,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:print.verb.paper",
+    "item_type": "single_word",
+    "english_form": "print",
+    "pos": "verb",
+    "sense_key": "print.verb.paper",
+    "gloss_uk": "переносити зображення на папір",
+    "ukrainian_meaning": "друкувати",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "друкувати",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "надрукувати",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "print",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:print|verb",
+      "row_number": 20,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:printer.noun.device",
+    "item_type": "single_word",
+    "english_form": "printer",
+    "pos": "noun",
+    "sense_key": "printer.noun.device",
+    "gloss_uk": "пристрій для друку",
+    "ukrainian_meaning": "принтер",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "принтер",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "printer",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:printer|noun",
+      "row_number": 21,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:palette.noun.colour",
+    "item_type": "single_word",
+    "english_form": "palette",
+    "pos": "noun",
+    "sense_key": "palette.noun.colour",
+    "gloss_uk": "набір кольорів",
+    "ukrainian_meaning": "палітра",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "палітра",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "palette",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:palette|noun",
+      "row_number": 22,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:shade.noun.colour",
+    "item_type": "single_word",
+    "english_form": "shade",
+    "pos": "noun",
+    "sense_key": "shade.noun.colour",
+    "gloss_uk": "варіант кольору, світліший чи темніший",
+    "ukrainian_meaning": "відтінок",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "відтінок",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "shade",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:shade|noun",
+      "row_number": 24,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:brightness.noun.light",
+    "item_type": "single_word",
+    "english_form": "brightness",
+    "pos": "noun",
+    "sense_key": "brightness.noun.light",
+    "gloss_uk": "наскільки світлим є зображення",
+    "ukrainian_meaning": "яскравість",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "яскравість",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "brightness",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:brightness|noun",
+      "row_number": 25,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:texture.noun.surface",
+    "item_type": "single_word",
+    "english_form": "texture",
+    "pos": "noun",
+    "sense_key": "texture.noun.surface",
+    "gloss_uk": "вигляд і відчуття поверхні",
+    "ukrainian_meaning": "текстура",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "текстура",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "фактура",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "texture",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:texture|noun",
+      "row_number": 26,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:pattern.noun.decoration",
+    "item_type": "single_word",
+    "english_form": "pattern",
+    "pos": "noun",
+    "sense_key": "pattern.noun.decoration",
+    "gloss_uk": "повторюваний малюнок",
+    "ukrainian_meaning": "візерунок",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "візерунок",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "патерн",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "орнамент",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "pattern",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:pattern|noun",
+      "row_number": 27,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:grid.noun.layout",
+    "item_type": "single_word",
+    "english_form": "grid",
+    "pos": "noun",
+    "sense_key": "grid.noun.layout",
+    "gloss_uk": "система ліній для розташування елементів",
+    "ukrainian_meaning": "сітка",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "сітка",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "модульна сітка",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "grid",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:grid|noun",
+      "row_number": 28,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:frame.noun.border",
+    "item_type": "single_word",
+    "english_form": "frame",
+    "pos": "noun",
+    "sense_key": "frame.noun.border",
+    "gloss_uk": "межа навколо зображення",
+    "ukrainian_meaning": "рамка",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "рамка",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "frame",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:frame|noun",
+      "row_number": 29,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:composition.noun.art",
+    "item_type": "single_word",
+    "english_form": "composition",
+    "pos": "noun",
+    "sense_key": "composition.noun.art",
+    "gloss_uk": "розташування частин твору в одне ціле",
+    "ukrainian_meaning": "композиція",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "композиція",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "composition",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:composition|noun",
+      "row_number": 31,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:proportion.noun.size",
+    "item_type": "single_word",
+    "english_form": "proportion",
+    "pos": "noun",
+    "sense_key": "proportion.noun.size",
+    "gloss_uk": "співвідношення розмірів частин",
+    "ukrainian_meaning": "пропорція",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "пропорція",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "proportion",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:proportion|noun",
+      "row_number": 32,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:outline.noun.shape",
+    "item_type": "single_word",
+    "english_form": "outline",
+    "pos": "noun",
+    "sense_key": "outline.noun.shape",
+    "gloss_uk": "лінія по краю форми",
+    "ukrainian_meaning": "контур",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "контур",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "обрис",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "outline",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:outline|noun",
+      "row_number": 33,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:pixel.noun.screen",
+    "item_type": "single_word",
+    "english_form": "pixel",
+    "pos": "noun",
+    "sense_key": "pixel.noun.screen",
+    "gloss_uk": "найменша точка цифрового зображення",
+    "ukrainian_meaning": "піксель",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "піксель",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "pixel",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:pixel|noun",
+      "row_number": 34,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:vector.noun.graphics",
+    "item_type": "single_word",
+    "english_form": "vector",
+    "pos": "noun",
+    "sense_key": "vector.noun.graphics",
+    "gloss_uk": "зображення з ліній і кривих, що масштабується",
+    "ukrainian_meaning": "вектор",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "вектор",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "векторна графіка",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "vector",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B2",
+    "difficulty_level": 4,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:vector|noun",
+      "row_number": 35,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:resolution.noun.image",
+    "item_type": "single_word",
+    "english_form": "resolution",
+    "pos": "noun",
+    "sense_key": "resolution.noun.image",
+    "gloss_uk": "кількість пікселів у зображенні",
+    "ukrainian_meaning": "роздільна здатність",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "роздільна здатність",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "розширення",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "resolution",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B2",
+    "difficulty_level": 4,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:resolution|noun",
+      "row_number": 36,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:template.noun.design",
+    "item_type": "single_word",
+    "english_form": "template",
+    "pos": "noun",
+    "sense_key": "template.noun.design",
+    "gloss_uk": "готова основа для нового дизайну",
+    "ukrainian_meaning": "шаблон",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "шаблон",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "template",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:template|noun",
+      "row_number": 37,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:draft.noun.version",
+    "item_type": "single_word",
+    "english_form": "draft",
+    "pos": "noun",
+    "sense_key": "draft.noun.version",
+    "gloss_uk": "попередній варіант роботи",
+    "ukrainian_meaning": "чернетка",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "чернетка",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "draft",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:draft|noun",
+      "row_number": 38,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:brief.noun.task",
+    "item_type": "single_word",
+    "english_form": "brief",
+    "pos": "noun",
+    "sense_key": "brief.noun.task",
+    "gloss_uk": "короткий опис завдання від клієнта",
+    "ukrainian_meaning": "бриф",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "бриф",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "технічне завдання",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "brief",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B2",
+    "difficulty_level": 4,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:brief|noun",
+      "row_number": 39,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:client.noun.person",
+    "item_type": "single_word",
+    "english_form": "client",
+    "pos": "noun",
+    "sense_key": "client.noun.person",
+    "gloss_uk": "людина чи компанія, що замовляє роботу",
+    "ukrainian_meaning": "клієнт",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "клієнт",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "замовник",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "клієнтка",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "client",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:client|noun",
+      "row_number": 40,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:feedback.noun.opinion",
+    "item_type": "single_word",
+    "english_form": "feedback",
+    "pos": "noun",
+    "sense_key": "feedback.noun.opinion",
+    "gloss_uk": "думка про виконану роботу",
+    "ukrainian_meaning": "відгук",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "відгук",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "зворотний зв'язок",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "фідбек",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "feedback",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:feedback|noun",
+      "row_number": 42,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:portfolio.noun.work",
+    "item_type": "single_word",
+    "english_form": "portfolio",
+    "pos": "noun",
+    "sense_key": "portfolio.noun.work",
+    "gloss_uk": "добірка найкращих робіт дизайнера",
+    "ukrainian_meaning": "портфоліо",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "портфоліо",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "portfolio",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:portfolio|noun",
+      "row_number": 43,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:project.noun.work",
+    "item_type": "single_word",
+    "english_form": "project",
+    "pos": "noun",
+    "sense_key": "project.noun.work",
+    "gloss_uk": "запланована робота з метою",
+    "ukrainian_meaning": "проєкт",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "проєкт",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "проект",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "project",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:project|noun",
+      "row_number": 44,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:presentation.noun.talk",
+    "item_type": "single_word",
+    "english_form": "presentation",
+    "pos": "noun",
+    "sense_key": "presentation.noun.talk",
+    "gloss_uk": "показ і пояснення роботи іншим",
+    "ukrainian_meaning": "презентація",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "презентація",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "presentation",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:presentation|noun",
+      "row_number": 45,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:screen.noun.device",
+    "item_type": "single_word",
+    "english_form": "screen",
+    "pos": "noun",
+    "sense_key": "screen.noun.device",
+    "gloss_uk": "поверхня, на якій видно зображення",
+    "ukrainian_meaning": "екран",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "екран",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "screen",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 1,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:screen|noun",
+      "row_number": 47,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:button.noun.ui",
+    "item_type": "single_word",
+    "english_form": "button",
+    "pos": "noun",
+    "sense_key": "button.noun.ui",
+    "gloss_uk": "елемент, на який натискають",
+    "ukrainian_meaning": "кнопка",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "кнопка",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "button",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 1,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:button|noun",
+      "row_number": 48,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:menu.noun.ui",
+    "item_type": "single_word",
+    "english_form": "menu",
+    "pos": "noun",
+    "sense_key": "menu.noun.ui",
+    "gloss_uk": "список команд чи розділів",
+    "ukrainian_meaning": "меню",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "меню",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "menu",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 1,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:menu|noun",
+      "row_number": 49,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:website.noun.internet",
+    "item_type": "single_word",
+    "english_form": "website",
+    "pos": "noun",
+    "sense_key": "website.noun.internet",
+    "gloss_uk": "сторінки в інтернеті під однією адресою",
+    "ukrainian_meaning": "вебсайт",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "вебсайт",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "сайт",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "веб-сайт",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "website",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:website|noun",
+      "row_number": 50,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:user.noun.person",
+    "item_type": "single_word",
+    "english_form": "user",
+    "pos": "noun",
+    "sense_key": "user.noun.person",
+    "gloss_uk": "людина, що користується продуктом",
+    "ukrainian_meaning": "користувач",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "користувач",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "користувачка",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "user",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:user|noun",
+      "row_number": 51,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:edit.verb.change",
+    "item_type": "single_word",
+    "english_form": "edit",
+    "pos": "verb",
+    "sense_key": "edit.verb.change",
+    "gloss_uk": "змінювати текст чи зображення",
+    "ukrainian_meaning": "редагувати",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "редагувати",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "відредагувати",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "edit",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:edit|verb",
+      "row_number": 52,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:align.verb.layout",
+    "item_type": "single_word",
+    "english_form": "align",
+    "pos": "verb",
+    "sense_key": "align.verb.layout",
+    "gloss_uk": "ставити елементи на одну лінію",
+    "ukrainian_meaning": "вирівнювати",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "вирівнювати",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "вирівняти",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "align",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B2",
+    "difficulty_level": 4,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:align|verb",
+      "row_number": 54,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:trend.noun.fashion",
+    "item_type": "single_word",
+    "english_form": "trend",
+    "pos": "noun",
+    "sense_key": "trend.noun.fashion",
+    "gloss_uk": "те, що зараз модне",
+    "ukrainian_meaning": "тренд",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "тренд",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "тенденція",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "trend",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:trend|noun",
+      "row_number": 55,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:square.noun.shape",
+    "item_type": "single_word",
+    "english_form": "square",
+    "pos": "noun",
+    "sense_key": "square.noun.shape",
+    "gloss_uk": "фігура з чотирма рівними сторонами",
+    "ukrainian_meaning": "квадрат",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "квадрат",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "square",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 1,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:square|noun",
+      "row_number": 58,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:triangle.noun.shape",
+    "item_type": "single_word",
+    "english_form": "triangle",
+    "pos": "noun",
+    "sense_key": "triangle.noun.shape",
+    "gloss_uk": "фігура з трьома кутами",
+    "ukrainian_meaning": "трикутник",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "трикутник",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "triangle",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:triangle|noun",
+      "row_number": 59,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:rectangle.noun.shape",
+    "item_type": "single_word",
+    "english_form": "rectangle",
+    "pos": "noun",
+    "sense_key": "rectangle.noun.shape",
+    "gloss_uk": "фігура з чотирма прямими кутами",
+    "ukrainian_meaning": "прямокутник",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "прямокутник",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "rectangle",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:rectangle|noun",
+      "row_number": 60,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:stripe.noun.pattern",
+    "item_type": "single_word",
+    "english_form": "stripe",
+    "pos": "noun",
+    "sense_key": "stripe.noun.pattern",
+    "gloss_uk": "вузька довга лінія іншого кольору",
+    "ukrainian_meaning": "смужка",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "смужка",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "смуга",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "stripe",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:stripe|noun",
+      "row_number": 64,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:border.noun.edge",
+    "item_type": "single_word",
+    "english_form": "border",
+    "pos": "noun",
+    "sense_key": "border.noun.edge",
+    "gloss_uk": "смуга вздовж краю",
+    "ukrainian_meaning": "облямівка",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "облямівка",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "межа",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "бордюр",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "border",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:border|noun",
+      "row_number": 65,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:arrow.noun.sign",
+    "item_type": "single_word",
+    "english_form": "arrow",
+    "pos": "noun",
+    "sense_key": "arrow.noun.sign",
+    "gloss_uk": "знак, що показує напрямок",
+    "ukrainian_meaning": "стрілка",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "стрілка",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "arrow",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:arrow|noun",
+      "row_number": 67,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:wide.adjective.size",
+    "item_type": "single_word",
+    "english_form": "wide",
+    "pos": "adjective",
+    "sense_key": "wide.adjective.size",
+    "gloss_uk": "великий у ширину",
+    "ukrainian_meaning": "широкий",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "широкий",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "широка",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "широке",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "wide",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 1,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:wide|adjective",
+      "row_number": 70,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:narrow.adjective.size",
+    "item_type": "single_word",
+    "english_form": "narrow",
+    "pos": "adjective",
+    "sense_key": "narrow.adjective.size",
+    "gloss_uk": "малий у ширину",
+    "ukrainian_meaning": "вузький",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "вузький",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "вузька",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "вузьке",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "narrow",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:narrow|adjective",
+      "row_number": 71,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:thick.adjective.size",
+    "item_type": "single_word",
+    "english_form": "thick",
+    "pos": "adjective",
+    "sense_key": "thick.adjective.size",
+    "gloss_uk": "великий у товщину",
+    "ukrainian_meaning": "товстий",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "товстий",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "товста",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "товсте",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "грубий",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "thick",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:thick|adjective",
+      "row_number": 72,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:thin.adjective.size",
+    "item_type": "single_word",
+    "english_form": "thin",
+    "pos": "adjective",
+    "sense_key": "thin.adjective.size",
+    "gloss_uk": "малий у товщину",
+    "ukrainian_meaning": "тонкий",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "тонкий",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "тонка",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "тонке",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "thin",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:thin|adjective",
+      "row_number": 73,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:transparent.adjective.material",
+    "item_type": "single_word",
+    "english_form": "transparent",
+    "pos": "adjective",
+    "sense_key": "transparent.adjective.material",
+    "gloss_uk": "через який видно",
+    "ukrainian_meaning": "прозорий",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "прозорий",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "прозора",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "прозоре",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "transparent",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:transparent|adjective",
+      "row_number": 75,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:bold.adjective.font",
+    "item_type": "single_word",
+    "english_form": "bold",
+    "pos": "adjective",
+    "sense_key": "bold.adjective.font",
+    "gloss_uk": "про шрифт із товстими лініями",
+    "ukrainian_meaning": "жирний",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "жирний",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "напівжирний",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "жирна",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "bold",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:bold|adjective",
+      "row_number": 76,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:italic.adjective.font",
+    "item_type": "single_word",
+    "english_form": "italic",
+    "pos": "adjective",
+    "sense_key": "italic.adjective.font",
+    "gloss_uk": "про похилий шрифт",
+    "ukrainian_meaning": "курсивний",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "курсивний",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "курсив",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "italic",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B2",
+    "difficulty_level": 4,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:italic|adjective",
+      "row_number": 77,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:elegant.adjective.style",
+    "item_type": "single_word",
+    "english_form": "elegant",
+    "pos": "adjective",
+    "sense_key": "elegant.adjective.style",
+    "gloss_uk": "гарний і витончений",
+    "ukrainian_meaning": "елегантний",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "елегантний",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "елегантна",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "витончений",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "elegant",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:elegant|adjective",
+      "row_number": 79,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:symmetrical.adjective.composition",
+    "item_type": "single_word",
+    "english_form": "symmetrical",
+    "pos": "adjective",
+    "sense_key": "symmetrical.adjective.composition",
+    "gloss_uk": "однаковий з обох боків",
+    "ukrainian_meaning": "симетричний",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "симетричний",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "симетрична",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "symmetrical",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B2",
+    "difficulty_level": 4,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:symmetrical|adjective",
+      "row_number": 80,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:visual.adjective.design",
+    "item_type": "single_word",
+    "english_form": "visual",
+    "pos": "adjective",
+    "sense_key": "visual.adjective.design",
+    "gloss_uk": "пов'язаний із зором і зображенням",
+    "ukrainian_meaning": "візуальний",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "візуальний",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "зоровий",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "visual",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:visual|adjective",
+      "row_number": 81,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:vertical.adjective.direction",
+    "item_type": "single_word",
+    "english_form": "vertical",
+    "pos": "adjective",
+    "sense_key": "vertical.adjective.direction",
+    "gloss_uk": "розташований згори донизу",
+    "ukrainian_meaning": "вертикальний",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "вертикальний",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "вертикальна",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "vertical",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:vertical|adjective",
+      "row_number": 84,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:margin.noun.layout",
+    "item_type": "single_word",
+    "english_form": "margin",
+    "pos": "noun",
+    "sense_key": "margin.noun.layout",
+    "gloss_uk": "порожнє місце біля краю сторінки",
+    "ukrainian_meaning": "відступ",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "відступ",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "поле",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "margin",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:margin|noun",
+      "row_number": 85,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:heading.noun.text",
+    "item_type": "single_word",
+    "english_form": "heading",
+    "pos": "noun",
+    "sense_key": "heading.noun.text",
+    "gloss_uk": "назва над текстом",
+    "ukrainian_meaning": "заголовок",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "заголовок",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "heading",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:heading|noun",
+      "row_number": 86,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:caption.noun.text",
+    "item_type": "single_word",
+    "english_form": "caption",
+    "pos": "noun",
+    "sense_key": "caption.noun.text",
+    "gloss_uk": "короткий текст під зображенням",
+    "ukrainian_meaning": "підпис",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "підпис",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "caption",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:caption|noun",
+      "row_number": 87,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:spacing.noun.layout",
+    "item_type": "single_word",
+    "english_form": "spacing",
+    "pos": "noun",
+    "sense_key": "spacing.noun.layout",
+    "gloss_uk": "відстань між елементами чи літерами",
+    "ukrainian_meaning": "інтервал",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "інтервал",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "відстань",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "spacing",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B2",
+    "difficulty_level": 4,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:spacing|noun",
+      "row_number": 88,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:alignment.noun.layout",
+    "item_type": "single_word",
+    "english_form": "alignment",
+    "pos": "noun",
+    "sense_key": "alignment.noun.layout",
+    "gloss_uk": "розташування елементів на одній лінії",
+    "ukrainian_meaning": "вирівнювання",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "вирівнювання",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "alignment",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B2",
+    "difficulty_level": 4,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:alignment|noun",
+      "row_number": 89,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:kerning.noun.font",
+    "item_type": "single_word",
+    "english_form": "kerning",
+    "pos": "noun",
+    "sense_key": "kerning.noun.font",
+    "gloss_uk": "відстань між окремими парами літер",
+    "ukrainian_meaning": "кернінг",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "кернінг",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "kerning",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B2",
+    "difficulty_level": 4,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:kerning|noun",
+      "row_number": 90,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:saturation.noun.colour",
+    "item_type": "single_word",
+    "english_form": "saturation",
+    "pos": "noun",
+    "sense_key": "saturation.noun.colour",
+    "gloss_uk": "наскільки чистий і сильний колір",
+    "ukrainian_meaning": "насиченість",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "насиченість",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "saturation",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B2",
+    "difficulty_level": 4,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:saturation|noun",
+      "row_number": 92,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:opacity.noun.graphics",
+    "item_type": "single_word",
+    "english_form": "opacity",
+    "pos": "noun",
+    "sense_key": "opacity.noun.graphics",
+    "gloss_uk": "наскільки елемент закриває те, що під ним",
+    "ukrainian_meaning": "непрозорість",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "непрозорість",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "opacity",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B2",
+    "difficulty_level": 4,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:opacity|noun",
+      "row_number": 93,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:highlight.noun.light",
+    "item_type": "single_word",
+    "english_form": "highlight",
+    "pos": "noun",
+    "sense_key": "highlight.noun.light",
+    "gloss_uk": "найсвітліша частина зображення",
+    "ukrainian_meaning": "відблиск",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "відблиск",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "світле місце",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "highlight",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:highlight|noun",
+      "row_number": 94,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:scroll.verb.screen",
+    "item_type": "single_word",
+    "english_form": "scroll",
+    "pos": "verb",
+    "sense_key": "scroll.verb.screen",
+    "gloss_uk": "рухати вміст екрана вгору чи вниз",
+    "ukrainian_meaning": "гортати",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "гортати",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "прокручувати",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "scroll",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:scroll|verb",
+      "row_number": 96,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:zoom.verb.image",
+    "item_type": "single_word",
+    "english_form": "zoom",
+    "pos": "verb",
+    "sense_key": "zoom.verb.image",
+    "gloss_uk": "робити зображення більшим чи меншим",
+    "ukrainian_meaning": "масштабувати",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "масштабувати",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "наближати",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "збільшувати",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "zoom",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:zoom|verb",
+      "row_number": 98,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:scale.noun.size",
+    "item_type": "single_word",
+    "english_form": "scale",
+    "pos": "noun",
+    "sense_key": "scale.noun.size",
+    "gloss_uk": "співвідношення розміру зображення до реального",
+    "ukrainian_meaning": "масштаб",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "масштаб",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "scale",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:scale|noun",
+      "row_number": 99,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:cursor.noun.screen",
+    "item_type": "single_word",
+    "english_form": "cursor",
+    "pos": "noun",
+    "sense_key": "cursor.noun.screen",
+    "gloss_uk": "знак, що показує місце на екрані",
+    "ukrainian_meaning": "курсор",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "курсор",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "cursor",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:cursor|noun",
+      "row_number": 100,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:save.verb.file",
+    "item_type": "single_word",
+    "english_form": "save",
+    "pos": "verb",
+    "sense_key": "save.verb.file",
+    "gloss_uk": "записати файл, щоб не втратити",
+    "ukrainian_meaning": "зберігати",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "зберігати",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "зберегти",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "save",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:save|verb",
+      "row_number": 101,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:undo.verb.action",
+    "item_type": "single_word",
+    "english_form": "undo",
+    "pos": "verb",
+    "sense_key": "undo.verb.action",
+    "gloss_uk": "повернути останню дію назад",
+    "ukrainian_meaning": "скасовувати",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "скасовувати",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "скасувати",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "undo",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:undo|verb",
+      "row_number": 102,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:export.verb.file",
+    "item_type": "single_word",
+    "english_form": "export",
+    "pos": "verb",
+    "sense_key": "export.verb.file",
+    "gloss_uk": "зберегти файл в іншому форматі",
+    "ukrainian_meaning": "експортувати",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "експортувати",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "export",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:export|verb",
+      "row_number": 103,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:format.noun.file",
+    "item_type": "single_word",
+    "english_form": "format",
+    "pos": "noun",
+    "sense_key": "format.noun.file",
+    "gloss_uk": "тип і вигляд файлу чи видання",
+    "ukrainian_meaning": "формат",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "формат",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "format",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:format|noun",
+      "row_number": 104,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:folder.noun.computer",
+    "item_type": "single_word",
+    "english_form": "folder",
+    "pos": "noun",
+    "sense_key": "folder.noun.computer",
+    "gloss_uk": "місце для файлів на комп'ютері",
+    "ukrainian_meaning": "папка",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "папка",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "folder",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:folder|noun",
+      "row_number": 105,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:video.noun.media",
+    "item_type": "single_word",
+    "english_form": "video",
+    "pos": "noun",
+    "sense_key": "video.noun.media",
+    "gloss_uk": "рухоме зображення зі звуком",
+    "ukrainian_meaning": "відео",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "відео",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "відеоролик",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "video",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 1,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:video|noun",
+      "row_number": 106,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:animation.noun.media",
+    "item_type": "single_word",
+    "english_form": "animation",
+    "pos": "noun",
+    "sense_key": "animation.noun.media",
+    "gloss_uk": "рухомі зображення",
+    "ukrainian_meaning": "анімація",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "анімація",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "animation",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:animation|noun",
+      "row_number": 107,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:navigation.noun.ui",
+    "item_type": "single_word",
+    "english_form": "navigation",
+    "pos": "noun",
+    "sense_key": "navigation.noun.ui",
+    "gloss_uk": "спосіб пересування сайтом чи застосунком",
+    "ukrainian_meaning": "навігація",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "навігація",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "navigation",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:navigation|noun",
+      "row_number": 108,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:wireframe.noun.ui",
+    "item_type": "single_word",
+    "english_form": "wireframe",
+    "pos": "noun",
+    "sense_key": "wireframe.noun.ui",
+    "gloss_uk": "схема сторінки без кольорів і картинок",
+    "ukrainian_meaning": "вайрфрейм",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "вайрфрейм",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "каркас",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "wireframe",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B2",
+    "difficulty_level": 4,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:wireframe|noun",
+      "row_number": 109,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:usability.noun.ui",
+    "item_type": "single_word",
+    "english_form": "usability",
+    "pos": "noun",
+    "sense_key": "usability.noun.ui",
+    "gloss_uk": "наскільки продукт зручний людям",
+    "ukrainian_meaning": "зручність використання",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "зручність використання",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "юзабіліті",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "usability",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B2",
+    "difficulty_level": 4,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:usability|noun",
+      "row_number": 110,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:responsive.adjective.web",
+    "item_type": "single_word",
+    "english_form": "responsive",
+    "pos": "adjective",
+    "sense_key": "responsive.adjective.web",
+    "gloss_uk": "який підлаштовується під розмір екрана",
+    "ukrainian_meaning": "адаптивний",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "адаптивний",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "адаптивна",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "responsive",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B2",
+    "difficulty_level": 4,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:responsive|adjective",
+      "row_number": 111,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:contract.noun.business",
+    "item_type": "single_word",
+    "english_form": "contract",
+    "pos": "noun",
+    "sense_key": "contract.noun.business",
+    "gloss_uk": "письмова угода між сторонами",
+    "ukrainian_meaning": "договір",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "договір",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "контракт",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "contract",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:contract|noun",
+      "row_number": 113,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:invoice.noun.business",
+    "item_type": "single_word",
+    "english_form": "invoice",
+    "pos": "noun",
+    "sense_key": "invoice.noun.business",
+    "gloss_uk": "документ про оплату роботи",
+    "ukrainian_meaning": "рахунок",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "рахунок",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "інвойс",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "рахунок-фактура",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "invoice",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B2",
+    "difficulty_level": 4,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:invoice|noun",
+      "row_number": 114,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:team.noun.work",
+    "item_type": "single_word",
+    "english_form": "team",
+    "pos": "noun",
+    "sense_key": "team.noun.work",
+    "gloss_uk": "група людей, що працюють разом",
+    "ukrainian_meaning": "команда",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "команда",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "team",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 1,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:team|noun",
+      "row_number": 116,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:colleague.noun.work",
+    "item_type": "single_word",
+    "english_form": "colleague",
+    "pos": "noun",
+    "sense_key": "colleague.noun.work",
+    "gloss_uk": "людина, з якою працюєш",
+    "ukrainian_meaning": "колега",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "колега",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "colleague",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:colleague|noun",
+      "row_number": 117,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:revision.noun.work",
+    "item_type": "single_word",
+    "english_form": "revision",
+    "pos": "noun",
+    "sense_key": "revision.noun.work",
+    "gloss_uk": "зміна роботи після відгуку",
+    "ukrainian_meaning": "правка",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "правка",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "доопрацювання",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "виправлення",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "revision",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:revision|noun",
+      "row_number": 118,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:version.noun.work",
+    "item_type": "single_word",
+    "english_form": "version",
+    "pos": "noun",
+    "sense_key": "version.noun.work",
+    "gloss_uk": "один із варіантів роботи",
+    "ukrainian_meaning": "версія",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "версія",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "варіант",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "version",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:version|noun",
+      "row_number": 120,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:option.noun.choice",
+    "item_type": "single_word",
+    "english_form": "option",
+    "pos": "noun",
+    "sense_key": "option.noun.choice",
+    "gloss_uk": "один із можливих виборів",
+    "ukrainian_meaning": "опція",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "опція",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "можливість",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "option",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:option|noun",
+      "row_number": 121,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:branding.noun.marketing",
+    "item_type": "single_word",
+    "english_form": "branding",
+    "pos": "noun",
+    "sense_key": "branding.noun.marketing",
+    "gloss_uk": "створення образу бренду",
+    "ukrainian_meaning": "брендинг",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "брендинг",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "branding",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B2",
+    "difficulty_level": 4,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:branding|noun",
+      "row_number": 122,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:marketing.noun.business",
+    "item_type": "single_word",
+    "english_form": "marketing",
+    "pos": "noun",
+    "sense_key": "marketing.noun.business",
+    "gloss_uk": "просування товарів і послуг",
+    "ukrainian_meaning": "маркетинг",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "маркетинг",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "marketing",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:marketing|noun",
+      "row_number": 125,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:customer.noun.shop",
+    "item_type": "single_word",
+    "english_form": "customer",
+    "pos": "noun",
+    "sense_key": "customer.noun.shop",
+    "gloss_uk": "людина, що купує товар",
+    "ukrainian_meaning": "покупець",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "покупець",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "споживач",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "покупниця",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "customer",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:customer|noun",
+      "row_number": 126,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:marker.noun.pen",
+    "item_type": "single_word",
+    "english_form": "marker",
+    "pos": "noun",
+    "sense_key": "marker.noun.pen",
+    "gloss_uk": "товстий фломастер",
+    "ukrainian_meaning": "маркер",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "маркер",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "marker",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:marker|noun",
+      "row_number": 129,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:keyboard.noun.computer",
+    "item_type": "single_word",
+    "english_form": "keyboard",
+    "pos": "noun",
+    "sense_key": "keyboard.noun.computer",
+    "gloss_uk": "панель з клавішами",
+    "ukrainian_meaning": "клавіатура",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "клавіатура",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "keyboard",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:keyboard|noun",
+      "row_number": 130,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:monitor.noun.computer",
+    "item_type": "single_word",
+    "english_form": "monitor",
+    "pos": "noun",
+    "sense_key": "monitor.noun.computer",
+    "gloss_uk": "екран комп'ютера",
+    "ukrainian_meaning": "монітор",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "монітор",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "monitor",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:monitor|noun",
+      "row_number": 131,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:glue.noun.material",
+    "item_type": "single_word",
+    "english_form": "glue",
+    "pos": "noun",
+    "sense_key": "glue.noun.material",
+    "gloss_uk": "речовина, що склеює",
+    "ukrainian_meaning": "клей",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "клей",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "glue",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:glue|noun",
+      "row_number": 133,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:printing.noun.process",
+    "item_type": "single_word",
+    "english_form": "printing",
+    "pos": "noun",
+    "sense_key": "printing.noun.process",
+    "gloss_uk": "виготовлення копій на папері",
+    "ukrainian_meaning": "друк",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "друк",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "printing",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:printing|noun",
+      "row_number": 135,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:label.noun.product",
+    "item_type": "single_word",
+    "english_form": "label",
+    "pos": "noun",
+    "sense_key": "label.noun.product",
+    "gloss_uk": "напис на товарі чи упаковці",
+    "ukrainian_meaning": "етикетка",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "етикетка",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "ярлик",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "наліпка на товарі",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "label",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:label|noun",
+      "row_number": 136,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:sticker.noun.print",
+    "item_type": "single_word",
+    "english_form": "sticker",
+    "pos": "noun",
+    "sense_key": "sticker.noun.print",
+    "gloss_uk": "картинка, що приклеюється",
+    "ukrainian_meaning": "наліпка",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "наліпка",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "стікер",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "sticker",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:sticker|noun",
+      "row_number": 137,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:flyer.noun.print",
+    "item_type": "single_word",
+    "english_form": "flyer",
+    "pos": "noun",
+    "sense_key": "flyer.noun.print",
+    "gloss_uk": "невеликий рекламний аркуш",
+    "ukrainian_meaning": "флаєр",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "флаєр",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "листівка",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "flyer",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:flyer|noun",
+      "row_number": 138,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:business_card.noun.print",
+    "item_type": "single_word",
+    "english_form": "business card",
+    "pos": "noun",
+    "sense_key": "business_card.noun.print",
+    "gloss_uk": "картка з контактами людини",
+    "ukrainian_meaning": "візитівка",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "візитівка",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "візитна картка",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "business card",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:business card|noun",
+      "row_number": 139,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:artist.noun.person",
+    "item_type": "single_word",
+    "english_form": "artist",
+    "pos": "noun",
+    "sense_key": "artist.noun.person",
+    "gloss_uk": "людина, що створює мистецтво",
+    "ukrainian_meaning": "художник",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "художник",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "митець",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "художниця",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "artist",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:artist|noun",
+      "row_number": 140,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:painting.noun.art",
+    "item_type": "single_word",
+    "english_form": "painting",
+    "pos": "noun",
+    "sense_key": "painting.noun.art",
+    "gloss_uk": "зображення, намальоване фарбами",
+    "ukrainian_meaning": "картина",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "картина",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "живопис",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "painting",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:painting|noun",
+      "row_number": 141,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:sculpture.noun.art",
+    "item_type": "single_word",
+    "english_form": "sculpture",
+    "pos": "noun",
+    "sense_key": "sculpture.noun.art",
+    "gloss_uk": "тривимірний витвір мистецтва",
+    "ukrainian_meaning": "скульптура",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "скульптура",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "sculpture",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:sculpture|noun",
+      "row_number": 142,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:craft.noun.art",
+    "item_type": "single_word",
+    "english_form": "craft",
+    "pos": "noun",
+    "sense_key": "craft.noun.art",
+    "gloss_uk": "ручна майстерність",
+    "ukrainian_meaning": "ремесло",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "ремесло",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "craft",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:craft|noun",
+      "row_number": 143,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:ugly.adjective.look",
+    "item_type": "single_word",
+    "english_form": "ugly",
+    "pos": "adjective",
+    "sense_key": "ugly.adjective.look",
+    "gloss_uk": "неприємний на вигляд",
+    "ukrainian_meaning": "потворний",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "потворний",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "негарний",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "ugly",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:ugly|adjective",
+      "row_number": 145,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:mood_board.noun.design",
+    "item_type": "single_word",
+    "english_form": "mood board",
+    "pos": "noun",
+    "sense_key": "mood_board.noun.design",
+    "gloss_uk": "колаж зображень для ідеї проєкту",
+    "ukrainian_meaning": "мудборд",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "мудборд",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "дошка настрою",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "mood board",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B2",
+    "difficulty_level": 4,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:mood board|noun",
+      "row_number": 146,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:class-design-001:reference.noun.design",
+    "item_type": "single_word",
+    "english_form": "reference",
+    "pos": "noun",
+    "sense_key": "reference.noun.design",
+    "gloss_uk": "приклад, на який орієнтуються",
+    "ukrainian_meaning": "референс",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "референс",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "зразок для натхнення",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "reference",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "B2",
+    "difficulty_level": 4,
+    "frequency_rank": null,
+    "categories": [
+      "design"
+    ],
+    "semantic_group": "design-terms",
+    "image_mode": "none",
+    "pictogram_queries": [],
+    "source_trace": {
+      "source_dataset": "class-d21-designers",
+      "source_version": "1",
+      "source_record_key": "class-d21-designers@1:reference|noun",
+      "row_number": 147,
+      "batch_id": "class-design-002",
+      "enrichment_run_id": "agent-2026-11-26-design",
+      "enrichment_model": "claude-opus-5-5",
+      "prompt_version": "design-terms-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  }
+]

@@ -1,0 +1,246 @@
+/*
+ * DS-08 (D-38): поява штриха (F1) і «дихання» ліній (F8). Варіанти ліній рахує Pen-рендерер (react/pen.tsx);
+ * тут лише показ: кожен елемент має власний цикл (--pen-cycle) і один із трьох нерівних патернів,
+ * тож елементи не перемикаються в один такт. Текст не «дихає» ніколи.
+ */
+/*
+ * Власник 25.11.2026: «забери анімацію появи» — поява штриха (F1: вимальовування й проявлення) вимкнена на всіх
+ * екранах; елементи одразу намальовані. «Дихання» ліній (F8) лишається. Класи й keyframes збережено, щоб повернути
+ * появу однією правкою тут.
+ */
+.pen-draw {
+  animation: none;
+}
+.pen-in {
+  animation: none;
+}
+@keyframes pen-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes pen-draw {
+  0% {
+    stroke-dashoffset: 1.001;
+    opacity: 0;
+  }
+  1% {
+    opacity: 1;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+}
+.pen-v1,
+.pen-v2 {
+  visibility: hidden;
+}
+.pen-v {
+  animation-duration: var(--pen-cycle, 900ms);
+  animation-delay: var(--pen-boil-delay, 0ms);
+  animation-iteration-count: infinite;
+  animation-timing-function: step-end;
+}
+.pen-p0.pen-v0 {
+  animation-name: pen-b0-a;
+}
+.pen-p0.pen-v1 {
+  animation-name: pen-b1-a;
+}
+.pen-p0.pen-v2 {
+  animation-name: pen-b2-a;
+}
+.pen-p1.pen-v0 {
+  animation-name: pen-b0-b;
+}
+.pen-p1.pen-v1 {
+  animation-name: pen-b1-b;
+}
+.pen-p1.pen-v2 {
+  animation-name: pen-b2-b;
+}
+.pen-p2.pen-v0 {
+  animation-name: pen-b0-c;
+}
+.pen-p2.pen-v1 {
+  animation-name: pen-b1-c;
+}
+.pen-p2.pen-v2 {
+  animation-name: pen-b2-c;
+}
+@keyframes pen-b0-a {
+  0% {
+    visibility: visible;
+  }
+  35% {
+    visibility: hidden;
+  }
+}
+@keyframes pen-b1-a {
+  0% {
+    visibility: hidden;
+  }
+  35% {
+    visibility: visible;
+  }
+  70% {
+    visibility: hidden;
+  }
+}
+@keyframes pen-b2-a {
+  0% {
+    visibility: hidden;
+  }
+  70% {
+    visibility: visible;
+  }
+}
+@keyframes pen-b0-b {
+  0% {
+    visibility: visible;
+  }
+  25% {
+    visibility: hidden;
+  }
+}
+@keyframes pen-b1-b {
+  0% {
+    visibility: hidden;
+  }
+  25% {
+    visibility: visible;
+  }
+  60% {
+    visibility: hidden;
+  }
+}
+@keyframes pen-b2-b {
+  0% {
+    visibility: hidden;
+  }
+  60% {
+    visibility: visible;
+  }
+}
+@keyframes pen-b0-c {
+  0% {
+    visibility: visible;
+  }
+  45% {
+    visibility: hidden;
+  }
+}
+@keyframes pen-b1-c {
+  0% {
+    visibility: hidden;
+  }
+  45% {
+    visibility: visible;
+  }
+  72% {
+    visibility: hidden;
+  }
+}
+@keyframes pen-b2-c {
+  0% {
+    visibility: hidden;
+  }
+  72% {
+    visibility: visible;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pen-in {
+    animation: none !important;
+  }
+  .pen-draw {
+    animation: none !important;
+    stroke-dasharray: none;
+  }
+  .pen-v {
+    animation: none !important;
+  }
+  .pen-v0 {
+    visibility: visible;
+  }
+}
+
+/* DS-08 (D-38): ефекти «джусу» (react/fx.tsx). Тривалості задає компонент inline. */
+.fx-draw {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation-name: fx-draw;
+  animation-timing-function: cubic-bezier(0.4, 0, 0.3, 1);
+  animation-fill-mode: forwards;
+}
+@keyframes fx-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+.fx-fly {
+  animation: fx-fly 850ms ease-out forwards;
+}
+@keyframes fx-fly {
+  from {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-24px);
+    opacity: 0;
+  }
+}
+/* FxFly з `age`: зсув рахує гра (пауза зупиняє); з reduced motion — лише згасання. */
+.fx-fly-js {
+  transform: translateY(var(--fx-fly-y, 0));
+}
+.fx-frag {
+  animation: fx-frag 450ms cubic-bezier(0.2, 0.7, 0.3, 1) forwards;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+@keyframes fx-frag {
+  to {
+    transform: translate(var(--fx-dx), var(--fx-dy)) rotate(var(--fx-rot));
+    opacity: 0;
+  }
+}
+.fx-pop {
+  animation: fx-pop 240ms cubic-bezier(0.3, 1.6, 0.5, 1);
+}
+@keyframes fx-pop {
+  50% {
+    transform: scale(1.06);
+  }
+}
+.fx-spark {
+  animation: fx-spark 300ms steps(2, jump-none) infinite;
+}
+@keyframes fx-spark {
+  50% {
+    opacity: 0.35;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fx-draw {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+  .fx-fly,
+  .fx-pop,
+  .fx-spark {
+    animation: none;
+  }
+  .fx-motion,
+  .fx-frag {
+    display: none;
+  }
+  .fx-fly-js {
+    transform: none;
+  }
+}

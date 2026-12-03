@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Вивчення слів — немає зв'язку</title>
+    <!--
+      ADR-0016 (D-55): сторінка, яку Android-застосунок показує, коли сайт не відкрився
+      (server.errorPath). Плагінів Capacitor тут немає; лише статичний HTML.
+      Стиль — DS v1.4: білий папір у блакитну клітинку 24 LU, чорнило #1733C6 (D-19), без emoji й градієнтів (D-48).
+    -->
+    <style>
+      :root {
+        --ink: #1733c6;
+        --ink-soft: #5e78c4;
+        --grid: rgba(23, 51, 198, 0.08);
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        min-height: 100%;
+      }
+      body {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+        color: var(--ink);
+        font-family:
+          Inter,
+          system-ui,
+          -apple-system,
+          'Segoe UI',
+          Roboto,
+          sans-serif;
+        background-color: #fff;
+        background-image:
+          linear-gradient(var(--grid) 1px, transparent 1px),
+          linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+        background-size: 24px 24px;
+      }
+      main {
+        max-width: 336px;
+        text-align: center;
+      }
+      h1 {
+        font-size: 24px;
+        line-height: 32px;
+        font-weight: 600;
+        margin: 0 0 16px;
+      }
+      p {
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0 0 24px;
+        color: var(--ink-soft);
+      }
+      button {
+        font: inherit;
+        font-size: 18px;
+        font-weight: 600;
+        color: var(--ink);
+        background: #fff;
+        border: 1.5px solid var(--ink);
+        border-radius: 14px;
+        padding: 12px 32px;
+        min-height: 48px;
+        cursor: pointer;
+      }
+      button:focus-visible {
+        outline: 2px solid var(--ink);
+        outline-offset: 3px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Немає зв'язку з інтернетом</h1>
+      <p>Перевір Wi-Fi або мобільний інтернет і спробуй ще раз.</p>
+      <button type="button" id="retry">Спробувати ще</button>
+    </main>
+    <script>
+      document.getElementById('retry').addEventListener('click', function () {
+        window.location.href = 'https://english-words.sshamap.workers.dev/';
+      });
+    </script>
+  </body>
+</html>

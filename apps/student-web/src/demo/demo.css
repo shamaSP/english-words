@@ -1,0 +1,26 @@
+/* /demo — смуга «прототип» над застосунком. */
+.demo-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-4);
+  border-bottom: 1px dashed currentColor;
+  opacity: 0.85;
+}
+.demo-bar__actions {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+.demo-bar__actions a {
+  color: inherit;
+}
+
+/* Під час гри тестова смужка ховається: гра забирає весь екран, як у продукті (на телефоні інакше низ сцени
+   опиняється за краєм екрана). Після виходу з гри смужка повертається. */
+.ob-root:has(.st-livegame) .demo-bar {
+  display: none;
+}

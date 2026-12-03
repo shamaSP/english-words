@@ -1,0 +1,322 @@
+{
+  "schedulerVersion": "fsrs_6+ts-fsrs@5.4.2",
+  "parameterSetVersion": "fsrs6_default_2026_09",
+  "T0": 1793782800000,
+  "NEXT_DAY": 1793829600000,
+  "scenarios": {
+    "steady good": [
+      {
+        "fsrs": {
+          "due": 1793783400000,
+          "stability": 2.3065,
+          "difficulty": 2.11810397,
+          "scheduledDays": 0,
+          "learningSteps": 1,
+          "reps": 1,
+          "lapses": 0,
+          "state": "learning",
+          "lastReview": 1793782800000
+        },
+        "dueAt": 1793829600000,
+        "lastReviewAt": 1793782800000,
+        "schedulerVersion": "fsrs_6+ts-fsrs@5.4.2",
+        "parameterSetVersion": "fsrs6_default_2026_09"
+      },
+      {
+        "fsrs": {
+          "due": 1794474000000,
+          "stability": 7.31530068,
+          "difficulty": 2.11121424,
+          "scheduledDays": 7,
+          "learningSteps": 0,
+          "reps": 2,
+          "lapses": 0,
+          "state": "review",
+          "lastReview": 1793869200000
+        },
+        "dueAt": 1794474000000,
+        "lastReviewAt": 1793869200000,
+        "schedulerVersion": "fsrs_6+ts-fsrs@5.4.2",
+        "parameterSetVersion": "fsrs6_default_2026_09"
+      },
+      {
+        "fsrs": {
+          "due": 1795856400000,
+          "stability": 19.83347414,
+          "difficulty": 2.1043314,
+          "scheduledDays": 20,
+          "learningSteps": 0,
+          "reps": 3,
+          "lapses": 0,
+          "state": "review",
+          "lastReview": 1794128400000
+        },
+        "dueAt": 1795856400000,
+        "lastReviewAt": 1794128400000,
+        "schedulerVersion": "fsrs_6+ts-fsrs@5.4.2",
+        "parameterSetVersion": "fsrs6_default_2026_09"
+      },
+      {
+        "fsrs": {
+          "due": 1800003600000,
+          "stability": 56.72971867,
+          "difficulty": 2.09745544,
+          "scheduledDays": 57,
+          "learningSteps": 0,
+          "reps": 4,
+          "lapses": 0,
+          "state": "review",
+          "lastReview": 1795078800000
+        },
+        "dueAt": 1800003600000,
+        "lastReviewAt": 1795078800000,
+        "schedulerVersion": "fsrs_6+ts-fsrs@5.4.2",
+        "parameterSetVersion": "fsrs6_default_2026_09"
+      },
+      {
+        "fsrs": {
+          "due": 1814000400000,
+          "stability": 173.88042077,
+          "difficulty": 2.09058635,
+          "scheduledDays": 174,
+          "learningSteps": 0,
+          "reps": 5,
+          "lapses": 0,
+          "state": "review",
+          "lastReview": 1798966800000
+        },
+        "dueAt": 1814000400000,
+        "lastReviewAt": 1798966800000,
+        "schedulerVersion": "fsrs_6+ts-fsrs@5.4.2",
+        "parameterSetVersion": "fsrs6_default_2026_09"
+      }
+    ],
+    "lapse and recover": [
+      {
+        "fsrs": {
+          "due": 1793783400000,
+          "stability": 2.3065,
+          "difficulty": 2.11810397,
+          "scheduledDays": 0,
+          "learningSteps": 1,
+          "reps": 1,
+          "lapses": 0,
+          "state": "learning",
+          "lastReview": 1793782800000
+        },
+        "dueAt": 1793829600000,
+        "lastReviewAt": 1793782800000,
+        "schedulerVersion": "fsrs_6+ts-fsrs@5.4.2",
+        "parameterSetVersion": "fsrs6_default_2026_09"
+      },
+      {
+        "fsrs": {
+          "due": 1794474000000,
+          "stability": 7.31530068,
+          "difficulty": 2.11121424,
+          "scheduledDays": 7,
+          "learningSteps": 0,
+          "reps": 2,
+          "lapses": 0,
+          "state": "review",
+          "lastReview": 1793869200000
+        },
+        "dueAt": 1794474000000,
+        "lastReviewAt": 1793869200000,
+        "schedulerVersion": "fsrs_6+ts-fsrs@5.4.2",
+        "parameterSetVersion": "fsrs6_default_2026_09"
+      },
+      {
+        "fsrs": {
+          "due": 1794215400000,
+          "stability": 1.17342936,
+          "difficulty": 7.39223814,
+          "scheduledDays": 0,
+          "learningSteps": 0,
+          "reps": 3,
+          "lapses": 1,
+          "state": "relearning",
+          "lastReview": 1794214800000
+        },
+        "dueAt": 1794215400000,
+        "lastReviewAt": 1794214800000,
+        "schedulerVersion": "fsrs_6+ts-fsrs@5.4.2",
+        "parameterSetVersion": "fsrs6_default_2026_09"
+      },
+      {
+        "fsrs": {
+          "due": 1794301800000,
+          "stability": 1.22003935,
+          "difficulty": 7.38007427,
+          "scheduledDays": 1,
+          "learningSteps": 0,
+          "reps": 4,
+          "lapses": 1,
+          "state": "review",
+          "lastReview": 1794215400000
+        },
+        "dueAt": 1794301800000,
+        "lastReviewAt": 1794215400000,
+        "schedulerVersion": "fsrs_6+ts-fsrs@5.4.2",
+        "parameterSetVersion": "fsrs6_default_2026_09"
+      },
+      {
+        "fsrs": {
+          "due": 1794733200000,
+          "stability": 4.4300377,
+          "difficulty": 7.36792257,
+          "scheduledDays": 4,
+          "learningSteps": 0,
+          "reps": 5,
+          "lapses": 1,
+          "state": "review",
+          "lastReview": 1794387600000
+        },
+        "dueAt": 1794733200000,
+        "lastReviewAt": 1794387600000,
+        "schedulerVersion": "fsrs_6+ts-fsrs@5.4.2",
+        "parameterSetVersion": "fsrs6_default_2026_09"
+      }
+    ],
+    "hard then good": [
+      {
+        "fsrs": {
+          "due": 1793783400000,
+          "stability": 2.3065,
+          "difficulty": 2.11810397,
+          "scheduledDays": 0,
+          "learningSteps": 1,
+          "reps": 1,
+          "lapses": 0,
+          "state": "learning",
+          "lastReview": 1793782800000
+        },
+        "dueAt": 1793829600000,
+        "lastReviewAt": 1793782800000,
+        "schedulerVersion": "fsrs_6+ts-fsrs@5.4.2",
+        "parameterSetVersion": "fsrs6_default_2026_09"
+      },
+      {
+        "fsrs": {
+          "due": 1793869560000,
+          "stability": 5.31879273,
+          "difficulty": 4.75285849,
+          "scheduledDays": 0,
+          "learningSteps": 1,
+          "reps": 2,
+          "lapses": 0,
+          "state": "learning",
+          "lastReview": 1793869200000
+        },
+        "dueAt": 1793869560000,
+        "lastReviewAt": 1793869200000,
+        "schedulerVersion": "fsrs_6+ts-fsrs@5.4.2",
+        "parameterSetVersion": "fsrs6_default_2026_09"
+      },
+      {
+        "fsrs": {
+          "due": 1794042360000,
+          "stability": 9.08772503,
+          "difficulty": 6.50193132,
+          "scheduledDays": 0,
+          "learningSteps": 1,
+          "reps": 3,
+          "lapses": 0,
+          "state": "learning",
+          "lastReview": 1794042000000
+        },
+        "dueAt": 1794042360000,
+        "lastReviewAt": 1794042000000,
+        "schedulerVersion": "fsrs_6+ts-fsrs@5.4.2",
+        "parameterSetVersion": "fsrs6_default_2026_09"
+      },
+      {
+        "fsrs": {
+          "due": 1796115600000,
+          "stability": 18.76052945,
+          "difficulty": 6.49065776,
+          "scheduledDays": 19,
+          "learningSteps": 0,
+          "reps": 4,
+          "lapses": 0,
+          "state": "review",
+          "lastReview": 1794474000000
+        },
+        "dueAt": 1796115600000,
+        "lastReviewAt": 1794474000000,
+        "schedulerVersion": "fsrs_6+ts-fsrs@5.4.2",
+        "parameterSetVersion": "fsrs6_default_2026_09"
+      }
+    ],
+    "same-day retries": [
+      {
+        "fsrs": {
+          "due": 1793783400000,
+          "stability": 2.3065,
+          "difficulty": 2.11810397,
+          "scheduledDays": 0,
+          "learningSteps": 1,
+          "reps": 1,
+          "lapses": 0,
+          "state": "learning",
+          "lastReview": 1793782800000
+        },
+        "dueAt": 1793829600000,
+        "lastReviewAt": 1793782800000,
+        "schedulerVersion": "fsrs_6+ts-fsrs@5.4.2",
+        "parameterSetVersion": "fsrs6_default_2026_09"
+      },
+      {
+        "fsrs": {
+          "due": 1793869260000,
+          "stability": 0.57129918,
+          "difficulty": 7.39450274,
+          "scheduledDays": 0,
+          "learningSteps": 0,
+          "reps": 2,
+          "lapses": 0,
+          "state": "learning",
+          "lastReview": 1793869200000
+        },
+        "dueAt": 1793869260000,
+        "lastReviewAt": 1793869200000,
+        "schedulerVersion": "fsrs_6+ts-fsrs@5.4.2",
+        "parameterSetVersion": "fsrs6_default_2026_09"
+      },
+      {
+        "fsrs": {
+          "due": 1793869320000,
+          "stability": 0.21044549,
+          "difficulty": 9.12881914,
+          "scheduledDays": 0,
+          "learningSteps": 0,
+          "reps": 3,
+          "lapses": 0,
+          "state": "learning",
+          "lastReview": 1793869260000
+        },
+        "dueAt": 1793869320000,
+        "lastReviewAt": 1793869260000,
+        "schedulerVersion": "fsrs_6+ts-fsrs@5.4.2",
+        "parameterSetVersion": "fsrs6_default_2026_09"
+      },
+      {
+        "fsrs": {
+          "due": 1793870460000,
+          "stability": 0.24499893,
+          "difficulty": 9.11491869,
+          "scheduledDays": 0,
+          "learningSteps": 1,
+          "reps": 4,
+          "lapses": 0,
+          "state": "learning",
+          "lastReview": 1793869860000
+        },
+        "dueAt": 1793870460000,
+        "lastReviewAt": 1793869860000,
+        "schedulerVersion": "fsrs_6+ts-fsrs@5.4.2",
+        "parameterSetVersion": "fsrs6_default_2026_09"
+      }
+    ]
+  }
+}

@@ -1,0 +1,3113 @@
+[
+  {
+    "candidate_key": "ew:stage1-batch-002:rat.noun.animal",
+    "item_type": "single_word",
+    "english_form": "rat",
+    "pos": "noun",
+    "sense_key": "rat.noun.animal",
+    "gloss_uk": "маленький гризун з довгим хвостом",
+    "ukrainian_meaning": "щур",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "щур",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "пацюк",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "rat",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "animals"
+    ],
+    "semantic_group": "small-creatures",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "rat"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:rat|noun",
+      "row_number": 5484,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:dinosaur.noun.animal",
+    "item_type": "single_word",
+    "english_form": "dinosaur",
+    "pos": "noun",
+    "sense_key": "dinosaur.noun.animal",
+    "gloss_uk": "величезна доісторична тварина",
+    "ukrainian_meaning": "динозавр",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "динозавр",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "dinosaur",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "animals"
+    ],
+    "semantic_group": "prehistoric",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "dinosaur"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:dinosaur|noun",
+      "row_number": 1886,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:robin.noun.animal",
+    "item_type": "single_word",
+    "english_form": "robin",
+    "pos": "noun",
+    "sense_key": "robin.noun.animal",
+    "gloss_uk": "маленька пташка з червоними грудками",
+    "ukrainian_meaning": "малинівка",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "малинівка",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "robin",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 4,
+    "frequency_rank": null,
+    "categories": [
+      "animals"
+    ],
+    "semantic_group": "birds",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "robin"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:robin|noun",
+      "row_number": 5805,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:butter.noun.food",
+    "item_type": "single_word",
+    "english_form": "butter",
+    "pos": "noun",
+    "sense_key": "butter.noun.food",
+    "gloss_uk": "жовтий жир із молока для хліба",
+    "ukrainian_meaning": "масло",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "масло",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "вершкове масло",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "butter",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "food"
+    ],
+    "semantic_group": "dairy",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "butter"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:butter|noun",
+      "row_number": 924,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:bean.noun.food",
+    "item_type": "single_word",
+    "english_form": "bean",
+    "pos": "noun",
+    "sense_key": "bean.noun.food",
+    "gloss_uk": "овочева насінина в стручку",
+    "ukrainian_meaning": "квасоля",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "квасоля",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "боби",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "bean",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "food"
+    ],
+    "semantic_group": "vegetables",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "bean"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:bean|noun",
+      "row_number": 590,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:corn.noun.food",
+    "item_type": "single_word",
+    "english_form": "corn",
+    "pos": "noun",
+    "sense_key": "corn.noun.food",
+    "gloss_uk": "жовті зерна на качані",
+    "ukrainian_meaning": "кукурудза",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "кукурудза",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "corn",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "food"
+    ],
+    "semantic_group": "vegetables",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "corn"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:corn|noun",
+      "row_number": 1489,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:garlic.noun.food",
+    "item_type": "single_word",
+    "english_form": "garlic",
+    "pos": "noun",
+    "sense_key": "garlic.noun.food",
+    "gloss_uk": "гострий овоч із зубчиками",
+    "ukrainian_meaning": "часник",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "часник",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "garlic",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "food"
+    ],
+    "semantic_group": "vegetables",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "garlic"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:garlic|noun",
+      "row_number": 2866,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:onion.noun.food",
+    "item_type": "single_word",
+    "english_form": "onion",
+    "pos": "noun",
+    "sense_key": "onion.noun.food",
+    "gloss_uk": "круглий овоч, від якого сльозяться очі",
+    "ukrainian_meaning": "цибуля",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "цибуля",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "onion",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "food"
+    ],
+    "semantic_group": "vegetables",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "onion"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:onion|noun",
+      "row_number": 4650,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:mushroom.noun.food",
+    "item_type": "single_word",
+    "english_form": "mushroom",
+    "pos": "noun",
+    "sense_key": "mushroom.noun.food",
+    "gloss_uk": "гриб із ніжкою й шапкою",
+    "ukrainian_meaning": "гриб",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "гриб",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "печериця",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "mushroom",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "food"
+    ],
+    "semantic_group": "vegetables",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "mushroom"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:mushroom|noun",
+      "row_number": 4381,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:pear.noun.food",
+    "item_type": "single_word",
+    "english_form": "pear",
+    "pos": "noun",
+    "sense_key": "pear.noun.food",
+    "gloss_uk": "солодкий фрукт, схожий на краплю",
+    "ukrainian_meaning": "груша",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "груша",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "pear",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "food"
+    ],
+    "semantic_group": "fruit",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "pear"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:pear|noun",
+      "row_number": 4919,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:melon.noun.food",
+    "item_type": "single_word",
+    "english_form": "melon",
+    "pos": "noun",
+    "sense_key": "melon.noun.food",
+    "gloss_uk": "великий солодкий соковитий плід",
+    "ukrainian_meaning": "диня",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "диня",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "melon",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "food"
+    ],
+    "semantic_group": "fruit",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "melon"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:melon|noun",
+      "row_number": 4163,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:yoghurt.noun.food",
+    "item_type": "single_word",
+    "english_form": "yoghurt",
+    "pos": "noun",
+    "sense_key": "yoghurt.noun.food",
+    "gloss_uk": "кисломолочний продукт у стаканчику",
+    "ukrainian_meaning": "йогурт",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "йогурт",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "yoghurt",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "yogurt",
+        "locale": "en-US",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "food"
+    ],
+    "semantic_group": "dairy",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "yoghurt"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:yogurt/yoghurt|noun",
+      "row_number": 7787,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": [
+      {
+        "severity": "WARN",
+        "code": "source_variant_candidates",
+        "detail": "yogurt/yoghurt"
+      }
+    ]
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:honey.noun.food",
+    "item_type": "single_word",
+    "english_form": "honey",
+    "pos": "noun",
+    "sense_key": "honey.noun.food",
+    "gloss_uk": "солодка густа їжа, яку роблять бджоли",
+    "ukrainian_meaning": "мед",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "мед",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "honey",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "food"
+    ],
+    "semantic_group": "pantry",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "honey"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:honey|noun",
+      "row_number": 3265,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:pasta.noun.food",
+    "item_type": "single_word",
+    "english_form": "pasta",
+    "pos": "noun",
+    "sense_key": "pasta.noun.food",
+    "gloss_uk": "страва з борошна: макарони, спагеті",
+    "ukrainian_meaning": "паста",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "паста",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "макарони",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "pasta",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "food"
+    ],
+    "semantic_group": "basic-food",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "pasta"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:pasta|noun",
+      "row_number": 4886,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:jam.noun.food",
+    "item_type": "single_word",
+    "english_form": "jam",
+    "pos": "noun",
+    "sense_key": "jam.noun.food",
+    "gloss_uk": "солодкий густий фруктовий намазок",
+    "ukrainian_meaning": "варення",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "варення",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "джем",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "jam",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "food"
+    ],
+    "semantic_group": "pantry",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "jam"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:jam|noun",
+      "row_number": 3668,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:sugar.noun.food",
+    "item_type": "single_word",
+    "english_form": "sugar",
+    "pos": "noun",
+    "sense_key": "sugar.noun.food",
+    "gloss_uk": "білі солодкі кристалики",
+    "ukrainian_meaning": "цукор",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "цукор",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "sugar",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "food"
+    ],
+    "semantic_group": "pantry",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "sugar"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:sugar|noun",
+      "row_number": 6667,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:apron.noun.clothing",
+    "item_type": "single_word",
+    "english_form": "apron",
+    "pos": "noun",
+    "sense_key": "apron.noun.clothing",
+    "gloss_uk": "одяг для кухні, що захищає від плям",
+    "ukrainian_meaning": "фартух",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "фартух",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "apron",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "clothes"
+    ],
+    "semantic_group": "accessories",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "apron"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:apron|noun",
+      "row_number": 351,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:belt.noun.clothing",
+    "item_type": "single_word",
+    "english_form": "belt",
+    "pos": "noun",
+    "sense_key": "belt.noun.clothing",
+    "gloss_uk": "ремінь на талії",
+    "ukrainian_meaning": "ремінь",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "ремінь",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "пасок",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "belt",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "clothes"
+    ],
+    "semantic_group": "accessories",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "belt"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:belt|noun",
+      "row_number": 636,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:tie.noun.clothing",
+    "item_type": "single_word",
+    "english_form": "tie",
+    "pos": "noun",
+    "sense_key": "tie.noun.clothing",
+    "gloss_uk": "довга смужка тканини на шиї до сорочки",
+    "ukrainian_meaning": "краватка",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "краватка",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "tie",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "clothes"
+    ],
+    "semantic_group": "accessories",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "tie"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:tie|noun",
+      "row_number": 6988,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:raincoat.noun.clothing",
+    "item_type": "single_word",
+    "english_form": "raincoat",
+    "pos": "noun",
+    "sense_key": "raincoat.noun.clothing",
+    "gloss_uk": "плащ від дощу",
+    "ukrainian_meaning": "плащ",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "плащ",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "дощовик",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "raincoat",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "clothes"
+    ],
+    "semantic_group": "outerwear",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "raincoat"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:raincoat|noun",
+      "row_number": 5461,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:sunglasses.noun.clothing",
+    "item_type": "single_word",
+    "english_form": "sunglasses",
+    "pos": "noun",
+    "sense_key": "sunglasses.noun.clothing",
+    "gloss_uk": "темні окуляри від сонця",
+    "ukrainian_meaning": "сонцезахисні окуляри",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "сонцезахисні окуляри",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "темні окуляри",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "sunglasses",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "clothes"
+    ],
+    "semantic_group": "accessories",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "sunglasses"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:sunglasses|noun",
+      "row_number": 6688,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:glasses.noun.clothing",
+    "item_type": "single_word",
+    "english_form": "glasses",
+    "pos": "noun",
+    "sense_key": "glasses.noun.clothing",
+    "gloss_uk": "окуляри, щоб краще бачити",
+    "ukrainian_meaning": "окуляри",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "окуляри",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "glasses",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "clothes"
+    ],
+    "semantic_group": "accessories",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "glasses"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:glasses|noun",
+      "row_number": 2928,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:swimsuit.noun.clothing",
+    "item_type": "single_word",
+    "english_form": "swimsuit",
+    "pos": "noun",
+    "sense_key": "swimsuit.noun.clothing",
+    "gloss_uk": "одяг для плавання",
+    "ukrainian_meaning": "купальник",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "купальник",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "плавки",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "swimsuit",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "bathing suit",
+        "locale": "en-US",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "clothes"
+    ],
+    "semantic_group": "beachwear",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "swimsuit"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:swimsuit|noun",
+      "row_number": 6770,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:heart.noun.body-part",
+    "item_type": "single_word",
+    "english_form": "heart",
+    "pos": "noun",
+    "sense_key": "heart.noun.body-part",
+    "gloss_uk": "орган, що б'ється в грудях",
+    "ukrainian_meaning": "серце",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "серце",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "heart",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "body"
+    ],
+    "semantic_group": "chest",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "heart"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:heart|noun",
+      "row_number": 3174,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:brain.noun.body-part",
+    "item_type": "single_word",
+    "english_form": "brain",
+    "pos": "noun",
+    "sense_key": "brain.noun.body-part",
+    "gloss_uk": "орган у голові, яким ми думаємо",
+    "ukrainian_meaning": "мозок",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "мозок",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "brain",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "body"
+    ],
+    "semantic_group": "head-face",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "brain"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:brain|noun",
+      "row_number": 810,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:bone.noun.body-part",
+    "item_type": "single_word",
+    "english_form": "bone",
+    "pos": "noun",
+    "sense_key": "bone.noun.body-part",
+    "gloss_uk": "тверда частина скелета",
+    "ukrainian_meaning": "кістка",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "кістка",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "bone",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "body"
+    ],
+    "semantic_group": "skeleton",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "bone"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:bone|noun",
+      "row_number": 755,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:shoulder.noun.body-part",
+    "item_type": "single_word",
+    "english_form": "shoulder",
+    "pos": "noun",
+    "sense_key": "shoulder.noun.body-part",
+    "gloss_uk": "частина тіла між шиєю та рукою",
+    "ukrainian_meaning": "плече",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "плече",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "shoulder",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "body"
+    ],
+    "semantic_group": "hand-arm",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "shoulder"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:shoulder|noun",
+      "row_number": 6148,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:cheek.noun.body-part",
+    "item_type": "single_word",
+    "english_form": "cheek",
+    "pos": "noun",
+    "sense_key": "cheek.noun.body-part",
+    "gloss_uk": "м'яка частина обличчя збоку від носа",
+    "ukrainian_meaning": "щока",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "щока",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "cheek",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "body"
+    ],
+    "semantic_group": "head-face",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "cheek"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:cheek|noun",
+      "row_number": 1113,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:lip.noun.body-part",
+    "item_type": "single_word",
+    "english_form": "lip",
+    "pos": "noun",
+    "sense_key": "lip.noun.body-part",
+    "gloss_uk": "край рота, м'яка частина",
+    "ukrainian_meaning": "губа",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "губа",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "lip",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "body"
+    ],
+    "semantic_group": "mouth-tooth",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "lip"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:lip|noun",
+      "row_number": 3943,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:toe.noun.body-part",
+    "item_type": "single_word",
+    "english_form": "toe",
+    "pos": "noun",
+    "sense_key": "toe.noun.body-part",
+    "gloss_uk": "палець на нозі",
+    "ukrainian_meaning": "палець на нозі",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "палець на нозі",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "палець ноги",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "toe",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "body"
+    ],
+    "semantic_group": "leg-foot",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "toe"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:toe|noun",
+      "row_number": 7026,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:armchair.noun.furniture",
+    "item_type": "single_word",
+    "english_form": "armchair",
+    "pos": "noun",
+    "sense_key": "armchair.noun.furniture",
+    "gloss_uk": "м'яке крісло з підлокітниками",
+    "ukrainian_meaning": "крісло",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "крісло",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "м'яке крісло",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "armchair",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "home"
+    ],
+    "semantic_group": "furniture",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "armchair"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:armchair|noun",
+      "row_number": 367,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:shelf.noun.furniture",
+    "item_type": "single_word",
+    "english_form": "shelf",
+    "pos": "noun",
+    "sense_key": "shelf.noun.furniture",
+    "gloss_uk": "дошка на стіні для книжок і речей",
+    "ukrainian_meaning": "полиця",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "полиця",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "shelf",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "home"
+    ],
+    "semantic_group": "furniture",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "shelf"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:shelf|noun",
+      "row_number": 6106,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:mirror.noun.home-object",
+    "item_type": "single_word",
+    "english_form": "mirror",
+    "pos": "noun",
+    "sense_key": "mirror.noun.home-object",
+    "gloss_uk": "дзеркало, у яке ми дивимося на себе",
+    "ukrainian_meaning": "дзеркало",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "дзеркало",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "mirror",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "home"
+    ],
+    "semantic_group": "home-objects",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "mirror"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:mirror|noun",
+      "row_number": 4242,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:towel.noun.home-object",
+    "item_type": "single_word",
+    "english_form": "towel",
+    "pos": "noun",
+    "sense_key": "towel.noun.home-object",
+    "gloss_uk": "рушник, яким витираються",
+    "ukrainian_meaning": "рушник",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "рушник",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "towel",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "home"
+    ],
+    "semantic_group": "bathroom",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "towel"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:towel|noun",
+      "row_number": 7070,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:blanket.noun.home-object",
+    "item_type": "single_word",
+    "english_form": "blanket",
+    "pos": "noun",
+    "sense_key": "blanket.noun.home-object",
+    "gloss_uk": "тепле покривало для ліжка",
+    "ukrainian_meaning": "ковдра",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "ковдра",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "плед",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "blanket",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "home"
+    ],
+    "semantic_group": "bedroom-textile",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "blanket"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:blanket|noun",
+      "row_number": 701,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:oven.noun.home-object",
+    "item_type": "single_word",
+    "english_form": "oven",
+    "pos": "noun",
+    "sense_key": "oven.noun.home-object",
+    "gloss_uk": "духовка, де випікають їжу",
+    "ukrainian_meaning": "духовка",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "духовка",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "піч",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "oven",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "home"
+    ],
+    "semantic_group": "kitchen-appliances",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "oven"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:oven|noun",
+      "row_number": 4754,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:vase.noun.home-object",
+    "item_type": "single_word",
+    "english_form": "vase",
+    "pos": "noun",
+    "sense_key": "vase.noun.home-object",
+    "gloss_uk": "посудина для квітів",
+    "ukrainian_meaning": "ваза",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "ваза",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "vase",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "home"
+    ],
+    "semantic_group": "home-objects",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "vase"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:vase|noun",
+      "row_number": 7428,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:soap.noun.home-object",
+    "item_type": "single_word",
+    "english_form": "soap",
+    "pos": "noun",
+    "sense_key": "soap.noun.home-object",
+    "gloss_uk": "засіб, яким миють руки",
+    "ukrainian_meaning": "мило",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "мило",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "soap",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "home"
+    ],
+    "semantic_group": "bathroom",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "soap"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:soap|noun",
+      "row_number": 6316,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:umbrella.noun.home-object",
+    "item_type": "single_word",
+    "english_form": "umbrella",
+    "pos": "noun",
+    "sense_key": "umbrella.noun.home-object",
+    "gloss_uk": "парасоля від дощу",
+    "ukrainian_meaning": "парасоля",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "парасоля",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "парасолька",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "umbrella",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "home"
+    ],
+    "semantic_group": "home-objects",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "umbrella"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:umbrella|noun",
+      "row_number": 7222,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:calendar.noun.school-object",
+    "item_type": "single_word",
+    "english_form": "calendar",
+    "pos": "noun",
+    "sense_key": "calendar.noun.school-object",
+    "gloss_uk": "сторінки з днями й місяцями року",
+    "ukrainian_meaning": "календар",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "календар",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "calendar",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "school"
+    ],
+    "semantic_group": "paper",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "calendar"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:calendar|noun",
+      "row_number": 945,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:dictionary.noun.school-object",
+    "item_type": "single_word",
+    "english_form": "dictionary",
+    "pos": "noun",
+    "sense_key": "dictionary.noun.school-object",
+    "gloss_uk": "книжка зі словами та їхніми значеннями",
+    "ukrainian_meaning": "словник",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "словник",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "dictionary",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "school"
+    ],
+    "semantic_group": "book-notebook",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "dictionary"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:dictionary|noun",
+      "row_number": 1861,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:envelope.noun.school-object",
+    "item_type": "single_word",
+    "english_form": "envelope",
+    "pos": "noun",
+    "sense_key": "envelope.noun.school-object",
+    "gloss_uk": "паперовий конверт для листа",
+    "ukrainian_meaning": "конверт",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "конверт",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "envelope",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "school"
+    ],
+    "semantic_group": "paper",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "envelope"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:envelope|noun",
+      "row_number": 2287,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:lake.noun.landscape",
+    "item_type": "single_word",
+    "english_form": "lake",
+    "pos": "noun",
+    "sense_key": "lake.noun.landscape",
+    "gloss_uk": "велика водойма, оточена сушею",
+    "ukrainian_meaning": "озеро",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "озеро",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "lake",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "nature"
+    ],
+    "semantic_group": "river-sea",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "lake"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:lake|noun",
+      "row_number": 3772,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:forest.noun.landscape",
+    "item_type": "single_word",
+    "english_form": "forest",
+    "pos": "noun",
+    "sense_key": "forest.noun.landscape",
+    "gloss_uk": "місце, де росте багато дерев",
+    "ukrainian_meaning": "ліс",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "ліс",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "forest",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "nature"
+    ],
+    "semantic_group": "tree-leaf",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "forest"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:forest|noun",
+      "row_number": 2736,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:island.noun.landscape",
+    "item_type": "single_word",
+    "english_form": "island",
+    "pos": "noun",
+    "sense_key": "island.noun.landscape",
+    "gloss_uk": "земля, оточена водою з усіх боків",
+    "ukrainian_meaning": "острів",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "острів",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "island",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "nature"
+    ],
+    "semantic_group": "river-sea",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "island"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:island|noun",
+      "row_number": 3650,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:hill.noun.landscape",
+    "item_type": "single_word",
+    "english_form": "hill",
+    "pos": "noun",
+    "sense_key": "hill.noun.landscape",
+    "gloss_uk": "невисока гора з пологим схилом",
+    "ukrainian_meaning": "пагорб",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "пагорб",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "горбок",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "узгір'я",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "hill",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "nature"
+    ],
+    "semantic_group": "mountain",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "hill"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:hill|noun",
+      "row_number": 3229,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:rose.noun.plant",
+    "item_type": "single_word",
+    "english_form": "rose",
+    "pos": "noun",
+    "sense_key": "rose.noun.plant",
+    "gloss_uk": "квітка з колючим стеблом",
+    "ukrainian_meaning": "троянда",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "троянда",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "роза",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "rose",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "nature"
+    ],
+    "semantic_group": "flower-grass",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "rose"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:rose|noun",
+      "row_number": 5823,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:feather.noun.nature-object",
+    "item_type": "single_word",
+    "english_form": "feather",
+    "pos": "noun",
+    "sense_key": "feather.noun.nature-object",
+    "gloss_uk": "легке пір'я птаха",
+    "ukrainian_meaning": "перо",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "перо",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "пір'їна",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "feather",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "nature"
+    ],
+    "semantic_group": "birds-parts",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "feather"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:feather|noun",
+      "row_number": 2553,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:tram.noun.vehicle",
+    "item_type": "single_word",
+    "english_form": "tram",
+    "pos": "noun",
+    "sense_key": "tram.noun.vehicle",
+    "gloss_uk": "міський електричний транспорт на рейках",
+    "ukrainian_meaning": "трамвай",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "трамвай",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "tram",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "transport"
+    ],
+    "semantic_group": "rail",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "tram"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:tram|noun",
+      "row_number": 7101,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:bridge.noun.transport-place",
+    "item_type": "single_word",
+    "english_form": "bridge",
+    "pos": "noun",
+    "sense_key": "bridge.noun.transport-place",
+    "gloss_uk": "споруда через річку або дорогу",
+    "ukrainian_meaning": "міст",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "міст",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "bridge",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "transport"
+    ],
+    "semantic_group": "road-places",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "bridge"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:bridge|noun",
+      "row_number": 844,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:road.noun.transport-place",
+    "item_type": "single_word",
+    "english_form": "road",
+    "pos": "noun",
+    "sense_key": "road.noun.transport-place",
+    "gloss_uk": "шлях для машин",
+    "ukrainian_meaning": "дорога",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "дорога",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "road",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "transport"
+    ],
+    "semantic_group": "road-places",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "road"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:road|noun",
+      "row_number": 5797,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:traffic_light.noun.transport-place",
+    "item_type": "single_word",
+    "english_form": "traffic light",
+    "pos": "noun",
+    "sense_key": "traffic_light.noun.transport-place",
+    "gloss_uk": "світлофор на перехресті",
+    "ukrainian_meaning": "світлофор",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "світлофор",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "traffic light",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "transport"
+    ],
+    "semantic_group": "road-places",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "traffic light"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:traffic light|noun",
+      "row_number": 7088,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:violin.noun.instrument",
+    "item_type": "single_word",
+    "english_form": "violin",
+    "pos": "noun",
+    "sense_key": "violin.noun.instrument",
+    "gloss_uk": "музичний інструмент зі смичком і струнами",
+    "ukrainian_meaning": "скрипка",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "скрипка",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "violin",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "play"
+    ],
+    "semantic_group": "music",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "violin"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:violin|noun",
+      "row_number": 7474,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:flag.noun.object",
+    "item_type": "single_word",
+    "english_form": "flag",
+    "pos": "noun",
+    "sense_key": "flag.noun.object",
+    "gloss_uk": "шматок тканини на жердині",
+    "ukrainian_meaning": "прапор",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "прапор",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "flag",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "play"
+    ],
+    "semantic_group": "symbols",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "flag"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:flag|noun",
+      "row_number": 2656,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:medal.noun.object",
+    "item_type": "single_word",
+    "english_form": "medal",
+    "pos": "noun",
+    "sense_key": "medal.noun.object",
+    "gloss_uk": "нагорода на стрічці",
+    "ukrainian_meaning": "медаль",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "медаль",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "medal",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "play"
+    ],
+    "semantic_group": "awards",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "medal"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:medal|noun",
+      "row_number": 4148,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:crown.noun.object",
+    "item_type": "single_word",
+    "english_form": "crown",
+    "pos": "noun",
+    "sense_key": "crown.noun.object",
+    "gloss_uk": "золотий головний убір короля",
+    "ukrainian_meaning": "корона",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "корона",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "crown",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "play"
+    ],
+    "semantic_group": "fairy-tale",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "crown"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:crown|noun",
+      "row_number": 1593,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:castle.noun.place",
+    "item_type": "single_word",
+    "english_form": "castle",
+    "pos": "noun",
+    "sense_key": "castle.noun.place",
+    "gloss_uk": "великий кам'яний замок з вежами",
+    "ukrainian_meaning": "замок",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "замок",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "castle",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "play"
+    ],
+    "semantic_group": "fairy-tale",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "castle"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:castle|noun",
+      "row_number": 1022,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:nurse.noun.person",
+    "item_type": "single_word",
+    "english_form": "nurse",
+    "pos": "noun",
+    "sense_key": "nurse.noun.person",
+    "gloss_uk": "людина, що допомагає лікарю та хворим",
+    "ukrainian_meaning": "медсестра",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "медсестра",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "медбрат",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "nurse",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "people"
+    ],
+    "semantic_group": "jobs",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "nurse"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:nurse|noun",
+      "row_number": 4569,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:farmer.noun.person",
+    "item_type": "single_word",
+    "english_form": "farmer",
+    "pos": "noun",
+    "sense_key": "farmer.noun.person",
+    "gloss_uk": "людина, що працює на фермі",
+    "ukrainian_meaning": "фермер",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "фермер",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "farmer",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "people"
+    ],
+    "semantic_group": "jobs",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "farmer"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:farmer|noun",
+      "row_number": 2519,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:chef.noun.person",
+    "item_type": "single_word",
+    "english_form": "chef",
+    "pos": "noun",
+    "sense_key": "chef.noun.person",
+    "gloss_uk": "головний кухар у ресторані",
+    "ukrainian_meaning": "кухар",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "кухар",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "шеф-кухар",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "chef",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "people"
+    ],
+    "semantic_group": "jobs",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "chef"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:chef|noun",
+      "row_number": 1120,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:pilot.noun.person",
+    "item_type": "single_word",
+    "english_form": "pilot",
+    "pos": "noun",
+    "sense_key": "pilot.noun.person",
+    "gloss_uk": "людина, що керує літаком",
+    "ukrainian_meaning": "пілот",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "пілот",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "льотчик",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "pilot",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 3,
+    "frequency_rank": null,
+    "categories": [
+      "people"
+    ],
+    "semantic_group": "jobs",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "pilot"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:pilot|noun",
+      "row_number": 5032,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:king.noun.person",
+    "item_type": "single_word",
+    "english_form": "king",
+    "pos": "noun",
+    "sense_key": "king.noun.person",
+    "gloss_uk": "чоловік, що править країною",
+    "ukrainian_meaning": "король",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "король",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "king",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A1",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "people"
+    ],
+    "semantic_group": "royals",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "king"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:king|noun",
+      "row_number": 3744,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  },
+  {
+    "candidate_key": "ew:stage1-batch-002:queen.noun.person",
+    "item_type": "single_word",
+    "english_form": "queen",
+    "pos": "noun",
+    "sense_key": "queen.noun.person",
+    "gloss_uk": "жінка, що править країною",
+    "ukrainian_meaning": "королева",
+    "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "королева",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "en",
+        "value": "queen",
+        "locale": "en-GB",
+        "normalization_profile": "typed-v1"
+      }
+    ],
+    "learning_stage_required": 1,
+    "external_cefr": "A2",
+    "difficulty_level": 2,
+    "frequency_rank": null,
+    "categories": [
+      "people"
+    ],
+    "semantic_group": "royals",
+    "image_mode": "direct",
+    "pictogram_queries": [
+      "queen"
+    ],
+    "source_trace": {
+      "source_dataset": "cefrj-vocabulary-profile",
+      "source_version": "1.5",
+      "source_record_key": "cefrj-vocabulary-profile@1.5:queen|noun",
+      "row_number": 5415,
+      "batch_id": "stage1-batch-002",
+      "enrichment_run_id": "2026-11-17-stage1-002",
+      "enrichment_model": "claude-sonnet-5-5",
+      "prompt_version": "stage1-enrich-v1"
+    },
+    "content_status": "needs_review",
+    "issues": []
+  }
+]

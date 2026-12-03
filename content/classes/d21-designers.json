@@ -1,0 +1,686 @@
+{
+  "class_key": "d21-designers",
+  "name": "Д-21",
+  "description": "Професійна англійська для дизайнерів: слова з основної бази й терміни дизайну",
+  "academic_year": "2026/2027",
+  "teacher_display_name": "Шама Сергій",
+  "enrollment_mode": "automatic",
+  "category": {
+    "slug": "design",
+    "name_uk": "Дизайн"
+  },
+  "note": "Рішення власника 26.11.2026 (D-40): окрема база класу = категорія design. existing_words — опубліковані слова основної бази (англійська форма + частина мови), new_terms — пакет batch-design-001 (схвалено власником 26.11 14:41: «додавай всі терміни. і розширюй базу слів для Дизайнера»).",
+  "existing_words": [
+    {
+      "en": "design",
+      "pos": "noun",
+      "uk": "дизайн"
+    },
+    {
+      "en": "art",
+      "pos": "noun",
+      "uk": "мистецтво"
+    },
+    {
+      "en": "colour",
+      "pos": "noun",
+      "uk": "колір"
+    },
+    {
+      "en": "colour",
+      "pos": "verb",
+      "uk": "фарбувати"
+    },
+    {
+      "en": "paint",
+      "pos": "noun",
+      "uk": "фарба"
+    },
+    {
+      "en": "shape",
+      "pos": "noun",
+      "uk": "форма"
+    },
+    {
+      "en": "line",
+      "pos": "noun",
+      "uk": "лінія"
+    },
+    {
+      "en": "size",
+      "pos": "noun",
+      "uk": "розмір"
+    },
+    {
+      "en": "style",
+      "pos": "noun",
+      "uk": "стиль"
+    },
+    {
+      "en": "image",
+      "pos": "noun",
+      "uk": "зображення"
+    },
+    {
+      "en": "contrast",
+      "pos": "noun",
+      "uk": "контраст"
+    },
+    {
+      "en": "detail",
+      "pos": "noun",
+      "uk": "деталь"
+    },
+    {
+      "en": "shadow",
+      "pos": "noun",
+      "uk": "тінь"
+    },
+    {
+      "en": "light",
+      "pos": "adjective",
+      "uk": "світлий"
+    },
+    {
+      "en": "symbol",
+      "pos": "noun",
+      "uk": "символ"
+    },
+    {
+      "en": "model",
+      "pos": "noun",
+      "uk": "модель"
+    },
+    {
+      "en": "material",
+      "pos": "noun",
+      "uk": "матеріал"
+    },
+    {
+      "en": "modern",
+      "pos": "adjective",
+      "uk": "сучасний"
+    },
+    {
+      "en": "simple",
+      "pos": "adjective",
+      "uk": "простий"
+    },
+    {
+      "en": "creative",
+      "pos": "adjective",
+      "uk": "творчий"
+    },
+    {
+      "en": "create",
+      "pos": "verb",
+      "uk": "створювати"
+    },
+    {
+      "en": "fashion",
+      "pos": "noun",
+      "uk": "мода"
+    },
+    {
+      "en": "gallery",
+      "pos": "noun",
+      "uk": "галерея"
+    },
+    {
+      "en": "exhibition",
+      "pos": "noun",
+      "uk": "виставка"
+    },
+    {
+      "en": "advertisement",
+      "pos": "noun",
+      "uk": "реклама"
+    },
+    {
+      "en": "advertising",
+      "pos": "noun",
+      "uk": "рекламування"
+    },
+    {
+      "en": "brand",
+      "pos": "noun",
+      "uk": "марка"
+    },
+    {
+      "en": "title",
+      "pos": "noun",
+      "uk": "назва"
+    },
+    {
+      "en": "text",
+      "pos": "noun",
+      "uk": "текст"
+    },
+    {
+      "en": "page",
+      "pos": "noun",
+      "uk": "сторінка"
+    },
+    {
+      "en": "paper",
+      "pos": "noun",
+      "uk": "папір"
+    },
+    {
+      "en": "pen",
+      "pos": "noun",
+      "uk": "ручка"
+    },
+    {
+      "en": "pencil",
+      "pos": "noun",
+      "uk": "олівець"
+    },
+    {
+      "en": "ruler",
+      "pos": "noun",
+      "uk": "лінійка"
+    },
+    {
+      "en": "scissors",
+      "pos": "noun",
+      "uk": "ножиці"
+    },
+    {
+      "en": "camera",
+      "pos": "noun",
+      "uk": "фотоапарат"
+    },
+    {
+      "en": "computer",
+      "pos": "noun",
+      "uk": "комп'ютер"
+    },
+    {
+      "en": "software",
+      "pos": "noun",
+      "uk": "програмне забезпечення"
+    },
+    {
+      "en": "file",
+      "pos": "noun",
+      "uk": "файл"
+    },
+    {
+      "en": "internet",
+      "pos": "noun",
+      "uk": "інтернет"
+    },
+    {
+      "en": "online",
+      "pos": "adjective",
+      "uk": "онлайн"
+    },
+    {
+      "en": "web",
+      "pos": "noun",
+      "uk": "мережа"
+    },
+    {
+      "en": "copy",
+      "pos": "noun",
+      "uk": "копія"
+    },
+    {
+      "en": "top",
+      "pos": "noun",
+      "uk": "верх"
+    },
+    {
+      "en": "bottom",
+      "pos": "noun",
+      "uk": "низ"
+    },
+    {
+      "en": "middle",
+      "pos": "noun",
+      "uk": "середина"
+    },
+    {
+      "en": "centre",
+      "pos": "noun",
+      "uk": "центр"
+    },
+    {
+      "en": "side",
+      "pos": "noun",
+      "uk": "бік"
+    },
+    {
+      "en": "corner",
+      "pos": "noun",
+      "uk": "куток"
+    },
+    {
+      "en": "front",
+      "pos": "noun",
+      "uk": "перед"
+    },
+    {
+      "en": "back",
+      "pos": "adjective",
+      "uk": "задній"
+    },
+    {
+      "en": "left",
+      "pos": "adjective",
+      "uk": "лівий"
+    },
+    {
+      "en": "right",
+      "pos": "adjective",
+      "uk": "правий"
+    },
+    {
+      "en": "half",
+      "pos": "noun",
+      "uk": "половина"
+    },
+    {
+      "en": "part",
+      "pos": "noun",
+      "uk": "частина"
+    },
+    {
+      "en": "piece",
+      "pos": "noun",
+      "uk": "шматок"
+    },
+    {
+      "en": "whole",
+      "pos": "adjective",
+      "uk": "цілий"
+    },
+    {
+      "en": "spot",
+      "pos": "noun",
+      "uk": "пляма"
+    },
+    {
+      "en": "similar",
+      "pos": "adjective",
+      "uk": "схожий"
+    },
+    {
+      "en": "same",
+      "pos": "adjective",
+      "uk": "той самий"
+    },
+    {
+      "en": "different",
+      "pos": "adjective",
+      "uk": "різний"
+    },
+    {
+      "en": "clear",
+      "pos": "adjective",
+      "uk": "ясний"
+    },
+    {
+      "en": "view",
+      "pos": "noun",
+      "uk": "вигляд"
+    },
+    {
+      "en": "look",
+      "pos": "noun",
+      "uk": "погляд"
+    },
+    {
+      "en": "plan",
+      "pos": "noun",
+      "uk": "план"
+    },
+    {
+      "en": "idea",
+      "pos": "noun",
+      "uk": "ідея"
+    },
+    {
+      "en": "tool",
+      "pos": "noun",
+      "uk": "інструмент"
+    },
+    {
+      "en": "work",
+      "pos": "noun",
+      "uk": "робота"
+    },
+    {
+      "en": "work",
+      "pos": "verb",
+      "uk": "працювати"
+    },
+    {
+      "en": "company",
+      "pos": "noun",
+      "uk": "компанія"
+    },
+    {
+      "en": "business",
+      "pos": "noun",
+      "uk": "бізнес"
+    },
+    {
+      "en": "price",
+      "pos": "noun",
+      "uk": "ціна"
+    },
+    {
+      "en": "compare",
+      "pos": "verb",
+      "uk": "порівнювати"
+    },
+    {
+      "en": "choose",
+      "pos": "verb",
+      "uk": "вибирати"
+    },
+    {
+      "en": "change",
+      "pos": "verb",
+      "uk": "змінювати"
+    },
+    {
+      "en": "use",
+      "pos": "verb",
+      "uk": "використовувати"
+    },
+    {
+      "en": "make",
+      "pos": "verb",
+      "uk": "робити"
+    },
+    {
+      "en": "build",
+      "pos": "verb",
+      "uk": "будувати"
+    },
+    {
+      "en": "show",
+      "pos": "verb",
+      "uk": "показувати"
+    },
+    {
+      "en": "map",
+      "pos": "noun",
+      "uk": "мапа"
+    },
+    {
+      "en": "capital letter",
+      "pos": "noun",
+      "uk": "велика літера"
+    },
+    {
+      "en": "mark",
+      "pos": "verb",
+      "uk": "позначати"
+    },
+    {
+      "en": "example",
+      "pos": "noun",
+      "uk": "приклад"
+    },
+    {
+      "en": "result",
+      "pos": "noun",
+      "uk": "результат"
+    },
+    {
+      "en": "choice",
+      "pos": "noun",
+      "uk": "вибір"
+    },
+    {
+      "en": "perfect",
+      "pos": "adjective",
+      "uk": "досконалий"
+    },
+    {
+      "en": "special",
+      "pos": "adjective",
+      "uk": "особливий"
+    },
+    {
+      "en": "download",
+      "pos": "verb",
+      "uk": "завантажувати"
+    },
+    {
+      "en": "mobile",
+      "pos": "adjective",
+      "uk": "мобільний"
+    },
+    {
+      "en": "card",
+      "pos": "noun",
+      "uk": "картка"
+    },
+    {
+      "en": "board",
+      "pos": "noun",
+      "uk": "дошка"
+    },
+    {
+      "en": "area",
+      "pos": "noun",
+      "uk": "ділянка"
+    },
+    {
+      "en": "message",
+      "pos": "noun",
+      "uk": "повідомлення"
+    },
+    {
+      "en": "word",
+      "pos": "noun",
+      "uk": "слово"
+    },
+    {
+      "en": "background",
+      "pos": "noun",
+      "uk": "тло"
+    },
+    {
+      "en": "sample",
+      "pos": "noun",
+      "uk": "зразок"
+    },
+    {
+      "en": "column",
+      "pos": "noun",
+      "uk": "стовпчик"
+    },
+    {
+      "en": "row",
+      "pos": "noun",
+      "uk": "ряд"
+    },
+    {
+      "en": "paragraph",
+      "pos": "noun",
+      "uk": "абзац"
+    },
+    {
+      "en": "research",
+      "pos": "noun",
+      "uk": "дослідження"
+    },
+    {
+      "en": "inspiration",
+      "pos": "noun",
+      "uk": "натхнення"
+    },
+    {
+      "en": "audience",
+      "pos": "noun",
+      "uk": "глядачі"
+    },
+    {
+      "en": "budget",
+      "pos": "noun",
+      "uk": "бюджет"
+    },
+    {
+      "en": "task",
+      "pos": "noun",
+      "uk": "завдання"
+    },
+    {
+      "en": "goal",
+      "pos": "noun",
+      "uk": "мета"
+    },
+    {
+      "en": "final",
+      "pos": "adjective",
+      "uk": "остаточний"
+    },
+    {
+      "en": "solution",
+      "pos": "noun",
+      "uk": "рішення"
+    },
+    {
+      "en": "problem",
+      "pos": "noun",
+      "uk": "проблема"
+    },
+    {
+      "en": "product",
+      "pos": "noun",
+      "uk": "продукт"
+    },
+    {
+      "en": "cover",
+      "pos": "noun",
+      "uk": "обкладинка"
+    },
+    {
+      "en": "beauty",
+      "pos": "noun",
+      "uk": "красота"
+    },
+    {
+      "en": "book",
+      "pos": "noun",
+      "uk": "книжка"
+    },
+    {
+      "en": "context",
+      "pos": "noun",
+      "uk": "контекст"
+    },
+    {
+      "en": "cost",
+      "pos": "noun",
+      "uk": "вартість"
+    },
+    {
+      "en": "describe",
+      "pos": "verb",
+      "uk": "описувати"
+    },
+    {
+      "en": "description",
+      "pos": "noun",
+      "uk": "опис"
+    },
+    {
+      "en": "experience",
+      "pos": "noun",
+      "uk": "досвід"
+    },
+    {
+      "en": "expert",
+      "pos": "noun",
+      "uk": "експерт"
+    },
+    {
+      "en": "explain",
+      "pos": "verb",
+      "uk": "пояснювати"
+    },
+    {
+      "en": "harmony",
+      "pos": "noun",
+      "uk": "гармонія"
+    },
+    {
+      "en": "imagination",
+      "pos": "noun",
+      "uk": "уява"
+    },
+    {
+      "en": "imagine",
+      "pos": "verb",
+      "uk": "уявляти"
+    },
+    {
+      "en": "improve",
+      "pos": "verb",
+      "uk": "покращувати"
+    },
+    {
+      "en": "information",
+      "pos": "noun",
+      "uk": "інформація"
+    },
+    {
+      "en": "IT",
+      "pos": "noun",
+      "uk": "інформаційні технології"
+    },
+    {
+      "en": "original",
+      "pos": "adjective",
+      "uk": "оригінальний"
+    },
+    {
+      "en": "photography",
+      "pos": "noun",
+      "uk": "фотографія"
+    },
+    {
+      "en": "precise",
+      "pos": "adjective",
+      "uk": "точний"
+    },
+    {
+      "en": "pro",
+      "pos": "noun",
+      "uk": "професіонал"
+    },
+    {
+      "en": "professional",
+      "pos": "adjective",
+      "uk": "професійний"
+    },
+    {
+      "en": "quality",
+      "pos": "noun",
+      "uk": "якість"
+    },
+    {
+      "en": "skill",
+      "pos": "noun",
+      "uk": "навичка"
+    },
+    {
+      "en": "talent",
+      "pos": "noun",
+      "uk": "талант"
+    },
+    {
+      "en": "change",
+      "pos": "noun",
+      "uk": "зміна"
+    }
+  ],
+  "new_terms_batch": "batch-design-001"
+}

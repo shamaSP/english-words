@@ -1,0 +1,922 @@
+{
+  "report": {
+    "report_version": "media-report-v1",
+    "batch_id": "stage1-batch-008",
+    "items_total": 40,
+    "pictograms": {
+      "proposed": 40
+    },
+    "pictograms_shared": 0,
+    "audio": {
+      "en-GB": {
+        "qa_required": 25,
+        "failed": 13,
+        "qa_warning": 2
+      }
+    },
+    "approved": {
+      "pictograms": 0,
+      "audio": 0
+    },
+    "categories": {
+      "animals": {
+        "items": 0,
+        "with_image_and_audio": 0,
+        "blocks_with_image_and_audio": 0,
+        "launchable_with_media": false
+      },
+      "food": {
+        "items": 0,
+        "with_image_and_audio": 0,
+        "blocks_with_image_and_audio": 0,
+        "launchable_with_media": false
+      },
+      "clothes": {
+        "items": 9,
+        "with_image_and_audio": 4,
+        "blocks_with_image_and_audio": 0,
+        "launchable_with_media": false
+      },
+      "body": {
+        "items": 0,
+        "with_image_and_audio": 0,
+        "blocks_with_image_and_audio": 0,
+        "launchable_with_media": false
+      },
+      "home": {
+        "items": 24,
+        "with_image_and_audio": 19,
+        "blocks_with_image_and_audio": 3,
+        "launchable_with_media": true
+      },
+      "school": {
+        "items": 4,
+        "with_image_and_audio": 3,
+        "blocks_with_image_and_audio": 0,
+        "launchable_with_media": false
+      },
+      "nature": {
+        "items": 0,
+        "with_image_and_audio": 0,
+        "blocks_with_image_and_audio": 0,
+        "launchable_with_media": false
+      },
+      "transport": {
+        "items": 3,
+        "with_image_and_audio": 1,
+        "blocks_with_image_and_audio": 0,
+        "launchable_with_media": false
+      },
+      "play": {
+        "items": 0,
+        "with_image_and_audio": 0,
+        "blocks_with_image_and_audio": 0,
+        "launchable_with_media": false
+      },
+      "people": {
+        "items": 0,
+        "with_image_and_audio": 0,
+        "blocks_with_image_and_audio": 0,
+        "launchable_with_media": false
+      }
+    },
+    "warnings_by_code": {
+      "audio_failed": 13,
+      "audio_suspicious": 2
+    }
+  },
+  "items": [
+    {
+      "key": "ew:stage1-batch-008:bench.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:bench",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "qa_required",
+          "object_key": "media/audio/en-GB/6d5c956c72b7af0e.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-008:bell.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:bell",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "qa_required",
+          "object_key": "media/audio/en-GB/fc9f7173e9dfd8cf.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-008:button.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:button",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "qa_required",
+          "object_key": "media/audio/en-GB/14bef64f3fae9f8e.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-008:comb.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:comb",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "qa_required",
+          "object_key": "media/audio/en-GB/ab88284fcb3438a2.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-008:brush.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:brush",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "qa_required",
+          "object_key": "media/audio/en-GB/c031b0dea8c99d9b.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-008:bucket.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:bucket",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "qa_required",
+          "object_key": "media/audio/en-GB/83a9d2f52676f261.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-008:cupboard.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:cupboard",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "qa_required",
+          "object_key": "media/audio/en-GB/bcbd39e42d8a18c4.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-008:drawer.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:drawer",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "qa_required",
+          "object_key": "media/audio/en-GB/51b3c92061082217.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-008:fence.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:fence",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "qa_required",
+          "object_key": "media/audio/en-GB/43f9f4167ac98820.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-008:gate.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:gate",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "qa_required",
+          "object_key": "media/audio/en-GB/fd9b862d68b93696.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-008:globe.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:globe",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "qa_required",
+          "object_key": "media/audio/en-GB/e777654742c6b7be.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-008:lock.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:lock",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "qa_required",
+          "object_key": "media/audio/en-GB/d82d39fc817cb85c.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-008:mug.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:mug",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "qa_required",
+          "object_key": "media/audio/en-GB/da950b6397445325.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-008:napkin.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:napkin",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "qa_required",
+          "object_key": "media/audio/en-GB/6c194a09b1bd4097.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-008:pan.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:pan",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "qa_required",
+          "object_key": "media/audio/en-GB/0f9a9d1da25b7910.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-008:rope.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:rope",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "failed",
+          "object_key": "media/audio/en-GB/3a404ecce4329f6a.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": false,
+        "audio_uk": false
+      },
+      "warnings": [
+        "audio_failed:en-GB"
+      ]
+    },
+    {
+      "key": "ew:stage1-batch-008:screw.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:screw",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "failed",
+          "object_key": "media/audio/en-GB/e1128cbeb3823055.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": false,
+        "audio_uk": false
+      },
+      "warnings": [
+        "audio_failed:en-GB"
+      ]
+    },
+    {
+      "key": "ew:stage1-batch-008:battery.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:battery",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "failed",
+          "object_key": "media/audio/en-GB/357c12e8e22d4235.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": false,
+        "audio_uk": false
+      },
+      "warnings": [
+        "audio_failed:en-GB"
+      ]
+    },
+    {
+      "key": "ew:stage1-batch-008:bulb.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:bulb",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "qa_required",
+          "object_key": "media/audio/en-GB/5c0bde2eaeea5a84.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-008:basket.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:basket",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "qa_required",
+          "object_key": "media/audio/en-GB/529af1a1d55c76d2.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-008:box.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:box",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "qa_required",
+          "object_key": "media/audio/en-GB/402e7947a640ef82.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-008:bookcase.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:bookcase",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "qa_required",
+          "object_key": "media/audio/en-GB/5efd685ab1ea912a.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-008:toothbrush.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:toothbrush",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "failed",
+          "object_key": "media/audio/en-GB/3a01e7ed72712e04.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": false,
+        "audio_uk": false
+      },
+      "warnings": [
+        "audio_failed:en-GB"
+      ]
+    },
+    {
+      "key": "ew:stage1-batch-008:wheel.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:wheel",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "failed",
+          "object_key": "media/audio/en-GB/602d32ddb0508f63.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": false,
+        "audio_uk": false
+      },
+      "warnings": [
+        "audio_failed:en-GB"
+      ]
+    },
+    {
+      "key": "ew:stage1-batch-008:handbag.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:handbag",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "qa_required",
+          "object_key": "media/audio/en-GB/8b41f2bd0fb5bb14.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-008:wallet.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:wallet",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "failed",
+          "object_key": "media/audio/en-GB/2c27d86f391bc976.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": false,
+        "audio_uk": false
+      },
+      "warnings": [
+        "audio_failed:en-GB"
+      ]
+    },
+    {
+      "key": "ew:stage1-batch-008:suitcase.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:suitcase",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "failed",
+          "object_key": "media/audio/en-GB/2070f64959e2ce1e.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": false,
+        "audio_uk": false
+      },
+      "warnings": [
+        "audio_failed:en-GB"
+      ]
+    },
+    {
+      "key": "ew:stage1-batch-008:trousers.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:trousers",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "failed",
+          "object_key": "media/audio/en-GB/080716d141bdde59.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": false,
+        "audio_uk": false
+      },
+      "warnings": [
+        "audio_failed:en-GB"
+      ]
+    },
+    {
+      "key": "ew:stage1-batch-008:earring.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:earring",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "qa_required",
+          "object_key": "media/audio/en-GB/39615d4f9bdbd56a.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-008:pocket.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:pocket",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "failed",
+          "object_key": "media/audio/en-GB/1bf1952dda0de658.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": false,
+        "audio_uk": false
+      },
+      "warnings": [
+        "audio_failed:en-GB"
+      ]
+    },
+    {
+      "key": "ew:stage1-batch-008:ring.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:ring",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "failed",
+          "object_key": "media/audio/en-GB/141f287541f8317b.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": false,
+        "audio_uk": false
+      },
+      "warnings": [
+        "audio_failed:en-GB"
+      ]
+    },
+    {
+      "key": "ew:stage1-batch-008:coin.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:coin",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "qa_required",
+          "object_key": "media/audio/en-GB/b7ecbb4efd6891b3.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-008:ticket.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:ticket",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "failed",
+          "object_key": "media/audio/en-GB/7d26737f9f37d468.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": false,
+        "audio_uk": false
+      },
+      "warnings": [
+        "audio_failed:en-GB"
+      ]
+    },
+    {
+      "key": "ew:stage1-batch-008:stamp.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:stamp",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "failed",
+          "object_key": "media/audio/en-GB/432d65733c777bb3.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": false,
+        "audio_uk": false
+      },
+      "warnings": [
+        "audio_failed:en-GB"
+      ]
+    },
+    {
+      "key": "ew:stage1-batch-008:newspaper.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:newspaper",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "qa_warning",
+          "object_key": "media/audio/en-GB/d6c1e82562dd882c.mp3",
+          "note": "тривалість 2410 мс, мовлення 1610 мс, сегментів 1"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": [
+        "audio_suspicious:en-GB"
+      ]
+    },
+    {
+      "key": "ew:stage1-batch-008:magazine.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:magazine",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "qa_warning",
+          "object_key": "media/audio/en-GB/001c7f8a362fc25e.mp3",
+          "note": "тривалість 2470 мс, мовлення 1670 мс, сегментів 1"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": [
+        "audio_suspicious:en-GB"
+      ]
+    },
+    {
+      "key": "ew:stage1-batch-008:diamond.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:diamond",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "qa_required",
+          "object_key": "media/audio/en-GB/cfad6a57e1f3bd3c.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-008:bicycle.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:bicycle",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "qa_required",
+          "object_key": "media/audio/en-GB/960b8390159931ec.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    },
+    {
+      "key": "ew:stage1-batch-008:tower.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:tower",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "failed",
+          "object_key": "media/audio/en-GB/17d7a94c86abc68d.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": false,
+        "audio_uk": false
+      },
+      "warnings": [
+        "audio_failed:en-GB"
+      ]
+    },
+    {
+      "key": "ew:stage1-batch-008:church.noun.general",
+      "pictogram": {
+        "status": "proposed",
+        "icon": "pen:church",
+        "approval": "proposed"
+      },
+      "audio": {
+        "en-GB": {
+          "status": "qa_required",
+          "object_key": "media/audio/en-GB/fa199ca1bc84daa5.mp3"
+        }
+      },
+      "channels_if_approved": {
+        "image": true,
+        "audio_en": true,
+        "audio_uk": false
+      },
+      "warnings": []
+    }
+  ]
+}

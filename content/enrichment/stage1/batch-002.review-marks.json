@@ -1,0 +1,386 @@
+{
+  "state": {
+    "items": {
+      "ew:stage1-batch-002:rat.noun.animal": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:dinosaur.noun.animal": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:robin.noun.animal": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:butter.noun.food": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:bean.noun.food": {
+        "picOk": false,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:corn.noun.food": {
+        "picOk": false,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:garlic.noun.food": {
+        "picOk": false,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:onion.noun.food": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:mushroom.noun.food": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:pear.noun.food": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:melon.noun.food": {
+        "picOk": false,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:yoghurt.noun.food": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_en-US": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:honey.noun.food": {
+        "picOk": false,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:pasta.noun.food": {
+        "picOk": false,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:jam.noun.food": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:sugar.noun.food": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:apron.noun.clothing": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:belt.noun.clothing": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:tie.noun.clothing": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "bad"
+      },
+      "ew:stage1-batch-002:raincoat.noun.clothing": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:sunglasses.noun.clothing": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:glasses.noun.clothing": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:swimsuit.noun.clothing": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_en-US": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:heart.noun.body-part": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:brain.noun.body-part": {
+        "picOk": false,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:bone.noun.body-part": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:shoulder.noun.body-part": {
+        "picOk": false,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:cheek.noun.body-part": {
+        "picOk": false,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:lip.noun.body-part": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:toe.noun.body-part": {
+        "picOk": false,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:armchair.noun.furniture": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:shelf.noun.furniture": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:mirror.noun.home-object": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:towel.noun.home-object": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:blanket.noun.home-object": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:oven.noun.home-object": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:vase.noun.home-object": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:soap.noun.home-object": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:umbrella.noun.home-object": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:calendar.noun.school-object": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:dictionary.noun.school-object": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:envelope.noun.school-object": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:lake.noun.landscape": {
+        "picOk": false,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:forest.noun.landscape": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:island.noun.landscape": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:hill.noun.landscape": {
+        "picOk": false,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:rose.noun.plant": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:feather.noun.nature-object": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:tram.noun.vehicle": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:bridge.noun.transport-place": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:road.noun.transport-place": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:traffic_light.noun.transport-place": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:violin.noun.instrument": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:flag.noun.object": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:medal.noun.object": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:crown.noun.object": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:castle.noun.place": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:nurse.noun.person": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:farmer.noun.person": {
+        "picOk": false,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:chef.noun.person": {
+        "picOk": false,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:pilot.noun.person": {
+        "picOk": false,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:king.noun.person": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      },
+      "ew:stage1-batch-002:queen.noun.person": {
+        "picOk": true,
+        "word": "ok",
+        "a_en-GB": "ok",
+        "a_uk-UA": "ok"
+      }
+    }
+  }
+}
