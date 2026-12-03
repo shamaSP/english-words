@@ -5,12 +5,12 @@
     "english_form": "a",
     "pos": "determiner",
     "sense_key": "a.determiner.general",
-    "gloss_uk": "артикль",
-    "ukrainian_meaning": "артикль",
+    "gloss_uk": "неозначений артикль: a cat — (якийсь) кіт",
+    "ukrainian_meaning": "неозначений артикль",
     "accepted_answers": [
       {
         "lang": "uk",
-        "value": "артикль",
+        "value": "неозначений артикль",
         "locale": "uk-UA",
         "normalization_profile": "typed-v1"
       },
@@ -46,7 +46,7 @@
       {
         "severity": "WARN",
         "code": "uk_meaning_collision",
-        "detail": "«артикль»: a, an"
+        "detail": "«неозначений артикль»: a, an"
       }
     ]
   },
@@ -56,12 +56,12 @@
     "english_form": "an",
     "pos": "determiner",
     "sense_key": "an.determiner.general",
-    "gloss_uk": "артикль",
-    "ukrainian_meaning": "артикль",
+    "gloss_uk": "неозначений артикль перед голосним звуком: an apple — (якесь) яблуко",
+    "ukrainian_meaning": "неозначений артикль",
     "accepted_answers": [
       {
         "lang": "uk",
-        "value": "артикль",
+        "value": "неозначений артикль",
         "locale": "uk-UA",
         "normalization_profile": "typed-v1"
       },
@@ -97,7 +97,7 @@
       {
         "severity": "WARN",
         "code": "uk_meaning_collision",
-        "detail": "«артикль»: a, an"
+        "detail": "«неозначений артикль»: a, an"
       }
     ]
   },
@@ -107,7 +107,7 @@
     "english_form": "the",
     "pos": "determiner",
     "sense_key": "the.determiner.general",
-    "gloss_uk": "означений артикль",
+    "gloss_uk": "означений артикль: the cat — (цей, той самий) кіт",
     "ukrainian_meaning": "означений артикль",
     "accepted_answers": [
       {
@@ -479,12 +479,12 @@
     "english_form": "few",
     "pos": "determiner",
     "sense_key": "few.determiner.general",
-    "gloss_uk": "кілька",
-    "ukrainian_meaning": "кілька",
+    "gloss_uk": "мало (a few — кілька): few people — мало людей",
+    "ukrainian_meaning": "мало",
     "accepted_answers": [
       {
         "lang": "uk",
-        "value": "кілька",
+        "value": "мало",
         "locale": "uk-UA",
         "normalization_profile": "typed-v1"
       },
@@ -516,13 +516,7 @@
       "prompt_version": "noimage-v1"
     },
     "content_status": "needs_review",
-    "issues": [
-      {
-        "severity": "WARN",
-        "code": "uk_meaning_collision",
-        "detail": "«кілька»: few, several"
-      }
-    ]
+    "issues": []
   },
   {
     "candidate_key": "ew:stage1-batch-005:half.determiner.general",
@@ -677,12 +671,18 @@
     "english_form": "its",
     "pos": "determiner",
     "sense_key": "its.determiner.general",
-    "gloss_uk": "його (про предмет)",
+    "gloss_uk": "його, її (про предмет чи тварину): its tail — його хвіст",
     "ukrainian_meaning": "його (про предмет)",
     "accepted_answers": [
       {
         "lang": "uk",
         "value": "його (про предмет)",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "її",
         "locale": "uk-UA",
         "normalization_profile": "typed-v1"
       },
@@ -1368,13 +1368,7 @@
       "prompt_version": "noimage-v1"
     },
     "content_status": "needs_review",
-    "issues": [
-      {
-        "severity": "WARN",
-        "code": "uk_meaning_collision",
-        "detail": "«кілька»: few, several"
-      }
-    ]
+    "issues": []
   },
   {
     "candidate_key": "ew:stage1-batch-005:some.determiner.general",
@@ -1382,12 +1376,12 @@
     "english_form": "some",
     "pos": "determiner",
     "sense_key": "some.determiner.general",
-    "gloss_uk": "деякий",
-    "ukrainian_meaning": "деякий",
+    "gloss_uk": "трохи, деякі: some water — трохи води",
+    "ukrainian_meaning": "трохи, деякі",
     "accepted_answers": [
       {
         "lang": "uk",
-        "value": "деякий",
+        "value": "трохи, деякі",
         "locale": "uk-UA",
         "normalization_profile": "typed-v1"
       },
@@ -1517,9 +1511,15 @@
     "english_form": "their",
     "pos": "determiner",
     "sense_key": "their.determiner.general",
-    "gloss_uk": "їх",
-    "ukrainian_meaning": "їх",
+    "gloss_uk": "їхній: their house — їхній будинок",
+    "ukrainian_meaning": "їхній",
     "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "їхній",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
       {
         "lang": "uk",
         "value": "їх",
@@ -1558,6 +1558,11 @@
       {
         "severity": "WARN",
         "code": "uk_meaning_collision",
+        "detail": "«їхній»: their, theirs"
+      },
+      {
+        "severity": "WARN",
+        "code": "uk_answer_overlap",
         "detail": "«їх»: their, them"
       }
     ]
@@ -1883,9 +1888,15 @@
     "english_form": "your",
     "pos": "determiner",
     "sense_key": "your.determiner.general",
-    "gloss_uk": "ваш",
-    "ukrainian_meaning": "ваш",
+    "gloss_uk": "твій, ваш: your book — твоя книжка",
+    "ukrainian_meaning": "твій",
     "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "твій",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
       {
         "lang": "uk",
         "value": "ваш",
@@ -1924,6 +1935,11 @@
       {
         "severity": "WARN",
         "code": "uk_meaning_collision",
+        "detail": "«твій»: your, yours"
+      },
+      {
+        "severity": "WARN",
+        "code": "uk_answer_overlap",
         "detail": "«ваш»: your, yours"
       }
     ]
@@ -7958,12 +7974,12 @@
     "english_form": "at",
     "pos": "preposition",
     "sense_key": "at.preposition.general",
-    "gloss_uk": "біля",
-    "ukrainian_meaning": "біля",
+    "gloss_uk": "на, у: at school — у школі, at home — вдома",
+    "ukrainian_meaning": "на, у (місце)",
     "accepted_answers": [
       {
         "lang": "uk",
-        "value": "біля",
+        "value": "на, у (місце)",
         "locale": "uk-UA",
         "normalization_profile": "typed-v1"
       },
@@ -7995,13 +8011,7 @@
       "prompt_version": "noimage-v1"
     },
     "content_status": "needs_review",
-    "issues": [
-      {
-        "severity": "WARN",
-        "code": "uk_meaning_collision",
-        "detail": "«біля»: at, by"
-      }
-    ]
+    "issues": []
   },
   {
     "candidate_key": "ew:stage1-batch-005:beside.preposition.general",
@@ -8105,7 +8115,7 @@
     "english_form": "by",
     "pos": "preposition",
     "sense_key": "by.preposition.general",
-    "gloss_uk": "біля",
+    "gloss_uk": "біля; by bus — автобусом",
     "ukrainian_meaning": "біля",
     "accepted_answers": [
       {
@@ -8142,13 +8152,7 @@
       "prompt_version": "noimage-v1"
     },
     "content_status": "needs_review",
-    "issues": [
-      {
-        "severity": "WARN",
-        "code": "uk_meaning_collision",
-        "detail": "«біля»: at, by"
-      }
-    ]
+    "issues": []
   },
   {
     "candidate_key": "ew:stage1-batch-005:during.preposition.general",
@@ -10264,7 +10268,13 @@
       "prompt_version": "noimage-v1"
     },
     "content_status": "needs_review",
-    "issues": []
+    "issues": [
+      {
+        "severity": "WARN",
+        "code": "uk_meaning_collision",
+        "detail": "«їхній»: their, theirs"
+      }
+    ]
   },
   {
     "candidate_key": "ew:stage1-batch-005:them.pronoun.general",
@@ -10312,7 +10322,7 @@
     "issues": [
       {
         "severity": "WARN",
-        "code": "uk_meaning_collision",
+        "code": "uk_answer_overlap",
         "detail": "«їх»: their, them"
       }
     ]
@@ -10599,9 +10609,15 @@
     "english_form": "yours",
     "pos": "pronoun",
     "sense_key": "yours.pronoun.general",
-    "gloss_uk": "ваш",
-    "ukrainian_meaning": "ваш",
+    "gloss_uk": "твій, ваш (без іменника): This is yours — Це твоє",
+    "ukrainian_meaning": "твій",
     "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "твій",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
       {
         "lang": "uk",
         "value": "ваш",
@@ -10640,6 +10656,11 @@
       {
         "severity": "WARN",
         "code": "uk_meaning_collision",
+        "detail": "«твій»: your, yours"
+      },
+      {
+        "severity": "WARN",
+        "code": "uk_answer_overlap",
         "detail": "«ваш»: your, yours"
       }
     ]
@@ -10701,12 +10722,18 @@
     "english_form": "you",
     "pos": "pronoun",
     "sense_key": "you.pronoun.general",
-    "gloss_uk": "ти",
+    "gloss_uk": "ти, ви",
     "ukrainian_meaning": "ти",
     "accepted_answers": [
       {
         "lang": "uk",
         "value": "ти",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "ви",
         "locale": "uk-UA",
         "normalization_profile": "typed-v1"
       },
@@ -10836,9 +10863,15 @@
     "english_form": "because",
     "pos": "conjunction",
     "sense_key": "because.conjunction.general",
-    "gloss_uk": "бо",
-    "ukrainian_meaning": "бо",
+    "gloss_uk": "тому що, бо",
+    "ukrainian_meaning": "тому що",
     "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "тому що",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
       {
         "lang": "uk",
         "value": "бо",
@@ -11439,12 +11472,18 @@
     "english_form": "can",
     "pos": "modal_verb",
     "sense_key": "can.modal_verb.general",
-    "gloss_uk": "могти",
+    "gloss_uk": "могти, вміти: I can swim — Я вмію плавати",
     "ukrainian_meaning": "могти",
     "accepted_answers": [
       {
         "lang": "uk",
         "value": "могти",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "вміти",
         "locale": "uk-UA",
         "normalization_profile": "typed-v1"
       },
@@ -11484,9 +11523,21 @@
     "english_form": "could",
     "pos": "modal_verb",
     "sense_key": "could.modal_verb.general",
-    "gloss_uk": "міг би",
-    "ukrainian_meaning": "міг би",
+    "gloss_uk": "міг (минулий час від can); міг би",
+    "ukrainian_meaning": "міг",
     "accepted_answers": [
+      {
+        "lang": "uk",
+        "value": "міг",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "могла",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
       {
         "lang": "uk",
         "value": "міг би",
@@ -11709,12 +11760,18 @@
     "english_form": "should",
     "pos": "modal_verb",
     "sense_key": "should.modal_verb.general",
-    "gloss_uk": "слід",
+    "gloss_uk": "слід, варто: You should rest — Тобі варто відпочити",
     "ukrainian_meaning": "слід",
     "accepted_answers": [
       {
         "lang": "uk",
         "value": "слід",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "варто",
         "locale": "uk-UA",
         "normalization_profile": "typed-v1"
       },
@@ -12114,12 +12171,18 @@
     "english_form": "good morning",
     "pos": "interjection",
     "sense_key": "good_morning.interjection.general",
-    "gloss_uk": "добрий ранок",
+    "gloss_uk": "добрий ранок, доброго ранку",
     "ukrainian_meaning": "добрий ранок",
     "accepted_answers": [
       {
         "lang": "uk",
         "value": "добрий ранок",
+        "locale": "uk-UA",
+        "normalization_profile": "typed-v1"
+      },
+      {
+        "lang": "uk",
+        "value": "доброго ранку",
         "locale": "uk-UA",
         "normalization_profile": "typed-v1"
       },
