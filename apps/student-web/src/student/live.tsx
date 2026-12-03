@@ -312,6 +312,10 @@ export function StudentLive({
           // D-45 (власник 27.11): листок — лише після перевірки; зіграні слова — лічильник на «Перевірити».
           greenLeaves: p.leaves.green,
           awaitingCheck: p.leaves.pending ?? 0,
+          dayDone:
+            next.status === 'ok' &&
+            next.data.activity_type === 'new_block' &&
+            next.data.payload.targetStatus === 'reached',
           classInfo,
         }}
         go={go}

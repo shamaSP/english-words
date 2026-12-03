@@ -94,7 +94,9 @@ export function HomeScreen({ data, go }: { data: HomeData; go: Go }) {
             size="large"
             tint="green"
             title="Вивчати"
-            subtitle={`Нові слова на картках\n${todayLine(data.newToday)}`}
+            subtitle="Нові слова на картках"
+            // План 2.4 (оцінка 02.12): стан дня — лічильником, видимим і на телефоні (підзаголовок там схований).
+            badge={data.dayDone ? 'День зараховано — можна вчити ще' : todayLine(data.newToday)}
             media={<Art src={navArt.learn} />}
             {...nav(go, 'learn')}
           />,
