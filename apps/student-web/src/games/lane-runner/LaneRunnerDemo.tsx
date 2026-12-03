@@ -43,6 +43,7 @@ import { RunnerGuy } from './RunnerGuy';
 /** Стопи персонажа — нижче центру кола runner (52 LU), щоб тіло було в колі. */
 const RUNNER_FEET_DY = 22;
 import './lane-runner-demo.css';
+import { useMedia } from '../../student/use-media';
 
 const SCENE = { width: V.sceneWidth, height: V.sceneHeight };
 const MIN_PLAY_SCALE = 0.8;
@@ -149,6 +150,8 @@ export function LaneRunnerGame({
   onAttemptEvents?: (attemptId: string, events: readonly LaneRunnerEvent[]) => void;
   onNextGame?: () => void;
 }) {
+  // План 2.6: на телефоні не підказуємо клавіші, яких там немає.
+  const touch = useMedia('(pointer: coarse)');
   const nextLabel = useNextGameLabel();
   const endlessRef = useRef(endless);
   useEffect(() => {
@@ -327,15 +330,15 @@ export function LaneRunnerGame({
           {endless ? (
             <>
               <Text tone="muted">
-                ← → або натисни на доріжку. Біжи якомога далі — фінішу немає, швидкість росте. Три
-                помилки — кінець гри.
+                {touch ? 'Натисни на доріжку.' : '← → або натисни на доріжку.'} Біжи якомога далі —
+                фінішу немає, швидкість росте. Три помилки — кінець гри.
               </Text>
               <Text variant="h2">{recordIntro(endless.record, (n) => `${n} м`)}</Text>
             </>
           ) : (
             <Text tone="muted">
-              ← → або натисни на доріжку. Добіжи до фінішу ({V.finishDistanceM} м). Три помилки —
-              кінець гри.
+              {touch ? 'Натисни на доріжку.' : '← → або натисни на доріжку.'} Добіжи до фінішу (
+              {V.finishDistanceM} м). Три помилки — кінець гри.
             </Text>
           )}
           <Button onClick={start}>Почати</Button>
