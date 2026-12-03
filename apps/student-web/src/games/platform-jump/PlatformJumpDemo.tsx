@@ -36,6 +36,7 @@ import { useCallback, useEffect, useId, useMemo, useReducer, useRef, useState } 
 import { JumpGuy } from './JumpGuy';
 import { playFeedback, useCorrectWordAudio } from '../game-audio';
 import '../lane-runner/lane-runner-demo.css';
+import { useMedia } from '../../student/use-media';
 
 const SCENE = { width: C.sceneWidth, height: C.sceneHeight };
 const FONT = "'Inter Variable', Inter, system-ui, sans-serif";
@@ -121,6 +122,8 @@ export function PlatformJumpGame({
   onEvents?: (events: PlatformJumpEvent[], attemptId: string) => void;
   onExit?: (() => void) | undefined;
 }) {
+  // План 2.6: на телефоні не підказуємо клавіші, яких там немає.
+  const touch = useMedia('(pointer: coarse)');
   const nextLabel = useNextGameLabel();
   const endlessRef = useRef(endless);
   useEffect(() => {
@@ -274,7 +277,10 @@ export function PlatformJumpGame({
         </Text>
         {endless && <Text variant="h2">{recordIntro(endless.record, (n) => `${n} м`)}</Text>}
         <Text tone="muted">
-          ← → — рух, СТРИБОК або пробіл — стрибок. Неправильна платформа провалюється.
+          {touch
+            ? 'Кнопки ← → — рух, СТРИБОК — стрибок.'
+            : '← → — рух, СТРИБОК або пробіл — стрибок.'}{' '}
+          Неправильна платформа провалюється.
         </Text>
         <Button onClick={start}>Почати</Button>
         {onExit && <ExitButton onClick={onExit} long />}

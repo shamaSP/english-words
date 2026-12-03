@@ -121,7 +121,8 @@
 .lr__count,
 .lr__bucket {
   color: var(--ink-muted);
-  font-size: 13px;
+  /* План 2.6: не менше 14 px на телефоні (оцінка 02.12). */
+  font-size: 14px;
 }
 
 .ww__wheel {
