@@ -18,6 +18,8 @@ import { QuestionCard } from './test-flow';
 import { playFeedback } from '../games/game-audio';
 
 const FEEDBACK_MS = 700;
+/** План 2.15: після хибної відповіді позначки видно довше — щоб учень встиг побачити, що саме не так. */
+const FEEDBACK_WRONG_MS = 1500;
 
 type Verdict = TestStepResult['answer']['correctness'];
 type Question = Omit<FormalQuestion, 'test_cycle_id'>;
@@ -118,6 +120,8 @@ export function CheckFlow({
   const [phase, setPhase] = useState<Phase>({ kind: 'loading' });
   /** План 1.7: «Почати знову» перечитує план перевірки з сервера (стан відповідей — на сервері, нічого не губиться). */
   const [attempt, setAttempt] = useState(0);
+  /** План 2.3: скільки питань у цій перевірці (для «Питання N з M»). */
+  const [total, setTotal] = useState(0);
   const entries = useRef<Entry[]>([]);
   const outcomes = useRef<Outcome[]>([]);
   const versions = useRef(new Map<string, number>());
@@ -212,6 +216,7 @@ export function CheckFlow({
         [...plan.new_item_ids, ...plan.review_item_ids].join(':'),
         (x) => x.itemId,
       );
+      setTotal(entries.current.length);
       await show(0);
     },
     [api, contextId, show],
@@ -290,12 +295,15 @@ export function CheckFlow({
       // План 1.1: звуковий відгук на кожну відповідь (з перемикачем звуку).
       if (verdict) playFeedback(verdict === 'correct' ? 'right' : 'wrong');
       setPhase({ ...phase, picked, verdict });
-      window.setTimeout(() => {
-        busy.current = false;
-        // Помилка — показуємо правильну відповідь, доки учень не натисне «Далі».
-        if (!outcome || outcome.correct) void show(phase.index + 1);
-        else setPhase({ kind: 'missed', index: phase.index, outcome, note });
-      }, FEEDBACK_MS);
+      window.setTimeout(
+        () => {
+          busy.current = false;
+          // Помилка — показуємо правильну відповідь, доки учень не натисне «Далі».
+          if (!outcome || outcome.correct) void show(phase.index + 1);
+          else setPhase({ kind: 'missed', index: phase.index, outcome, note });
+        },
+        verdict === 'correct' ? FEEDBACK_MS : FEEDBACK_WRONG_MS,
+      );
     },
     [api, phase, show],
   );
@@ -435,6 +443,7 @@ export function CheckFlow({
     <QuestionCard
       key={phase.question.question_token}
       q={phase.question}
+      counter={{ n: phase.index + 1, of: total }}
       picked={phase.picked}
       verdict={phase.verdict}
       onAnswer={(a) => void answer(a)}
