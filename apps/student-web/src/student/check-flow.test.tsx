@@ -155,15 +155,20 @@ describe('CheckFlow', () => {
     for (let k = 0; k < 3; k++) {
       const prompt = await screen.findByText(/^word[123]$/);
       const n = Number(prompt.textContent!.slice(-1));
+      // План 2.3: «Питання N з M».
+      expect(screen.getByText(new RegExp(`Питання ${k + 1} з 3`))).toBeInTheDocument();
       // слово 2 — помилка, решта — правильно
       const pick = n === 2 ? 'opt 7' : `opt ${n}`;
       fireEvent.click(screen.getByRole('button', { name: new RegExp(pick) }));
       if (n === 2) {
-        expect(await screen.findByText(/повчимо в іншій грі/)).toBeInTheDocument();
+        // План 2.15: після хибної відповіді позначки видно 1,5 с.
+        expect(
+          await screen.findByText(/повчимо в іншій грі/, undefined, { timeout: 3000 }),
+        ).toBeInTheDocument();
         fireEvent.click(screen.getByRole('button', { name: 'Далі' }));
       }
       await waitFor(() => expect(screen.queryByText(`word${n}`)).not.toBeInTheDocument(), {
-        timeout: 2000,
+        timeout: 3000,
       });
     }
     expect(await screen.findByText('Нових листків: 1')).toBeInTheDocument();
@@ -249,12 +254,14 @@ describe('CheckFlow', () => {
     const firstText = first.textContent;
     fireEvent.click(screen.getByRole('button', { name: /opt 7/ }));
     await waitFor(() => expect(screen.queryByText(firstText!)).not.toBeInTheDocument(), {
-      timeout: 2000,
+      timeout: 3000,
     });
     expect(screen.queryByText(/повчимо в іншій грі/)).not.toBeInTheDocument();
     await screen.findByText(/^(word1|слово1)$/);
     fireEvent.click(screen.getByRole('button', { name: /opt 1/ }));
-    expect(await screen.findByText(/повчимо в іншій грі/)).toBeInTheDocument();
+    expect(
+      await screen.findByText(/повчимо в іншій грі/, undefined, { timeout: 3000 }),
+    ).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: 'Далі' }));
     expect(await screen.findByText('Цього разу без нових листків')).toBeInTheDocument();
     expect(command.mock.calls.filter(([p]) => String(p).includes('/answers'))).toHaveLength(2);
