@@ -1,0 +1,32 @@
+[
+  {
+    "text_hash": "14bef64f3fae9f8ecee11ab605f4d0eda92a4a5f91bac6082214af2b3799b0e7",
+    "object_key": "media/audio/en-GB/14bef64f3fae9f8e.mp3",
+    "sha256": "a89b75b058130fa085b8dd85fedfe82f52ef1981499e796cd4fea54fbe932eaa",
+    "bytes": 15020,
+    "duration_ms": 1800,
+    "speech_span_ms": 1000,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "6e37d0c9f99bb7ce12ebcbd66010133098bc25abf3b97bbb14a4c803d464d0c7",
+    "object_key": "media/audio/en-GB/6e37d0c9f99bb7ce.mp3",
+    "sha256": "b68b2d13d0c1fac4b0d19d41dcfabce7de12cc1b649137b8a453e132abeca689",
+    "bytes": 15020,
+    "duration_ms": 1800,
+    "speech_span_ms": 1000,
+    "speech_segments": 1,
+    "status": "generated"
+  },
+  {
+    "text_hash": "c24a42bf3ace0cc88b88123cf62e5fb90bbaf885797989f31e878fd7b7bbf931",
+    "object_key": "media/audio/en-GB/c24a42bf3ace0cc8.mp3",
+    "sha256": "c8637740098893140a2c01ce34822f68d6906be565f3bb3a083ea8f0737d1c19",
+    "bytes": 15212,
+    "duration_ms": 1810,
+    "speech_span_ms": 1010,
+    "speech_segments": 1,
+    "status": "generated"
+  }
+]

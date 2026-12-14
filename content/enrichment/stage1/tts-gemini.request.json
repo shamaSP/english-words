@@ -1,1 +1,1 @@
-{"mode":"all","plan":"batch-design-001","voices":"Sulafat","model":"gemini-3.1-flash-tts-preview","batch":1,"max_requests":160,"interval":7,"note":"26.11: терміни класу «Дизайнери Д-21» (147 слів, en-GB), власник 26.11 14:41 «додавай всі терміни»"}
+{"mode":"all","plan":"batch-design-002-sulafat","voices":"Sulafat","model":"gemini-3.1-flash-tts-preview","batch":1,"max_requests":108,"interval":7,"note":"14.12: терміни batch-design-002 голосом Sulafat замість Piper (111 слів, en-GB; 3 уже озвучено). Запускає власник вручну"}
