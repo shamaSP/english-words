@@ -207,6 +207,8 @@ export async function countBlockItemsToday(
     `SELECT count(DISTINCT bi.learning_item_id)::int AS n
        FROM learning_blocks b JOIN learning_block_items bi ON bi.block_id = b.block_id
       WHERE b.context_id = $1 AND b.block_type <> 'relearn' AND b.state <> 'cancelled'
+        -- Знайомі слова-доповнення короткого блоку (BLOCK_PADDING_V1) — не нові, у денну ціль не рахуються.
+        AND NOT COALESCE(b.selection_snapshot->'padding_item_ids', '[]'::jsonb) ? bi.learning_item_id::text
         AND (b.created_at AT TIME ZONE $2)::date = ($3::timestamptz AT TIME ZONE $2)::date`,
     [contextId, timezone, now],
   );
@@ -262,6 +264,32 @@ export async function readRelearnPadding(
        JOIN learning_item_versions v ON v.learning_item_id = s.learning_item_id AND v.content_status = 'published'
       WHERE s.context_id = $1 AND s.current_state = 'green' AND NOT (s.learning_item_id = ANY($2::uuid[]))
       ORDER BY s.learned_at DESC NULLS LAST, s.learning_item_id
+      LIMIT $3`,
+    [contextId, exclude, limit],
+  );
+}
+
+/**
+ * D-41 (ігри — рівно 5 слів блоку): доповнення короткого блоку нових слів, коли нових слів у базі класу лишилось
+ * менше п'яти. Спершу вивчені (GREEN, найновіші), далі ті, що чекають перевірки (READY_FOR_TEST, найдавніші).
+ * Їхній стан блок не змінює: LEARNING_ITEM_INTRODUCED пишеться лише для нових слів, recall зараховує лише LEARNING.
+ */
+export async function readBlockPadding(
+  sql: SqlClient,
+  contextId: string,
+  exclude: readonly string[],
+  limit: number,
+): Promise<{ learning_item_id: string; content_version_id: string }[]> {
+  if (limit <= 0) return [];
+  return sql.query(
+    `SELECT s.learning_item_id, v.content_version_id
+       FROM student_word_states s
+       JOIN learning_item_versions v ON v.learning_item_id = s.learning_item_id AND v.content_status = 'published'
+      WHERE s.context_id = $1 AND s.current_state IN ('green', 'ready_for_test')
+        AND NOT (s.learning_item_id = ANY($2::uuid[]))
+      ORDER BY (s.current_state = 'green') DESC,
+               CASE WHEN s.current_state = 'green' THEN s.learned_at END DESC NULLS LAST,
+               s.queue_entered_at NULLS LAST, s.learning_item_id
       LIMIT $3`,
     [contextId, exclude, limit],
   );
