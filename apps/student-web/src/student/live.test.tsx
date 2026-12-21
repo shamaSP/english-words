@@ -107,6 +107,7 @@ function fakeApi(state: { progress: unknown; next: unknown; create?: ApiResult<u
         state.next = next('learn', { state_version: 4, active_block: created.data });
       return created;
     }) as ApiClient['command'],
+    read: vi.fn() as ApiClient['read'],
     publicPost: vi.fn() as ApiClient['publicPost'],
   };
   return { api, commands };

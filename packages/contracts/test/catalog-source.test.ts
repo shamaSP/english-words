@@ -112,7 +112,7 @@ describe.skipIf(!HAS_SPECS)('error catalog = ТЗ v1.2 §20.18 ∪ Arch v1.4 F.3
 });
 
 describe('ERRATA operations (docs/decisions/ERRATA.md)', () => {
-  it('E-09, E-10, E-20, E-21, E-27: errata operations are added without changing the source table', () => {
+  it('E-09, E-10, E-20, E-21, E-27, E-29: errata operations are added without changing the source table', () => {
     expect(ERRATA_OPERATIONS.map((o) => `${o.method} ${o.path} ${o.operationId}`)).toEqual([
       'POST /api/v1/me createProfile',
       'POST /api/v1/me/recovery-code issueRecoveryCode',
@@ -120,6 +120,8 @@ describe('ERRATA operations (docs/decisions/ERRATA.md)', () => {
       'GET /api/v1/teacher/classes listTeacherClasses',
       'GET /api/v1/contexts/{id}/check-plan getCheckPlan',
       'POST /api/v1/learning-blocks/{id}/recall recordBlockRecall',
+      'GET /api/v1/teacher/classes/{id}/words getTeacherClassWords',
+      'POST /api/v1/teacher/classes/{id}/word-list-check checkTeacherWordList',
     ]);
     expect(ALL_OPERATIONS).toHaveLength(OPERATIONS.length + ERRATA_OPERATIONS.length);
     expect(new Set(ALL_OPERATIONS.map((o) => `${o.method} ${o.path}`)).size).toBe(
@@ -130,5 +132,7 @@ describe('ERRATA operations (docs/decisions/ERRATA.md)', () => {
     // Публічна операція: немає actor_subject для idempotency-запису; повтор безпечний (код одноразовий).
     expect(operationMeta(ERRATA_OPERATIONS[2]).requiresIdempotencyKey).toBe(false);
     expect(operationMeta(ERRATA_OPERATIONS[5]).requiresIdempotencyKey).toBe(true);
+    // Звіряння списку нічого не записує: повтор безпечний без ключа.
+    expect(operationMeta(ERRATA_OPERATIONS[7]).requiresIdempotencyKey).toBe(false);
   });
 });

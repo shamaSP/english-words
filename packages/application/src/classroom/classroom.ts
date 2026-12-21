@@ -4,17 +4,24 @@
  * - listContexts — `GET /api/v1/contexts` (session): контексти учня з назвою класу й викладачем;
  * - listTeacherClasses — `GET /api/v1/teacher/classes` (active teacher, ERRATA E-20);
  * - rotateJoinCredential — `POST /api/v1/classes/{id}/join-credential/rotate` (class teacher);
- * - getTeacherClassAnalytics — `GET /api/v1/teacher/classes/{id}/analytics` (class teacher).
+ * - getTeacherClassAnalytics — `GET /api/v1/teacher/classes/{id}/analytics` (class teacher);
+ * - getTeacherClassWords — `GET /api/v1/teacher/classes/{id}/words` (class teacher, ERRATA E-29);
+ * - checkTeacherWordList — `POST /api/v1/teacher/classes/{id}/word-list-check` (class teacher, E-29, лише читання).
  * Хто питає й з якою роллю — лише з БД (Arch §11.2).
  */
 import {
   type ClassAnalytics,
+  type ClassWord,
+  type ClassWordList,
   type ContextSummary,
   JoinClassRequest,
   type JoinCredentialDisplay,
   type JoinOutcome,
   RotateJoinCredentialRequest,
   type TeacherClass,
+  WORD_LIST_MAX_LINES,
+  type WordListCheck,
+  WordListCheckRequest,
 } from '@ew/contracts/classes';
 import {
   joinClassActive,
@@ -24,8 +31,10 @@ import {
   readStudentContexts,
   readStudentMemberships,
   readTeacherClasses,
+  readTeacherWords,
   rotateJoinCredential as rotateCredentialRow,
   type TeacherClassRow,
+  type TeacherWordRow,
 } from '@ew/db/commands/classroom';
 import { readIdempotency } from '@ew/db/commands/practice-answer';
 import { readUserProfileBySubject, type UserProfileRow } from '@ew/db/queries/user-profile';
@@ -40,6 +49,7 @@ import {
   hashJoinToken,
   type JoinKey,
 } from './join-token';
+import { type BaseWord, checkWordList } from './word-list';
 
 export const JOIN_CLASS_ROUTE = 'POST /api/v1/class-joins';
 export const ROTATE_JOIN_CREDENTIAL_ROUTE = 'POST /api/v1/classes/{id}/join-credential/rotate';
@@ -416,4 +426,87 @@ export async function getTeacherClassAnalytics(
       })),
     },
   };
+}
+
+// ---------------------------------------------------------------- слова класу (ERRATA E-29, лише читання)
+
+/** Клас цього викладача (чужий або неіснуючий — однаково RESOURCE_NOT_FOUND, як analytics). */
+async function teacherClass(sql: SqlClient, authSubject: string, classId: string) {
+  const t = await activeTeacher(sql, authSubject);
+  if (!t.ok) return t;
+  const [cls] = /^[0-9a-f-]{36}$/i.test(classId)
+    ? await readTeacherClasses(sql, t.profile.user_id, classId)
+    : [];
+  if (!cls) return { ok: false as const, code: 'RESOURCE_NOT_FOUND' as const };
+  return { ok: true as const, cls };
+}
+
+function toClassWord(r: TeacherWordRow): ClassWord {
+  return {
+    learning_item_id: r.learning_item_id,
+    english_form: r.english_form,
+    ukrainian_meaning: r.ukrainian_meaning,
+    part_of_speech: r.part_of_speech,
+    transcription: r.transcription || null,
+    has_audio: Boolean(r.has_audio),
+    has_image: Boolean(r.has_image),
+  };
+}
+
+function toBaseWord(r: TeacherWordRow): BaseWord {
+  const answers =
+    typeof r.accepted_answers === 'string' ? JSON.parse(r.accepted_answers) : r.accepted_answers;
+  const values = (lang: string) =>
+    (Array.isArray(answers) ? answers : [])
+      .filter(
+        (a: { lang?: string; value?: unknown }) => a.lang === lang && typeof a.value === 'string',
+      )
+      .map((a: { value: string }) => a.value);
+  return {
+    ...toClassWord(r),
+    in_class: Boolean(r.in_class),
+    english_variants: values('en'),
+    ukrainian_variants: values('uk'),
+  };
+}
+
+export type ClassWordsResult =
+  { ok: true; body: ClassWordList } | Fail<'FORBIDDEN' | 'RESOURCE_NOT_FOUND'>;
+
+/** Слова бази класу з ознаками «є звук / малюнок / транскрипція» (docs/CLASS_WORD_LISTS_PLAN.md, PR-1). */
+export async function getTeacherClassWords(
+  deps: { readonly sql: SqlClient },
+  authSubject: string,
+  classId: string,
+): Promise<ClassWordsResult> {
+  const c = await teacherClass(deps.sql, authSubject, classId);
+  if (!c.ok) return c;
+  const rows = await readTeacherWords(deps.sql, c.cls.class_id, true);
+  return {
+    ok: true,
+    body: { class_id: c.cls.class_id, name: c.cls.name, words: rows.map(toClassWord) },
+  };
+}
+
+export type WordListCheckResult =
+  { ok: true; body: WordListCheck } | Fail<'FORBIDDEN' | 'RESOURCE_NOT_FOUND' | 'VALIDATION_ERROR'>;
+
+/**
+ * Звіряє вставлений викладачем список із базою. Нічого не записує (ні слів, ні подій, ні idempotency) — тому без
+ * Idempotency-Key; повтор безпечний. Межі: WORD_LIST_MAX_LINES непорожніх рядків, WORD_LIST_MAX_CHARS символів.
+ */
+export async function checkTeacherWordList(
+  deps: { readonly sql: SqlClient },
+  authSubject: string,
+  classId: string,
+  body: unknown,
+): Promise<WordListCheckResult> {
+  const req = WordListCheckRequest.safeParse(body);
+  const lines = req.success ? req.data.text.split(/\r\n|\r|\n/).filter((l) => l.trim()).length : 0;
+  if (!req.success || lines > WORD_LIST_MAX_LINES)
+    return { ok: false, code: 'VALIDATION_ERROR', details: { fields: ['text'] } };
+  const c = await teacherClass(deps.sql, authSubject, classId);
+  if (!c.ok) return c;
+  const rows = await readTeacherWords(deps.sql, c.cls.class_id, false);
+  return { ok: true, body: checkWordList(c.cls.class_id, req.data.text, rows.map(toBaseWord)) };
 }

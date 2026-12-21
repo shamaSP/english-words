@@ -16,7 +16,13 @@ import {
 } from '@ew/content-tools/class-setup';
 import type { EnrichedItem, Taxonomy } from '@ew/content-tools/enrich';
 import { seedStatements } from '@ew/content-tools/seed-stage1';
-import { ContextSummaryList, JoinOutcome, TeacherClassList } from '@ew/contracts/classes';
+import {
+  ClassWordList,
+  ContextSummaryList,
+  JoinOutcome,
+  TeacherClassList,
+  WordListCheck,
+} from '@ew/contracts/classes';
 import { createBaselineDb } from '@ew/db';
 import { readGameInput, readQueueCandidates } from '@ew/db/queries/learning';
 import type { SqlClient } from '@ew/db/sql';
@@ -26,7 +32,9 @@ import {
   ensureSelfContext,
   generateJoinToken,
   getMe,
+  checkTeacherWordList,
   getTeacherClassAnalytics,
+  getTeacherClassWords,
   joinClass,
   listContexts,
   listTeacherClasses,
@@ -430,5 +438,86 @@ describe('one active class membership (TV-15, TV-20)', () => {
     expect(results.filter((r) => r.ok)).toHaveLength(1);
     expect(results.find((r) => !r.ok)).toMatchObject({ ok: false });
     expect(await active(s)).toHaveLength(1);
+  });
+});
+
+// ERRATA E-29 (docs/CLASS_WORD_LISTS_PLAN.md, PR-1): викладач бачить слова класу й звіряє свій список. Лише читання.
+describe('class words and list check (E-29, read only)', () => {
+  const count = async (table: string) =>
+    (await pg.query<{ n: number }>(`SELECT count(*)::int AS n FROM ${table}`)).rows[0].n;
+
+  it('lists the class words with media flags; the count equals the cabinet word count', async () => {
+    const r = await getTeacherClassWords({ sql }, teacher, classId);
+    if (!r.ok) throw new Error(r.code);
+    ClassWordList.parse(r.body);
+    const cls = await listTeacherClasses(deps, teacher);
+    const d21 = cls.ok ? cls.body.find((c) => c.class_id === classId) : undefined;
+    expect(r.body.words).toHaveLength(d21!.word_count);
+    expect(r.body.words.find((w) => w.english_form === 'graphic designer')).toMatchObject({
+      ukrainian_meaning: 'графічний дизайнер',
+      part_of_speech: 'noun',
+      has_image: false,
+    });
+  });
+
+  it('checks a pasted list against the base without writing anything', async () => {
+    const outside = (
+      await pg.query<{ english_form: string }>(
+        `SELECT v.english_form FROM learning_item_versions v
+          WHERE v.content_status = 'published'
+            AND NOT EXISTS (SELECT 1 FROM learning_item_categories lc JOIN categories c ON c.category_id = lc.category_id
+                             WHERE lc.content_version_id = v.content_version_id AND c.slug = 'design')
+            AND v.english_form ~ '^[a-z]{5,}$'
+            AND (SELECT count(*) FROM learning_item_versions w
+                  WHERE w.content_status = 'published' AND lower(w.english_form) = lower(v.english_form)) = 1
+          ORDER BY v.english_form LIMIT 1`,
+      )
+    ).rows[0].english_form;
+    const before = await Promise.all(
+      ['domain_events', 'idempotency_records', 'learning_item_categories'].map(count),
+    );
+    const r = await checkTeacherWordList({ sql }, teacher, classId, {
+      text: `Graphic designer — графічна дизайнерка\n${outside.toUpperCase()}\nкіт\n\ngraphic designer\nzzqx`,
+    });
+    if (!r.ok) throw new Error(r.code);
+    WordListCheck.parse(r.body);
+    expect(r.body.lines.map((l) => [l.line_no, l.status])).toEqual([
+      [1, 'in_class'],
+      [2, 'found'],
+      [3, 'invalid'],
+      [5, 'duplicate'],
+      [6, 'not_found'],
+    ]);
+    expect(r.body.lines[1].matches[0]).toMatchObject({ english_form: outside, in_class: false });
+    expect(
+      await Promise.all(
+        ['domain_events', 'idempotency_records', 'learning_item_categories'].map(count),
+      ),
+    ).toEqual(before);
+  });
+
+  it('only the class teacher; limits on the list size', async () => {
+    expect(await getTeacherClassWords({ sql }, 'user_2bootstrapTestSubject', classId)).toEqual({
+      ok: false,
+      code: 'RESOURCE_NOT_FOUND',
+    });
+    expect(await getTeacherClassWords({ sql }, teacher, 'nope')).toEqual({
+      ok: false,
+      code: 'RESOURCE_NOT_FOUND',
+    });
+    const student = await profile('student', 'words_student');
+    expect(await checkTeacherWordList({ sql }, student, classId, { text: 'cat' })).toMatchObject({
+      ok: false,
+      code: 'FORBIDDEN',
+    });
+    const long = Array.from({ length: 301 }, (_, i) => `word${i}`).join('\n');
+    expect(await checkTeacherWordList({ sql }, teacher, classId, { text: long })).toMatchObject({
+      ok: false,
+      code: 'VALIDATION_ERROR',
+    });
+    expect(await checkTeacherWordList({ sql }, teacher, classId, { text: 5 })).toMatchObject({
+      ok: false,
+      code: 'VALIDATION_ERROR',
+    });
   });
 });

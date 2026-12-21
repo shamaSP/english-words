@@ -1,6 +1,6 @@
 /**
  * Кабінет викладача (D-40, ADR-0014; ТЗ §4.2, §12–14): класи викладача, посилання для учнів (повторний показ лише
- * викладачу), прогрес учнів у класному контексті. Стан — лише з сервера (ТЗ §22); команди — з Idempotency-Key.
+ * викладачу), слова класу й перевірка власного списку (E-29), прогрес учнів у класному контексті. Стан — лише з сервера (ТЗ §22); команди — з Idempotency-Key.
  * Атоми й блоки — з Design System (Card, Button, Text, StatusMarker); нових стилів кнопок не вводимо.
  */
 import type { UserProfile } from '@ew/contracts';
@@ -9,6 +9,7 @@ import { Button, Card, StatusMarker, Text } from '@ew/design-system';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { type ApiClient, newIdempotencyKey } from '../api/client';
 import { apiMessage } from '../api/messages';
+import { ClassWords } from './ClassWords';
 import './teacher.css';
 
 type Load<T> =
@@ -236,6 +237,7 @@ export function TeacherHome({
               )}
             </div>
             <StudentLink api={api} cls={c} onChanged={load} />
+            <ClassWords api={api} classId={c.class_id} />
             <Students api={api} classId={c.class_id} />
           </Card>
         ))}

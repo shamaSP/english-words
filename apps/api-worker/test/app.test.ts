@@ -181,3 +181,58 @@ describe('GET /api/v1/me (Arch v1.4 F.1, §11.2; ТЗ §20.18)', () => {
     expect(ErrorResponse.parse(await res.json()).code).toBe('DEPENDENCY_UNAVAILABLE');
   });
 });
+
+// ERRATA E-29: звіряння списку — POST без Idempotency-Key (нічого не записує); доступ — лише викладач класу.
+describe('POST /api/v1/teacher/classes/{id}/word-list-check (E-29)', () => {
+  const STUDENT = {
+    user_id: '019a5a3c-0000-7000-8000-000000000002',
+    username: 'student_one',
+    display_name: null,
+    birth_year: 2005,
+    role: 'student',
+    account_status: 'active',
+    teacher_status: null,
+    profile_timezone: 'Europe/Kyiv',
+    email: null,
+    email_verified_at: null,
+    last_active_context_id: null,
+    state_version: '1',
+    deleted_at: null,
+    anonymized_at: null,
+  };
+  const app = createApp(undefined, () => ({
+    authenticate: async (h: string | undefined) =>
+      h === 'Bearer good.token.x'
+        ? ({ ok: true, subject: 'user_s' } as const)
+        : ({ ok: false, reason: 'bad_signature' } as const),
+    sql: () => ({ query: async () => [STUDENT] as never[] }),
+    providerUsername: async () => 'student_one',
+    setProviderPassword: async () => 'ok' as const,
+    recoveryCodes: { generate: generateRecoveryCode, hash: hashRecoveryCode },
+    joinKeys: () => ({ current: null, byVersion: () => null }),
+  }));
+  const post = (body: string, auth = 'Bearer good.token.x') =>
+    app.request(
+      '/api/v1/teacher/classes/019a5a3c-0000-7000-8000-0000000000aa/word-list-check',
+      {
+        method: 'POST',
+        headers: { authorization: auth, 'content-type': 'application/json' },
+        body,
+      },
+      env,
+    );
+
+  it('needs a session', async () => {
+    expect((await post('{"text":"cat"}', 'Bearer bad')).status).toBe(401);
+  });
+  it('a body that is not JSON → 400 VALIDATION_ERROR', async () => {
+    const res = await post('cat');
+    expect(res.status).toBe(400);
+    expect(ErrorResponse.parse(await res.json()).code).toBe('VALIDATION_ERROR');
+  });
+  it('no Idempotency-Key needed; a student is refused with 403', async () => {
+    const res = await post('{"text":"cat"}');
+    expect(res.status).toBe(403);
+    expect(ErrorResponse.parse(await res.json()).code).toBe('FORBIDDEN');
+  });
+});
