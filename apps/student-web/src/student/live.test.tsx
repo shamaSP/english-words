@@ -5,7 +5,8 @@
 import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import type { ApiClient, ApiResult } from '../api/client';
-import { StudentLive } from './live';
+import type { NextActivitySnapshot } from '@ew/contracts/learning';
+import { dayState, StudentLive } from './live';
 
 const CTX = '019a5a3c-0000-7000-8000-0000000000c1';
 const profile = {
@@ -128,7 +129,10 @@ const mount = (api: ApiClient) =>
 
 describe('StudentLive — HOME', () => {
   it('leaves and today line come from the server', async () => {
-    const { api } = fakeApi({ progress: progress({ new_items_today: 5 }), next: next('learn') });
+    const { api } = fakeApi({
+      progress: progress({ new_items_today: 5 }),
+      next: next('new_block'),
+    });
     mount(api);
     expect(await screen.findByRole('img', { name: 'Дерево слів: 7 вивчених' })).toBeInTheDocument();
     expect(screen.getByRole('link', { name: /Сьогодні 5 нових слів/ })).toBeInTheDocument();
@@ -313,5 +317,31 @@ describe('StudentLive — D-52: обов’язкова десятка й обо
     mount(api);
     expect(await screen.findByText('cat')).toBeInTheDocument();
     expect(commands).toHaveLength(1);
+  });
+});
+
+describe('dayState: «На сьогодні все вивчено» лише тоді, коли це правда', () => {
+  const state = (n: ReturnType<typeof next>, introduced: number) =>
+    dayState(n as unknown as NextActivitySnapshot, 10, introduced);
+
+  it('відкриті картки — ще не вивчені слова: вони лишаються в лічильнику', () => {
+    expect(state(next('learn', { active_block: block }), 5)).toEqual({ newToday: 10, note: null });
+    expect(state(next('learn', { active_block: block }), 10)).toEqual({ newToday: 5, note: null });
+  });
+
+  it('10 слів відкрито, але не перевірено або не вгадано — підказка, що лишилося', () => {
+    expect(state(next('test'), 10).note).toBe('Лишилося пройти перевірку');
+    expect(state(next('learn'), 10).note).toBe('Повтори слова з перевірки');
+    expect(
+      state(next('learn', { active_block: { ...block, block_kind: 'relearn' } }), 10).note,
+    ).toBe('Повтори слова з перевірки');
+    expect(state(next('practice'), 0).note).toBe('Спершу повтори вивчені слова');
+  });
+
+  it('ціль дня справді виконано — без підказки', () => {
+    expect(state(next('new_block', { payload: { targetStatus: 'reached' } }), 10)).toEqual({
+      newToday: 0,
+      note: null,
+    });
   });
 });

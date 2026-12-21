@@ -308,7 +308,7 @@ export function WordWheelsGame({
   const levelNo = Math.min(levels, solved ? solvedLevels : solvedLevels + 1);
 
   return (
-    <main className="lr lr--scene">
+    <main className="lr lr--scene ww">
       <div className="lr__bar">
         {onExit && <ExitButton onClick={onExit} />}
         <Text variant="label" className="ww__level" aria-live="polite">
@@ -381,6 +381,7 @@ export function WordWheelsGame({
                     fontSize={V.wordFontSize}
                     fontWeight={V.wordWeight}
                     fill={color.ink}
+                    className="ww__word"
                     style={{ fontFamily: FONT }}
                   >
                     {s.text}
@@ -454,7 +455,7 @@ export function WordWheelsGame({
                     />
                   )}
                   <PenCircle cx={w.x} cy={w.y} r={w.r} seed={wi * 53 + 7} weight={1.5} precise />
-                  <circle cx={w.x} cy={w.y} r={5} fill={color.ink} opacity={0.6} />
+                  <circle cx={w.x} cy={w.y} r={5} fill={color.ink} opacity={0.25} />
                   {w.slots.map((s, i) => {
                     const a = (angles[i]! * Math.PI) / 180;
                     return (
@@ -475,6 +476,7 @@ export function WordWheelsGame({
                           fontSize={V.wordFontSize}
                           fontWeight={V.wordWeight}
                           fill={color.ink}
+                          className="ww__word"
                           style={{ fontFamily: FONT, pointerEvents: 'none', userSelect: 'none' }}
                         >
                           {s.text}

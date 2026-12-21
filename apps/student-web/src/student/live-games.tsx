@@ -23,6 +23,7 @@ import { failedGames, recallFailed, recallPassed } from './recall-gate';
 import { ExitButton } from '../games/exit-button';
 import { ARCADE_EXIT, ExitLabel, LEARN_EXIT, NextGameLabel } from '../games/next-game-label';
 import {
+  blockMarks,
   chooseBlockGame,
   firstOpenGame,
   type GameOrderId,
@@ -46,6 +47,7 @@ import {
   wordWheelsItems,
   rotatePools,
   withTestTopUp,
+  WORD_WHEELS_POOL_TARGET,
 } from '../games/live-content';
 import { playFeedback, useGameSound } from '../games/game-audio';
 import { useArcadePicks } from './arcade-picks';
@@ -291,7 +293,7 @@ function LiveGameInner({
       </Card>
     );
   let pkg = load.pkg;
-  const problem = liveProblem(pkg);
+  const problem = liveProblem(pkg, OWN_RECALL.has(gameId as GameOrderId));
   if (problem)
     return (
       <Card className="st-learn__empty" seed={383}>
@@ -327,7 +329,13 @@ function LiveGameInner({
   const single = learnFlow;
   const failed = failedGames(contextId, blockId);
   const ownGame = single
-    ? chooseBlockGame(contextId, blockId, progress, playedGameIds, failed)
+    ? chooseBlockGame(
+        contextId,
+        blockId,
+        blockMarks(progress, pkg.block_items.length),
+        playedGameIds,
+        failed,
+      )
     : gameId;
   // D-52: після незарахованої гри `ownGame` уже інша — спершу показати «Гру не зараховано», а не цей екран.
   if (single && gameId !== ownGame && !notCounted && !sending && !recall)
@@ -397,6 +405,24 @@ function LiveGameInner({
     else if (next) onPlay(next);
     else onExit();
   };
+  /** Інша гра з тими самими словами (D-52) — після незарахованої чи програної. */
+  const playOther = () =>
+    onPlay(
+      chooseBlockGame(
+        contextId,
+        blockId,
+        blockMarks(readGameProgress(contextId, blockId), pkg.block_items.length),
+        playedGameIds,
+        failedGames(contextId, blockId),
+      ),
+    );
+  // Програш у грі з фінішем (Lane Runner, Platform Jump) — не глухий кут: гру не зараховано, можна взяти іншу.
+  const onOtherGame = single
+    ? () => {
+        recallFailed(contextId, blockId, id);
+        playOther();
+      }
+    : undefined;
   const notOffered = (reason: string) => (
     <NotOffered reason={reason} onMark={skipped} onNext={goNext} onExit={onExit} />
   );
@@ -413,7 +439,7 @@ function LiveGameInner({
           : 0;
   // Власник 24.11 («на даний момент відкрий всі ігри»): гру можна відкрити завжди — бракуючі слова добираються
   // з іще не введених (раніше лише в тестовому режимі; відступ від ADR-0009 §5 — у DELTA_design_home_tree.md).
-  pkg = withTestTopUp(pkg, need);
+  pkg = withTestTopUp(pkg, gameId === 'GAME-05' ? WORD_WHEELS_POOL_TARGET : need);
   const have = seenWordCount(pkg);
   if (have < need)
     return notOffered(
@@ -448,17 +474,7 @@ function LiveGameInner({
           extra={pkg.extra_items
             .filter((i) => notCounted.picked.includes(i.learning_item_id))
             .map((i) => i.english_form)}
-          onOther={() =>
-            onPlay(
-              chooseBlockGame(
-                contextId,
-                blockId,
-                readGameProgress(contextId, blockId),
-                playedGameIds,
-                failedGames(contextId, blockId),
-              ),
-            )
-          }
+          onOther={playOther}
           onExit={onExit}
         />
       </div>
@@ -511,6 +527,7 @@ function LiveGameInner({
       game = (
         <LaneRunnerGame
           content={laneRunnerContent(pkg)}
+          onOtherGame={onOtherGame}
           onCompleted={completed}
           onAttemptEvents={onAttemptEvents}
           onNextGame={toNext}
@@ -522,6 +539,7 @@ function LiveGameInner({
         <PlatformJump
           items={platformJumpItems(pkg)}
           misspellings={platformJumpMisspellings(pkg)}
+          onOtherGame={onOtherGame}
           onExit={requestExit}
           onCompleted={completed}
           onAttemptEvents={onAttemptEvents}
