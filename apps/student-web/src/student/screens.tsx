@@ -96,7 +96,11 @@ export function HomeScreen({ data, go }: { data: HomeData; go: Go }) {
             title="Вивчати"
             subtitle="Нові слова на картках"
             // План 2.4 (оцінка 02.12): стан дня — лічильником, видимим і на телефоні (підзаголовок там схований).
-            badge={data.dayDone ? 'День зараховано — можна вчити ще' : todayLine(data.newToday)}
+            badge={
+              data.dayDone
+                ? 'День зараховано — можна вчити ще'
+                : (data.todayNote ?? todayLine(data.newToday))
+            }
             media={<Art src={navArt.learn} />}
             {...nav(go, 'learn')}
           />,
@@ -193,7 +197,7 @@ export function LearnScreen({
             Вивчати слова
           </Text>
           <Text variant="bodyLarge" className="st-subtitle">
-            {todayLine(data.newToday)}
+            {data.todayNote ?? todayLine(data.newToday)}
           </Text>
         </div>
       </header>

@@ -53,6 +53,12 @@ describe('live game content from game-input', () => {
     expect(liveProblem({ ...pkg, block_items: pkg.block_items.slice(0, 3) })).toBe('block_size');
   });
 
+  it('неповний блок (< 5 нових слів у черзі): ігри з пулом доступні, Catch / Pop Rush — ні', () => {
+    const short = { ...pkg, block_items: pkg.block_items.slice(0, 3) };
+    expect(liveProblem(short, false)).toBeNull();
+    expect(liveProblem(short, true)).toBe('block_size');
+  });
+
   it('Catch/Pop Rush: targets are the block, distractors come from extras (never a target)', () => {
     const c = catchContent(pkg);
     const ids = new Set(c.targets.map((i) => i.learning_item_id));

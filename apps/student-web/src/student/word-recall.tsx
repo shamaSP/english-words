@@ -47,7 +47,7 @@ export function WordRecall({
       </Text>
       <Text variant="bodyLarge">
         {!checked
-          ? `Вибери рівно ${need} слів. Вибрано: ${picked.length}/${need}`
+          ? `Вибери рівно ${need} ${need === 1 ? 'слово' : need < 5 ? 'слова' : 'слів'}. Вибрано: ${picked.length}/${need}`
           : right >= need
             ? `Правильно ${right} з ${need}. Ці слова тепер чекають перевірки — листки на дереві з’являться після неї.`
             : `Правильно ${right} з ${need}. Треба вибрати всі слова, які ти вчив.`}
