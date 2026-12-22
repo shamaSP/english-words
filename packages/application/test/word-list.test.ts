@@ -7,6 +7,7 @@ import {
   type BaseWord,
   checkWordList,
   editDistance,
+  normalizeEnglish,
   parseListLine,
 } from '../src/classroom/word-list';
 
@@ -68,6 +69,19 @@ describe('parseListLine', () => {
       translation: 'плакат',
     });
     expect(parseListLine('  well-known ')).toEqual({ english: 'well-known', translation: null });
+  });
+});
+
+describe('normalizeEnglish', () => {
+  it('drops outer quotes and punctuation only', () => {
+    expect(normalizeEnglish(' «Don’t stop!» ')).toBe("don't stop");
+    expect(normalizeEnglish('!!!')).toBe('');
+  });
+
+  it('a very long run of marks is trimmed in linear time (CodeQL polynomial regex)', () => {
+    const started = performance.now();
+    normalizeEnglish(`${'!'.repeat(200_000)}x`);
+    expect(performance.now() - started).toBeLessThan(1000);
   });
 });
 

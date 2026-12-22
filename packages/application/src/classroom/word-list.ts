@@ -23,14 +23,22 @@ const SEPARATOR = /\t| [-‐‑–—=] |[–—]/;
 const LIST_MARK = /^\s*(?:\d{1,3}[.)]\s*|[-•*·]\s+)/;
 const VALID_ENGLISH = /^[a-z0-9][a-z0-9' .-]*$/;
 
+const LEADING_MARKS = new Set('"\'«“(');
+const TRAILING_MARKS = new Set('"\'»”).,;:!?');
+
+/** Крайні лапки й пунктуація — циклом, а не regex із `+$`: час лінійний і для рядка з тисяч «!» (CodeQL). */
+function trimMarks(s: string): string {
+  let from = 0;
+  let to = s.length;
+  while (from < to && LEADING_MARKS.has(s[from])) from++;
+  while (to > from && TRAILING_MARKS.has(s[to - 1])) to--;
+  return s.slice(from, to);
+}
+
 function clean(s: string): string {
-  return s
-    .normalize('NFKC')
-    .replace(APOSTROPHES, "'")
-    .replace(/\s+/g, ' ')
-    .trim()
-    .replace(/^["'«“(]+|["'»”).,;:!?]+$/g, '')
-    .trim();
+  return trimMarks(
+    s.normalize('NFKC').replace(APOSTROPHES, "'").replace(/\s+/g, ' ').trim(),
+  ).trim();
 }
 
 /** Англійський ключ: без регістру, зайвих пробілів, типографських апострофів і кінцевої пунктуації. */
