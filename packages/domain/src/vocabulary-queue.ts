@@ -84,6 +84,11 @@ export interface QueueCandidate {
   /** Foundation-pool виняток: дозволений поза активними категоріями, ≤ 1 на блок (§20.9). */
   readonly foundationPool: boolean;
   readonly lastCandidateAt: number | null;
+  /**
+   * Слово зі списку, який викладач вибрав класу (ADR-0014). Такі слова вчаться всі, незалежно від рівня учня:
+   * фільтр складності §8.2 крок 6 їх не відкидає (ERRATA E-31); ближчі до рівня — як і раніше, першими.
+   */
+  readonly fromClassList?: boolean;
 }
 
 export interface QueueInput {
@@ -159,7 +164,10 @@ export function selectLearningBlock(input: QueueInput): QueueResult {
     // §8.2 кроки 4, 11: pre_reader не читає — mastery-критичний канал лише через AUDIO (§7.6).
     if (!c.mediaValid || (input.literacyMode === 'pre_reader' && !c.hasAudio))
       return drop('literacy_media');
-    if (Math.abs(c.difficulty - input.targetDifficulty) > VOCABULARY_QUEUE_V1.difficultyBand)
+    if (
+      !c.fromClassList &&
+      Math.abs(c.difficulty - input.targetDifficulty) > VOCABULARY_QUEUE_V1.difficultyBand
+    )
       return drop('difficulty_band');
     return true;
   });

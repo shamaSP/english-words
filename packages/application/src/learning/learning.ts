@@ -491,6 +491,7 @@ async function queueSelection(
       coreGap: false,
       foundationPool: false,
       lastCandidateAt: null,
+      fromClassList: Boolean(c.from_class_list),
     })),
   });
   // Черга ТЗ §20.9 заповнює всі слоти stage-mix; D-52: після перенесених лишається `size − carried` місць —

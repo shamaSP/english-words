@@ -27,6 +27,7 @@ import {
   generateJoinToken,
   getMe,
   getTeacherClassAnalytics,
+  createLearningBlock,
   joinClass,
   listContexts,
   listTeacherClasses,
@@ -430,5 +431,67 @@ describe('one active class membership (TV-15, TV-20)', () => {
     expect(results.filter((r) => r.ok)).toHaveLength(1);
     expect(results.find((r) => !r.ok)).toMatchObject({ ok: false });
     expect(await active(s)).toHaveLength(1);
+  });
+});
+
+describe('class list: every word is taught, whatever the student level (ERRATA E-31)', () => {
+  it('level 1 student gets the harder list words once the near ones are learned; Self Mode does not', async () => {
+    const key = { ...cfg, class_key: 'all-levels-test', name: 'Тест рівнів' };
+    const link = generateJoinToken();
+    await pg.exec(
+      classSetupSql(key, {
+        teacherUsername: 'shama_s',
+        reason: 'test',
+        now: new Date(T0).toISOString(),
+        credential: joinCredentialSeed(KEY.keyB64, link, uuidv7(T0)),
+      }),
+    );
+    const subject = await profile('student', 'levels_1');
+    const joined = await joinClass(deps, {
+      authSubject: subject,
+      idempotencyKey: 'join-levels-1',
+      body: { join_token: link },
+    });
+    if (!joined.ok || !joined.body.context) throw new Error('join');
+    const self = await ensureSelfContext(deps, {
+      authSubject: subject,
+      idempotencyKey: 'levels-self',
+      body: { literacy_check: { step_a: [true, true, true], step_b: [true, true, true] } },
+    });
+    if (!self.ok) throw new Error(self.code);
+
+    const levelsOfNextBlock = async (contextId: string) => {
+      // Усе близьке до рівня 1 (складність 1–2) уже вивчено.
+      await pg.query(
+        `INSERT INTO student_word_states (context_id, learning_item_id, current_state, introduced_at, learned_at)
+         SELECT $1, v.learning_item_id, 'green', $2, $2 FROM learning_item_versions v
+          WHERE v.content_status = 'published' AND v.difficulty_level <= 2`,
+        [contextId, new Date(T0 - 86_400_000).toISOString()],
+      );
+      const ctx = await pg.query<{ v: number; d: number }>(
+        `SELECT state_version::int AS v, placement_difficulty::int AS d FROM learning_contexts WHERE context_id = $1`,
+        [contextId],
+      );
+      expect(ctx.rows[0].d).toBe(1);
+      const b = await createLearningBlock(deps, {
+        authSubject: subject,
+        contextId,
+        idempotencyKey: `levels-${contextId}`,
+        body: { expected_state_version: ctx.rows[0].v },
+      });
+      if (!b.ok) return b.code;
+      const rows = await pg.query<{ d: number }>(
+        `SELECT v.difficulty_level::int AS d FROM student_word_states s
+           JOIN learning_item_versions v ON v.learning_item_id = s.learning_item_id AND v.content_status = 'published'
+          WHERE s.context_id = $1 AND s.current_state = 'learning'`,
+        [contextId],
+      );
+      return rows.rows.map((r) => r.d);
+    };
+
+    const inClass = await levelsOfNextBlock(joined.body.context.context_id);
+    expect(Array.isArray(inClass) && inClass.length > 0).toBe(true);
+    expect((inClass as number[]).every((d) => d >= 3)).toBe(true);
+    expect(await levelsOfNextBlock(self.context.context_id)).toBe('ITEM_NOT_ELIGIBLE');
   });
 });

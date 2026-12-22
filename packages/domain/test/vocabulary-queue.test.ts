@@ -192,6 +192,13 @@ describe('Vocabulary Queue (§20.9)', () => {
     expect(ids(r).filter((x) => x.startsWith('fp'))).toHaveLength(1);
   });
 
+  it('class list words ignore the difficulty band, nearest level first; others keep it (ERRATA E-31)', () => {
+    const levels = (fromClassList: boolean) =>
+      [4, 3, 2, 1].map((d) => cand({ learningItemId: `d${d}`, difficulty: d, fromClassList }));
+    expect(ids(selectLearningBlock(q(levels(true))))).toEqual(['d1', 'd2', 'd3', 'd4']);
+    expect(ids(selectLearningBlock(q(levels(false))))).toEqual(['d1', 'd2']);
+  });
+
   it('TV-13: categories are an input of the next selection only (snapshot is the caller’s)', () => {
     const cs = [
       cand({ learningItemId: 'food1', categoryIds: ['food'] }),
