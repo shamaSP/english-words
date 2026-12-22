@@ -299,30 +299,30 @@ describe('LaneRunnerAttempt (§6–§10, §14)', () => {
     expect(xs.at(-1)).toBe(260);
   });
 
-  it('три помилки → GAME_OVER_PENDING → GAME_OVER; final distance — у crossing третьої (§7, §8, §9)', () => {
+  it('D-60: шоста помилка → GAME_OVER_PENDING → GAME_OVER; final distance — у її crossing (§7, §8, §9)', () => {
     const a = make('fedcba9876543210');
     const log = run(a, wrong);
     expect(a.phase).toBe('GAME_OVER');
     const errs = log.filter((e) => e.type === 'lane_runner_error_recorded');
     expect(errs.map((e) => (e.type === 'lane_runner_error_recorded' ? e.error_index : 0))).toEqual([
-      1, 2, 3,
+      1, 2, 3, 4, 5, 6,
     ]);
-    const third = errs[2]!;
+    const last = errs[5]!;
     const over = log.find((e) => e.type === 'lane_runner_game_over')!;
-    if (third.type !== 'lane_runner_error_recorded' || over.type !== 'lane_runner_game_over')
+    if (last.type !== 'lane_runner_error_recorded' || over.type !== 'lane_runner_game_over')
       throw new Error();
-    expect(over.final_distance_m).toBe(third.distance_m);
-    expect(a.distanceM).toBe(third.distance_m);
-    expect(over.at - third.at).toBeCloseTo(V.gameOverPendingMs, 5);
+    expect(over.final_distance_m).toBe(last.distance_m);
+    expect(a.distanceM).toBe(last.distance_m);
+    expect(over.at - last.at).toBeCloseTo(V.gameOverPendingMs, 5);
     expect(over).toMatchObject({
-      total_errors: 3,
+      total_errors: 6,
       outcome: 'failed',
       failure_reason: 'no_progress',
     });
-    // Після третьої помилки нових gate немає.
+    // Після останньої помилки нових gate немає.
     const lastSpawn = log.filter((e) => e.type === 'lane_runner_gate_spawned').at(-1)!;
-    expect(lastSpawn.at).toBeLessThan(third.at);
-    expect(a.mistakes.reduce((s, m) => s + m.count, 0)).toBe(3);
+    expect(lastSpawn.at).toBeLessThan(last.at);
+    expect(a.mistakes.reduce((s, m) => s + m.count, 0)).toBe(6);
     for (const m of a.mistakes) expect(m.correct_en).toBeTruthy();
   });
 
@@ -353,6 +353,8 @@ describe('Lane Runner безкінечний забіг (D-49)', () => {
     expect(a.finished).toBe(false);
     expect(a.distanceM).toBeGreaterThan(1_000);
     expect(a.speedMultiplier).toBeCloseTo(LANE_RUNNER_ENDLESS.maxSpeedMultiplier, 5);
+    // Рекорди — за старим правилом: три помилки (D-60 стосується лише навчання).
+    expect(a.errorLimit).toBe(3);
     expect(speedMultiplier(500, true)).toBeCloseTo(1.3, 5);
     expect(speedMultiplier(500)).toBeCloseTo(1.2, 5);
   });
@@ -382,14 +384,60 @@ describe('Lane Runner фініш (D-36; D-58 — 1 000 м)', () => {
     expect(over.at).toBeLessThan(150_000);
   });
 
-  it('три помилки до фінішу — звичайний GAME OVER без finished', () => {
+  it('шість помилок до фінішу — звичайний GAME OVER без finished', () => {
     const a = make();
     const log = run(a, wrong);
     expect(log.find((e) => e.type === 'lane_runner_game_over')).toMatchObject({
       finished: false,
-      total_errors: 3,
+      total_errors: 6,
     });
   });
+
+  it('D-60: п’ять помилок не завершують гру — до фінішу можна добігти', () => {
+    const a = make();
+    const bot: Bot = (x) => {
+      const g = x.activeGate;
+      if (!g) return;
+      const lane = x.errorCount >= 5 ? g.correct_lane : g.correct_lane === 0 ? 1 : 0;
+      if (x.targetLane !== lane) x.selectLane(lane);
+    };
+    const log = run(a, bot);
+    expect(log.find((e) => e.type === 'lane_runner_game_over')).toMatchObject({
+      finished: true,
+      total_errors: 5,
+    });
+  });
+
+  it('D-60: учень із 90 % правильних відповідей добігає до фінішу у більшості спроб', () => {
+    const winRate = (accuracy: number) => {
+      let won = 0;
+      const n = 100;
+      for (let i = 0; i < n; i++) {
+        const seed = (i + 1).toString(16).padStart(16, '0');
+        const a = make(seed);
+        // Детермінований вибір «правильно / ні» на кожні ворота (без Math.random).
+        let h = (i + 1) * 2654435761;
+        let gate = '';
+        let ok = true;
+        run(a, (x) => {
+          const g = x.activeGate;
+          if (!g) return;
+          if (g.gate_id !== gate) {
+            gate = g.gate_id;
+            h = (Math.imul(h ^ (h >>> 15), 2246822519) + 0x9e3779b9) >>> 0;
+            ok = ((h ^ (h >>> 13)) >>> 0) / 4294967296 < accuracy;
+          }
+          const lane = ok ? g.correct_lane : g.correct_lane === 0 ? 1 : 0;
+          if (x.targetLane !== lane) x.selectLane(lane);
+        });
+        if (a.finished) won++;
+      }
+      return won / n;
+    };
+    expect(winRate(0.9)).toBeGreaterThanOrEqual(0.75);
+    // Навмання (2–3 доріжки) гру не пройти.
+    expect(winRate(0.45)).toBeLessThan(0.05);
+  }, 60_000);
 });
 
 describe('LaneRunnerEvidenceCollector (ADR-0009 §2, §4)', () => {
@@ -397,7 +445,7 @@ describe('LaneRunnerEvidenceCollector (ADR-0009 §2, §4)', () => {
     const a = make('a5a5a5a55a5a5a5a');
     const c = new LaneRunnerEvidenceCollector(a.input.attempt_id);
     let n = 0;
-    // 4 правильні gate, потім 3 неправильні.
+    // 4 правильні gate, потім лише неправильні.
     const bot: Bot = (x) => {
       const g = x.activeGate;
       if (!g) return;
