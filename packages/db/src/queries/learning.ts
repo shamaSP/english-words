@@ -358,6 +358,7 @@ export interface CandidateRow {
   difficulty_level: number;
   frequency_rank: number | null;
   semantic_group_id: string | null;
+  semantic_group_code: string | null;
   category_ids: string[];
   prerequisites: { learning_item_id: string; mandatory: boolean }[];
   has_audio: boolean;
@@ -374,6 +375,7 @@ export async function readQueueCandidates(
   const rows = await sql.query<CandidateRow>(
     `SELECT i.learning_item_id, v.content_version_id, i.item_type, v.learning_stage_required, v.difficulty_level,
             v.frequency_rank, v.semantic_group_id,
+            (SELECT g.code FROM semantic_groups g WHERE g.semantic_group_id = v.semantic_group_id) AS semantic_group_code,
             COALESCE((SELECT jsonb_agg(lc.category_id ORDER BY lc.category_id) FROM learning_item_categories lc
                        WHERE lc.content_version_id = v.content_version_id), '[]'::jsonb) AS category_ids,
             COALESCE((SELECT jsonb_agg(jsonb_build_object('learning_item_id', p.prerequisite_learning_item_id,

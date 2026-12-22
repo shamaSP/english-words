@@ -55,6 +55,7 @@ import type { SqlClient } from '@ew/db/sql';
 import {
   CARRY_V1,
   CHECK_V1,
+  conflictGroupId,
   type ItemType,
   leafOf,
   type NextAction,
@@ -481,7 +482,7 @@ async function queueSelection(
       difficulty: Number(c.difficulty_level),
       frequencyRank: c.frequency_rank == null ? null : Number(c.frequency_rank),
       categoryIds: c.category_ids,
-      semanticGroupId: c.semantic_group_id,
+      semanticGroupId: conflictGroupId(c.semantic_group_id, c.semantic_group_code),
       prerequisites: c.prerequisites.map((p) => ({
         learningItemId: p.learning_item_id,
         mandatory: p.mandatory,

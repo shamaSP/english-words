@@ -139,6 +139,17 @@ export const VOCABULARY_QUEUE_V1 = {
   blockSize: 5,
 } as const;
 
+/**
+ * Групи-теми: у контенті позначені як смислова група, але це вся лексика теми, а не слова, які легко сплутати.
+ * Обмеження §8.3 «одне слово групи на блок» до них не застосовується (ERRATA E-32).
+ */
+export const TOPIC_GROUP_CODES: ReadonlySet<string> = new Set(['design-terms']);
+
+/** Смислова група для правила §8.3; для групи-теми — немає. */
+export function conflictGroupId(id: string | null, code: string | null): string | null {
+  return code != null && TOPIC_GROUP_CODES.has(code) ? null : id;
+}
+
 const cmpId = (a: string, b: string) => (a < b ? -1 : a > b ? 1 : 0);
 
 export function selectLearningBlock(input: QueueInput): QueueResult {
