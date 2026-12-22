@@ -30,6 +30,7 @@ import {
   TEST_CHANNELS,
   TEST_TIMER_V1,
   type TestExercise,
+  ambiguousTranslation,
   evaluateTestAnswer,
   exerciseFor,
   leafOf,
@@ -229,7 +230,11 @@ export async function startPractice(
   // D-39 п. 3: повний друк — лише в PRACTICE, для independent-читача і слова, яке вже кілька разів згадав
   // (стабільності FSRS у цьому читанні немає — замість неї ≥ 3 правильних відповідей).
   const question = (await questionFor(deps, ctx, token, channel, target, pool, {
-    allowTyping: ctx.literacy_mode === 'independent_reader' && Number(word.correct_count) >= 3,
+    // Переклад із двома англійськими словами (bike / bicycle) друкувати не даємо — правильне вважалося б помилкою.
+    allowTyping:
+      ctx.literacy_mode === 'independent_reader' &&
+      Number(word.correct_count) >= 3 &&
+      !ambiguousTranslation(target, pool),
   })) as PracticeQuestion;
   const expiresAt = new Date(nowMs + PRACTICE_REVIEW_TTL_MS).toISOString();
   const body = viewOf(

@@ -139,6 +139,7 @@ export function LaneRunnerGame({
   onCompleted,
   onAttemptEvents,
   onNextGame,
+  onOtherGame,
   endless,
 }: {
   content?: LaneRunnerContent;
@@ -149,6 +150,8 @@ export function LaneRunnerGame({
   /** Усі події спроби — для фактів показу (ADR-0009 §1–§2; `src/student/use-game-facts.ts`). */
   onAttemptEvents?: (attemptId: string, events: readonly LaneRunnerEvent[]) => void;
   onNextGame?: () => void;
+  /** Навчальна гра: після програшу — інша гра з тими самими словами (D-52). */
+  onOtherGame?: (() => void) | undefined;
 }) {
   // План 2.6: на телефоні не підказуємо клавіші, яких там немає.
   const touch = useMedia('(pointer: coarse)');
@@ -401,7 +404,11 @@ export function LaneRunnerGame({
             <Button onClick={onNextGame}>{nextLabel}</Button>
           )}
           <Button onClick={start}>{endless ? 'Ще раз' : 'Грати ще раз'}</Button>
-          {endless && onNextGame ? (
+          {!attempt.finished && !endless && onOtherGame ? (
+            <Button variant="secondary" onClick={onOtherGame}>
+              Інша гра
+            </Button>
+          ) : endless && onNextGame ? (
             <Button variant="secondary" onClick={onNextGame}>
               Інша гра
             </Button>

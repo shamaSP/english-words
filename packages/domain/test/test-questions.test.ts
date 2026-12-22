@@ -1,6 +1,7 @@
 /** Формальні питання TEST — ТЗ v1.2 §9.5, §9.6, §9.10, §6.8; ADR-0011. */
 import { describe, expect, it } from 'vitest';
 import {
+  ambiguousTranslation,
   type TestItem,
   chooseDistractors,
   evaluateTestAnswer,
@@ -218,5 +219,26 @@ describe('D-39 formats', () => {
         recent: [],
       }),
     ).toBeNull();
+  });
+});
+
+describe('ambiguousTranslation: повний друк лише для однозначного перекладу', () => {
+  const w = (id: string, english: string, ukrainian: string, acceptedUk: string[] = []) => ({
+    learningItemId: id,
+    english,
+    ukrainian,
+    acceptedUk,
+  });
+  const pool = [
+    w('1', 'bike', 'велосипед'),
+    w('2', 'bicycle', 'Велосипе\u0301д'),
+    w('3', 'cat', 'кіт', ['кішка']),
+    w('4', 'she-cat', 'кішка'),
+  ];
+  it('той самий переклад в іншого слова (і прийнятий варіант, і наголос) — неоднозначно', () => {
+    expect(ambiguousTranslation(pool[0]!, pool)).toBe(true);
+    expect(ambiguousTranslation(pool[1]!, pool)).toBe(true);
+    expect(ambiguousTranslation(pool[3]!, pool)).toBe(true);
+    expect(ambiguousTranslation(pool[2]!, pool)).toBe(false);
   });
 });

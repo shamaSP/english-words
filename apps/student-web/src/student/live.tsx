@@ -28,6 +28,7 @@ import { AssessmentFlow } from './assessment';
 import { CheckFlow } from './check-flow';
 import { GAMES } from './catalog';
 import {
+  blockMarks,
   chooseBlockGame,
   type GameOrderId,
   markCardsSeen,
@@ -81,6 +82,39 @@ function reasonText(next: NextActivitySnapshot): string {
     default:
       return 'Продовжуй з тими словами, що вже вчиш.';
   }
+}
+
+/**
+ * Стан дня для «Вивчати» (D-52). `new_items_today` рахує слова, картки яких відкрито, а не вивчено: без цього
+ * «На сьогодні все вивчено» з'являлось, щойно відкрито другу п'ятірку, і навіть після проваленої перевірки
+ * (перевірка ігор 14.12.2026). Слова відкритого блоку ще вчаться, тож вони лишаються в лічильнику.
+ */
+export function dayState(
+  next: NextActivitySnapshot,
+  dailyTarget: number,
+  introduced: number,
+): { newToday: number; note: string | null } {
+  const open = next.active_block;
+  const openNew = open && open.block_kind !== 'relearn' ? open.items.length : 0;
+  const newToday = Math.min(dailyTarget, Math.max(0, dailyTarget - introduced) + openNew);
+  const note = (() => {
+    switch (next.activity_type) {
+      case 'test':
+        return 'Лишилося пройти перевірку';
+      case 'practice':
+      case 'confirm':
+        return 'Спершу повтори вивчені слова';
+      case 'learn':
+        return openNew > 0 ? null : 'Повтори слова з перевірки';
+      case 'new_block':
+        return newToday === 0 && next.payload.targetStatus !== 'reached'
+          ? 'Далі — наступні слова'
+          : null;
+      default:
+        return null;
+    }
+  })();
+  return { newToday, note };
 }
 
 export function StudentLive({
@@ -269,7 +303,10 @@ export function StudentLive({
   }, [api, base, block, context.literacy_mode, next, page, refresh, dailyDone]);
 
   const p = progress.status === 'ok' ? progress.data : null;
-  const remaining = p ? Math.max(0, p.daily_target - p.new_items_today) : 0;
+  const day =
+    p && next.status === 'ok'
+      ? dayState(next.data, p.daily_target, p.new_items_today)
+      : { newToday: 0, note: null };
   const userName = profile.display_name ?? profile.username;
 
   let body: React.ReactNode;
@@ -308,7 +345,8 @@ export function StudentLive({
       <HomeScreen
         data={{
           userName,
-          newToday: remaining,
+          newToday: day.newToday,
+          todayNote: day.note,
           // D-45 (власник 27.11): листок — лише після перевірки; зіграні слова — лічильник на «Перевірити».
           greenLeaves: p.leaves.green,
           awaitingCheck: p.leaves.pending ?? 0,
@@ -445,7 +483,8 @@ export function StudentLive({
             }),
           );
     return {
-      newToday: remaining,
+      newToday: day.newToday,
+      todayNote: day.note,
       parts,
       card: current
         ? {
@@ -510,7 +549,7 @@ export function StudentLive({
                 ? chooseBlockGame(
                     context.context_id,
                     block.block_id,
-                    marks,
+                    blockMarks(marks, block.items.length),
                     block.played_game_ids ?? [],
                     // D-52: незараховані ігри цього блоку (тут, на цьому пристрої) — дати іншу.
                     failedGames(context.context_id, block.block_id),

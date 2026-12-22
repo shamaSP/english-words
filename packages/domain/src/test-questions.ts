@@ -155,6 +155,25 @@ export function normalizeTyped(s: string): string {
     .toLocaleLowerCase('en');
 }
 
+/**
+ * Чи має український переклад слова ще одне англійське слово в базі (велосипед — bike / bicycle, місяць — moon /
+ * month). Тоді повний друк (EX-06) нечесний: учень пише правильне слово, а зараховано може бути лише інше. Синоніми
+ * не додаємо до прийнятих відповідей (ТЗ §6.8), а даємо вправу, де потрібне слово видно з букв чи варіантів.
+ */
+export function ambiguousTranslation(
+  target: Pick<TestItem, 'learningItemId' | 'ukrainian' | 'english'>,
+  pool: readonly Pick<TestItem, 'learningItemId' | 'ukrainian' | 'acceptedUk' | 'english'>[],
+): boolean {
+  const plain = (s: string) => normalizeTyped(s.replace(/\u0301/g, ''));
+  const prompt = plain(target.ukrainian);
+  return pool.some(
+    (x) =>
+      x.learningItemId !== target.learningItemId &&
+      normalizeTyped(x.english) !== normalizeTyped(target.english) &&
+      [x.ukrainian, ...x.acceptedUk].some((u) => plain(u) === prompt),
+  );
+}
+
 // ---------------------------------------------------------------- D-39: плитки букв і слова з помилками
 const VOWELS = 'aeiou';
 const PHONETIC: readonly (readonly [string, string])[] = [
