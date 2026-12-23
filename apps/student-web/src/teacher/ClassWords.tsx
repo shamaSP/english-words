@@ -78,7 +78,7 @@ const GROUPS: { status: WordListLineStatus; title: string; hint?: string }[] = [
   {
     status: 'invalid',
     title: 'Не розпізнано',
-    hint: 'Пишіть англійське слово чи фразу латиницею, до 60 символів.',
+    hint: 'Спершу — англійське слово чи фраза латиницею (до 60 символів), потім переклад.',
   },
 ];
 

@@ -70,6 +70,38 @@ describe('parseListLine', () => {
     });
     expect(parseListLine('  well-known ')).toEqual({ english: 'well-known', translation: null });
   });
+
+  it.each([
+    ['dog: собака', 'dog', 'собака'],
+    ['bird, птах', 'bird', 'птах'],
+    ['cat- кіт', 'cat', 'кіт'],
+    ['cat -кіт', 'cat', 'кіт'],
+    ['cat-кіт', 'cat', 'кіт'],
+    ['tree дерево', 'tree', 'дерево'],
+    ['tree (дерево)', 'tree', 'дерево'],
+    ['2) well-known: відомий, знаний', 'well-known', 'відомий, знаний'],
+    ['graphic designer графічний дизайнер', 'graphic designer', 'графічний дизайнер'],
+    ['cat: кіт — тварина', 'cat', 'кіт — тварина'],
+    ['T-shirt — футболка', 'T-shirt', 'футболка'],
+  ])('splits «%s» where the Ukrainian translation starts', (line, english, translation) => {
+    expect(parseListLine(line)).toEqual({ english, translation });
+  });
+
+  it('does not guess: mixed alphabets in one word, translation first, several English words', () => {
+    // «с» і «а» — кирилиця.
+    expect(one('black \u0441at')).toMatchObject({ status: 'invalid' });
+    expect(one('c\u0430t')).toMatchObject({ status: 'invalid' });
+    expect(one('дім house')).toMatchObject({ status: 'invalid' });
+    expect(one('дім — house')).toMatchObject({ status: 'invalid' });
+    expect(one('cat, dog')).toMatchObject({ status: 'invalid', translation: null });
+  });
+
+  it('a very long run of separators is parsed in linear time', () => {
+    const started = performance.now();
+    parseListLine(`cat${' -'.repeat(100_000)}кіт`);
+    parseListLine(`cat${':'.repeat(200_000)}кіт`);
+    expect(performance.now() - started).toBeLessThan(1000);
+  });
 });
 
 describe('normalizeEnglish', () => {
