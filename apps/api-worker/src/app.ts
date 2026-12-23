@@ -2,7 +2,9 @@ import { ERRORS, type ErrorCode } from '@ew/contracts/errors';
 import { type Context, Hono } from 'hono';
 import type { ContentfulStatusCode } from 'hono/utils/http-status';
 import {
+  checkTeacherWordList,
   getTeacherClassAnalytics,
+  getTeacherClassWords,
   joinClass,
   listContexts,
   listTeacherClasses,
@@ -387,6 +389,30 @@ export function createApp(
       c.req.param('id'),
     );
     return r.ok ? c.json(r.body) : fail(c, r.code);
+  });
+  // ERRATA E-29: слова класу й звіряння списку викладача — лише читання, без Idempotency-Key.
+  app.get('/api/v1/teacher/classes/:id/words', session, async (c) => {
+    const r = await getTeacherClassWords(
+      { sql: services(c.env).sql() },
+      c.get('subject'),
+      c.req.param('id'),
+    );
+    return r.ok ? c.json(r.body) : fail(c, r.code);
+  });
+  app.post('/api/v1/teacher/classes/:id/word-list-check', session, async (c) => {
+    let body: unknown;
+    try {
+      body = await c.req.json();
+    } catch {
+      return fail(c, 'VALIDATION_ERROR', { fields: ['body'] });
+    }
+    const r = await checkTeacherWordList(
+      { sql: services(c.env).sql() },
+      c.get('subject'),
+      c.req.param('id'),
+      body,
+    );
+    return r.ok ? c.json(r.body) : fail(c, r.code, r.details);
   });
 
   routes?.(app);

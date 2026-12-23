@@ -3717,6 +3717,105 @@
           }
         }
       }
+    },
+    "/teacher/classes/{id}/words": {
+      "get": {
+        "operationId": "getTeacherClassWords",
+        "tags": [
+          "Teacher"
+        ],
+        "x-auth": "class teacher",
+        "x-write-contract": "—",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "200 ClassWordList",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ClassWordList"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/teacher/classes/{id}/word-list-check": {
+      "post": {
+        "operationId": "checkTeacherWordList",
+        "tags": [
+          "Teacher"
+        ],
+        "x-auth": "class teacher",
+        "x-write-contract": "—",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [],
+                "properties": {}
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "200 WordListCheck",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/WordListCheck"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
     }
   },
   "components": {
@@ -3807,6 +3906,11 @@
         "type": "object",
         "x-schema-status": "pending",
         "description": "Arch v1.4 F.1/F.2: ClassMember. Поля ще не специфіковані нормативно."
+      },
+      "ClassWordList": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "description": "Arch v1.4 F.1/F.2: ClassWordList. Поля ще не специфіковані нормативно."
       },
       "ContentItem": {
         "type": "object",
@@ -4111,6 +4215,11 @@
         "type": "object",
         "x-schema-status": "pending",
         "description": "Arch v1.4 F.1/F.2: UserProfile. Поля ще не специфіковані нормативно."
+      },
+      "WordListCheck": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "description": "Arch v1.4 F.1/F.2: WordListCheck. Поля ще не специфіковані нормативно."
       }
     }
   },

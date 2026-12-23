@@ -550,6 +550,25 @@ export const ERRATA_OPERATIONS = [
     writeContract: 'Idempotency-Key',
     success: '200 BlockRecallResult',
   },
+  // E-29 / docs/CLASS_WORD_LISTS_PLAN.md (власник 21.12): слова класу й звіряння списку — лише читання.
+  {
+    area: 'Teacher',
+    method: 'GET',
+    path: '/api/v1/teacher/classes/{id}/words',
+    operationId: 'getTeacherClassWords',
+    auth: 'class teacher',
+    writeContract: '—',
+    success: '200 ClassWordList',
+  },
+  {
+    area: 'Teacher',
+    method: 'POST',
+    path: '/api/v1/teacher/classes/{id}/word-list-check',
+    operationId: 'checkTeacherWordList',
+    auth: 'class teacher',
+    writeContract: '—',
+    success: '200 WordListCheck',
+  },
 ] as const satisfies readonly OperationSpec[];
 
 export const ALL_OPERATIONS = [...OPERATIONS, ...ERRATA_OPERATIONS] as const;

@@ -377,3 +377,52 @@ export async function readClassStudents(
     [classId],
   );
 }
+
+// ---------------------------------------------------------------- teacher: слова класу (ERRATA E-29, лише читання)
+
+/** Слово опублікованої бази з ознаками медіа (ролі — content-tools media-seed, як ITEM_MEDIA_SQL). */
+export interface TeacherWordRow {
+  learning_item_id: string;
+  english_form: string;
+  ukrainian_meaning: string;
+  part_of_speech: string | null;
+  transcription: string | null;
+  has_audio: boolean;
+  has_image: boolean;
+  in_class: boolean;
+  accepted_answers: { lang?: string; value?: string }[] | string;
+}
+
+/**
+ * Опубліковані слова; `$1` — клас: `in_class` — слово в активній категорії класу (ADR-0014 п. 6), як `word_count`.
+ * `$2 = true` — лише слова класу (перелік у кабінеті), `false` — уся база (звіряння списку).
+ */
+const TEACHER_WORDS_SQL = /* sql */ `
+  WITH class_items AS (
+    SELECT DISTINCT v.learning_item_id
+      FROM class_category_selections cs
+      JOIN learning_item_categories lc ON lc.category_id = cs.category_id
+      JOIN learning_item_versions v ON v.content_version_id = lc.content_version_id AND v.content_status = 'published'
+     WHERE cs.class_id = $1 AND cs.active)
+  SELECT v.learning_item_id, v.english_form, v.ukrainian_meaning, se.part_of_speech,
+         v.source_metadata->>'transcription' AS transcription,
+         EXISTS (SELECT 1 FROM learning_item_version_assets la JOIN content_assets ca ON ca.asset_id = la.asset_id
+                  WHERE la.content_version_id = v.content_version_id AND la.role = 'audio' AND ca.locale = 'en-GB') AS has_audio,
+         EXISTS (SELECT 1 FROM learning_item_version_assets la
+                  WHERE la.content_version_id = v.content_version_id AND la.role = 'image_primary') AS has_image,
+         (ci.learning_item_id IS NOT NULL) AS in_class,
+         v.accepted_answers
+    FROM learning_item_versions v
+    JOIN learning_items i ON i.learning_item_id = v.learning_item_id AND i.active
+    LEFT JOIN senses se ON se.sense_id = i.sense_id
+    LEFT JOIN class_items ci ON ci.learning_item_id = v.learning_item_id
+   WHERE v.content_status = 'published' AND (NOT $2::boolean OR ci.learning_item_id IS NOT NULL)
+   ORDER BY lower(v.english_form), v.english_form, v.ukrainian_meaning, v.learning_item_id`;
+
+export async function readTeacherWords(
+  sql: SqlClient,
+  classId: string,
+  onlyClass: boolean,
+): Promise<TeacherWordRow[]> {
+  return sql.query<TeacherWordRow>(TEACHER_WORDS_SQL, [classId, onlyClass]);
+}
