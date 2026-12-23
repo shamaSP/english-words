@@ -125,6 +125,22 @@
   font-size: 14px;
 }
 
+/* Словесні кола: слова дрібні (GAME-05 §5), тож сцена на телефоні — на всю ширину екрана, без бічних полів. */
+.ww .lr__stage {
+  margin-inline: calc(-1 * var(--page-margin-mobile));
+}
+/* Вузький екран: «Інший рівень» не вилазить за край, а переноситься на наступний рядок. */
+.ww .lr__bar {
+  flex-wrap: wrap;
+  row-gap: var(--space-2);
+}
+/* Папір навколо літер: слово читається і там, де під ним лінія кола чи центр. */
+.ww__word {
+  paint-order: stroke;
+  stroke: var(--paper-primary);
+  stroke-width: 3px;
+  stroke-linejoin: round;
+}
 .ww__wheel {
   outline: none;
 }

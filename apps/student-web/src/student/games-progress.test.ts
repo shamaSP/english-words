@@ -4,6 +4,7 @@ import {
   GAME_ORDER,
   ALL_GAMES_OPEN,
   blockGame,
+  blockMarks,
   chooseBlockGame,
   cardsSeen,
   firstOpenGame,
@@ -123,5 +124,17 @@ describe('chooseBlockGame (D-41: дві гри підряд не однаков�
       expect(chooseBlockGame('ctx-r', `blk-${i}`, {})).toBe(g);
       prev = g;
     }
+  });
+});
+
+describe('blockMarks: неповна п’ятірка', () => {
+  it('блок із 3 слів ніколи не отримує Catch чи Pop Rush; блок із 5 — без змін', () => {
+    window.localStorage.clear();
+    for (let i = 0; i < 40; i++)
+      expect(['GAME-01', 'GAME-02']).not.toContain(
+        chooseBlockGame('ctx-short', `short-${i}`, blockMarks({}, 3)),
+      );
+    const marks = { 'GAME-03': 'done' } as const;
+    expect(blockMarks(marks, 5)).toBe(marks);
   });
 });

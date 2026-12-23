@@ -139,6 +139,7 @@ export function LaneRunnerGame({
   onCompleted,
   onAttemptEvents,
   onNextGame,
+  onOtherGame,
   endless,
 }: {
   content?: LaneRunnerContent;
@@ -149,6 +150,8 @@ export function LaneRunnerGame({
   /** Усі події спроби — для фактів показу (ADR-0009 §1–§2; `src/student/use-game-facts.ts`). */
   onAttemptEvents?: (attemptId: string, events: readonly LaneRunnerEvent[]) => void;
   onNextGame?: () => void;
+  /** Навчальна гра: після програшу — інша гра з тими самими словами (D-52). */
+  onOtherGame?: (() => void) | undefined;
 }) {
   // План 2.6: на телефоні не підказуємо клавіші, яких там немає.
   const touch = useMedia('(pointer: coarse)');
@@ -338,7 +341,7 @@ export function LaneRunnerGame({
           ) : (
             <Text tone="muted">
               {touch ? 'Натисни на доріжку.' : '← → або натисни на доріжку.'} Добіжи до фінішу (
-              {V.finishDistanceM} м). Три помилки — кінець гри.
+              {V.finishDistanceM} м). Можна помилитися {V.errorLimit - 1} разів.
             </Text>
           )}
           <Button onClick={start}>Почати</Button>
@@ -401,7 +404,11 @@ export function LaneRunnerGame({
             <Button onClick={onNextGame}>{nextLabel}</Button>
           )}
           <Button onClick={start}>{endless ? 'Ще раз' : 'Грати ще раз'}</Button>
-          {endless && onNextGame ? (
+          {!attempt.finished && !endless && onOtherGame ? (
+            <Button variant="secondary" onClick={onOtherGame}>
+              Інша гра
+            </Button>
+          ) : endless && onNextGame ? (
             <Button variant="secondary" onClick={onNextGame}>
               Інша гра
             </Button>
@@ -564,6 +571,7 @@ export function LaneRunnerGame({
                   distance={Math.floor(attempt.distanceM)}
                   speed={Math.round(attempt.speedMultiplier * 100) / 100}
                   errors={attempt.errorCount}
+                  errorLimit={attempt.errorLimit}
                   finish={endless ? null : V.finishDistanceM}
                 />
                 {showToast && (
@@ -725,11 +733,13 @@ const Hud = memo(function Hud({
   distance,
   speed,
   errors,
+  errorLimit,
   finish,
 }: {
   distance: number;
   speed: number;
   errors: number;
+  errorLimit: number;
   /** D-49: у безкінечному забігу фінішу немає (null). */
   finish: number | null;
 }) {
@@ -756,10 +766,10 @@ const Hud = memo(function Hud({
       >
         ×{speed.toFixed(2).replace('.', ',')}
       </text>
-      {[0, 1, 2].map((i) => (
+      {Array.from({ length: errorLimit }, (_, i) => (
         <PenCircle
           key={i}
-          cx={333 + i * 18}
+          cx={369 - (errorLimit - 1 - i) * 18}
           cy={24}
           r={6}
           seed={801 + i * 13}

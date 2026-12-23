@@ -24,7 +24,7 @@ import type { PopRushContent } from './pop-rush/PopRushDemo';
 import { rng } from '../student/games-progress';
 
 /** Мінімум слів, які учень уже бачив, щоб гра мала сенс (ADR-0009 §5; GAME-05 §2: 10–11 контактів). */
-export const LIVE_POOL_MIN = { laneRunner: 5, platformJump: 5, wordWheels: 10 } as const;
+export const LIVE_POOL_MIN = { laneRunner: 5, platformJump: 5, wordWheels: 11 } as const;
 
 export function toContentItem(i: GameInputItem): GameContentItem {
   return {
@@ -42,10 +42,14 @@ export function toContentItem(i: GameInputItem): GameContentItem {
 
 export type LiveContentProblem = 'no_block' | 'block_size';
 
-/** Чи можна грати: усі ігри будуються навколо 5 слів активного блоку. */
-export function liveProblem(pkg: GameInputPackage): LiveContentProblem | null {
+/**
+ * Чи можна грати. Блок — до 5 слів; менше буває, коли нових слів у черзі лишилося < 5 — тоді підходять лише ігри з
+ * пулом (`blockMarks`), а Catch і Pop Rush (рівно 5 цілей) — ні.
+ */
+export function liveProblem(pkg: GameInputPackage, needsFive = true): LiveContentProblem | null {
   if (!pkg.block_id || pkg.block_items.length === 0) return 'no_block';
-  if (pkg.block_items.length !== 5) return 'block_size';
+  if (pkg.block_items.length > 5 || (needsFive && pkg.block_items.length !== 5))
+    return 'block_size';
   return null;
 }
 
@@ -78,6 +82,12 @@ export function withTestTopUp(pkg: GameInputPackage, min: number): GameInputPack
   if (missing <= 0) return pkg;
   return { ...pkg, known_items: [...pkg.known_items, ...pkg.extra_items.slice(0, missing + 2)] };
 }
+
+/**
+ * Word Wheels: розкладка бере 10–11 пар, а слово з тим самим перекладом чи задовгий підпис відпадає (GAME-05 §2).
+ * Запас у 2 слова — щоб гру, яку вже обрано блоку, не довелося відхиляти «Ця гра сьогодні не підходить».
+ */
+export const WORD_WHEELS_POOL_TARGET = LIVE_POOL_MIN.wordWheels + 2;
 
 function shuffled<T>(list: readonly T[], next: () => number): T[] {
   const out = [...list];

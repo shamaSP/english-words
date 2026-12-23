@@ -106,6 +106,7 @@ export function PlatformJumpGame({
   onEvents,
   onExit,
   onNextGame,
+  onOtherGame,
   endless,
   hasTypos = true,
 }: {
@@ -116,6 +117,8 @@ export function PlatformJumpGame({
   hasTypos?: boolean;
   /** Shared §5: після завершення гри — перехід до наступної LEARN-гри. */
   onNextGame?: (() => void) | undefined;
+  /** Навчальна гра: після програшу — інша гра з тими самими словами (D-52). */
+  onOtherGame?: (() => void) | undefined;
   /** D-49: безкінечний підйом на рекорд — висота (розділ «Ігри»). */
   endless?: EndlessRun | undefined;
   makeAttempt: (index: number) => PlatformJumpAttempt;
@@ -321,6 +324,11 @@ export function PlatformJumpGame({
           <Button onClick={onNextGame}>{nextLabel}</Button>
         )}
         <Button onClick={start}>{endless ? 'Ще раз' : 'Грати ще раз'}</Button>
+        {!attempt.finished && !endless && onOtherGame && (
+          <Button variant="secondary" onClick={onOtherGame}>
+            Інша гра
+          </Button>
+        )}
         {endless && onNextGame && (
           <Button variant="secondary" onClick={onNextGame}>
             Інша гра
@@ -633,6 +641,7 @@ export function PlatformJumpWithItems({
   onExit,
   onCompleted,
   onNextGame,
+  onOtherGame,
   onAttemptEvents,
   endless,
 }: {
@@ -645,6 +654,7 @@ export function PlatformJumpWithItems({
   /** D-36: дійшов до фінішу (10 правильних) → гру пройдено. */
   onCompleted?: () => void;
   onNextGame?: () => void;
+  onOtherGame?: (() => void) | undefined;
   /** Усі події спроби — для фактів показу (ADR-0009 §1–§2). */
   onAttemptEvents?: (attemptId: string, events: readonly PlatformJumpEvent[]) => void;
 }) {
@@ -675,6 +685,7 @@ export function PlatformJumpWithItems({
       onEvents={onEvents}
       onExit={onExit}
       onNextGame={onNextGame}
+      onOtherGame={onOtherGame}
       endless={endless}
       hasTypos={hasTypos}
     />

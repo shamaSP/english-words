@@ -6,6 +6,8 @@ export interface HomeData {
   userName: string | null;
   /** Скільки нових слів заплановано на сьогодні (рахує scheduler, ТЗ v1.2 §8.4). */
   newToday: number;
+  /** Що лишилося зробити сьогодні, коли це не нові слова (`todayNote`): перевірка, повторення. */
+  todayNote?: string | null;
   /** Кількість GREEN-слів у поточному контексті — стільки листків на дереві (D-45: лише після перевірки). */
   greenLeaves: number;
   /** D-45: зіграні слова, що чекають перевірки (READY_FOR_TEST) — лічильник на «Перевірити», не листки. */
@@ -18,6 +20,7 @@ export interface HomeData {
 
 export interface LearnData {
   newToday: number;
+  todayNote?: string | null;
   parts: { label: string; total: number; done: number }[];
   /** `null` — слів зараз немає; тоді показується `message` (причину дає сервер). */
   card: {

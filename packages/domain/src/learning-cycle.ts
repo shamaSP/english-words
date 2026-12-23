@@ -228,6 +228,12 @@ export interface SchedulerInputV2 extends SchedulerInput {
    * `newItemsToday` (як до D-52).
    */
   readonly blockItemsToday?: number;
+  /**
+   * Чи дасть черга хоч одне нове слово (docs/CLASS_WORD_LISTS_PLAN.md B2): `false` — база класу вичерпана для учня.
+   * Тоді новий блок не пропонується, а слова, що чекають перевірки, перевіряються, хоч їх менше 10 (інакше короткий
+   * список зупиняє навчання). Без значення — `true` (як раніше).
+   */
+  readonly newWordsAvailable?: boolean;
 }
 
 export const SCHEDULER_V2 = { algorithmVersion: 'session-scheduler-v2-check20' } as const;
@@ -253,7 +259,8 @@ function oldest<T extends { queueEnteredAt: Instant | null; learningItemId: stri
  *  6. Новий блок, поки backlog ≤ ліміту. D-44: денна ціль 10 — мінімум, не стеля (ERRATA E-22 до ТЗ §8.4).
  *     D-52: `targetStatus = reached` — обов'язкову десятку дня вже зараховано (≥ 10 слів у блоках за день і жодне не
  *     чекає перевірки): далі — додаткові десятки за бажанням учня.
- *  7. Новий блок неможливий (backlog): перевірка слів, що чекають (`test`), далі повторення, done.
+ *  7. Новий блок неможливий (backlog або вичерпана база — `newWordsAvailable = false`): перевірка слів, що чекають
+ *     (`test`, навіть менше 10), далі повторення, done.
  * Посеред десятка повторення не переривають цикл: прострочені слова входять у перевірку (planCheck).
  */
 export function nextActivityV2(input: SchedulerInputV2): NextAction {
@@ -307,7 +314,11 @@ export function nextActivityV2(input: SchedulerInputV2): NextAction {
     if (r) return r;
   }
   // D-44: денна ціль — мінімум, не стеля; шлюз — лише backlog неперевірених слів.
-  if (backlog <= cfg.backlogHardLimit)
+  // Нових слів немає (база класу вичерпана): невгадані (≤ 3) — блок повторення, далі — перевірка того, що чекає.
+  if (input.newWordsAvailable === false) {
+    const m = oldest(missed);
+    if (m) return { kind: 'learn', learningItemId: m.learningItemId, priority: 60 };
+  } else if (backlog <= cfg.backlogHardLimit)
     return { kind: 'new_block', size: cfg.blockSize, priority: 10, targetStatus };
 
   const t = oldest(ready);
@@ -315,10 +326,10 @@ export function nextActivityV2(input: SchedulerInputV2): NextAction {
   const r = review();
   if (r) return r;
 
-  // Сюди доходить лише backlog > 10 (D-44: денна ціль нові слова не закриває).
+  // Сюди доходить backlog > 10 (D-44: денна ціль нові слова не закриває) або вичерпана база.
   return {
     kind: 'done_for_now',
-    reason: 'backlog_hard_limit',
+    reason: input.newWordsAvailable === false ? 'nothing_available' : 'backlog_hard_limit',
     backlog,
     targetStatus,
     optionalPractice,

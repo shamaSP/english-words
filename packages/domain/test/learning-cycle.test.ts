@@ -194,6 +194,28 @@ describe('nextActivityV2', () => {
     });
   });
 
+  it('вичерпана база (короткий список класу): замість нового блоку — перевірка, навіть < 10 слів', () => {
+    const seven = ['s1', 's2', 's3', 's4', 's5', 's6', 's7'].map((id) =>
+      item(id, 'ready_for_test'),
+    );
+    expect(nextActivityV2(input({ items: seven }))).toMatchObject({ kind: 'new_block' });
+    expect(nextActivityV2(input({ items: seven, newWordsAvailable: false }))).toMatchObject({
+      kind: 'test',
+      learningItemId: 's1',
+    });
+    // Невгадані (≤ 3) без нових слів — блок повторення, а не очікування нових.
+    const carried = [item('c1', 'learning'), item('g1', 'green', { dueAt: NOW + 86_400_000 })];
+    expect(nextActivityV2(input({ items: carried, newWordsAvailable: false }))).toMatchObject({
+      kind: 'learn',
+      learningItemId: 'c1',
+    });
+    // Усе вивчено й нічого не чекає — «на сьогодні все», а не новий блок без слів.
+    expect(nextActivityV2(input({ items: [carried[1]], newWordsAvailable: false }))).toMatchObject({
+      kind: 'done_for_now',
+      reason: 'nothing_available',
+    });
+  });
+
   it('D-52: вивчено < 7 з 10 (невгаданих > 3) — блок повторення раніше за нові слова', () => {
     const missed = ['m1', 'm2', 'm3', 'm4'].map((id, i) =>
       item(id, 'learning', { queueEnteredAt: NOW - (10 - i) * 1000 }),
