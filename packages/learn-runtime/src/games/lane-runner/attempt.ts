@@ -5,7 +5,7 @@
  * §3 (typo-distractors — `typo.ts`), §4 (сцена 390×620, plaques 116×64, decision line Y 454, spawn Y 72, exit Y 635, lane
  * centers), §5 (difficulty tiers за дистанцією), §5.1 (speed ramp), §6 (безперервний рух, один resolve на crossing, точний
  * crossing у кроці, один unresolved gate, наступний gate одразу після resolve), §6.3 (runner 520 LU/s, nearest lane, tie →
- * нижчий індекс), §7 (8.0 m/s активного часу; final distance — у момент crossing третьої помилки), §8, §9 (error events і
+ * нижчий індекс), §7 (8.0 m/s активного часу; final distance — у момент crossing останньої дозволеної лімітом помилки), §8, §9 (error events і
  * review), §10 (стани), §11 (PRNG-домени, gate snapshot), §12 (події), §15 (константи); ADR-0009 §4 (outcome: ≥ 1 fact →
  * completed, інакше failed / no_progress), §5 (pool ≥ 5), §7 (домени `lane_runner:v1:<seed>:target_order | lane_placement |
  * distractor_selection`).
@@ -48,7 +48,13 @@ export const LANE_RUNNER_V1 = {
   speedRampDistanceM: 300,
   lateralSpeed: 520,
   distanceRateMps: 8,
-  errorLimit: 3,
+  /**
+   * GAME-03 §8 у редакції D-60 (власник 22.12.2026): у навчанні дозволено 5 помилок, шоста — кінець гри. На 1 000 м
+   * (D-58) з лімітом 3 навіть учень із 90 % правильних відповідей здебільшого не добігав до фінішу.
+   */
+  errorLimit: 6,
+  /** Розділ «Ігри» (D-49): забіг на рекорд — три помилки, як і було. */
+  endlessErrorLimit: 3,
   newTodayCount: 10,
   /** ADR-0009 §5. */
   // D-30 (15.11.2026): 3 замість стартових 5 (ADR-0009 §5 — версіонований параметр). У першому блоці нового учня
@@ -204,7 +210,7 @@ export type LaneRunnerEvent =
       /** ADR-0009 §4. */
       readonly outcome: 'completed' | 'failed';
       readonly failure_reason: 'no_progress' | null;
-      /** D-36: дійшов до фінішу (а не 3 помилки). */
+      /** D-36: дійшов до фінішу (а не вичерпав ліміт помилок). */
       readonly finished: boolean;
     }
   | { readonly type: 'lane_runner_abandoned'; readonly at: number; readonly failure_reason: string }
@@ -380,6 +386,12 @@ export class LaneRunnerAttempt {
   /** D-36: дійшов до фінішу. */
   get finished(): boolean {
     return this.finishedFlag;
+  }
+  /** Яка за ліком помилка завершує гру (навчання — D-60, забіг на рекорд — D-49). */
+  get errorLimit(): number {
+    return this.input.endless === true
+      ? LANE_RUNNER_V1.endlessErrorLimit
+      : LANE_RUNNER_V1.errorLimit;
   }
   get errorCount(): number {
     return this.errors.length;
@@ -592,8 +604,8 @@ export class LaneRunnerAttempt {
         this.errors.push(err);
         this.pending.push({ type: 'lane_runner_error_recorded', at, ...err });
       }
-      if (this.errors.length >= LANE_RUNNER_V1.errorLimit) {
-        // §7, §8: final distance — у момент crossing третьої помилки; новий gate не спавниться.
+      if (this.errors.length >= this.errorLimit) {
+        // §7, §8: final distance — у момент crossing помилки, що вичерпала ліміт; новий gate не спавниться.
         this.finalDistance = dAt;
         this.distance = dAt;
         this.pendingUntil = at + LANE_RUNNER_V1.gameOverPendingMs;

@@ -341,7 +341,7 @@ export function LaneRunnerGame({
           ) : (
             <Text tone="muted">
               {touch ? 'Натисни на доріжку.' : '← → або натисни на доріжку.'} Добіжи до фінішу (
-              {V.finishDistanceM} м). Три помилки — кінець гри.
+              {V.finishDistanceM} м). Можна помилитися {V.errorLimit - 1} разів.
             </Text>
           )}
           <Button onClick={start}>Почати</Button>
@@ -571,6 +571,7 @@ export function LaneRunnerGame({
                   distance={Math.floor(attempt.distanceM)}
                   speed={Math.round(attempt.speedMultiplier * 100) / 100}
                   errors={attempt.errorCount}
+                  errorLimit={attempt.errorLimit}
                   finish={endless ? null : V.finishDistanceM}
                 />
                 {showToast && (
@@ -732,11 +733,13 @@ const Hud = memo(function Hud({
   distance,
   speed,
   errors,
+  errorLimit,
   finish,
 }: {
   distance: number;
   speed: number;
   errors: number;
+  errorLimit: number;
   /** D-49: у безкінечному забігу фінішу немає (null). */
   finish: number | null;
 }) {
@@ -763,10 +766,10 @@ const Hud = memo(function Hud({
       >
         ×{speed.toFixed(2).replace('.', ',')}
       </text>
-      {[0, 1, 2].map((i) => (
+      {Array.from({ length: errorLimit }, (_, i) => (
         <PenCircle
           key={i}
-          cx={333 + i * 18}
+          cx={369 - (errorLimit - 1 - i) * 18}
           cy={24}
           r={6}
           seed={801 + i * 13}
