@@ -1,6 +1,6 @@
 /** ТЗ v1.2 §20.9, §8.2, §8.3, §7.5; EC-VOC-001..003; TV-13 (нові категорії — лише для наступного блоку). */
 import { describe, expect, it } from 'vitest';
-import { type QueueCandidate, type QueueInput, selectLearningBlock } from '../src';
+import { conflictGroupId, type QueueCandidate, type QueueInput, selectLearningBlock } from '../src';
 
 let n = 0;
 const cand = (o: Partial<QueueCandidate> = {}): QueueCandidate => {
@@ -190,6 +190,19 @@ describe('Vocabulary Queue (§20.9)', () => {
       q([...fp, ...Array.from({ length: 6 }, (_, i) => cand({ learningItemId: `w${i}` }))]),
     );
     expect(ids(r).filter((x) => x.startsWith('fp'))).toHaveLength(1);
+  });
+
+  it('class list words ignore the difficulty band, nearest level first; others keep it (ERRATA E-31)', () => {
+    const levels = (fromClassList: boolean) =>
+      [4, 3, 2, 1].map((d) => cand({ learningItemId: `d${d}`, difficulty: d, fromClassList }));
+    expect(ids(selectLearningBlock(q(levels(true))))).toEqual(['d1', 'd2', 'd3', 'd4']);
+    expect(ids(selectLearningBlock(q(levels(false))))).toEqual(['d1', 'd2']);
+  });
+
+  it('topic groups do not limit a block, real semantic groups still do (ERRATA E-32)', () => {
+    expect(conflictGroupId('g1', 'design-terms')).toBeNull();
+    expect(conflictGroupId('g1', 'citrus')).toBe('g1');
+    expect(conflictGroupId(null, null)).toBeNull();
   });
 
   it('TV-13: categories are an input of the next selection only (snapshot is the caller’s)', () => {

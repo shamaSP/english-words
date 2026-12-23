@@ -358,9 +358,12 @@ export interface CandidateRow {
   difficulty_level: number;
   frequency_rank: number | null;
   semantic_group_id: string | null;
+  semantic_group_code: string | null;
   category_ids: string[];
   prerequisites: { learning_item_id: string; mandatory: boolean }[];
   has_audio: boolean;
+  /** Клас має вибраний список слів (активні категорії, ADR-0014): кандидат — з нього (ERRATA E-31). */
+  from_class_list: boolean;
 }
 
 /** Опубліковані item до відкритого Stage (кандидати Vocabulary Queue, ТЗ §8.2 кроки 1–3). */
@@ -372,6 +375,7 @@ export async function readQueueCandidates(
   const rows = await sql.query<CandidateRow>(
     `SELECT i.learning_item_id, v.content_version_id, i.item_type, v.learning_stage_required, v.difficulty_level,
             v.frequency_rank, v.semantic_group_id,
+            (SELECT g.code FROM semantic_groups g WHERE g.semantic_group_id = v.semantic_group_id) AS semantic_group_code,
             COALESCE((SELECT jsonb_agg(lc.category_id ORDER BY lc.category_id) FROM learning_item_categories lc
                        WHERE lc.content_version_id = v.content_version_id), '[]'::jsonb) AS category_ids,
             COALESCE((SELECT jsonb_agg(jsonb_build_object('learning_item_id', p.prerequisite_learning_item_id,
@@ -379,7 +383,10 @@ export async function readQueueCandidates(
                         FROM learning_item_prerequisites p WHERE p.content_version_id = v.content_version_id),
                      '[]'::jsonb) AS prerequisites,
             EXISTS (SELECT 1 FROM learning_item_version_assets a JOIN content_assets ca ON ca.asset_id = a.asset_id
-                     WHERE a.content_version_id = v.content_version_id AND ca.asset_type = 'audio') AS has_audio
+                     WHERE a.content_version_id = v.content_version_id AND ca.asset_type = 'audio') AS has_audio,
+            EXISTS (SELECT 1 FROM learning_contexts lx
+                      JOIN class_category_selections ls ON ls.class_id = lx.class_id AND ls.active
+                     WHERE lx.context_id = $2::uuid) AS from_class_list
        FROM learning_items i
        JOIN learning_item_versions v ON v.learning_item_id = i.learning_item_id AND v.content_status = 'published'
       WHERE i.active AND v.learning_stage_required <= $1 AND ${contextWordFilterSql('$2::uuid')}`,

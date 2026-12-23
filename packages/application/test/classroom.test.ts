@@ -35,6 +35,7 @@ import {
   checkTeacherWordList,
   getTeacherClassAnalytics,
   getTeacherClassWords,
+  createLearningBlock,
   joinClass,
   listContexts,
   listTeacherClasses,
@@ -519,5 +520,111 @@ describe('class words and list check (E-29, read only)', () => {
       ok: false,
       code: 'VALIDATION_ERROR',
     });
+  });
+});
+
+describe('class list: every word is taught, whatever the student level (ERRATA E-31)', () => {
+  it('level 1 student gets the harder list words once the near ones are learned; Self Mode does not', async () => {
+    const key = { ...cfg, class_key: 'all-levels-test', name: 'Тест рівнів' };
+    const link = generateJoinToken();
+    await pg.exec(
+      classSetupSql(key, {
+        teacherUsername: 'shama_s',
+        reason: 'test',
+        now: new Date(T0).toISOString(),
+        credential: joinCredentialSeed(KEY.keyB64, link, uuidv7(T0)),
+      }),
+    );
+    const subject = await profile('student', 'levels_1');
+    const joined = await joinClass(deps, {
+      authSubject: subject,
+      idempotencyKey: 'join-levels-1',
+      body: { join_token: link },
+    });
+    if (!joined.ok || !joined.body.context) throw new Error('join');
+    const self = await ensureSelfContext(deps, {
+      authSubject: subject,
+      idempotencyKey: 'levels-self',
+      body: { literacy_check: { step_a: [true, true, true], step_b: [true, true, true] } },
+    });
+    if (!self.ok) throw new Error(self.code);
+
+    const levelsOfNextBlock = async (contextId: string) => {
+      // Усе близьке до рівня 1 (складність 1–2) уже вивчено.
+      await pg.query(
+        `INSERT INTO student_word_states (context_id, learning_item_id, current_state, introduced_at, learned_at)
+         SELECT $1, v.learning_item_id, 'green', $2, $2 FROM learning_item_versions v
+          WHERE v.content_status = 'published' AND v.difficulty_level <= 2`,
+        [contextId, new Date(T0 - 86_400_000).toISOString()],
+      );
+      const ctx = await pg.query<{ v: number; d: number }>(
+        `SELECT state_version::int AS v, placement_difficulty::int AS d FROM learning_contexts WHERE context_id = $1`,
+        [contextId],
+      );
+      expect(ctx.rows[0].d).toBe(1);
+      const b = await createLearningBlock(deps, {
+        authSubject: subject,
+        contextId,
+        idempotencyKey: `levels-${contextId}`,
+        body: { expected_state_version: ctx.rows[0].v },
+      });
+      if (!b.ok) return b.code;
+      const rows = await pg.query<{ d: number }>(
+        `SELECT v.difficulty_level::int AS d FROM student_word_states s
+           JOIN learning_item_versions v ON v.learning_item_id = s.learning_item_id AND v.content_status = 'published'
+          WHERE s.context_id = $1 AND s.current_state = 'learning'`,
+        [contextId],
+      );
+      return rows.rows.map((r) => r.d);
+    };
+
+    const inClass = await levelsOfNextBlock(joined.body.context.context_id);
+    expect(Array.isArray(inClass) && inClass.length > 0).toBe(true);
+    expect((inClass as number[]).every((d) => d >= 3)).toBe(true);
+    expect(await levelsOfNextBlock(self.context.context_id)).toBe('ITEM_NOT_ELIGIBLE');
+  });
+
+  it('designer terms fill a whole block: their shared topic group is not a limit (ERRATA E-32)', async () => {
+    const link = generateJoinToken();
+    await pg.exec(
+      classSetupSql(
+        { ...cfg, class_key: 'topic-group-test', name: 'Тест термінів' },
+        {
+          teacherUsername: 'shama_s',
+          reason: 'test',
+          now: new Date(T0).toISOString(),
+          credential: joinCredentialSeed(KEY.keyB64, link, uuidv7(T0)),
+        },
+      ),
+    );
+    const subject = await profile('student', 'terms_1');
+    const joined = await joinClass(deps, {
+      authSubject: subject,
+      idempotencyKey: 'join-terms-1',
+      body: { join_token: link },
+    });
+    if (!joined.ok || !joined.body.context) throw new Error('join');
+    const context = joined.body.context;
+    // Лишилися самі терміни дизайну.
+    await pg.query(
+      `INSERT INTO student_word_states (context_id, learning_item_id, current_state, introduced_at, learned_at)
+       SELECT $1, v.learning_item_id, 'green', $2, $2 FROM learning_item_versions v
+         LEFT JOIN semantic_groups g ON g.semantic_group_id = v.semantic_group_id
+        WHERE v.content_status = 'published' AND g.code IS DISTINCT FROM 'design-terms'`,
+      [context.context_id, new Date(T0 - 86_400_000).toISOString()],
+    );
+    const b = await createLearningBlock(deps, {
+      authSubject: subject,
+      contextId: context.context_id,
+      idempotencyKey: 'terms-block',
+      body: { expected_state_version: context.state_version },
+    });
+    if (!b.ok) throw new Error(b.code);
+    const fresh = await pg.query<{ n: number }>(
+      `SELECT count(*)::int AS n FROM student_word_states
+        WHERE context_id = $1 AND current_state = 'learning'`,
+      [context.context_id],
+    );
+    expect(fresh.rows[0].n).toBe(5);
   });
 });
