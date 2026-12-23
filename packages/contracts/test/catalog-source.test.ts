@@ -122,6 +122,7 @@ describe('ERRATA operations (docs/decisions/ERRATA.md)', () => {
       'POST /api/v1/learning-blocks/{id}/recall recordBlockRecall',
       'GET /api/v1/teacher/classes/{id}/words getTeacherClassWords',
       'POST /api/v1/teacher/classes/{id}/word-list-check checkTeacherWordList',
+      'POST /api/v1/teacher/classes/{id}/word-changes changeTeacherClassWords',
     ]);
     expect(ALL_OPERATIONS).toHaveLength(OPERATIONS.length + ERRATA_OPERATIONS.length);
     expect(new Set(ALL_OPERATIONS.map((o) => `${o.method} ${o.path}`)).size).toBe(

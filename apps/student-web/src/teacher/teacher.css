@@ -126,3 +126,6 @@
 .tc-textarea:focus-within .ew-focus-ring {
   opacity: 1;
 }
+.tc-check__list > li:has(> .ew-choice-row:first-child) {
+  list-style: none;
+}

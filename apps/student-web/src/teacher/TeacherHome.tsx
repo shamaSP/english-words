@@ -237,7 +237,7 @@ export function TeacherHome({
               )}
             </div>
             <StudentLink api={api} cls={c} onChanged={load} />
-            <ClassWords api={api} classId={c.class_id} />
+            <ClassWords api={api} classId={c.class_id} onChanged={load} />
             <Students api={api} classId={c.class_id} />
           </Card>
         ))}

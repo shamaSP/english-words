@@ -18,6 +18,7 @@ import type { EnrichedItem, Taxonomy } from '@ew/content-tools/enrich';
 import { seedStatements } from '@ew/content-tools/seed-stage1';
 import {
   ClassWordList,
+  ClassWordsChange,
   ContextSummaryList,
   JoinOutcome,
   TeacherClassList,
@@ -35,6 +36,7 @@ import {
   checkTeacherWordList,
   getTeacherClassAnalytics,
   getTeacherClassWords,
+  changeTeacherClassWords,
   createLearningBlock,
   joinClass,
   listContexts,
@@ -626,5 +628,198 @@ describe('class list: every word is taught, whatever the student level (ERRATA E
       [context.context_id],
     );
     expect(fresh.rows[0].n).toBe(5);
+  });
+});
+
+describe('teacher adds and removes class words (ERRATA E-33)', () => {
+  let ownClass = '';
+  let link = '';
+  let outside: { id: string; en: string }[] = [];
+  const change = (body: unknown, key: string, o: { subject?: string; cls?: string } = {}) =>
+    changeTeacherClassWords(deps, {
+      authSubject: o.subject ?? teacher,
+      classId: o.cls ?? ownClass,
+      idempotencyKey: key,
+      body,
+    });
+  const words = async (cls: string) => {
+    const r = await getTeacherClassWords({ sql }, teacher, cls);
+    if (!r.ok) throw new Error(r.code);
+    return ClassWordList.parse(r.body);
+  };
+  const candidates = async (contextId: string) =>
+    (await readQueueCandidates(sql, 1, contextId)).map((c) => c.learning_item_id).sort();
+  const events = async (cls: string) =>
+    (
+      await pg.query<{ payload: Record<string, unknown> }>(
+        `SELECT payload FROM domain_events WHERE event_type = 'CLASS_LEARNING_SETTINGS_CHANGED' AND aggregate_id = $1
+          ORDER BY state_version_after`,
+        [cls],
+      )
+    ).rows.map((r) => r.payload);
+
+  it('setup: a new class of the same teacher without any word list', async () => {
+    const own = { ...cfg, class_key: 'own-list-test', name: 'Новий клас' };
+    link = generateJoinToken();
+    await pg.exec(
+      classSetupSql(own, {
+        teacherUsername: 'shama_s',
+        reason: 'test',
+        now: new Date(T0).toISOString(),
+        credential: joinCredentialSeed(KEY.keyB64, link, uuidv7(T0)),
+      }),
+    );
+    ownClass = classIdFor(own);
+    await pg.query('DELETE FROM class_category_selections WHERE class_id = $1', [ownClass]);
+    outside = (
+      await pg.query<{ id: string; en: string }>(
+        `SELECT v.learning_item_id AS id, v.english_form AS en FROM learning_item_versions v
+          WHERE v.content_status = 'published'
+            AND NOT EXISTS (SELECT 1 FROM learning_item_categories lc JOIN categories c ON c.category_id = lc.category_id
+                             WHERE lc.content_version_id = v.content_version_id AND c.slug = 'design')
+          ORDER BY v.learning_item_id LIMIT 4`,
+      )
+    ).rows;
+    expect(outside).toHaveLength(4);
+    expect(await words(ownClass)).toMatchObject({ uses_whole_base: true, words: [] });
+  });
+
+  it('adds base words to this class only; the shared list and other classes stay the same', async () => {
+    const before = await words(classId);
+    const add = outside.map((w) => w.id);
+    const r = await change({ add }, 'words-add-1');
+    if (!r.ok) throw new Error(r.code);
+    expect(ClassWordsChange.parse(r.body).added).toEqual(add);
+    const own = await words(ownClass);
+    expect(own.uses_whole_base).toBe(false);
+    expect(own.words.map((w) => w.learning_item_id).sort()).toEqual([...add].sort());
+    expect(own.words.every((w) => w.removable)).toBe(true);
+    expect(await words(classId)).toEqual(before);
+    expect(before.words.some((w) => w.removable)).toBe(false);
+    expect(await events(ownClass)).toEqual([
+      expect.objectContaining({ class_id: ownClass, changed_fields: ['words'] }),
+    ]);
+
+    // Той самий ключ — та сама відповідь; інше тіло з тим самим ключем — відмова; повтор слів нічого не змінює.
+    expect(await change({ add }, 'words-add-1')).toMatchObject({
+      ok: true,
+      replayed: true,
+      body: r.body,
+    });
+    expect(await change({ add: [add[0]] }, 'words-add-1')).toMatchObject({
+      ok: false,
+      code: 'IDEMPOTENCY_KEY_REUSED_WITH_DIFFERENT_PAYLOAD',
+    });
+    expect(await change({ add }, 'words-add-2')).toMatchObject({
+      ok: true,
+      body: { added: [], removed: [] },
+    });
+    expect(await events(ownClass)).toHaveLength(1);
+  });
+
+  it('students get exactly the list; a removed word leaves new words, a started one keeps its state', async () => {
+    const subject = await profile('student', 'own_list_1');
+    const joined = await joinClass(deps, {
+      authSubject: subject,
+      idempotencyKey: 'join-own-list',
+      body: { join_token: link },
+    });
+    if (!joined.ok || !joined.body.context) throw new Error('join');
+    const ctx = joined.body.context.context_id;
+    expect(await candidates(ctx)).toEqual(outside.map((w) => w.id).sort());
+
+    const [started, untouched] = outside;
+    await pg.query(
+      `INSERT INTO student_word_states (context_id, learning_item_id, current_state, introduced_at)
+       VALUES ($1, $2, 'learning', $3)`,
+      [ctx, started.id, new Date(T0).toISOString()],
+    );
+    const r = await change({ remove: [started.id, untouched.id] }, 'words-remove-1');
+    if (!r.ok) throw new Error(r.code);
+    expect([...r.body.removed].sort()).toEqual([started.id, untouched.id].sort());
+    expect(await candidates(ctx)).toEqual(
+      outside
+        .slice(2)
+        .map((w) => w.id)
+        .sort(),
+    );
+    const st = await pg.query<{ current_state: string }>(
+      'SELECT current_state FROM student_word_states WHERE context_id = $1 AND learning_item_id = $2',
+      [ctx, started.id],
+    );
+    expect(st.rows).toEqual([{ current_state: 'learning' }]);
+    const game = await readGameInput(sql, {
+      contextId: ctx,
+      blockId: null,
+      openedStage: 1,
+      knownLimit: 40,
+      extraLimit: 40,
+      timezone: 'Europe/Kyiv',
+      now: new Date(T0).toISOString(),
+    });
+    expect(JSON.stringify(game)).toContain(started.id);
+
+    // Повернути й прибрати все: порожній список — це не «вся база».
+    expect(await change({ add: [untouched.id] }, 'words-back-1')).toMatchObject({
+      ok: true,
+      body: { added: [untouched.id] },
+    });
+    await change({ remove: outside.map((w) => w.id) }, 'words-remove-all');
+    expect(await words(ownClass)).toMatchObject({ uses_whole_base: false, words: [] });
+    expect(await candidates(ctx)).toEqual([]);
+  });
+
+  it('own words next to a shared list: shared words are not removable; other classes do not see the own set', async () => {
+    const shared = (await words(classId)).words;
+    const d11Id = classIdFor(await loadClassConfig(root, 'content/classes/d11-designers.json'));
+    const d11 = await words(d11Id);
+    const r = await change(
+      { add: [outside[0].id, shared[0].learning_item_id], remove: [shared[1].learning_item_id] },
+      'words-mixed-1',
+      { cls: classId },
+    );
+    expect(r).toMatchObject({ ok: true, body: { added: [outside[0].id], removed: [] } });
+    const now = (await words(classId)).words;
+    expect(now).toHaveLength(shared.length + 1);
+    expect(now.filter((w) => w.removable).map((w) => w.learning_item_id)).toEqual([outside[0].id]);
+    expect(await words(d11Id)).toEqual(d11);
+    // Чужий набір не потрапляє в категорії кандидатів (порядок черги інших учнів той самий).
+    const other = await pg.query<{ context_id: string }>(
+      `SELECT context_id FROM learning_contexts WHERE class_id IS NULL LIMIT 1`,
+    );
+    const cat = await pg.query<{ category_id: string }>(
+      `SELECT category_id FROM categories WHERE slug = 'class-' || $1`,
+      [classId],
+    );
+    expect(cat.rows).toHaveLength(1);
+    const seen = await readQueueCandidates(sql, 1, other.rows[0].context_id);
+    expect(seen.some((c) => c.category_ids.includes(cat.rows[0].category_id))).toBe(false);
+    await change({ remove: [outside[0].id] }, 'words-mixed-2', { cls: classId });
+    expect((await words(classId)).words).toEqual(shared);
+  });
+
+  it('refuses: another teacher, a student, an archived class, an empty or contradictory body; unknown ids are ignored', async () => {
+    const add = [outside[0].id];
+    const denied = { ok: false, code: 'RESOURCE_NOT_FOUND' };
+    expect(
+      await change({ add }, 'words-x1', { subject: 'user_2bootstrapTestSubject' }),
+    ).toMatchObject(denied);
+    const student2 = await profile('student', 'own_list_2');
+    expect(await change({ add }, 'words-x2', { subject: student2 })).toMatchObject({
+      ok: false,
+      code: 'FORBIDDEN',
+    });
+    for (const body of [{}, { add, remove: add }, { add: ['x'] }, null])
+      expect(await change(body, 'words-x3')).toMatchObject({ ok: false, code: 'VALIDATION_ERROR' });
+    expect(await change({ add: [uuidv7(T0)] }, 'words-x4')).toMatchObject({
+      ok: true,
+      body: { added: [], removed: [] },
+    });
+    await pg.query(`UPDATE classes SET status = 'archived' WHERE class_id = $1`, [ownClass]);
+    expect(await change({ add }, 'words-x5')).toMatchObject({
+      ok: false,
+      code: 'STATE_TRANSITION_NOT_ALLOWED',
+    });
+    expect((await words(ownClass)).words).toEqual([]);
   });
 });

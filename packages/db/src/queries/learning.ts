@@ -377,7 +377,14 @@ export async function readQueueCandidates(
             v.frequency_rank, v.semantic_group_id,
             (SELECT g.code FROM semantic_groups g WHERE g.semantic_group_id = v.semantic_group_id) AS semantic_group_code,
             COALESCE((SELECT jsonb_agg(lc.category_id ORDER BY lc.category_id) FROM learning_item_categories lc
-                       WHERE lc.content_version_id = v.content_version_id), '[]'::jsonb) AS category_ids,
+                       WHERE lc.content_version_id = v.content_version_id
+                         -- Власний набір чужого класу (E-33) не впливає на порядок слів інших учнів.
+                         AND NOT EXISTS (SELECT 1 FROM categories oc
+                                          WHERE oc.category_id = lc.category_id AND oc.slug LIKE 'class-%'
+                                            AND NOT EXISTS (SELECT 1 FROM learning_contexts ox
+                                                             WHERE ox.context_id = $2::uuid
+                                                               AND oc.slug = 'class-' || ox.class_id::text))),
+                     '[]'::jsonb) AS category_ids,
             COALESCE((SELECT jsonb_agg(jsonb_build_object('learning_item_id', p.prerequisite_learning_item_id,
                                                           'mandatory', p.requirement = 'mandatory'))
                         FROM learning_item_prerequisites p WHERE p.content_version_id = v.content_version_id),
