@@ -168,6 +168,8 @@ interface Situation {
   /** SUSPECT, які вже можна перевіряти (ТЗ §9.8: ≥ 2 інших item). */
   suspectReady: Set<string>;
   action: NextAction;
+  /** Черга нових слів, якщо її вже прочитано для рішення (`new_block`). */
+  queue: Awaited<ReturnType<typeof queueSelection>> | null;
 }
 
 async function situation(
@@ -238,9 +240,11 @@ async function situation(
     recentFirstTestMastery: null,
   };
   let action = nextActivityV2(schedulerInput);
+  let queue: Situation['queue'] = null;
   if (action.kind === 'new_block') {
     // Кінець короткого списку класу: нових слів немає — не пропонувати порожній блок, а перевірити, що чекає.
     const q = await queueSelection(deps, ctx, states, openTests, action.size);
+    queue = q;
     if (q.fresh.length === 0 && q.carried.length === 0) {
       const instead = nextActivityV2({ ...schedulerInput, newWordsAvailable: false });
       // Зовсім нічого робити — лишаємо `new_block`: створення блоку чесно відповідає ITEM_NOT_ELIGIBLE
@@ -257,6 +261,43 @@ async function situation(
     openTests,
     suspectReady,
     action,
+    queue,
+  };
+}
+
+/** Дії, біля яких учень бачить, скільки нових слів лишилося сьогодні. */
+const COUNTED_ACTIONS: ReadonlySet<NextAction['kind']> = new Set([
+  'new_block',
+  'learn',
+  'resume_block',
+  'test',
+]);
+
+/**
+ * Скільки слів справді лишилося: денна ціль 10 не означає, що в (короткому) списку ще є 10 слів. Лише для підписів —
+ * рішення scheduler'а від цих чисел не залежить.
+ */
+async function wordsLeft(
+  deps: LearningDeps,
+  ctx: OwnedContextRow,
+  s: Omit<Situation, 'ctx'>,
+): Promise<Record<string, number>> {
+  if (!COUNTED_ACTIONS.has(s.action.kind)) return {};
+  const q =
+    s.queue ??
+    (await queueSelection(deps, ctx, s.states, s.openTests, SCHEDULER_V1.config.blockSize));
+  const learning = new Set(
+    s.states.filter((w) => w.current_state === 'learning').map((w) => w.learning_item_id),
+  );
+  return {
+    new_words_left: q.selection.eligible,
+    carried_words: q.carried.length,
+    ...(s.activeBlock
+      ? {
+          block_words_left: s.activeBlock.items.filter((i) => learning.has(i.learning_item_id))
+            .length,
+        }
+      : {}),
   };
 }
 
@@ -339,6 +380,7 @@ export async function getNextActivity(
     };
   }
   const s = await situation(deps, o.ctx);
+  const left = await wordsLeft(deps, o.ctx, s);
   return {
     ok: true,
     body: {
@@ -346,14 +388,12 @@ export async function getNextActivity(
       context_id: o.ctx.context_id,
       state_version: Number(o.ctx.state_version),
       algorithm_version: SCHEDULER_V2.algorithmVersion,
-      payload:
-        s.action.kind === 'test'
-          ? {
-              ...payloadOf(s.action),
-              // D-41: перевірка бере всі слова, що чекають (≤ 20), найдавніші першими; повний план — check-plan.
-              ready_item_ids: readyIds(s.states),
-            }
-          : payloadOf(s.action),
+      payload: {
+        ...payloadOf(s.action),
+        ...left,
+        // D-41: перевірка бере всі слова, що чекають (≤ 20), найдавніші першими; повний план — check-plan.
+        ...(s.action.kind === 'test' ? { ready_item_ids: readyIds(s.states) } : {}),
+      },
       active_block: s.activeBlock ? await toBlock(deps.sql, s.activeBlock) : null,
     },
   };

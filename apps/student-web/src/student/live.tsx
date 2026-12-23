@@ -62,6 +62,12 @@ type Load<T> =
 
 const BLOCK_SIZE = 5; // ТЗ §8.4: блок з 5; денна ціль 10 = дві частини
 
+/** Число з payload рішення сервера; немає (старіший сервер) — null. */
+function payloadCount(next: NextActivitySnapshot, key: string): number | null {
+  const v = next.payload[key];
+  return typeof v === 'number' ? v : null;
+}
+
 /** Пояснення, чому нових слів зараз немає (рішення scheduler'а, ТЗ §20.8). */
 function reasonText(next: NextActivitySnapshot): string {
   const reason = next.payload.reason;
@@ -73,7 +79,10 @@ function reasonText(next: NextActivitySnapshot): string {
         return 'Спершу перевір слова, які вже вчиш, — відкрий «Перевірити».';
       return 'Нових слів зараз немає.';
     case 'test':
-      return 'Слова чекають на перевірку — відкрий «Перевірити». Після перевірки відкриються нові слова.';
+      // Кінець списку: нових слів не лишилося — не обіцяти їх після перевірки.
+      return payloadCount(next, 'new_words_left') === 0
+        ? 'Слова чекають на перевірку — відкрий «Перевірити».'
+        : 'Слова чекають на перевірку — відкрий «Перевірити». Після перевірки відкриються нові слова.';
     case 'practice':
     case 'confirm':
       return 'Спершу повтори вивчені слова — відкрий «Перевірити».';
@@ -88,6 +97,7 @@ function reasonText(next: NextActivitySnapshot): string {
  * Стан дня для «Вивчати» (D-52). `new_items_today` рахує слова, картки яких відкрито, а не вивчено: без цього
  * «На сьогодні все вивчено» з'являлось, щойно відкрито другу п'ятірку, і навіть після проваленої перевірки
  * (перевірка ігор 14.12.2026). Слова відкритого блоку ще вчаться, тож вони лишаються в лічильнику.
+ * Наприкінці короткого списку слів менше за денну ціль: лічильник обмежено тим, що справді лишилося (сервер).
  */
 export function dayState(
   next: NextActivitySnapshot,
@@ -95,8 +105,13 @@ export function dayState(
   introduced: number,
 ): { newToday: number; note: string | null } {
   const open = next.active_block;
-  const openNew = open && open.block_kind !== 'relearn' ? open.items.length : 0;
-  const newToday = Math.min(dailyTarget, Math.max(0, dailyTarget - introduced) + openNew);
+  const openNew =
+    open && open.block_kind !== 'relearn'
+      ? (payloadCount(next, 'block_words_left') ?? open.items.length)
+      : 0;
+  const left = payloadCount(next, 'new_words_left');
+  const toOpen = Math.min(Math.max(0, dailyTarget - introduced), left ?? dailyTarget);
+  const newToday = Math.min(dailyTarget, toOpen + openNew);
   const note = (() => {
     switch (next.activity_type) {
       case 'test':
@@ -107,6 +122,10 @@ export function dayState(
       case 'learn':
         return openNew > 0 ? null : 'Повтори слова з перевірки';
       case 'new_block':
+        if (left === 0 && next.payload.targetStatus !== 'reached')
+          return (payloadCount(next, 'carried_words') ?? 0) > 0
+            ? 'Повтори слова з перевірки'
+            : 'Нових слів поки немає';
         return newToday === 0 && next.payload.targetStatus !== 'reached'
           ? 'Далі — наступні слова'
           : null;
@@ -255,6 +274,8 @@ export function StudentLive({
     next.status === 'ok' &&
     next.data.activity_type === 'new_block' &&
     next.data.payload.targetStatus === 'reached' &&
+    // Список закінчився — «ще 10 слів» пропонувати нічого.
+    payloadCount(next.data, 'new_words_left') !== 0 &&
     !block &&
     moreAt !== next.data.state_version;
   // LEARN: якщо scheduler пропонує новий блок і активного немає — створюємо (той самий ключ при повторі).

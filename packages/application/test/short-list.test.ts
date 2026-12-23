@@ -120,6 +120,7 @@ describe('short word list: padding and check at the end (PR-2)', () => {
     const na = await getNextActivity(deps, { authSubject: subject, contextId });
     if (!na.ok) throw new Error(na.code);
     expect(na.body.activity_type).toBe('new_block');
+    expect(na.body.payload).toMatchObject({ new_words_left: 2, carried_words: 0 });
     const before = await countBlockItemsToday(sql, contextId, 'Europe/Kyiv', iso(clock));
     const b = await createLearningBlock(deps, {
       authSubject: subject,
@@ -159,6 +160,10 @@ describe('short word list: padding and check at the end (PR-2)', () => {
     expect(intro.rows[0].n).toBe(2);
     // У денну ціль ідуть лише нові слова: два нові вже рахувались у першому блоці — лічильник не росте.
     expect(await countBlockItemsToday(sql, contextId, 'Europe/Kyiv', iso(clock))).toBe(before);
+    // Підписи: у відкритому блоці вчаться лише 2 слова, поза ним нових немає.
+    const open = await getNextActivity(deps, { authSubject: subject, contextId });
+    if (!open.ok) throw new Error(open.code);
+    expect(open.body.payload).toMatchObject({ new_words_left: 0, block_words_left: 2 });
   });
 
   it('no new words at all: the waiting words go to the check, even fewer than 10', async () => {
@@ -172,6 +177,7 @@ describe('short word list: padding and check at the end (PR-2)', () => {
     const na = await getNextActivity(deps, { authSubject: subject, contextId });
     if (!na.ok) throw new Error(na.code);
     expect(na.body.activity_type).toBe('test');
+    expect(na.body.payload).toMatchObject({ new_words_left: 0 });
 
     // Перевірено: нових слів і слів на перевірку немає — як і раніше, «нові слова ще готуються» (ITEM_NOT_ELIGIBLE).
     await pg.query(
@@ -182,6 +188,7 @@ describe('short word list: padding and check at the end (PR-2)', () => {
     const done = await getNextActivity(deps, { authSubject: subject, contextId });
     if (!done.ok) throw new Error(done.code);
     expect(done.body.activity_type).toBe('new_block');
+    expect(done.body.payload).toMatchObject({ new_words_left: 0, carried_words: 0 });
     expect(
       await createLearningBlock(deps, {
         authSubject: subject,
