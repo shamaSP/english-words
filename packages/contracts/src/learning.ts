@@ -144,7 +144,11 @@ export const NextActivitySnapshot = z
     context_id: Uuid,
     state_version: StateVersion,
     algorithm_version: z.string(),
-    /** Поля рішення scheduler'а (item, причина, розмір блоку, шлюз +5). */
+    /**
+     * Поля рішення scheduler'а (item, причина, розмір блоку, шлюз +5). Для підписів «скільки лишилося» (числа):
+     * `new_words_left` — нові слова, що ще є для учня поза відкритим блоком; `block_words_left` — слова відкритого
+     * блоку, які ще вчаться (без доповнення знайомими, ERRATA E-30); `carried_words` — невгадані з перевірки (D-52).
+     */
     payload: z.record(z.string(), z.unknown()),
     /** Активний блок контексту, якщо є (LEARN показує його незмінним, TV-13). */
     active_block: LearningBlock.nullable(),
