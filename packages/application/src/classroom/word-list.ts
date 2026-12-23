@@ -61,10 +61,34 @@ function ukrainianParts(s: string): string[] {
   return s.split(/[,;/]/).map(normalizeUkrainian).filter(Boolean);
 }
 
+const CYRILLIC = /[\u0400-\u04ff]/;
+/** Латинська й кирилична літери поруч — описка розкладки («сat»), а не межа слова й перекладу. */
+const MIXED_WORD = /[a-z][\u0400-\u04ff]|[\u0400-\u04ff][a-z]/i;
+/** Що може стояти між словом і перекладом без чіткого роздільника: «dog: собака», «cat- кіт», «tree (дерево)». */
+const LOOSE_MARKS = new Set(' -‐‑–—=:,;|/(«"');
+
+/**
+ * Межа за абеткою: англійське слово спереду, переклад — від першої кириличної літери. null — рядок починається
+ * не з латиниці («дім — house») або абетки змішано в одному слові.
+ */
+function splitByAlphabet(body: string): { english: string; translation: string } | null {
+  const at = body.search(CYRILLIC);
+  if (at <= 0 || MIXED_WORD.test(body)) return null;
+  let end = at;
+  while (end > 0 && (LOOSE_MARKS.has(body[end - 1]) || body[end - 1].trim() === '')) end--;
+  const english = clean(body.slice(0, end));
+  return /[a-z]/i.test(english) ? { english, translation: clean(body.slice(at)) } : null;
+}
+
 /** Рядок списку → англійська частина й переклад (якщо є). */
 export function parseListLine(line: string): { english: string; translation: string | null } {
   const body = line.replace(LIST_MARK, '');
   const m = SEPARATOR.exec(body);
+  // Чіткого роздільника немає або він стоїть уже всередині перекладу («cat: кіт — тварина»).
+  if (!m || CYRILLIC.test(body.slice(0, m.index))) {
+    const loose = splitByAlphabet(body);
+    if (loose) return loose;
+  }
   if (!m) return { english: clean(body), translation: null };
   const translation = clean(body.slice(m.index + m[0].length));
   return { english: clean(body.slice(0, m.index)), translation: translation || null };
