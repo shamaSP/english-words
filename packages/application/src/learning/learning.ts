@@ -38,6 +38,7 @@ import {
   readBlockCheckStatus,
   readPlayedGames,
   readRelearnItems,
+  readBlockPadding,
   readRelearnPadding,
   readRetestItemIds,
   readArcadeInput,
@@ -214,7 +215,7 @@ async function situation(
         return true;
     }
   };
-  const action = nextActivityV2({
+  const schedulerInput = {
     now,
     contextAvailable: ctx.status === 'active',
     items: states.map((s) => ({
@@ -235,7 +236,18 @@ async function situation(
     dailyTarget: dailyTargetOf(ctx),
     // Тестів ще немає → шлюз +5 закритий (ТЗ §8.4, CONFLICTS N-17 п. 2).
     recentFirstTestMastery: null,
-  });
+  };
+  let action = nextActivityV2(schedulerInput);
+  if (action.kind === 'new_block') {
+    // Кінець короткого списку класу: нових слів немає — не пропонувати порожній блок, а перевірити, що чекає.
+    const q = await queueSelection(deps, ctx, states, openTests, action.size);
+    if (q.fresh.length === 0 && q.carried.length === 0) {
+      const instead = nextActivityV2({ ...schedulerInput, newWordsAvailable: false });
+      // Зовсім нічого робити — лишаємо `new_block`: створення блоку чесно відповідає ITEM_NOT_ELIGIBLE
+      // («нові слова ще готуються»), як і раніше (pre_reader без озвучки, порожня база класу).
+      if (instead.kind !== 'done_for_now') action = instead;
+    }
+  }
   return {
     states,
     newToday,
@@ -426,30 +438,30 @@ interface BlockSelection {
   playedGameIds: string[];
   /** D-52: невгадані слова попередньої десятки, перенесені на початок блоку нових слів. */
   carriedItemIds: string[];
+  /** D-41: знайомі слова, що доповнюють короткий блок нових слів до 5 (BLOCK_PADDING_V1). */
+  paddingItemIds?: string[];
 }
 type SelectionResult =
   | { ok: true; selection: BlockSelection }
   | { ok: false; code: 'ITEM_NOT_ELIGIBLE'; details: Record<string, unknown> };
 
 /**
- * Нові слова: Controlled Adaptive Queue (ТЗ §8.6). D-52 (ERRATA E-27): спершу — до 3 невгаданих слів попередньої
- * десятки (LEARNING поза відкритим блоком; більше трьох сюди не доходить — scheduler дає блок повторення), решта
- * місць до 5 — нові слова з черги.
+ * Черга нових слів для учня (ТЗ §8.6) і перенесені невгадані (D-52): `fresh` — нові слова наступного блоку.
+ * Порожній `fresh` без перенесених — база (класу) для учня вичерпана.
  */
-async function newItemsSelection(
+async function queueSelection(
   deps: LearningDeps,
   ctx: OwnedContextRow,
-  s: Omit<Situation, 'ctx'>,
-): Promise<SelectionResult> {
+  states: readonly WordStateRow[],
+  openTests: readonly string[],
+  size: number,
+) {
   const [candidates, recent, carried] = await Promise.all([
     readQueueCandidates(deps.sql, Number(ctx.opened_stage), ctx.context_id),
     readRecentNewCategoryCounts(deps.sql, ctx.context_id),
     readRelearnItems(deps.sql, ctx.context_id, CARRY_V1.maxCarry),
   ]);
-  const size = s.action.kind === 'new_block' ? s.action.size : SCHEDULER_V1.config.blockSize;
-  const wordStates = new Map(
-    s.states.map((w) => [w.learning_item_id, w.current_state as WordState]),
-  );
+  const wordStates = new Map(states.map((w) => [w.learning_item_id, w.current_state as WordState]));
   const allCategories = [...new Set(candidates.flatMap((c) => c.category_ids))];
   const selection = selectLearningBlock({
     openedStage: Number(ctx.opened_stage),
@@ -458,7 +470,7 @@ async function newItemsSelection(
     activeCategoryIds: allCategories,
     targetDifficulty: Number(ctx.placement_difficulty),
     wordStates,
-    inProgressItemIds: new Set([...s.openTests, ...carried.map((c) => c.learning_item_id)]),
+    inProgressItemIds: new Set([...openTests, ...carried.map((c) => c.learning_item_id)]),
     recentNewCategoryCounts: recent,
     blockSize: size,
     candidates: candidates.map((c) => ({
@@ -484,6 +496,29 @@ async function newItemsSelection(
   // Черга ТЗ §20.9 заповнює всі слоти stage-mix; D-52: після перенесених лишається `size − carried` місць —
   // беремо стільки перших слотів черги.
   const fresh = selection.items.slice(0, Math.max(0, size - carried.length));
+  return { selection, fresh, carried };
+}
+
+/**
+ * Нові слова: Controlled Adaptive Queue (ТЗ §8.6). D-52 (ERRATA E-27): спершу — до 3 невгаданих слів попередньої
+ * десятки (LEARNING поза відкритим блоком; більше трьох сюди не доходить — scheduler дає блок повторення), решта
+ * місць до 5 — нові слова з черги. D-41: ігри будуються рівно на 5 словах блоку — коли нових слів менше (кінець
+ * короткого списку класу), блок доповнюється вже знайомими словами (`BLOCK_PADDING_V1`); їхній стан не змінюється,
+ * у денну ціль вони не рахуються.
+ */
+async function newItemsSelection(
+  deps: LearningDeps,
+  ctx: OwnedContextRow,
+  s: Omit<Situation, 'ctx'>,
+): Promise<SelectionResult> {
+  const size = s.action.kind === 'new_block' ? s.action.size : SCHEDULER_V1.config.blockSize;
+  const { selection, fresh, carried } = await queueSelection(
+    deps,
+    ctx,
+    s.states,
+    s.openTests,
+    size,
+  );
   if (fresh.length === 0) {
     // Нових слів у черзі немає, а перенесені є — вчимо їх блоком повторення (доповнення до 5 — вивчені слова).
     if (carried.length > 0) return relearnSelection(deps, ctx.context_id);
@@ -497,24 +532,39 @@ async function newItemsSelection(
     learningItemId: c.learning_item_id,
     contentVersionId: c.content_version_id,
   }));
+  const chosen = [
+    ...carriedItems,
+    ...fresh.map((i) => ({
+      learningItemId: i.learningItemId,
+      contentVersionId: i.contentVersionId,
+    })),
+  ];
+  const padding = (
+    await readBlockPadding(
+      deps.sql,
+      ctx.context_id,
+      chosen.map((c) => c.learningItemId),
+      size - chosen.length,
+    )
+  ).map((r) => ({ learningItemId: r.learning_item_id, contentVersionId: r.content_version_id }));
+  const items = [...chosen, ...padding];
   return {
     ok: true,
     selection: {
       algorithmVersion: selection.algorithmVersion,
-      shortfall: selection.shortfall,
+      shortfall: items.length < size ? 'insufficient_candidates' : null,
       targetStatus: s.action.kind === 'new_block' ? s.action.targetStatus : null,
       diagnostics: selection.diagnostics as unknown,
-      items: [
-        ...carriedItems,
-        ...fresh.map((i) => ({
-          learningItemId: i.learningItemId,
-          contentVersionId: i.contentVersionId,
-        })),
-      ],
-      snapshotItems: [...carriedItems.map((c) => ({ ...c, carried: true })), ...fresh] as unknown,
+      items,
+      snapshotItems: [
+        ...carriedItems.map((c) => ({ ...c, carried: true })),
+        ...fresh,
+        ...padding.map((p) => ({ ...p, padding: true })),
+      ] as unknown,
       kind: 'new_items' as const,
       playedGameIds: [] as string[],
       carriedItemIds: carriedItems.map((c) => c.learningItemId),
+      paddingItemIds: padding.map((p) => p.learningItemId),
     },
   };
 }
@@ -524,6 +574,9 @@ async function newItemsSelection(
  * вгаданих у перевірці (більше — наступними блоками повторення), решта — нещодавно вивчені слова для підтримки (їхній
  * стан не змінюється, ігрові покази для них не рахуються). Гра — та, у яку з невгаданими словами ще не грали.
  */
+/** Доповнення короткого блоку нових слів знайомими словами (docs/CLASS_WORD_LISTS_PLAN.md B2, PR-2). */
+export const BLOCK_PADDING_V1 = 'block-padding-v1-known' as const;
+
 export const RELEARN_V1 = { algorithmVersion: 'relearn-v2-five', size: 5 } as const;
 async function relearnSelection(deps: LearningDeps, contextId: string): Promise<SelectionResult> {
   const missed = await readRelearnItems(deps.sql, contextId, RELEARN_V1.size);
@@ -655,6 +708,9 @@ export async function createLearningBlock(
     // D-52: перенесені з попередньої десятки (порожньо, якщо таких немає).
     carry_version: CARRY_V1.version,
     carried_item_ids: selection.carriedItemIds,
+    // Кінець короткого списку класу: знайомі слова-доповнення (не нові, у денну ціль не рахуються).
+    padding_version: BLOCK_PADDING_V1,
+    padding_item_ids: selection.paddingItemIds ?? [],
     items: selection.snapshotItems,
   };
   // Відповідь будується після запису: зміст item — з того самого snapshot версій, що й у БД.
