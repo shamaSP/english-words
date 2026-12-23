@@ -19,6 +19,8 @@ export type ApiResult<T> =
 export interface ApiClient {
   get<T>(path: string): Promise<ApiResult<T>>;
   command<T>(path: string, body: unknown, idempotencyKey: string): Promise<ApiResult<T>>;
+  /** Читання з тілом запиту: POST із сесією, без Idempotency-Key — сервер нічого не записує (ERRATA E-29). */
+  read<T>(path: string, body: unknown): Promise<ApiResult<T>>;
   /** Публічна операція без сесії й без Idempotency-Key (ERRATA E-10: відновлення доступу). */
   publicPost<T>(path: string, body: unknown): Promise<ApiResult<T>>;
 }
@@ -57,6 +59,12 @@ export function createApiClient(
       call(path, {
         method: 'POST',
         headers: { 'content-type': 'application/json', 'idempotency-key': idempotencyKey },
+        body: JSON.stringify(body),
+      }),
+    read: (path, body) =>
+      call(path, {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
         body: JSON.stringify(body),
       }),
     publicPost: (path, body) =>

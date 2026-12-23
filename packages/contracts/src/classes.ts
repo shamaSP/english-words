@@ -4,6 +4,8 @@ import { LearningContext } from './contexts.ts';
 
 /** Ідентифікатори класу й credential: службова процедура створює їх детерміновано (UUID v5), API — UUIDv7. */
 const ClassId = z.uuid();
+/** Контент завантажує службова процедура (UUID v5), тому будь-яка версія UUID. */
+const ContentId = z.uuid();
 
 /**
  * Класи (ТЗ v1.2 §4–5, Arch v1.4 F.1 Class/Join/Teacher, ADR-0014).
@@ -122,3 +124,101 @@ export const ClassAnalytics = z
   })
   .strict();
 export type ClassAnalytics = z.infer<typeof ClassAnalytics>;
+
+/**
+ * Слово бази класу в кабінеті викладача (`GET /api/v1/teacher/classes/{id}/words`, ERRATA E-29). Лише читання:
+ * що вчить клас і чого бракує слову (озвучки, піктограми, транскрипції — B1 docs/CLASS_WORD_LISTS_PLAN.md).
+ */
+export const ClassWord = z
+  .object({
+    learning_item_id: ContentId,
+    english_form: z.string(),
+    ukrainian_meaning: z.string(),
+    part_of_speech: z.string().nullable(),
+    transcription: z.string().nullable(),
+    has_audio: z.boolean(),
+    has_image: z.boolean(),
+  })
+  .strict();
+export type ClassWord = z.infer<typeof ClassWord>;
+
+export const ClassWordList = z
+  .object({
+    class_id: ClassId,
+    name: z.string(),
+    words: z.array(ClassWord),
+  })
+  .strict();
+export type ClassWordList = z.infer<typeof ClassWordList>;
+
+/** Межі перевірки списку: до 300 рядків, до 20 000 символів (захист Worker'а; звичайний список — 10–50 слів). */
+export const WORD_LIST_MAX_LINES = 300;
+export const WORD_LIST_MAX_CHARS = 20_000;
+
+/** `POST /api/v1/teacher/classes/{id}/word-list-check` — лише читання, нічого не зберігає (E-29). */
+export const WordListCheckRequest = z
+  .object({ text: z.string().max(WORD_LIST_MAX_CHARS) })
+  .strict();
+export type WordListCheckRequest = z.infer<typeof WordListCheckRequest>;
+
+/** Слово бази, знайдене для рядка списку; `in_class` — уже є в базі цього класу. */
+export const WordListMatch = ClassWord.extend({ in_class: z.boolean() }).strict();
+export type WordListMatch = z.infer<typeof WordListMatch>;
+
+/**
+ * Результат рядка:
+ * - `in_class` — слово вже є в базі класу;
+ * - `found` — одне слово бази (зі звуком чи без — `has_audio`);
+ * - `choose` — кілька значень, обирає викладач;
+ * - `not_found` — у базі немає (`suggestions` — можливі виправлення або початкова форма);
+ * - `duplicate` — повтор попереднього рядка;
+ * - `invalid` — не англійське слово чи фраза (латиниця, пробіл, дефіс, апостроф), або задовгий рядок.
+ */
+export const WordListLineStatus = z.enum([
+  'in_class',
+  'found',
+  'choose',
+  'not_found',
+  'duplicate',
+  'invalid',
+]);
+export type WordListLineStatus = z.infer<typeof WordListLineStatus>;
+
+export const WordListLine = z
+  .object({
+    line_no: z.int().min(1),
+    input: z.string(),
+    /** Англійська частина рядка після нормалізації (без регістру, «to», зайвих пробілів). */
+    english: z.string(),
+    /** Переклад, якщо викладач указав його після слова (тире, двокрапка, кома, пробіл тощо). */
+    translation: z.string().nullable(),
+    status: WordListLineStatus,
+    /** Знайдено через прийнятий варіант написання (напр. `color` → `colour`). */
+    via_variant: z.boolean(),
+    /** Переклад викладача не збігся з жодним значенням у базі. */
+    translation_differs: z.boolean(),
+    matches: z.array(WordListMatch),
+    suggestions: z.array(z.string()),
+  })
+  .strict();
+export type WordListLine = z.infer<typeof WordListLine>;
+
+export const WordListCheck = z
+  .object({
+    class_id: ClassId,
+    lines: z.array(WordListLine),
+    summary: z
+      .object({
+        lines: z.int().min(0),
+        in_class: z.int().min(0),
+        found_with_audio: z.int().min(0),
+        found_without_audio: z.int().min(0),
+        choose: z.int().min(0),
+        not_found: z.int().min(0),
+        duplicate: z.int().min(0),
+        invalid: z.int().min(0),
+      })
+      .strict(),
+  })
+  .strict();
+export type WordListCheck = z.infer<typeof WordListCheck>;

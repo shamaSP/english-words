@@ -126,6 +126,8 @@ export interface QueueResult {
   }[];
   /** EC-VOC-002: менший блок — з системною причиною, без прихованої підміни. */
   readonly shortfall: 'insufficient_candidates' | null;
+  /** Скільки нових слів зараз проходять фільтри §20.9 (а не лише влізли в блок) — «скільки лишилося» для підписів. */
+  readonly eligible: number;
   readonly diagnostics: {
     readonly considered: number;
     readonly excluded: Readonly<Partial<Record<ExclusionReason, number>>>;
@@ -257,6 +259,7 @@ export function selectLearningBlock(input: QueueInput): QueueResult {
     algorithmVersion: VOCABULARY_QUEUE_V1.algorithmVersion,
     items,
     shortfall: items.length < size ? 'insufficient_candidates' : null,
+    eligible: pool.length,
     diagnostics: { considered: input.candidates.length, excluded },
   };
 }

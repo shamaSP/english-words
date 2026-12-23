@@ -108,6 +108,7 @@ function fakeApi(state: { progress: unknown; next: unknown; create?: ApiResult<u
         state.next = next('learn', { state_version: 4, active_block: created.data });
       return created;
     }) as ApiClient['command'],
+    read: vi.fn() as ApiClient['read'],
     publicPost: vi.fn() as ApiClient['publicPost'],
   };
   return { api, commands };
@@ -308,6 +309,18 @@ describe('StudentLive — D-52: обов’язкова десятка й обо
     expect(commands).toHaveLength(1);
   });
 
+  it('десятку зараховано, а список закінчився — «ще 10 слів» не пропонуємо', async () => {
+    const { api } = fakeApi({
+      progress: progress({ new_items_today: 10 }),
+      next: next('new_block', { payload: { size: 5, targetStatus: 'reached', new_words_left: 0 } }),
+      create: { ok: false, status: 409, code: 'ITEM_NOT_ELIGIBLE', retryable: false },
+    });
+    window.history.replaceState(null, '', '/?p=learn');
+    mount(api);
+    expect(await screen.findByText(/Нові слова ще готуються/)).toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: 'Вчити ще 10 слів' })).toBeNull();
+  });
+
   it('посеред десятки (in_progress) — без питання, одразу слова', async () => {
     const { api, commands } = fakeApi({
       progress: progress({ new_items_today: 15 }),
@@ -317,6 +330,23 @@ describe('StudentLive — D-52: обов’язкова десятка й обо
     mount(api);
     expect(await screen.findByText('cat')).toBeInTheDocument();
     expect(commands).toHaveLength(1);
+  });
+});
+
+describe('StudentLive — підказка перед перевіркою', () => {
+  const open = (payload: object) => {
+    const { api } = fakeApi({ progress: progress(), next: next('test', { payload }) });
+    window.history.replaceState(null, '', '/?p=learn');
+    mount(api);
+  };
+  it('нові слова ще є — обіцяємо їх після перевірки', async () => {
+    open({ new_words_left: 3 });
+    expect(await screen.findByText(/Після перевірки відкриються нові слова/)).toBeInTheDocument();
+  });
+  it('нових слів не лишилося — не обіцяємо', async () => {
+    open({ new_words_left: 0 });
+    expect(await screen.findByText(/Слова чекають на перевірку/)).toBeInTheDocument();
+    expect(screen.queryByText(/відкриються нові слова/)).toBeNull();
   });
 });
 
@@ -336,6 +366,23 @@ describe('dayState: «На сьогодні все вивчено» лише т�
       state(next('learn', { active_block: { ...block, block_kind: 'relearn' } }), 10).note,
     ).toBe('Повтори слова з перевірки');
     expect(state(next('practice'), 0).note).toBe('Спершу повтори вивчені слова');
+  });
+
+  it('кінець короткого списку: у лічильнику лише слова, що справді лишилися', () => {
+    const nb = (p: object) => next('new_block', { payload: { targetStatus: 'in_progress', ...p } });
+    expect(state(nb({ new_words_left: 2 }), 0)).toEqual({ newToday: 2, note: null });
+    expect(state(nb({ new_words_left: 50 }), 0)).toEqual({ newToday: 10, note: null });
+    // Блок із 5 слів: 2 нові, 3 знайомі (E-30).
+    expect(
+      state(
+        next('learn', { active_block: block, payload: { new_words_left: 0, block_words_left: 2 } }),
+        2,
+      ),
+    ).toEqual({ newToday: 2, note: null });
+    expect(state(nb({ new_words_left: 0 }), 2).note).toBe('Нових слів поки немає');
+    expect(state(nb({ new_words_left: 0, carried_words: 1 }), 2).note).toBe(
+      'Повтори слова з перевірки',
+    );
   });
 
   it('ціль дня справді виконано — без підказки', () => {
