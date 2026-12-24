@@ -80,5 +80,26 @@ export function createApiClient(
   };
 }
 
+/** Збій, після якого невідомо, чи виконано команду: немає мережі або сервер тимчасово недоступний. */
+const isTransient = (r: ApiResult<unknown>) =>
+  !r.ok && (r.code === 'NETWORK' || r.code === 'DEPENDENCY_UNAVAILABLE' || r.status >= 500);
+
+/**
+ * Команда з одним повтором після тимчасового збою. Повтор — тим самим Idempotency-Key і тілом (ТЗ §20.15, §22.2):
+ * якщо сервер уже виконав перший запит, він поверне ту саму відповідь, а не виконає команду вдруге.
+ */
+export async function commandWithRetry<T>(
+  api: Pick<ApiClient, 'command'>,
+  path: string,
+  body: unknown,
+  delayMs = 800,
+): Promise<ApiResult<T>> {
+  const key = newIdempotencyKey();
+  const first = await api.command<T>(path, body, key);
+  if (!isTransient(first)) return first;
+  await new Promise((done) => setTimeout(done, delayMs));
+  return api.command<T>(path, body, key);
+}
+
 /** Новий ключ для нової команди; той самий — для повтору тієї ж команди. */
 export const newIdempotencyKey = () => crypto.randomUUID();

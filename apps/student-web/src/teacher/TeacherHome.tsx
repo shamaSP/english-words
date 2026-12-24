@@ -9,7 +9,7 @@ import { Button, Card, StatusMarker, Text } from '@ew/design-system';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { type ApiClient, newIdempotencyKey } from '../api/client';
 import { apiMessage } from '../api/messages';
-import { ClassWords } from './ClassWords';
+import { ClassWords, wordsUk } from './ClassWords';
 import './teacher.css';
 
 type Load<T> =
@@ -34,6 +34,7 @@ function StudentLink({
   onChanged: () => void;
 }) {
   const [copied, setCopied] = useState(false);
+  const [copyFailed, setCopyFailed] = useState(false);
   const [pending, setPending] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [confirm, setConfirm] = useState(false);
@@ -69,9 +70,11 @@ function StudentLink({
     try {
       await navigator.clipboard.writeText(url);
       setCopied(true);
+      setCopyFailed(false);
       window.setTimeout(() => setCopied(false), 2500);
     } catch {
       setCopied(false);
+      setCopyFailed(true);
     }
   }
 
@@ -91,6 +94,11 @@ function StudentLink({
         <Text tone="muted">{pending ? 'Створюємо посилання…' : 'Посилання ще немає.'}</Text>
       )}
       {error && <StatusMarker status="error">{error}</StatusMarker>}
+      {copyFailed && (
+        <StatusMarker status="error">
+          Не вдалося скопіювати. Виділіть посилання вище й скопіюйте його вручну.
+        </StatusMarker>
+      )}
       <div className="tc-actions">
         <Button onClick={() => void copy()} disabled={!url}>
           {copied ? 'Скопійовано' : 'Копіювати посилання'}
@@ -213,7 +221,14 @@ export function TeacherHome({
         </Button>
       </header>
       {state.status === 'loading' && <Text tone="muted">Завантаження…</Text>}
-      {state.status === 'error' && <StatusMarker status="error">{state.message}</StatusMarker>}
+      {state.status === 'error' && (
+        <>
+          <StatusMarker status="error">{state.message}</StatusMarker>
+          <Button variant="secondary" onClick={load}>
+            Спробувати ще раз
+          </Button>
+        </>
+      )}
       {state.status === 'ok' && state.data.length === 0 && (
         <StatusMarker status="info">
           Класів поки немає. Клас створює адміністратор — після цього він з’явиться тут.
@@ -227,7 +242,7 @@ export function TeacherHome({
                 {c.name}
               </Text>
               <Text tone="muted">
-                {[c.academic_year, `${c.student_count} учн.`, `${c.word_count} слів`]
+                {[c.academic_year, `${c.student_count} учн.`, wordsUk(c.word_count)]
                   .filter(Boolean)
                   .join(' · ')}
               </Text>

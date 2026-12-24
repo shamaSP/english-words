@@ -141,7 +141,11 @@ function appSettled(): Promise<void> {
  * Перший візит (сторінка не з кешу) і браузери без service worker — нічого не чекаємо.
  */
 const RELOAD_KEY = 'ew-sw-reload-at';
-function freshVersion(): Promise<void> {
+export function freshVersion(
+  /** Після межі очікування учень уже працює: тоді сторінку не перезавантажуємо, нова версія — з наступного відкриття. */
+  preloading: () => boolean,
+  reload: () => void = () => window.location.reload(),
+): Promise<void> {
   const sw = navigator.serviceWorker;
   const initial = sw?.controller;
   if (!sw || !initial) return Promise.resolve();
@@ -154,11 +158,19 @@ function freshVersion(): Promise<void> {
     .then(async (reg) => {
       if (!reg) return;
       await reg.update().catch(() => undefined);
-      if (reg.installing || reg.waiting) {
+      const incoming = reg.installing ?? reg.waiting;
+      if (incoming) {
         reg.waiting?.postMessage({ type: 'SKIP_WAITING' });
-        await changed;
+        // Встановлення може зірватися (мережа) — тоді controllerchange не прийде.
+        const failed = new Promise<void>((resolve) =>
+          incoming.addEventListener('statechange', () => {
+            if (incoming.state === 'redundant') resolve();
+          }),
+        );
+        await Promise.race([changed, failed]);
       }
       if (sw.controller === initial) return; // версія та сама
+      if (!preloading()) return;
       let last = 0;
       try {
         last = Number(sessionStorage.getItem(RELOAD_KEY) ?? 0);
@@ -171,7 +183,7 @@ function freshVersion(): Promise<void> {
       } catch {
         /* приватний режим */
       }
-      window.location.reload();
+      reload();
       await new Promise<never>(() => undefined); // прелоадер лишається до перезавантаження
     })
     .catch(() => undefined);
@@ -181,6 +193,7 @@ export function runPreloader(): void {
   const root = document.getElementById('ew-preloader');
   if (!root) return;
   const art = window.matchMedia?.(WIDE).matches ? homeArt.desktop : homeArt.mobile;
+  let finished = false;
   const tasks: Promise<unknown>[] = [
     decode(art.land),
     decode(art.crown),
@@ -190,7 +203,7 @@ export function runPreloader(): void {
     document.fonts?.ready ?? Promise.resolve(),
     ...restTasks(),
     appSettled(),
-    freshVersion(),
+    freshVersion(() => !finished),
   ];
   const view = progressView(root);
   let done = 0;
@@ -199,7 +212,6 @@ export function runPreloader(): void {
       done += 1;
       view.set(done / tasks.length);
     });
-  let finished = false;
   const finish = () => {
     if (finished) return;
     finished = true;

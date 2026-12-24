@@ -23,7 +23,7 @@ import {
   Text,
 } from '@ew/design-system';
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { type ApiClient, newIdempotencyKey } from '../api/client';
+import { type ApiClient, commandWithRetry, newIdempotencyKey } from '../api/client';
 import { apiMessage } from '../api/messages';
 import { playWordAudio, WordPictogram } from './word-media';
 import { playFeedback } from '../games/game-audio';
@@ -99,10 +99,10 @@ export function AssessmentFlow({
 
   const start = useCallback(async () => {
     setPhase({ kind: 'starting' });
-    const r = await api.command<AssessmentSession>(
+    const r = await commandWithRetry<AssessmentSession>(
+      api,
       `/api/v1/contexts/${contextId}/assessment-sessions`,
       {},
-      newIdempotencyKey(),
     );
     if (!r.ok) {
       setPhase({
@@ -122,7 +122,8 @@ export function AssessmentFlow({
       const q = s.question!;
       busy.current = true;
       setPhase({ ...phase, picked: optionId });
-      const r = await api.command<AssessmentStep>(
+      const r = await commandWithRetry<AssessmentStep>(
+        api,
         `/api/v1/assessment-sessions/${s.assessment_session_id}/answers`,
         {
           question_token: q.question_token,
@@ -131,7 +132,6 @@ export function AssessmentFlow({
           timeout: false,
           response_time_ms: Math.min(600_000, Math.round(performance.now() - shownAt.current)),
         },
-        newIdempotencyKey(),
       );
       if (!r.ok) {
         busy.current = false;

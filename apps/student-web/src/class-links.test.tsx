@@ -202,6 +202,25 @@ describe('student link /join/<token>', () => {
     expect(await screen.findByText('Дизайнери Д-21')).toBeInTheDocument();
     expect(fetchFn).not.toHaveBeenCalledWith('/api/v1/contexts/self', expect.anything());
   });
+
+  it('список контекстів тимчасово недоступний → «ще раз», а не самостійний режим', async () => {
+    let failures = 1;
+    const fetchFn = vi.fn(async (url: string) => {
+      if (url === '/api/v1/me')
+        return json(200, { ...STUDENT, last_active_context_id: CLASS_CONTEXT.context_id });
+      if (url === '/api/v1/contexts')
+        return failures-- > 0
+          ? err(503, 'DEPENDENCY_UNAVAILABLE')
+          : json(200, [{ context: CLASS_CONTEXT, class: CLASS, last_active: true }]);
+      if (url.endsWith('/progress')) return json(200, PROGRESS);
+      if (url.endsWith('/next-activity')) return json(200, NEXT);
+      return err(404, 'RESOURCE_NOT_FOUND');
+    }) as unknown as typeof fetch;
+    render(<Onboarding auth={fakeAuth('signed_in')} fetchFn={fetchFn} />);
+    fireEvent.click(await screen.findByRole('button', { name: /ще раз/i }));
+    expect(await screen.findByText('Дизайнери Д-21')).toBeInTheDocument();
+    expect(fetchFn).not.toHaveBeenCalledWith('/api/v1/contexts/self', expect.anything());
+  });
 });
 
 describe('teacher link /teacher', () => {

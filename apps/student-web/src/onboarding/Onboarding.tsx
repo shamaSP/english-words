@@ -113,7 +113,10 @@ async function loadView(api: ApiClient, entry: Entry, joinKey: () => string): Pr
   if (!profile.last_active_context_id) return { kind: 'literacy', profile, error: null };
   // ТЗ §5: відкривається last_active_context; архівований чи недоступний клас → самостійний режим.
   const list = await api.get<ContextSummary[]>('/api/v1/contexts');
-  if (list.ok && Array.isArray(list.data)) {
+  // Без списку невідомо, чи учень у класі: POST /contexts/self нижче відкрив би йому самостійний режим, а якщо
+  // Self-контексту ще немає — створив би його з вигаданим literacy placement (ТЗ §7.6.1).
+  if (!list.ok) return { kind: 'blocked', message: apiMessage(list.code), retry: true };
+  if (Array.isArray(list.data)) {
     const last = list.data.find((x) => x.last_active);
     if (last && last.context.context_type === 'class' && last.context.status === 'active')
       return {
@@ -186,7 +189,10 @@ export function Onboarding({
 
   const signOut = useCallback(() => {
     setView({ kind: 'loading' });
-    void auth.signOut();
+    // Без мережі вихід не вдається — не лишаємо учня на вічному «Завантажую».
+    auth
+      .signOut()
+      .catch(() => setView({ kind: 'blocked', message: apiMessage('NETWORK'), retry: true }));
   }, [auth]);
 
   /** Сервер вирішує, що далі (§22.3). */

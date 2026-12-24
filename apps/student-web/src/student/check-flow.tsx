@@ -11,7 +11,7 @@ import type { PracticeResult, PracticeReview } from '@ew/contracts/practice';
 import type { FormalQuestion, TestCycle, TestStepResult } from '@ew/contracts/test';
 import { Button, Card, StatusMarker, Text } from '@ew/design-system';
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { type ApiClient, newIdempotencyKey } from '../api/client';
+import { type ApiClient, commandWithRetry } from '../api/client';
 import { apiMessage } from '../api/messages';
 import { rng } from './games-progress';
 import { QuestionCard } from './test-flow';
@@ -158,10 +158,10 @@ export function CheckFlow({
           });
           return;
         }
-        const r = await api.command<PracticeReview>(
+        const r = await commandWithRetry<PracticeReview>(
+          api,
           `/api/v1/contexts/${contextId}/practice-reviews`,
           { learning_item_id: e.itemId, in_check: true },
-          newIdempotencyKey(),
         );
         if (r.ok) {
           shownAt.current = performance.now();
@@ -192,10 +192,10 @@ export function CheckFlow({
       outcomes.current = [];
       const fresh: Entry[] = [];
       for (const id of plan.new_item_ids) {
-        const r = await api.command<TestCycle>(
+        const r = await commandWithRetry<TestCycle>(
+          api,
           `/api/v1/contexts/${contextId}/test-cycles`,
           { learning_item_id: id },
-          newIdempotencyKey(),
         );
         if (r.ok && r.data.questions.length > 0) {
           versions.current.set(r.data.test_cycle_id, r.data.state_version);
@@ -240,10 +240,10 @@ export function CheckFlow({
       let outcome: Outcome | null;
       let note = '';
       if (e.kind === 'new') {
-        const r = await api.command<TestStepResult>(
+        const r = await commandWithRetry<TestStepResult>(
+          api,
           `/api/v1/test-cycles/${e.cycle.test_cycle_id}/answers`,
           { ...common, expected_state_version: versions.current.get(e.cycle.test_cycle_id) },
-          newIdempotencyKey(),
         );
         if (!r.ok) {
           busy.current = false;
@@ -266,10 +266,10 @@ export function CheckFlow({
         note = 'Листка поки немає — це слово ще повчимо в іншій грі й перевіримо знову.';
       } else {
         const rv = phase.review!;
-        const r = await api.command<PracticeResult>(
+        const r = await commandWithRetry<PracticeResult>(
+          api,
           `/api/v1/practice-reviews/${rv.practice_review_id}/answers`,
           { ...common, expected_state_version: rv.state_version },
-          newIdempotencyKey(),
         );
         if (!r.ok) {
           busy.current = false;

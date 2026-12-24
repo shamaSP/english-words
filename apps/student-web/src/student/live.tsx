@@ -302,6 +302,7 @@ export function StudentLive({
         if (r.ok) {
           conflicts.current = 0;
           blockKey.current = null;
+          setBlockError(null);
           setBlock(r.data);
           setIndex(0);
           await refresh();
