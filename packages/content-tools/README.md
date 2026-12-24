@@ -33,6 +33,9 @@ review → immutable publish + asset manifest з SHA-256.
 - `media:seed-sql --target <test-branch|production> --reason …` — службове прив'язування СХВАЛЕНОГО медіа до версій,
   завантажених `seed:sql` (ті самі `seedIds()`); `content_assets` + `learning_item_version_assets`
   (`image_primary`, `audio`, `ukrainian_audio`) + `audit_events`. Неперевірене медіа в production — заборонено.
+- `voicing <queue-sql|plan|review|approve|report|attach-sql>` — черга озвучення (ERRATA E-37): вивантаження слів без звуку,
+  план для `gemini_tts.py`, прослуховування, схвалення і — після Deploy — прив'язка звуку за написанням (замінює Piper).
+  До бази не підключається: лише друкує SQL. Плани — `content/enrichment/voicing/`.
 - `revise:sql --target … --manifest content/revisions/<file>.json` — виправлення перекладу вже опублікованого слова:
   нова версія `published`, стара → `deprecated` (опубліковане незмінне, PROJECT_BRIEF §8 п. 7); категорії, шаблони
   й медіа копіюються, **крім `ukrainian_audio`** (промовляє старий переклад). Workflow «Content revise» (спершу

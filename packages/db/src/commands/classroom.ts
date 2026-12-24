@@ -1,3 +1,4 @@
+import { approvedVoiceSql } from '../queries/voicing';
 import type { SqlClient } from '../sql';
 import type { LearningContextRow } from './self-context';
 
@@ -484,6 +485,7 @@ export interface ChangeClassWordsCommand {
  * - `create` (E-36) — нове слово лише цього класу: власник назавжди в `source_metadata.owner_class_id`, тож інші класи й
  *   учні без класу його не бачать навіть після вилучення (visibleWordSql). Публікує сам викладач — виняток із правила
  *   двох осіб (ТЗ §24.5) з `publish_override_reason`. Однакові id двох одночасних команд — одне слово, не два.
+ * - `voice` (E-37) — якщо таке написання вже озвучено, нове слово одразу отримує цей звук; решта чекає в черзі.
  * null — клас не цього викладача або не активний.
  */
 export async function changeClassWords(
@@ -519,7 +521,13 @@ export async function changeClassWords(
          jsonb_build_object('owner_class_id', nw.class_id::text, 'publication', 'class-teacher'),
          $2, $2, $2, 'E-36: teacher-confirmed word visible to own class only', $5, $5
          FROM nw JOIN ni USING (learning_item_id)
-       RETURNING content_version_id, learning_item_id),
+       RETURNING content_version_id, learning_item_id, english_form),
+     voice AS (
+       INSERT INTO learning_item_version_assets (content_version_id, asset_id, role)
+       SELECT a.content_version_id, a.asset_id, 'audio'
+         FROM (SELECT nv.content_version_id, ${approvedVoiceSql('nv.english_form')} AS asset_id FROM nv) a
+        WHERE a.asset_id IS NOT NULL
+       RETURNING 1),
      want AS (
        SELECT content_version_id, learning_item_id FROM nv
        UNION ALL

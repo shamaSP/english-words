@@ -28,6 +28,7 @@
     "./sql": "./src/sql.ts",
     "./commands/practice-answer": "./src/commands/practice-answer.ts",
     "./queries/user-profile": "./src/queries/user-profile.ts",
+    "./queries/voicing": "./src/queries/voicing.ts",
     "./commands/create-profile": "./src/commands/create-profile.ts",
     "./commands/self-context": "./src/commands/self-context.ts",
     "./commands/recovery-code": "./src/commands/recovery-code.ts",

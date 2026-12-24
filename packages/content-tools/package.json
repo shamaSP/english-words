@@ -30,7 +30,8 @@
     "revise:sql": "node --experimental-strip-types --no-warnings src/revise-cli.ts",
     "media:seed-sql": "node --experimental-strip-types --no-warnings src/media-seed-cli.ts",
     "transcriptions:seed-sql": "node --experimental-strip-types --no-warnings src/transcriptions-cli.ts",
-    "class:setup-sql": "node --experimental-strip-types --no-warnings src/class-setup-cli.ts"
+    "class:setup-sql": "node --experimental-strip-types --no-warnings src/class-setup-cli.ts",
+    "voicing": "node --experimental-strip-types --no-warnings src/voicing-cli.ts"
   },
   "devDependencies": {
     "@types/node": "^22.20.5",
