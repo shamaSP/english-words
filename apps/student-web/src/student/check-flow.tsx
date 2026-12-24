@@ -14,7 +14,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { type ApiClient, commandWithRetry } from '../api/client';
 import { apiMessage } from '../api/messages';
 import { rng } from './games-progress';
-import { QuestionCard } from './test-flow';
+import { QuestionCard } from './question-card';
 import { playFeedback } from '../games/game-audio';
 
 const FEEDBACK_MS = 700;
