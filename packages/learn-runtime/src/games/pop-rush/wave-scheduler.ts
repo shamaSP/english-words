@@ -1,12 +1,12 @@
 /**
- * GAME-02 Pop Rush — wave scheduler (`scheduler_version = 1`), modality, BASE/EXPANDED distractors і no-overlap placement.
+ * GAME-02 Pop Rush — wave scheduler (`scheduler_version = 2`), modality, BASE/EXPANDED distractors і no-overlap placement.
  *
  * Джерела: GAME-02 Pop Rush Spec v1.0 §6 (поле, плашки 28 LU, padding 24/12, min 96×66, max 366 LU; піктограма 100×100),
  * §7 (no-overlap, gap 14 LU, 40 спроб, потім defer), §8 (lifetime 1.8–2.6 s), §9 (wave-based scheduler), §9.1 (modality
  * 80/20), §9.2 (порядок кроків wave), §10 (BASE → EXPANDED, recent wrong), §14 (Default Balance Profile v1), §16;
  * ADR-0009 §7 (домени `pop_rush:v1:<seed>:spawn_scheduler | spawn_geometry | modality`).
  *
- * Псевдокод v1 (Shared §7.2: порядок draw фіксується в грі; зміна = нова версія). Кроки 1–7 дослівно за §9.2:
+ * Псевдокод v2 (Shared §7.2: порядок draw фіксується в грі; зміна = нова версія). Кроки 1–7 дослівно за §9.2:
  *  0. Перша wave target-сесії — у момент старту ACTIVE_TARGET (t = 0). Далі — через 680 мс активного часу після wave,
  *     у якій base candidate розміщено.
  *  1. Активних ≥ 5 → wave не створюється, defer 120 мс (жодного draw).
@@ -28,6 +28,10 @@
  * кандидатів немає — вікно звужується до 1, потім знімається (послаблюється лише recency, не семантика, §10.2).
  * Вибір modality=pictogram для wrong, коли піктограмних кандидатів немає, переходить у text (§9.1: «eligible pictogram»).
  *
+ * v2 (E-39, N-37 п. 6): wrong-вираз (той самий текст або та сама піктограма), що вже стоїть на полі, не кандидат —
+ * ця заборона сильніша за recency й не послаблюється. Якщо вільних виразів немає зовсім: base — defer 120 мс без
+ * рішення (streak не змінюється), extra — пропуск. Правильних об'єктів заборона не стосується: ціль на полі одна.
+ *
  * Тлумачення агента (рішення 11.11.2026 за дорученням власника; N-35 до видачі номера):
  *  - extraWrongChance = 0.30 (§9.2 п. 7 «MAY», у §14 значення немає);
  *  - gameplay spawn zone = x 12…378, y 72…512 LU (12 LU scene margin). Власник 17.11.2026: картка з цільовим словом —
@@ -39,7 +43,7 @@ import type { Pcg32 } from '../../prng/pcg32';
 import { createDomainRng } from '../../prng/seed';
 import type { PopRushDirection } from './target-plan';
 
-export const POP_RUSH_SCHEDULER_VERSION = 1;
+export const POP_RUSH_SCHEDULER_VERSION = 2;
 /** 2 — D-32 / E-16: таймер виживання + шкала енергії (`target-engine.ts`); хвилі без змін. */
 export const POP_RUSH_BALANCE_PROFILE_VERSION = 2;
 
@@ -223,11 +227,11 @@ export class PopRushWaveScheduler {
       const force =
         this.firstWave || this.wrongBaseStreak >= p.maxWrongBaseWavesBeforeForcedCorrect;
       const correct = force || this.rngScheduler.u01() < p.baseCorrectChance;
-      this.pending = correct ? this.decideCorrect(ctx) : this.decideWrong(ctx, expanded);
+      this.pending = correct ? this.decideCorrect(ctx) : this.decideWrong(ctx, expanded, active);
     }
-    // §9.2 п. 5
-    const base = this.place(this.pending, active);
-    if (!base) {
+    // §9.2 п. 5; E-39 — немає вільного wrong-виразу (pending = null)
+    const base = this.pending && this.place(this.pending, active);
+    if (!this.pending || !base) {
       this.nextWaveAtMs = nowActiveMs + POP_RUSH_GEOMETRY.deferMs;
       return [];
     }
@@ -240,9 +244,9 @@ export class PopRushWaveScheduler {
     // §9.2 п. 7
     const uExtra = this.rngScheduler.u01();
     if (uExtra < p.extraWrongChance && active.length + out.length < p.maxActiveObjects) {
-      const extra = this.decideWrong(ctx, expanded);
-      const rect = this.place(extra, [...active, ...out]);
-      if (rect) out.push(this.emit(ctx, extra, rect, 'extra', nowActiveMs));
+      const extra = this.decideWrong(ctx, expanded, [...active, ...out]);
+      const rect = extra && this.place(extra, [...active, ...out]);
+      if (extra && rect) out.push(this.emit(ctx, extra, rect, 'extra', nowActiveMs));
     }
     this.nextWaveAtMs = nowActiveMs + p.waveIntervalMs / this.speedFactor;
     return out;
@@ -368,15 +372,33 @@ export class PopRushWaveScheduler {
     return out;
   }
 
-  private decideWrong(ctx: PopRushTargetContext, expanded: boolean): Decision {
+  /** Ключ видимого виразу об'єкта, що вже на полі (той самий формат, що й `Decision.visibleKey`). */
+  private visibleKeyOf(ctx: PopRushTargetContext, o: PopRushObject): string {
+    return o.modality === 'pictogram'
+      ? `p:${o.pictogram_id}`
+      : `${ctx.direction === 'UA_TO_EN' ? 'en' : 'uk'}:${normalizeForm(o.text ?? '')}`;
+  }
+
+  /** null — усі wrong-вирази пулу вже на полі (E-39). */
+  private decideWrong(
+    ctx: PopRushTargetContext,
+    expanded: boolean,
+    active: readonly PopRushObject[],
+  ): Decision | null {
+    const onField = new Set(
+      active.filter((o) => o.kind === 'wrong').map((o) => this.visibleKeyOf(ctx, o)),
+    );
+    const free = (c: { key: string }) => !onField.has(c.key);
     const u = this.rngModality.u01();
     let modality: PopRushModality = u < this.profile.pictogramChance ? 'pictogram' : 'text';
-    let pool = this.wrongCandidates(ctx, expanded, modality);
-    if (modality === 'pictogram' && pool.length === 0) {
-      modality = 'text';
-      pool = this.wrongCandidates(ctx, expanded, 'text');
+    let pool = this.wrongCandidates(ctx, expanded, modality).filter(free);
+    if (modality === 'pictogram' && pool.length === 0) modality = 'text';
+    if (modality === 'text') {
+      const all = this.wrongCandidates(ctx, expanded, 'text');
+      if (all.length === 0) throw new Error('DISTRACTOR_POOL_INSUFFICIENT');
+      pool = all.filter(free);
+      if (pool.length === 0) return null;
     }
-    if (pool.length === 0) throw new Error('DISTRACTOR_POOL_INSUFFICIENT');
     const window = expanded
       ? this.profile.recentWrongWindowExpanded
       : this.profile.recentWrongWindowBase;

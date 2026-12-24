@@ -106,6 +106,10 @@ function runSession(
   return { events, spawnSnapshots, engine };
 }
 
+/** Видимий вираз об'єкта: той самий текст або та сама піктограма. */
+const visible = (o: PopRushObject) =>
+  o.modality === 'pictogram' ? `p:${o.pictogram_id}` : `t:${o.text}`;
+
 describe('buildPopRushTargetPlan (Pop Rush §3, §16)', () => {
   it('10 сесій: кожен item раз UA→EN і раз EN→UA, без сусіднього того самого item', () => {
     for (let i = 0; i < 300; i++) {
@@ -246,6 +250,14 @@ describe('PopRushWaveScheduler — інваріанти на 60 сесіях (§
     }
   });
 
+  it('однаковий wrong-вираз не стоїть на полі двічі — ні в BASE, ні в EXPANDED (N-37 п. 6, E-39)', () => {
+    for (const { o, others } of spawns) {
+      if (o.kind !== 'wrong') continue;
+      const onField = others.filter((x) => x.kind === 'wrong').map(visible);
+      expect(onField).not.toContain(visible(o));
+    }
+  });
+
   it('частка піктограм серед об’єктів із доступною піктограмою ≈ 20 % (§9.1)', () => {
     const correct = spawns.filter((x) => x.o.kind === 'correct');
     const share = correct.filter((x) => x.o.modality === 'pictogram').length / correct.length;
@@ -268,6 +280,30 @@ describe('PopRushWaveScheduler — інваріанти на 60 сесіях (§
 });
 
 describe('PopRushWaveScheduler — defer (§9.2 п. 1, п. 5)', () => {
+  it('єдиний wrong-вираз уже на полі → не дублюється: base чекає 120 мс, extra пропускається (E-39)', () => {
+    let deferred = 0;
+    for (let i = 0; i < 40; i++) {
+      const sch = new PopRushWaveScheduler(seed(), measure);
+      sch.startTarget({ ...ctxFor(block[0]!), basePool: [item(2, false)], expandedPool: [] }, 0);
+      let active: PopRushObject[] = [];
+      for (let now = 0; now <= 20_000; now += 20) {
+        active = active.filter((o) => o.expiresAtMs > now);
+        const due = now >= sch.counters.nextWaveAtMs;
+        const hadWrong = active.some((o) => o.kind === 'wrong');
+        const streak = sch.counters.wrongBaseStreak;
+        const spawned = sch.tick(now, active, false);
+        active = [...active, ...spawned];
+        expect(active.filter((o) => o.kind === 'wrong').length).toBeLessThanOrEqual(1);
+        if (due && spawned.length === 0 && hadWrong && active.length < P.maxActiveObjects) {
+          deferred++;
+          expect(sch.counters.nextWaveAtMs).toBe(now + G.deferMs);
+          expect(sch.counters.wrongBaseStreak).toBe(streak);
+        }
+      }
+    }
+    expect(deferred).toBeGreaterThan(0);
+  });
+
   it('при 5 активних wave не створюється і переноситься на 120 мс', () => {
     const sch = new PopRushWaveScheduler(seed(), measure);
     sch.startTarget(ctxFor(block[0]!), 0);
