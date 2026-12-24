@@ -218,7 +218,7 @@ export async function startPractice(
     };
   }
 
-  const pool = (await readTestItems(deps.sql, ALL_STAGES)).map(toItem);
+  const pool = (await readTestItems(deps.sql, ALL_STAGES, ctx.context_id)).map(toItem);
   const target = pool.find((x) => x.learningItemId === itemId);
   if (!target) return { ok: false, code: 'CONTENT_NOT_TESTABLE' };
   const available = TEST_CHANNELS.filter((c) => exerciseFor(c, ctx.literacy_mode, target) !== null);

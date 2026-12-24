@@ -569,7 +569,7 @@ export const ERRATA_OPERATIONS = [
     writeContract: '—',
     success: '200 WordListCheck',
   },
-  // E-33 (власник 24.12): додати слова бази до класу або прибрати додані.
+  // E-33, E-36 (власник 24.12): додати слова бази або власні слова до класу, прибрати додані.
   {
     area: 'Teacher',
     method: 'POST',

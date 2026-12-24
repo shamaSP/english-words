@@ -143,7 +143,11 @@ export const ClassWord = z
 export type ClassWord = z.infer<typeof ClassWord>;
 
 /** `removable` — слово додав викладач (власний набір класу); слова спільних наборів у кабінеті не прибираються (E-33). */
-export const ClassListWord = ClassWord.extend({ removable: z.boolean() }).strict();
+export const ClassListWord = ClassWord.extend({
+  removable: z.boolean(),
+  /** Слово створив викладач: його бачить лише цей клас (E-36). */
+  own: z.boolean(),
+}).strict();
 export type ClassListWord = z.infer<typeof ClassListWord>;
 
 export const ClassWordList = z
@@ -160,14 +164,40 @@ export type ClassWordList = z.infer<typeof ClassWordList>;
 /** Скільки слів можна змінити однією командою (стільки ж, скільки рядків у списку). */
 export const CLASS_WORDS_MAX_CHANGE = 300;
 
-/** `POST /api/v1/teacher/classes/{id}/word-changes` (E-33): додати слова бази до класу і/або прибрати додані. */
+/** Межі власного слова: найдовший переклад бази — до 40 символів; довший не вміститься на картці й у грі. */
+export const OWN_WORD_MAX_ENGLISH = 60;
+export const OWN_WORD_MAX_UKRAINIAN = 60;
+
+/** Нове слово лише для цього класу (E-36): пише й підтверджує викладач. */
+export const NewClassWord = z
+  .object({
+    english_form: z
+      .string()
+      .trim()
+      .max(OWN_WORD_MAX_ENGLISH)
+      .regex(/^[a-z0-9][a-z0-9' .-]*$/i)
+      .regex(/[a-z]/i),
+    ukrainian_meaning: z
+      .string()
+      .trim()
+      .max(OWN_WORD_MAX_UKRAINIAN)
+      .regex(/[\u0400-\u04ff]/),
+  })
+  .strict();
+export type NewClassWord = z.infer<typeof NewClassWord>;
+
+/**
+ * `POST /api/v1/teacher/classes/{id}/word-changes` (E-33): додати слова бази до класу і/або прибрати додані;
+ * `create` (E-36) — слова, яких у базі немає (або є з іншим значенням).
+ */
 export const ClassWordsChangeRequest = z
   .object({
     add: z.array(ContentId).max(CLASS_WORDS_MAX_CHANGE).default([]),
     remove: z.array(ContentId).max(CLASS_WORDS_MAX_CHANGE).default([]),
+    create: z.array(NewClassWord).max(CLASS_WORDS_MAX_CHANGE).default([]),
   })
   .strict()
-  .refine((r) => r.add.length + r.remove.length > 0, { path: ['add'] })
+  .refine((r) => r.add.length + r.remove.length + r.create.length > 0, { path: ['add'] })
   .refine((r) => !r.add.some((id) => r.remove.includes(id)), { path: ['remove'] });
 export type ClassWordsChangeRequest = z.infer<typeof ClassWordsChangeRequest>;
 
@@ -177,6 +207,8 @@ export const ClassWordsChange = z
     class_id: ClassId,
     added: z.array(ContentId),
     removed: z.array(ContentId),
+    /** Нові власні слова (E-36); вони є і в `added`. */
+    created: z.array(ContentId),
   })
   .strict();
 export type ClassWordsChange = z.infer<typeof ClassWordsChange>;
@@ -220,6 +252,8 @@ export const WordListLine = z
     input: z.string(),
     /** Англійська частина рядка після нормалізації (без регістру, «to», зайвих пробілів). */
     english: z.string(),
+    /** Те саме, як написав викладач (великі літери: «ID card») — так слово й додається (E-36). */
+    english_as_written: z.string(),
     /** Переклад, якщо викладач указав його після слова (тире, двокрапка, кома, пробіл тощо). */
     translation: z.string().nullable(),
     status: WordListLineStatus,

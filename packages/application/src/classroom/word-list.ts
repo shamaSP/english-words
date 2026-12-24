@@ -31,7 +31,9 @@ function trimMarks(s: string): string {
   let from = 0;
   let to = s.length;
   while (from < to && LEADING_MARKS.has(s[from])) from++;
-  while (to > from && TRAILING_MARKS.has(s[to - 1])) to--;
+  // Дужка, що закриває свою («його (про предмет)»), — частина тексту.
+  const paren = s.indexOf('(', from) >= 0;
+  while (to > from && TRAILING_MARKS.has(s[to - 1]) && !(paren && s[to - 1] === ')')) to--;
   return s.slice(from, to);
 }
 
@@ -57,7 +59,7 @@ export function normalizeUkrainian(s: string): string {
   return clean(s).toLowerCase();
 }
 
-function ukrainianParts(s: string): string[] {
+export function ukrainianParts(s: string): string[] {
   return s.split(/[,;/]/).map(normalizeUkrainian).filter(Boolean);
 }
 
@@ -220,7 +222,7 @@ function toMatch(w: BaseWord): WordListMatch {
   };
 }
 
-function meaningMatches(w: BaseWord, translation: string): boolean {
+export function meaningMatches(w: BaseWord, translation: string): boolean {
   const mine = new Set(ukrainianParts(translation));
   const theirs = [
     ...ukrainianParts(w.ukrainian_meaning),
@@ -246,6 +248,7 @@ export function checkWordList(
       line_no: i + 1,
       input: raw.trim(),
       english,
+      english_as_written: en,
       translation,
       status: 'not_found',
       via_variant: false,

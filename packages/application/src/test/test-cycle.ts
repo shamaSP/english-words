@@ -363,7 +363,7 @@ export async function startTest(
   const word = await readWordState(deps.sql, ctx.context_id, itemId);
   if (!word) return { ok: false, code: 'RESOURCE_NOT_FOUND' };
 
-  const rows = await readTestItems(deps.sql, Number(ctx.opened_stage));
+  const rows = await readTestItems(deps.sql, Number(ctx.opened_stage), ctx.context_id);
   const pool = rows.map(toItem);
   const target = pool.find((x) => x.learningItemId === itemId);
   // D-41: перевірка — одне питання каналом, доступним для literacy mode і медіа слова (не обов'язково всі три).
@@ -575,7 +575,9 @@ export async function answerTest(
       code: 'STATE_TRANSITION_NOT_ALLOWED',
       details: { reason: 'not_ready_for_test' },
     };
-  const pool = (await readTestItems(deps.sql, Number(ctx.opened_stage))).map(toItem);
+  const pool = (await readTestItems(deps.sql, Number(ctx.opened_stage), ctx.context_id)).map(
+    toItem,
+  );
   const target = pool.find((x) => x.learningItemId === c.learning_item_id);
   if (!target) return { ok: false, code: 'COMMAND_STALE_OR_EXPIRED' };
   // D-39: та сама вправа, що й у виданому питанні (детерміновано від token).

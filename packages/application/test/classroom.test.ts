@@ -25,7 +25,13 @@ import {
   WordListCheck,
 } from '@ew/contracts/classes';
 import { createBaselineDb } from '@ew/db';
-import { readGameInput, readQueueCandidates } from '@ew/db/queries/learning';
+import { readTestItems } from '@ew/db/commands/test-cycle';
+import {
+  readArcadeInput,
+  readGameDistractors,
+  readGameInput,
+  readQueueCandidates,
+} from '@ew/db/queries/learning';
 import type { SqlClient } from '@ew/db/sql';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import {
@@ -42,6 +48,7 @@ import {
   listContexts,
   listTeacherClasses,
   rotateClassJoinCredential,
+  startTest,
   uuidv7,
 } from '../src';
 
@@ -784,7 +791,7 @@ describe('teacher adds and removes class words (ERRATA E-33)', () => {
     // Повернути й прибрати все: порожній список — це не «вся база».
     expect(await change({ add: [untouched.id] }, 'words-back-1')).toMatchObject({
       ok: true,
-      body: { added: [untouched.id] },
+      body: { added: [untouched.id], created: [] },
     });
     await change({ remove: outside.map((w) => w.id) }, 'words-remove-all');
     expect(await words(ownClass)).toMatchObject({ uses_whole_base: false, words: [] });
@@ -843,5 +850,299 @@ describe('teacher adds and removes class words (ERRATA E-33)', () => {
       code: 'STATE_TRANSITION_NOT_ALLOWED',
     });
     expect((await words(ownClass)).words).toEqual([]);
+  });
+});
+
+describe('own words of a class (ERRATA E-36)', () => {
+  let home = '';
+  const contexts: Record<'home' | 'whole' | 'listed' | 'self', string> = {
+    home: '',
+    whole: '',
+    listed: '',
+    self: '',
+  };
+  let whole = '';
+  let ownId = '';
+  let student = { subject: '', version: 0 };
+  /** Слово бази з одним значенням. */
+  let baseWord = '';
+  const change = (body: unknown, key: string, cls = home) =>
+    changeTeacherClassWords(deps, {
+      authSubject: teacher,
+      classId: cls,
+      idempotencyKey: key,
+      body,
+    });
+  const words = async (cls: string) => {
+    const r = await getTeacherClassWords({ sql }, teacher, cls);
+    if (!r.ok) throw new Error(r.code);
+    return ClassWordList.parse(r.body).words;
+  };
+  const checkLine = async (cls: string, text: string) => {
+    const r = await checkTeacherWordList({ sql }, teacher, cls, { text });
+    if (!r.ok) throw new Error(r.code);
+    return WordListCheck.parse(r.body).lines[0];
+  };
+  /** Усі місця, де учень отримує слова не зі свого стану: черга, ігри, розділ «Ігри», перевірка, дистрактори блоку. */
+  async function everywhere(contextId: string): Promise<Record<string, string[]>> {
+    const now = new Date(T0).toISOString();
+    const ids = (rows: { learning_item_id: string }[]) => rows.map((r) => r.learning_item_id);
+    const blockId = uuidv7(T0);
+    await pg.query(
+      `INSERT INTO learning_blocks (block_id, context_id, block_type, state, algorithm_version, selection_snapshot, created_at)
+       VALUES ($1, $2, 'new_items', 'cancelled', 't', '{}', $3)`,
+      [blockId, contextId, now],
+    );
+    const some = await pg.query<{ id: string }>(
+      `SELECT content_version_id AS id FROM learning_item_versions
+        WHERE content_status = 'published' AND source_metadata->>'owner_class_id' IS NULL LIMIT 1`,
+    );
+    return {
+      queue: ids(await readQueueCandidates(sql, 1, contextId)),
+      game: ids(
+        await readGameInput(sql, {
+          contextId,
+          blockId: null,
+          openedStage: 1,
+          knownLimit: 5000,
+          extraLimit: 5000,
+          fillTo: 5000,
+          timezone: 'Europe/Kyiv',
+          now,
+        }),
+      ),
+      arcade: ids(
+        await readArcadeInput(sql, {
+          contextId,
+          seed: 's',
+          knownLimit: 5000,
+          learningLimit: 5000,
+          newLimit: 5000,
+        }),
+      ),
+      test: ids(await readTestItems(sql, 1, contextId)),
+      distractors: ids(await readGameDistractors(sql, blockId, [some.rows[0].id], 5000)),
+    };
+  }
+  const placesWith = async (contextId: string, itemId: string) =>
+    Object.entries(await everywhere(contextId))
+      .filter(([, list]) => list.includes(itemId))
+      .map(([place]) => place);
+
+  it('setup: the home class, a class on the whole base, a class with its own list, a self learner', async () => {
+    const make = async (key: string, name: string) => {
+      const own = { ...cfg, class_key: key, name };
+      const link = generateJoinToken();
+      await pg.exec(
+        classSetupSql(own, {
+          teacherUsername: 'shama_s',
+          reason: 'test',
+          now: new Date(T0).toISOString(),
+          credential: joinCredentialSeed(KEY.keyB64, link, uuidv7(T0)),
+        }),
+      );
+      const cls = classIdFor(own);
+      await pg.query('DELETE FROM class_category_selections WHERE class_id = $1', [cls]);
+      const subject = await profile('student', `own_words_${key.replace('-', '_')}`);
+      const joined = await joinClass(deps, {
+        authSubject: subject,
+        idempotencyKey: `join-${key}`,
+        body: { join_token: link },
+      });
+      if (!joined.ok || !joined.body.context) throw new Error('join');
+      const { context_id: ctx, state_version } = joined.body.context;
+      return { cls, ctx, subject, version: state_version };
+    };
+    const a = await make('ow-home', 'Свої слова');
+    const b = await make('ow-whole', 'Уся база');
+    const c = await make('ow-listed', 'Свій список');
+    home = a.cls;
+    student = { subject: a.subject, version: a.version };
+    whole = b.cls;
+    contexts.home = a.ctx;
+    contexts.whole = b.ctx;
+    contexts.listed = c.ctx;
+    baseWord = (
+      await pg.query<{ en: string }>(
+        `SELECT min(english_form) AS en FROM learning_item_versions
+          WHERE content_status = 'published' AND english_form ~ '^[a-z]{4,}$'
+          GROUP BY lower(english_form) HAVING count(*) = 1 ORDER BY 1 LIMIT 1`,
+      )
+    ).rows[0].en;
+    const base = await checkLine(c.cls, baseWord);
+    expect(await change({ add: [base.matches[0].learning_item_id] }, 'ow-c', c.cls)).toMatchObject({
+      ok: true,
+    });
+    const self = await pg.query<{ context_id: string }>(
+      'SELECT context_id FROM learning_contexts WHERE class_id IS NULL LIMIT 1',
+    );
+    contexts.self = self.rows[0].context_id;
+  });
+
+  it('creates a silent word for this class only, confirmed by the teacher', async () => {
+    const r = await change(
+      { create: [{ english_form: 'Moodboard', ukrainian_meaning: 'дошка настрою, мудборд' }] },
+      'ow-1',
+    );
+    if (!r.ok) throw new Error(r.code);
+    const body = ClassWordsChange.parse(r.body);
+    expect(body.created).toHaveLength(1);
+    expect(body.added).toEqual(body.created);
+    ownId = body.created[0];
+    expect(await words(home)).toEqual([
+      expect.objectContaining({
+        learning_item_id: ownId,
+        english_form: 'Moodboard',
+        ukrainian_meaning: 'дошка настрою, мудборд',
+        has_audio: false,
+        transcription: null,
+        removable: true,
+        own: true,
+      }),
+    ]);
+    const v = await pg.query<Record<string, unknown>>(
+      `SELECT v.created_by = k.teacher_id AS by_teacher, v.published_by = k.teacher_id AS published,
+              v.publish_override_reason AS reason, v.assessment_eligible, v.accepted_answers
+         FROM learning_item_versions v JOIN classes k ON k.class_id = $2 WHERE v.learning_item_id = $1`,
+      [ownId, home],
+    );
+    expect(v.rows[0]).toMatchObject({
+      by_teacher: true,
+      published: true,
+      reason: expect.stringContaining('E-36'),
+      assessment_eligible: false,
+      accepted_answers: [
+        { lang: 'uk', value: 'дошка настрою' },
+        { lang: 'uk', value: 'мудборд' },
+      ],
+    });
+  });
+
+  it('nobody outside the class ever gets the word — not even as a wrong answer', async () => {
+    expect(await placesWith(contexts.home, ownId)).toEqual([
+      'queue',
+      'game',
+      'arcade',
+      'test',
+      'distractors',
+    ]);
+    // Порожні списки не доводять ізоляції: кожен запит справді щось повертає.
+    for (const who of ['whole', 'listed', 'self'] as const) {
+      const lists = await everywhere(contexts[who]);
+      for (const [place, list] of Object.entries(lists)) {
+        expect(list.length, `${who}/${place}`).toBeGreaterThan(0);
+        expect(list.includes(ownId), `${who}/${place}`).toBe(false);
+      }
+    }
+    expect(await checkLine(whole, 'moodboard')).toMatchObject({ status: 'not_found', matches: [] });
+    // Навіть знаючи id, інший клас чужого слова не додасть.
+    expect(await change({ add: [ownId] }, 'ow-steal', whole)).toMatchObject({
+      ok: true,
+      body: { added: [], created: [] },
+    });
+    expect(await words(whole)).toEqual([]);
+  });
+
+  it('a removed word does not become a base word; it can be found and put back', async () => {
+    expect(await change({ remove: [ownId] }, 'ow-rm')).toMatchObject({
+      ok: true,
+      body: { removed: [ownId] },
+    });
+    for (const who of ['whole', 'listed', 'self'] as const)
+      expect(await placesWith(contexts[who], ownId), who).toEqual([]);
+    expect((await readQueueCandidates(sql, 1, contexts.home)).length).toBe(0);
+    expect(await checkLine(home, 'moodboard')).toMatchObject({
+      status: 'found',
+      matches: [{ learning_item_id: ownId }],
+    });
+    // Повторне «створення» того самого слова повертає старе, з його прогресом учнів.
+    expect(
+      await change(
+        { create: [{ english_form: 'moodboard', ukrainian_meaning: 'мудборд' }] },
+        'ow-back',
+      ),
+    ).toMatchObject({ ok: true, body: { added: [ownId], created: [] } });
+  });
+
+  it('a word the base already has with this meaning is reused; another meaning is a separate own word', async () => {
+    const known = (await checkLine(home, baseWord)).matches[0];
+    const r = await change(
+      {
+        create: [
+          { english_form: baseWord.toUpperCase(), ukrainian_meaning: known.ukrainian_meaning },
+          { english_form: baseWord, ukrainian_meaning: 'гусениця трактора' },
+          { english_form: baseWord, ukrainian_meaning: 'Гусениця  трактора' },
+        ],
+      },
+      'ow-dup',
+    );
+    if (!r.ok) throw new Error(r.code);
+    expect(r.body.created).toHaveLength(1);
+    expect([...r.body.added].sort()).toEqual([known.learning_item_id, r.body.created[0]].sort());
+    expect(await checkLine(whole, baseWord)).toMatchObject({ status: 'found' });
+  });
+
+  it('a student of the class learns and is tested on the silent word', async () => {
+    const b = await createLearningBlock(deps, {
+      authSubject: student.subject,
+      contextId: contexts.home,
+      idempotencyKey: 'ow-block',
+      body: { expected_state_version: student.version },
+    });
+    if (!b.ok) throw new Error(b.code);
+    expect(b.body.items.map((i) => i.learning_item_id)).toContain(ownId);
+    await pg.query(
+      `UPDATE student_word_states SET current_state = 'ready_for_test' WHERE context_id = $1 AND learning_item_id = $2`,
+      [contexts.home, ownId],
+    );
+    const t = await startTest(deps, {
+      authSubject: student.subject,
+      contextId: contexts.home,
+      idempotencyKey: 'ow-test',
+      body: { learning_item_id: ownId },
+    });
+    if (!t.ok) throw new Error(t.code);
+    expect(t.body.questions.map((x) => x.evidence_channel).sort()).toEqual([
+      'EN_TO_UA',
+      'UA_TO_EN',
+    ]);
+  });
+
+  it('the same word in another class is a different word', async () => {
+    const r = await change(
+      { create: [{ english_form: 'Moodboard', ukrainian_meaning: 'мудборд' }] },
+      'ow-other',
+      whole,
+    );
+    if (!r.ok) throw new Error(r.code);
+    expect(r.body.created).toHaveLength(1);
+    expect(r.body.created[0]).not.toBe(ownId);
+    expect(await placesWith(contexts.home, r.body.created[0])).toEqual([]);
+  });
+
+  it('two commands at once create one word; a repeated key creates nothing', async () => {
+    const body = {
+      create: [{ english_form: 'kerning pair', ukrainian_meaning: 'кернінгова пара' }],
+    };
+    const [a, b] = await Promise.all([change(body, 'ow-r1'), change(body, 'ow-r2')]);
+    if (!a.ok || !b.ok) throw new Error('create');
+    expect(a.body.created.length + b.body.created.length).toBe(1);
+    expect(await change(body, 'ow-r1')).toMatchObject({ ok: true, replayed: true, body: a.body });
+    expect((await words(home)).filter((w) => w.english_form === 'kerning pair')).toHaveLength(1);
+  });
+
+  it('refuses a word without a Ukrainian translation, a non-English or a too long one', async () => {
+    for (const w of [
+      { english_form: 'grid', ukrainian_meaning: '' },
+      { english_form: 'grid', ukrainian_meaning: 'grid' },
+      { english_form: 'сітка', ukrainian_meaning: 'сітка' },
+      { english_form: '12', ukrainian_meaning: 'дванадцять' },
+      { english_form: 'x'.repeat(61), ukrainian_meaning: 'ікс' },
+      { english_form: 'grid', ukrainian_meaning: 'с'.repeat(61) },
+    ])
+      expect(await change({ create: [w] }, 'ow-bad')).toMatchObject({
+        ok: false,
+        code: 'VALIDATION_ERROR',
+      });
   });
 });

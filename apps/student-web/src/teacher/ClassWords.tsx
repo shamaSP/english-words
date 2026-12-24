@@ -1,13 +1,15 @@
 /**
  * Слова класу в кабінеті викладача (ERRATA E-29, docs/CLASS_WORD_LISTS_PLAN.md PR-1): перелік бази класу з позначкою
  * «зі звуком / чекає озвучення», звіряння власного списку з базою і — E-33 — додавання знайдених слів до класу та
- * вилучення доданих. Зміна діє на майбутні слова учнів; їхній прогрес не змінюється.
+ * вилучення доданих, і — E-36 — власні слова викладача, яких у базі немає: їх бачить лише цей клас. Зміна діє на майбутні слова учнів; їхній прогрес не змінюється.
  * Атоми — з Design System (Text, Button, StatusMarker, Checkbox, PenFrame); нових кольорів немає.
  */
 import {
   type ClassListWord,
   type ClassWordList,
   type ClassWordsChange,
+  NewClassWord,
+  OWN_WORD_MAX_UKRAINIAN,
   WORD_LIST_MAX_LINES,
   type WordListCheck,
   type WordListLine,
@@ -19,6 +21,7 @@ import {
   PenFrame,
   StatusMarker,
   Text,
+  TextField,
   color,
   useElementSize,
 } from '@ew/design-system';
@@ -69,6 +72,7 @@ function WordTable({
               <th scope="row">
                 {w.english_form}
                 {w.transcription && <span className="tc-muted"> {w.transcription}</span>}
+                {w.own && <span className="tc-muted"> · ваше слово</span>}
               </th>
               <td>{w.ukrainian_meaning}</td>
               <td>{w.has_audio ? 'є' : <span className="tc-muted">чекає</span>}</td>
@@ -108,7 +112,7 @@ const GROUPS: { status: WordListLineStatus; title: string; hint?: string }[] = [
   {
     status: 'not_found',
     title: 'Немає в базі',
-    hint: 'Перевірте написання. Додавати до класу слова, яких немає в базі, поки не можна.',
+    hint: 'Перевірте написання й переклад: їх побачать учні. Ці слова бачитиме лише цей клас, поки що без звуку. Не вписуйте імен учнів.',
   },
   { status: 'in_class', title: 'Уже в класі' },
   { status: 'duplicate', title: 'Повтори' },
@@ -151,7 +155,7 @@ function LineText({ line }: { line: WordListLine }) {
     case 'not_found':
       return (
         <>
-          <strong>{line.english}</strong>
+          <strong>{line.english_as_written}</strong>
           {line.suggestions.length > 0 && (
             <span className="tc-muted"> · можливо: {line.suggestions.join(', ')}</span>
           )}
@@ -171,6 +175,75 @@ function preselected(result: WordListCheck): ReadonlySet<string> {
   );
 }
 
+/** Рядок, з якого можна зробити власне слово: у базі немає або переклад викладача інший, ніж у базі (E-36). */
+const canCreate = (l: WordListLine) =>
+  l.status === 'not_found' ||
+  (l.translation_differs && (l.status === 'found' || l.status === 'choose'));
+
+/** Чернетка власного слова: переклад можна дописати або виправити просто в результаті перевірки. */
+type Draft = { on: boolean; uk: string };
+
+/**
+ * Одразу позначено лише слово, якого немає в базі, з перекладом викладача й без підозри на описку. Інше значення
+ * наявного слова — тільки за явною позначкою.
+ */
+function initialDrafts(result: WordListCheck): ReadonlyMap<number, Draft> {
+  return new Map(
+    result.lines.filter(canCreate).map((l) => [
+      l.line_no,
+      {
+        uk: l.translation ?? '',
+        on: l.status === 'not_found' && !!l.translation && l.suggestions.length === 0,
+      },
+    ]),
+  );
+}
+
+const draftWord = (l: WordListLine, d: Draft) =>
+  NewClassWord.safeParse({ english_form: l.english_as_written, ukrainian_meaning: d.uk });
+
+function OwnWordRow({
+  line,
+  draft,
+  onChange,
+}: {
+  line: WordListLine;
+  draft: Draft;
+  onChange: (d: Draft) => void;
+}) {
+  const bad = draft.on && !draftWord(line, draft).success;
+  return (
+    <>
+      <Checkbox
+        label={
+          line.status === 'not_found' ? (
+            <LineText line={line} />
+          ) : (
+            'Додати окремо, з моїм перекладом'
+          )
+        }
+        checked={draft.on}
+        onChange={(e) => onChange({ ...draft, on: e.target.checked })}
+      />
+      {(draft.on || line.status === 'not_found') && (
+        <TextField
+          label={`Переклад: ${line.english_as_written}`}
+          value={draft.uk}
+          maxLength={OWN_WORD_MAX_UKRAINIAN}
+          lang="uk"
+          state={bad ? 'error' : 'default'}
+          message={bad ? 'Напишіть переклад українською.' : undefined}
+          onChange={(e) => {
+            const uk = e.target.value;
+            // Дописаний переклад і є підтвердженням; стертий — знімає позначку.
+            onChange({ uk, on: line.status === 'not_found' && !draft.uk ? !!uk.trim() : draft.on });
+          }}
+        />
+      )}
+    </>
+  );
+}
+
 function CheckResult({
   result,
   wholeBase,
@@ -180,9 +253,24 @@ function CheckResult({
   result: WordListCheck;
   wholeBase: boolean;
   pending: boolean;
-  onAdd: (ids: string[]) => void;
+  onAdd: (ids: string[], create: NewClassWord[]) => void;
 }) {
   const [picked, setPicked] = useState(() => preselected(result));
+  const [drafts, setDrafts] = useState(() => initialDrafts(result));
+  const chosen = result.lines.flatMap((l) => {
+    const d = drafts.get(l.line_no);
+    return d?.on ? [draftWord(l, d)] : [];
+  });
+  const create = chosen.flatMap((p) => (p.success ? [p.data] : []));
+  const incomplete = create.length < chosen.length;
+  const total = picked.size + create.length;
+  const ownRow = (l: WordListLine) => (
+    <OwnWordRow
+      line={l}
+      draft={drafts.get(l.line_no)!}
+      onChange={(d) => setDrafts((m) => new Map(m).set(l.line_no, d))}
+    />
+  );
   const toggle = (id: string, on: boolean) =>
     setPicked((p) => {
       const next = new Set(p);
@@ -191,7 +279,7 @@ function CheckResult({
       return next;
     });
   const s = result.summary;
-  const canAdd = s.found_with_audio + s.found_without_audio + s.choose > 0;
+  const canAdd = s.found_with_audio + s.found_without_audio + s.choose + s.not_found > 0;
   const facts = [
     s.in_class && `уже в класі — ${s.in_class}`,
     s.found_with_audio && `є в базі зі звуком — ${s.found_with_audio}`,
@@ -224,6 +312,8 @@ function CheckResult({
                       checked={picked.has(l.matches[0].learning_item_id)}
                       onChange={(e) => toggle(l.matches[0].learning_item_id, e.target.checked)}
                     />
+                  ) : l.status === 'not_found' ? (
+                    ownRow(l)
                   ) : (
                     <LineText line={l} />
                   )}
@@ -237,6 +327,7 @@ function CheckResult({
                         onChange={(e) => toggle(m.learning_item_id, e.target.checked)}
                       />
                     ))}
+                  {l.status !== 'not_found' && canCreate(l) && ownRow(l)}
                 </li>
               ))}
             </ul>
@@ -252,12 +343,17 @@ function CheckResult({
             </StatusMarker>
           )}
           <div className="tc-actions">
-            <Button onClick={() => onAdd([...picked])} disabled={pending || picked.size === 0}>
+            <Button
+              onClick={() => onAdd([...picked], create)}
+              disabled={pending || total === 0 || incomplete}
+            >
               {pending
                 ? 'Зберігаємо…'
-                : picked.size === 0
-                  ? 'Позначте слова'
-                  : `Додати до класу: ${wordsUk(picked.size)}`}
+                : incomplete
+                  ? 'Допишіть переклад'
+                  : total === 0
+                    ? 'Позначте слова'
+                    : `Додати до класу: ${wordsUk(total)}`}
             </Button>
           </div>
         </>
@@ -266,7 +362,7 @@ function CheckResult({
   );
 }
 
-type Change = { add?: string[]; remove?: string[] };
+type Change = { add?: string[]; remove?: string[]; create?: NewClassWord[] };
 
 function ListCheck({
   api,
@@ -311,7 +407,8 @@ function ListCheck({
       </Text>
       <label className="ew-text ew-text--body ew-tone--muted" htmlFor={id}>
         Вставте слова, по одному в рядку. Можна з перекладом: poster — плакат. Спершу перевірте
-        список, потім додайте знайдені слова до класу.
+        список, потім додайте слова до класу. Слова, яких немає в базі, теж можна додати — з вашим
+        перекладом.
       </label>
       <div ref={box} className="tc-textarea">
         <PenFrame size={size} seed={917} color={color.ink} weight={1.4} focusRing />
@@ -342,8 +439,8 @@ function ListCheck({
           result={result}
           wholeBase={wholeBase}
           pending={saving}
-          onAdd={(add) =>
-            void onChange({ add }).then((done) => {
+          onAdd={(add, create) =>
+            void onChange({ add, create }).then((done) => {
               if (done) {
                 setResult(null);
                 setText('');
@@ -377,7 +474,7 @@ export function ClassWords({
 
   const change = useCallback(
     async (c: Change, text?: { done: string; undo?: string }) => {
-      const body = { add: c.add ?? [], remove: c.remove ?? [] };
+      const body = { add: c.add ?? [], remove: c.remove ?? [], create: c.create ?? [] };
       const signature = JSON.stringify(body);
       const key = retry?.body === signature ? retry.key : newIdempotencyKey();
       setPending(true);
