@@ -172,7 +172,8 @@ describe('adding and removing class words (E-33)', () => {
       { add: [id(3)], remove: [], create: [] },
       expect.any(String),
     );
-    expect(get).toHaveBeenCalledTimes(2);
+    // The reload runs in an effect, which may come after the notice is already on screen.
+    await waitFor(() => expect(get).toHaveBeenCalledTimes(2));
     expect(onChanged).toHaveBeenCalledTimes(1);
     expect(screen.queryByTestId('word-list-result')).toBeNull();
   });
