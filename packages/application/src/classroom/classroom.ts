@@ -8,6 +8,7 @@
  * - getTeacherClassWords — `GET /api/v1/teacher/classes/{id}/words` (class teacher, ERRATA E-29);
  * - checkTeacherWordList — `POST /api/v1/teacher/classes/{id}/word-list-check` (class teacher, E-29, лише читання).
  * - changeTeacherClassWords — `POST /api/v1/teacher/classes/{id}/word-changes` (class teacher, ERRATA E-33).
+ *   `create` — власні слова класу (E-36).
  * Хто питає й з якою роллю — лише з БД (Arch §11.2).
  */
 import {
@@ -18,6 +19,7 @@ import {
   ClassWordsChangeRequest,
   type ContextSummary,
   JoinClassRequest,
+  type NewClassWord,
   type JoinCredentialDisplay,
   type JoinOutcome,
   RotateJoinCredentialRequest,
@@ -53,7 +55,8 @@ import {
   hashJoinToken,
   type JoinKey,
 } from './join-token';
-import { type BaseWord, checkWordList } from './word-list';
+import { newOwnWord } from './own-word';
+import { type BaseWord, checkWordList, meaningMatches, normalizeEnglish } from './word-list';
 
 export const JOIN_CLASS_ROUTE = 'POST /api/v1/class-joins';
 export const CHANGE_CLASS_WORDS_ROUTE = 'POST /api/v1/teacher/classes/{id}/word-changes';
@@ -497,7 +500,11 @@ export async function getTeacherClassWords(
       class_id: c.cls.class_id,
       name: c.cls.name,
       uses_whole_base: categoriesOf(c.cls).length === 0,
-      words: rows.map((r) => ({ ...toClassWord(r), removable: Boolean(r.removable) })),
+      words: rows.map((r) => ({
+        ...toClassWord(r),
+        removable: Boolean(r.removable),
+        own: Boolean(r.own),
+      })),
     },
   };
 }
@@ -536,6 +543,32 @@ export type ChangeClassWordsResult =
     >;
 
 /**
+ * Власні слова (E-36): якщо таке слово з цим значенням уже є в базі або серед власних слів класу, береться воно
+ * (з озвучкою й картинкою), а не дублікат; інакше — нове.
+ */
+async function resolveNewWords(sql: SqlClient, classId: string, items: readonly NewClassWord[]) {
+  if (items.length === 0) return { existing: [], create: [] };
+  const byForm = new Map<string, BaseWord[]>();
+  for (const w of (await readTeacherWords(sql, classId, false)).map(toBaseWord)) {
+    const k = normalizeEnglish(w.english_form);
+    byForm.set(k, [...(byForm.get(k) ?? []), w]);
+  }
+  const existing: string[] = [];
+  const create = new Map<string, Awaited<ReturnType<typeof newOwnWord>>>();
+  for (const item of items) {
+    const same = byForm
+      .get(normalizeEnglish(item.english_form))
+      ?.find((w) => meaningMatches(w, item.ukrainian_meaning));
+    if (same) existing.push(same.learning_item_id);
+    else {
+      const w = await newOwnWord(classId, item);
+      create.set(w.learning_item_id, w);
+    }
+  }
+  return { existing, create: [...create.values()] };
+}
+
+/**
  * Додає слова бази до класу і/або прибирає додані (E-33). Команда описує зміну, а не весь список, тож порядок двох
  * команд не затирає чужих змін — expected_state_version не потрібен; повтор тієї самої команди безпечний.
  */
@@ -561,12 +594,14 @@ export async function changeTeacherClassWords(
 
   const c = await teacherClass(deps.sql, input.authSubject, input.classId);
   if (!c.ok) return c;
+  const words = await resolveNewWords(deps.sql, c.cls.class_id, parsed.data.create);
   const body =
     c.cls.status === 'active'
       ? await changeClassWords(deps.sql, {
           classId: c.cls.class_id,
           teacherId: t.profile.user_id,
-          add: parsed.data.add,
+          add: [...parsed.data.add, ...words.existing],
+          create: words.create,
           remove: parsed.data.remove,
           now,
           eventId: deps.newId(),

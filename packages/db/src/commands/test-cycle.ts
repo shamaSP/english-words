@@ -1,4 +1,4 @@
-import { ITEM_MEDIA_SQL, type BlockMedia } from '../queries/learning';
+import { ITEM_MEDIA_SQL, visibleWordSql, type BlockMedia } from '../queries/learning';
 import type { SqlClient } from '../sql';
 import type { IdempotencyWrite } from './assessment';
 
@@ -51,9 +51,13 @@ export interface TestItemRow {
 
 /**
  * Опубліковані single-word Stage ≤ відкритого — і сам item, і пул дистракторів. Порядок стабільний (детермінізм
- * варіантів). Контент Published незмінний, тож перерахунок під час відповіді дає ті самі варіанти.
+ * варіантів). Власні слова інших класів сюди не потрапляють (E-36). Контент Published незмінний, тож перерахунок під час відповіді дає ті самі варіанти.
  */
-export async function readTestItems(sql: SqlClient, openedStage: number): Promise<TestItemRow[]> {
+export async function readTestItems(
+  sql: SqlClient,
+  openedStage: number,
+  contextId: string,
+): Promise<TestItemRow[]> {
   return sql.query<TestItemRow>(
     `SELECT i.learning_item_id, v.content_version_id, v.english_form, v.ukrainian_meaning, v.difficulty_level,
             g.code AS semantic_group, v.accepted_answers, v.accepted_spelling_variants, ${ITEM_MEDIA_SQL} AS media
@@ -61,9 +65,9 @@ export async function readTestItems(sql: SqlClient, openedStage: number): Promis
        JOIN learning_items i ON i.learning_item_id = v.learning_item_id AND i.active
        LEFT JOIN semantic_groups g ON g.semantic_group_id = v.semantic_group_id
       WHERE v.content_status = 'published' AND i.item_type = 'single_word' AND i.sense_id IS NOT NULL
-        AND v.learning_stage_required <= $1
+        AND v.learning_stage_required <= $1 AND ${visibleWordSql('$2::uuid')}
       ORDER BY i.learning_item_id`,
-    [openedStage],
+    [openedStage, contextId],
   );
 }
 

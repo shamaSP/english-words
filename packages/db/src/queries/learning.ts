@@ -80,18 +80,35 @@ export async function readOpenTestCycleItemIds(
 }
 
 /**
+ * Власне слово викладача (ERRATA E-36) видно лише контекстам класу, для якого його створено. Власник записаний у самій
+ * версії (`source_metadata.owner_class_id`), а не в категорії: вилучене зі списку слово не стає «словом бази».
+ * Кожен запит, що бере слова НЕ зі стану учня чи його блоку, мусить мати цю умову. `v` — learning_item_versions,
+ * `ctx` — SQL-вираз id контексту.
+ */
+export function visibleWordSql(ctx: string): string {
+  return `(v.source_metadata->>'owner_class_id' IS NULL
+          OR EXISTS (SELECT 1 FROM learning_contexts oc
+                      WHERE oc.context_id = ${ctx} AND oc.class_id::text = v.source_metadata->>'owner_class_id'))`;
+}
+
+/**
  * Слова контексту: для класу — лише item активних категорій класу (`class_category_selections`, ТЗ §4.1 «активні
  * тематичні категорії слів», ADR-0014); Self Mode і клас без вибраних категорій — без обмеження (ТЗ §5).
- * `ctx` — SQL-вираз id контексту, `cv` — вираз content_version_id.
+ * Власні слова інших класів відкинуто завжди (visibleWordSql, E-36). `ctx` — SQL-вираз id контексту.
  */
-export function contextWordFilterSql(ctx: string, cv = 'v.content_version_id'): string {
+export function contextWordFilterSql(ctx: string): string {
+  return `(${visibleWordSql(ctx)} AND ${inClassListSql(ctx)})`;
+}
+
+/** Лише частина «у списку класу» — для добору слів ПОЗА списком (filler, E-35). */
+function inClassListSql(ctx: string): string {
   return `(NOT EXISTS (SELECT 1 FROM learning_contexts fc
                         JOIN class_category_selections fs ON fs.class_id = fc.class_id AND fs.active
                        WHERE fc.context_id = ${ctx})
           OR EXISTS (SELECT 1 FROM learning_contexts fc
                        JOIN class_category_selections fs ON fs.class_id = fc.class_id AND fs.active
                        JOIN learning_item_categories fl ON fl.category_id = fs.category_id
-                      WHERE fc.context_id = ${ctx} AND fl.content_version_id = ${cv}))`;
+                      WHERE fc.context_id = ${ctx} AND fl.content_version_id = v.content_version_id))`;
 }
 
 /**
@@ -501,7 +518,7 @@ export async function readGameInput(
          JOIN learning_item_versions v ON v.learning_item_id = i.learning_item_id AND v.content_status = 'published'
         WHERE (SELECT count(*) FROM extra) < $8::int
           AND i.active AND v.learning_stage_required <= $3::int
-          AND NOT ${contextWordFilterSql('$1::uuid')}
+          AND ${visibleWordSql('$1::uuid')} AND NOT ${inClassListSql('$1::uuid')}
           AND NOT EXISTS (SELECT 1 FROM student_word_states s
                            WHERE s.context_id = $1::uuid AND s.learning_item_id = i.learning_item_id)
           -- Омограф слова блоку (bear — ведмідь / нести) не може бути «неправильною» відповіддю.
@@ -625,10 +642,11 @@ export async function readGameDistractors(
        FROM learning_items i
        JOIN learning_item_versions v ON v.learning_item_id = i.learning_item_id AND v.content_status = 'published'
       WHERE i.active AND i.item_type = 'single_word'
+        AND ${visibleWordSql('(SELECT lb.context_id FROM learning_blocks lb WHERE lb.block_id = $1::uuid)')}
         AND v.learning_stage_required <= COALESCE((SELECT max(learning_stage_required) FROM blk), 1)
         AND NOT EXISTS (SELECT 1 FROM blk b WHERE b.learning_item_id = v.learning_item_id
                            OR b.en = lower(v.english_form) OR b.uk = lower(v.ukrainian_meaning))
-      ORDER BY md5($1::text || v.learning_item_id::text)
+      ORDER BY md5($1::uuid::text || v.learning_item_id::text)
       LIMIT $2`,
     [blockId, limit, contentVersionIds],
   );

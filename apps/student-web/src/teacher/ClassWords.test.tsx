@@ -24,8 +24,8 @@ const WORDS: ClassWordList = {
   name: 'Д-21',
   uses_whole_base: false,
   words: [
-    { ...w(1, 'layout', 'макет', true), removable: false },
-    { ...w(2, 'paragraph', 'абзац', false), removable: true },
+    { ...w(1, 'layout', 'макет', true), removable: false, own: false },
+    { ...w(2, 'paragraph', 'абзац', false), removable: true, own: false },
   ],
 };
 const CHECK: WordListCheck = {
@@ -35,6 +35,7 @@ const CHECK: WordListCheck = {
       line_no: 1,
       input: 'layout',
       english: 'layout',
+      english_as_written: 'layout',
       translation: null,
       status: 'in_class',
       via_variant: false,
@@ -46,6 +47,7 @@ const CHECK: WordListCheck = {
       line_no: 2,
       input: 'color',
       english: 'color',
+      english_as_written: 'color',
       translation: null,
       status: 'found',
       via_variant: true,
@@ -57,6 +59,7 @@ const CHECK: WordListCheck = {
       line_no: 3,
       input: 'typografy',
       english: 'typografy',
+      english_as_written: 'Typografy',
       translation: null,
       status: 'not_found',
       via_variant: false,
@@ -133,7 +136,12 @@ describe('adding and removing class words (E-33)', () => {
   const setup = (check: WordListCheck, list: ClassWordList = WORDS) => {
     const command = vi.fn(async (...[, body]: Parameters<ApiClient['command']>) => {
       const b = body as { add: string[]; remove: string[] };
-      return ok({ class_id: CLASS, added: b.add, removed: b.remove }) as ApiResult<unknown>;
+      return ok({
+        class_id: CLASS,
+        added: b.add,
+        removed: b.remove,
+        created: [],
+      }) as ApiResult<unknown>;
     });
     const get = vi.fn(async () => ok(list));
     const onChanged = vi.fn();
@@ -159,7 +167,11 @@ describe('adding and removing class words (E-33)', () => {
     expect(command).not.toHaveBeenCalled();
     fireEvent.click(screen.getByRole('button', { name: 'Додати до класу: 1 слово' }));
     expect(await screen.findByText('Додано до класу: 1 слово.')).toBeTruthy();
-    expect(command).toHaveBeenCalledWith(URL, { add: [id(3)], remove: [] }, expect.any(String));
+    expect(command).toHaveBeenCalledWith(
+      URL,
+      { add: [id(3)], remove: [], create: [] },
+      expect.any(String),
+    );
     expect(get).toHaveBeenCalledTimes(2);
     expect(onChanged).toHaveBeenCalledTimes(1);
     expect(screen.queryByTestId('word-list-result')).toBeNull();
@@ -190,7 +202,11 @@ describe('adding and removing class words (E-33)', () => {
     fireEvent.click(screen.getByLabelText('рятувати'));
     fireEvent.click(screen.getByRole('button', { name: 'Додати до класу: 1 слово' }));
     await waitFor(() =>
-      expect(command).toHaveBeenCalledWith(URL, { add: [id(6)], remove: [] }, expect.any(String)),
+      expect(command).toHaveBeenCalledWith(
+        URL,
+        { add: [id(6)], remove: [], create: [] },
+        expect.any(String),
+      ),
     );
   });
 
@@ -208,6 +224,7 @@ describe('adding and removing class words (E-33)', () => {
     const five = [1, 2, 3, 4, 5].map((n) => ({
       ...w(n, `word${n}`, `слово${n}`, true),
       removable: true,
+      own: false,
     }));
     setup(CHECK, { ...WORDS, words: five });
     fireEvent.click(await screen.findByRole('button', { name: 'Показати слова' }));
@@ -231,8 +248,8 @@ describe('adding and removing class words (E-33)', () => {
     fireEvent.click(await screen.findByRole('button', { name: 'Повернути' }));
     await waitFor(() => expect(command).toHaveBeenCalledTimes(2));
     expect(command.mock.calls.map((c) => c[1])).toEqual([
-      { add: [], remove: [id(2)] },
-      { add: [id(2)], remove: [] },
+      { add: [], remove: [id(2)], create: [] },
+      { add: [id(2)], remove: [], create: [] },
     ]);
   });
 
@@ -246,6 +263,74 @@ describe('adding and removing class words (E-33)', () => {
     fireEvent.click(add());
     expect(await screen.findByText('Додано до класу: 1 слово.')).toBeTruthy();
     expect(command.mock.calls[1][2]).toBe(command.mock.calls[0][2]);
+  });
+
+  it('own words (E-36): a missing word is added with the typed translation, a suspicious one is not preselected', async () => {
+    const missing = CHECK.lines[2];
+    const { command } = setup({
+      ...CHECK,
+      lines: [
+        missing,
+        {
+          ...missing,
+          line_no: 4,
+          english: 'moodboard',
+          english_as_written: 'moodboard',
+          translation: 'дошка настрою',
+          suggestions: [],
+        },
+      ],
+      summary: { ...CHECK.summary, found_without_audio: 0, not_found: 2 },
+    });
+    await check();
+    expect(screen.getByRole('button', { name: 'Додати до класу: 1 слово' })).toBeTruthy();
+    const box = screen.getByLabelText(/^Typografy/) as HTMLInputElement;
+    expect(box.checked).toBe(false);
+    fireEvent.click(box);
+    const wait = screen.getByRole('button', { name: 'Допишіть переклад' }) as HTMLButtonElement;
+    expect(wait.disabled).toBe(true);
+    const field = screen.getByLabelText('Переклад: Typografy');
+    fireEvent.change(field, { target: { value: 'typography' } });
+    expect(screen.getByText('Напишіть переклад українською.')).toBeTruthy();
+    fireEvent.change(field, { target: { value: ' типографіка ' } });
+    fireEvent.click(screen.getByRole('button', { name: 'Додати до класу: 2 слова' }));
+    await waitFor(() =>
+      expect(command).toHaveBeenCalledWith(
+        URL,
+        {
+          add: [],
+          remove: [],
+          create: [
+            { english_form: 'Typografy', ukrainian_meaning: 'типографіка' },
+            { english_form: 'moodboard', ukrainian_meaning: 'дошка настрою' },
+          ],
+        },
+        expect.any(String),
+      ),
+    );
+  });
+
+  it('own words (E-36): typing a translation picks the word; another meaning needs an explicit tick', async () => {
+    const found = CHECK.lines[1];
+    const { command } = setup({
+      ...CHECK,
+      lines: [CHECK.lines[2], { ...found, translation: 'фарба', translation_differs: true }],
+    });
+    await check();
+    expect(screen.getByRole('button', { name: 'Позначте слова' })).toBeTruthy();
+    fireEvent.change(screen.getByLabelText('Переклад: Typografy'), { target: { value: 'шрифт' } });
+    expect((screen.getByLabelText(/^Typografy/) as HTMLInputElement).checked).toBe(true);
+    fireEvent.click(screen.getByLabelText('Додати окремо, з моїм перекладом'));
+    fireEvent.click(screen.getByRole('button', { name: 'Додати до класу: 2 слова' }));
+    await waitFor(() => expect(command).toHaveBeenCalled());
+    expect(command.mock.calls[0][1]).toEqual({
+      add: [],
+      remove: [],
+      create: [
+        { english_form: 'Typografy', ukrainian_meaning: 'шрифт' },
+        { english_form: 'color', ukrainian_meaning: 'фарба' },
+      ],
+    });
   });
 
   it('counts words in Ukrainian', () => {

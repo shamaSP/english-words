@@ -386,6 +386,10 @@ export async function readClassStudents(
  */
 const CLASS_WORDS_SLUG_SQL = (id: string) => `('class-' || (${id})::uuid::text)`;
 
+/** Слово бази або власне слово саме цього класу (E-36); `v` — learning_item_versions, `id` — SQL-вираз id класу. */
+const OWN_OR_BASE_WORD_SQL = (id: string) =>
+  `COALESCE(v.source_metadata->>'owner_class_id' = (${id})::uuid::text, true)`;
+
 /** Слово опублікованої бази з ознаками медіа (ролі — content-tools media-seed, як ITEM_MEDIA_SQL). */
 export interface TeacherWordRow {
   learning_item_id: string;
@@ -398,12 +402,15 @@ export interface TeacherWordRow {
   in_class: boolean;
   /** Лише у власному наборі класу — викладач може прибрати (E-33). */
   removable: boolean;
+  /** Слово створив викладач для цього класу (E-36). */
+  own: boolean;
   accepted_answers: { lang?: string; value?: string }[] | string;
 }
 
 /**
  * Опубліковані слова; `$1` — клас: `in_class` — слово в активній категорії класу (ADR-0014 п. 6), як `word_count`.
- * `$2 = true` — лише слова класу (перелік у кабінеті), `false` — уся база (звіряння списку).
+ * `$2 = true` — лише слова класу (перелік у кабінеті), `false` — уся база (звіряння списку) разом із власними словами
+ * цього класу, зокрема прибраними зі списку (E-36); власних слів інших класів немає.
  */
 const TEACHER_WORDS_SQL = /* sql */ `
   WITH class_items AS (
@@ -422,12 +429,14 @@ const TEACHER_WORDS_SQL = /* sql */ `
                   WHERE la.content_version_id = v.content_version_id AND la.role = 'image_primary') AS has_image,
          (ci.learning_item_id IS NOT NULL) AS in_class,
          COALESCE(ci.removable, false) AS removable,
+         (v.source_metadata->>'owner_class_id' IS NOT NULL) AS own,
          v.accepted_answers
     FROM learning_item_versions v
     JOIN learning_items i ON i.learning_item_id = v.learning_item_id AND i.active
     LEFT JOIN senses se ON se.sense_id = i.sense_id
     LEFT JOIN class_items ci ON ci.learning_item_id = v.learning_item_id
    WHERE v.content_status = 'published' AND (NOT $2::boolean OR ci.learning_item_id IS NOT NULL)
+     AND ${OWN_OR_BASE_WORD_SQL('$1')}
    ORDER BY lower(v.english_form), v.english_form, v.ukrainian_meaning, v.learning_item_id`;
 
 export async function readTeacherWords(
@@ -438,11 +447,27 @@ export async function readTeacherWords(
   return sql.query<TeacherWordRow>(TEACHER_WORDS_SQL, [classId, onlyClass]);
 }
 
+/** Рівень слова викладач не задає: середній — список класу за складністю не фільтрується (E-31), час питання звичайний. */
+const OWN_WORD_DIFFICULTY = 2;
+
+/** Нове слово класу (E-36). Усі id — функція від класу, слова й перекладу (application/own-word.ts). */
+export interface NewClassWord {
+  readonly learning_item_id: string;
+  readonly content_version_id: string;
+  readonly sense_id: string;
+  readonly lexeme_id: string;
+  readonly english_form: string;
+  readonly normalized_form: string;
+  readonly ukrainian_meaning: string;
+  readonly accepted_answers: readonly { lang: 'uk'; value: string }[];
+}
+
 export interface ChangeClassWordsCommand {
   readonly classId: string;
   readonly teacherId: string;
   readonly add: readonly string[];
   readonly remove: readonly string[];
+  readonly create: readonly NewClassWord[];
   readonly now: string;
   readonly eventId: string;
   readonly auditId: string;
@@ -456,22 +481,53 @@ export interface ChangeClassWordsCommand {
  * - прибирається лише прив'язка власного набору. Стани, історія й відкриті блоки учнів не змінюються: зміна діє на
  *   майбутній підбір (ТЗ §20: snapshot активного блоку не перебудовується).
  * Id категорії — функція від id класу: два одночасні перші додавання створюють ту саму категорію.
+ * - `create` (E-36) — нове слово лише цього класу: власник назавжди в `source_metadata.owner_class_id`, тож інші класи й
+ *   учні без класу його не бачать навіть після вилучення (visibleWordSql). Публікує сам викладач — виняток із правила
+ *   двох осіб (ТЗ §24.5) з `publish_override_reason`. Однакові id двох одночасних команд — одне слово, не два.
  * null — клас не цього викладача або не активний.
  */
 export async function changeClassWords(
   sql: SqlClient,
   c: ChangeClassWordsCommand,
-): Promise<{ class_id: string; added: string[]; removed: string[] } | null> {
+): Promise<{ class_id: string; added: string[]; removed: string[]; created: string[] } | null> {
   const rows = await sql.query<{ body: unknown }>(
     `WITH k AS (
        SELECT class_id, md5('class-words:' || class_id::text)::uuid AS category_id FROM classes
         WHERE class_id = $1 AND teacher_id = $2 AND status = 'active' AND deleted_at IS NULL AND anonymized_at IS NULL
         FOR UPDATE),
+     nw AS (
+       SELECT k.class_id, x.* FROM k CROSS JOIN jsonb_to_recordset($13::jsonb) AS x(
+         learning_item_id uuid, content_version_id uuid, sense_id uuid, lexeme_id uuid,
+         english_form text, normalized_form text, ukrainian_meaning text, accepted_answers jsonb)),
+     nl AS (
+       INSERT INTO lexemes (lexeme_id, english_form, normalized_form, created_at)
+       SELECT lexeme_id, english_form, normalized_form, $5 FROM nw ON CONFLICT DO NOTHING RETURNING 1),
+     ns AS (
+       INSERT INTO senses (sense_id, lexeme_id, sense_key, gloss_uk)
+       SELECT sense_id, lexeme_id, 'class:' || class_id::text || ':' || learning_item_id::text, ukrainian_meaning FROM nw
+       ON CONFLICT DO NOTHING RETURNING 1),
+     ni AS (
+       INSERT INTO learning_items (learning_item_id, sense_id, item_type, created_at)
+       SELECT learning_item_id, sense_id, 'single_word', $5 FROM nw ON CONFLICT DO NOTHING RETURNING learning_item_id),
+     nv AS (
+       INSERT INTO learning_item_versions (content_version_id, learning_item_id, version_no, content_status, english_form,
+         ukrainian_meaning, learning_stage_required, difficulty_level, accepted_answers, assessment_eligible,
+         source_metadata, created_by, last_substantive_editor_id, published_by, publish_override_reason, published_at,
+         created_at)
+       SELECT nw.content_version_id, nw.learning_item_id, 1, 'published', nw.english_form, nw.ukrainian_meaning, 1,
+         ${OWN_WORD_DIFFICULTY}, nw.accepted_answers, false,
+         jsonb_build_object('owner_class_id', nw.class_id::text, 'publication', 'class-teacher'),
+         $2, $2, $2, 'E-36: teacher-confirmed word visible to own class only', $5, $5
+         FROM nw JOIN ni USING (learning_item_id)
+       RETURNING content_version_id, learning_item_id),
      want AS (
+       SELECT content_version_id, learning_item_id FROM nv
+       UNION ALL
        SELECT v.content_version_id, v.learning_item_id
          FROM k JOIN learning_item_versions v ON v.learning_item_id = ANY($3::uuid[]) AND v.content_status = 'published'
          JOIN learning_items i ON i.learning_item_id = v.learning_item_id AND i.active
-        WHERE NOT EXISTS (SELECT 1 FROM class_category_selections cs
+        WHERE ${OWN_OR_BASE_WORD_SQL('k.class_id')}
+          AND NOT EXISTS (SELECT 1 FROM class_category_selections cs
                             JOIN learning_item_categories lc ON lc.category_id = cs.category_id
                            WHERE cs.class_id = k.class_id AND cs.active AND lc.content_version_id = v.content_version_id)),
      cat AS (
@@ -496,7 +552,8 @@ export async function changeClassWords(
        SELECT k.class_id,
               COALESCE((SELECT jsonb_agg(w.learning_item_id ORDER BY w.learning_item_id)
                           FROM ins JOIN want w USING (content_version_id)), '[]'::jsonb) AS added,
-              COALESCE((SELECT jsonb_agg(DISTINCT d.learning_item_id) FROM del d), '[]'::jsonb) AS removed
+              COALESCE((SELECT jsonb_agg(DISTINCT d.learning_item_id) FROM del d), '[]'::jsonb) AS removed,
+              COALESCE((SELECT jsonb_agg(nv.learning_item_id ORDER BY nv.learning_item_id) FROM nv), '[]'::jsonb) AS created
          FROM k),
      st AS (
        INSERT INTO class_learning_settings (class_id, effective_at, updated_by)
@@ -515,7 +572,7 @@ export async function changeClassWords(
      au AS (
        INSERT INTO audit_events (audit_event_id, actor_user_id, action, target_type, target_id, occurred_at, metadata)
        SELECT $7, $2, 'class.words_changed', 'class', res.class_id, $5,
-         jsonb_build_object('added', res.added, 'removed', res.removed)
+         jsonb_build_object('added', res.added, 'removed', res.removed, 'created', res.created)
        FROM res CROSS JOIN st RETURNING 1),
      i AS (
        INSERT INTO idempotency_records (actor_subject, idempotency_key, route_fingerprint, request_hash, response_status,
@@ -540,6 +597,7 @@ export async function changeClassWords(
       c.idempotency.routeFingerprint,
       c.idempotency.requestHash,
       c.idempotency.expiresAt,
+      JSON.stringify(c.create),
     ],
   );
   const body = rows[0]?.body;
@@ -548,5 +606,6 @@ export async function changeClassWords(
     class_id: string;
     added: string[];
     removed: string[];
+    created: string[];
   };
 }

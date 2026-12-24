@@ -38,6 +38,8 @@ export function assessmentEligibilityStatements(opt: {
   FROM learning_items i JOIN senses se ON se.sense_id = i.sense_id
  WHERE i.learning_item_id = v.learning_item_id AND i.item_type = 'single_word'
    AND v.content_status = 'published' AND NOT v.assessment_eligible
+   -- E-36: власні слова класу мають умовну складність, тож рівень за ними не визначають.
+   AND v.source_metadata->>'owner_class_id' IS NULL
    AND NOT (${ARTICLE_SQL})`,
     // v3: артиклі, позначені правилом v2, знімаються з контролю (ідемпотентно).
     `UPDATE learning_item_versions v SET assessment_eligible = false
