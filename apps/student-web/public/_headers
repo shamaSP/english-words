@@ -1,0 +1,18 @@
+# Заголовки статики (Workers Static Assets `_headers`). Відповіді Worker'а ставлять свої: apps/api-worker/src/app.ts.
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+# ADR-0005 п. 3: ім'я піктограми — хеш її вмісту, тож файл за цією адресою не змінюється.
+/media/pictograms/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Ім'я озвучки — хеш параметрів синтезу, а не вмісту: перезаписане слово має ту саму адресу. Тому доба, а не рік.
+/media/audio/*
+  Cache-Control: public, max-age=86400
+
+# Бандли Vite теж мають хеш у назві.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
