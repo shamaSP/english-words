@@ -218,17 +218,30 @@ function misspellingCandidates(w: string): string[] {
 }
 
 /**
+ * Регістр помилок — як у правильної форми («Monday» → «Munday», «JPEG» → «JPAG»): інакше велика літера видавала б
+ * відповідь. null — інший регістр («iPhone»), який для помилки не відтворити.
+ */
+function caseLike(word: string): ((w: string) => string) | null {
+  const lower = word.toLowerCase();
+  if (word === lower) return (w) => w;
+  if (word === word.toUpperCase()) return (w) => w.toUpperCase();
+  const capitalized = (w: string) => w.charAt(0).toUpperCase() + w.slice(1);
+  return word === capitalized(lower) ? capitalized : null;
+}
+
+/**
  * 3 англійські форми з типовими помилками (D-39 «Правильне написання», спільне правило з Platform Jump D-35):
  * не справжні слова (`isWord`), різні між собою, довжина ±1 від правильного, різні типи помилок, якщо можна.
- * Детерміновано від seed. Менше 3 — формат для слова не видається.
+ * Детерміновано від seed; регістр — як у слова (caseLike). Менше 3 — формат для слова не видається.
  */
 export function misspellings(word: string, seed: string, isWord: (w: string) => boolean): string[] {
   const w = word.toLowerCase();
-  if (!spellable(w)) return [];
+  const withCase = caseLike(word);
+  if (!spellable(w) || !withCase) return [];
   const uniq = [...new Set(misspellingCandidates(w))].filter(
     (x) => x !== w && Math.abs(x.length - w.length) <= 1 && x.length >= 2 && !isWord(x),
   );
-  return shuffle(uniq.sort(), seed, 'misspell').slice(0, 3);
+  return shuffle(uniq.sort(), seed, 'misspell').slice(0, 3).map(withCase);
 }
 
 /** Плитки «Склади з букв» (D-39): букви слова + 2 зайві, детерміновано перемішані. */
