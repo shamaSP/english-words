@@ -538,7 +538,7 @@ export function ClassWords({
                     : 'У списку поки немає слів, тож нових слів учні не отримають.'
                   : silent.length === 0
                     ? 'Усі слова озвучено.'
-                    : `Зі звуком — ${words.length - silent.length}, чекають озвучення — ${silent.length}. Без звуку слово все одно можна вчити: картки, ігри й перевірка працюють текстом.`}
+                    : `Зі звуком — ${words.length - silent.length}, чекають озвучення — ${silent.length}. Вони вже в черзі, окремо нічого надсилати не треба. Без звуку слово все одно можна вчити: картки, ігри й перевірка працюють текстом.`}
               </Text>
               {words.length > 0 && words.length < FULL_BLOCK && (
                 <StatusMarker status="warning">

@@ -1018,6 +1018,37 @@ describe('own words of a class (ERRATA E-36)', () => {
     });
   });
 
+  it('a spelling that is already voiced brings its sound at once; a heteronym waits for a person (E-37)', async () => {
+    const voice = async (id: string, text: string, approval: string) =>
+      pg.query(
+        `INSERT INTO content_assets (asset_id, asset_type, storage_key, access_mode, locale, license_type, metadata, created_at)
+         VALUES ($1, 'audio', $2, 'public', 'en-GB', 't', $3, now())`,
+        [
+          id,
+          `media/audio/en-GB/${id}.mp3`,
+          JSON.stringify({ input_text: text, approval_status: approval, provider: 'gemini' }),
+        ],
+      );
+    await voice(uuidv7(T0 + 1), 'letterform', 'approved');
+    await voice(uuidv7(T0 + 2), 'lead', 'approved');
+    await voice(uuidv7(T0 + 3), 'serifa', 'qa_required');
+    await voice(uuidv7(T0 + 4), 'us', 'approved');
+    const texts = ['Letterform', 'lead', 'serifa', 'US'];
+    const r = await change(
+      { create: texts.map((t) => ({ english_form: t, ukrainian_meaning: 'проба звуку' })) },
+      'ow-voice',
+    );
+    if (!r.ok) throw new Error(r.code);
+    const got = (await words(home)).filter((w) => texts.includes(w.english_form));
+    expect(Object.fromEntries(got.map((w) => [w.english_form, w.has_audio]))).toEqual({
+      Letterform: true,
+      lead: false,
+      serifa: false,
+      US: false,
+    });
+    expect(await change({ remove: r.body.created }, 'ow-voice-rm')).toMatchObject({ ok: true });
+  });
+
   it('nobody outside the class ever gets the word — not even as a wrong answer', async () => {
     expect(await placesWith(contexts.home, ownId)).toEqual([
       'queue',

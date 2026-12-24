@@ -61,6 +61,34 @@ const q = (s: string | null | undefined) =>
   s == null ? 'NULL' : `'${String(s).replace(/'/g, "''")}'`;
 const j = (v: unknown) => `${q(JSON.stringify(v))}::jsonb`;
 
+/** Записи файлів у `content_assets`; повтор безпечний (id — від вмісту файлу). */
+export function contentAssetsInsert(
+  assets: readonly { readonly asset: ManifestAsset; readonly alt: string | null }[],
+  at: string,
+): string {
+  return `INSERT INTO content_assets (asset_id, asset_type, storage_key, access_mode, locale, source_url, author_text, license_type, license_evidence, alt_text, metadata, created_at) VALUES\n${assets
+    .map(({ asset: a, alt }) => {
+      const {
+        asset_id,
+        asset_type,
+        path,
+        license,
+        locale,
+        source_url,
+        author,
+        license_evidence,
+        approval_status,
+        ...rest
+      } = a;
+      const evidence =
+        typeof license_evidence === 'string'
+          ? { document: license_evidence }
+          : (license_evidence ?? {});
+      return `(${q(asset_id)}, ${q(asset_type)}, ${q(path)}, 'public', ${q(locale ?? null)}, ${q(source_url ?? null)}, ${q(author ?? null)}, ${q(license)}, ${j(evidence)}, ${q(alt)}, ${j({ ...rest, approval_status })}, ${q(at)})`;
+    })
+    .join(',\n')}\nON CONFLICT DO NOTHING`;
+}
+
 export function mediaSeedStatements(
   items: readonly EnrichedItem[],
   media: readonly MediaLink[],
@@ -105,30 +133,7 @@ export function mediaSeedStatements(
   const at = q(opt.at);
   const out: string[] = [];
   const assets = [...used.values()].sort((x, y) => x.asset.path.localeCompare(y.asset.path));
-  if (assets.length)
-    out.push(
-      `INSERT INTO content_assets (asset_id, asset_type, storage_key, access_mode, locale, source_url, author_text, license_type, license_evidence, alt_text, metadata, created_at) VALUES\n${assets
-        .map(({ asset: a, alt }) => {
-          const {
-            asset_id,
-            asset_type,
-            path,
-            license,
-            locale,
-            source_url,
-            author,
-            license_evidence,
-            approval_status,
-            ...rest
-          } = a;
-          const evidence =
-            typeof license_evidence === 'string'
-              ? { document: license_evidence }
-              : (license_evidence ?? {});
-          return `(${q(asset_id)}, ${q(asset_type)}, ${q(path)}, 'public', ${q(locale ?? null)}, ${q(source_url ?? null)}, ${q(author ?? null)}, ${q(license)}, ${j(evidence)}, ${q(alt)}, ${j({ ...rest, approval_status })}, ${at})`;
-        })
-        .join(',\n')}\nON CONFLICT DO NOTHING`,
-    );
+  if (assets.length) out.push(contentAssetsInsert(assets, opt.at));
   if (links.length)
     out.push(
       `INSERT INTO learning_item_version_assets (content_version_id, asset_id, role)\nSELECT v.id::uuid, v.asset::uuid, v.role FROM (VALUES\n${links

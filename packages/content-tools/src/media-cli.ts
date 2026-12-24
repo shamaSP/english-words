@@ -18,6 +18,7 @@ import { dirname, join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
 import type { EnrichedItem, Taxonomy } from './enrich.ts';
+import { assetId, audioAsset, mergeSiteAssets, type SiteAsset } from './media/asset-manifest.ts';
 import { buildMediaReport, type MediaItem, type MediaReport } from './media/media-report.ts';
 import { buildMediaReviewPage } from './media/review-page.ts';
 import { checkPenSvg, PEN_RENDERER_VERSION } from './media/pen.ts';
@@ -28,14 +29,7 @@ import {
   penFileName,
   type PictogramMatch,
 } from './media/pictograms.ts';
-import {
-  PROFILES,
-  piperProfile,
-  planTts,
-  profileByVersion,
-  type TtsJob,
-  type TtsResult,
-} from './media/tts.ts';
+import { PROFILES, piperProfile, planTts, type TtsJob, type TtsResult } from './media/tts.ts';
 
 const pkgRoot = join(dirname(fileURLToPath(import.meta.url)), '..');
 const root = join(pkgRoot, '../..');
@@ -84,12 +78,6 @@ async function emit(path: string, text: string) {
   await mkdir(dirname(path), { recursive: true });
   await writeFile(path, text);
 }
-
-/** Uuid v5-подібний стабільний asset_id від вмісту (той самий файл → той самий id). */
-const assetId = (kind: string, hash: string) => {
-  const h = sha256(`asset:${kind}:${hash}`);
-  return `${h.slice(0, 8)}-${h.slice(8, 12)}-5${h.slice(13, 16)}-${((parseInt(h[16]!, 16) & 3) | 8).toString(16)}${h.slice(17, 20)}-${h.slice(20, 32)}`;
-};
 
 const items = await readJson<EnrichedItem[]>(batchPath);
 const keyed = items.map((i) => ({ ...i, key: i.candidate_key }));
@@ -202,59 +190,21 @@ async function report() {
   for (const j of jobs) {
     const r = resultBy.get(j.text_hash);
     if (r?.status !== 'generated') continue;
-    const p = profileByVersion(j.generation_profile_version) ?? PROFILES[j.locale];
-    assets.push({
-      asset_id: assetId('audio', r.sha256),
-      asset_type: 'audio',
-      path: r.object_key,
-      sha256: r.sha256,
-      license: p.license.dataset_license,
-      locale: j.locale,
-      input_text: j.input_text,
-      text_hash: j.text_hash,
-      duration_ms: r.duration_ms,
-      bytes: r.bytes,
-      provider: p.provider,
-      model: p.model,
-      voice: p.voice,
-      engine_version: p.engine_version,
-      generation_profile_version: p.generation_profile_version,
-      license_evidence: p.license,
-      human_or_tts: 'tts',
-      approval_status: approvedSha.has(r.sha256) ? 'approved' : 'qa_required',
-    });
+    assets.push(audioAsset(j, r, approvedSha.has(r.sha256)));
   }
   await emit(`${base}.assets.json`, json({ batch_id: batchId, assets }));
 
   // Маніфест статики сайту (ADR-0005, asset-audit): лише СХВАЛЕНЕ медіа потрапляє в реліз (`/media/…`);
   // файли копіює з `content/assets` збірка student-web (vite-плагін media-from-content).
-  type Published = {
-    path: string;
-    sha256: string;
-    asset_id: string;
-    license: string;
-    approval_status: string;
-  };
-  // Маніфест накопичується між пакетами: записи інших пакетів не губляться (batch-002 не стирає batch-001).
   const manifestPath = join(root, 'apps/student-web/media-manifest.json');
-  type ManifestAsset = { path: string; sha256: string; asset_id: string; license: string };
-  const previous = await readJson<{ assets: ManifestAsset[] }>(manifestPath).catch(() => ({
-    assets: [] as ManifestAsset[],
+  const previous = await readJson<{ assets: SiteAsset[] }>(manifestPath).catch(() => ({
+    assets: [] as SiteAsset[],
   }));
-  const merged = new Map<string, ManifestAsset>(previous.assets.map((a) => [a.path, a]));
-  for (const a of assets as Published[])
-    if (a.approval_status === 'approved')
-      merged.set(a.path, {
-        path: a.path,
-        sha256: a.sha256,
-        asset_id: a.asset_id,
-        license: a.license,
-      });
   await emit(
     manifestPath,
     json({
       source: 'content/assets',
-      assets: [...merged.values()].sort((x, y) => x.path.localeCompare(y.path)),
+      assets: mergeSiteAssets(previous.assets, assets as Parameters<typeof mergeSiteAssets>[1]),
     }),
   );
   console.log(json({ step: 'report', ...report }));
