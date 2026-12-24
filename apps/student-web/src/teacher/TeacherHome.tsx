@@ -10,6 +10,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { type ApiClient, newIdempotencyKey } from '../api/client';
 import { apiMessage } from '../api/messages';
 import { ClassWords, wordsUk } from './ClassWords';
+import { CreateClass } from './CreateClass';
 import './teacher.css';
 
 type Load<T> =
@@ -231,7 +232,7 @@ export function TeacherHome({
       )}
       {state.status === 'ok' && state.data.length === 0 && (
         <StatusMarker status="info">
-          Класів поки немає. Клас створює адміністратор — після цього він з’явиться тут.
+          Класів поки немає. Створіть перший: далі додасте слова й отримаєте посилання для учнів.
         </StatusMarker>
       )}
       {state.status === 'ok' &&
@@ -256,6 +257,9 @@ export function TeacherHome({
             <Students api={api} classId={c.class_id} />
           </Card>
         ))}
+      {state.status === 'ok' && (
+        <CreateClass api={api} first={state.data.length === 0} onCreated={load} />
+      )}
     </main>
   );
 }

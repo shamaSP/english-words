@@ -5,6 +5,7 @@ import {
   checkTeacherWordList,
   getTeacherClassAnalytics,
   changeTeacherClassWords,
+  createTeacherClass,
   getTeacherClassWords,
   joinClass,
   listContexts,
@@ -379,6 +380,17 @@ export function createApp(
   app.get('/api/v1/teacher/classes', session, async (c) => {
     const r = await listTeacherClasses(teacherDeps(c), c.get('subject'));
     return r.ok ? c.json(r.body) : fail(c, r.code);
+  });
+  // ERRATA E-38: викладач сам створює клас.
+  app.post('/api/v1/classes', session, async (c) => {
+    const w = await writeCommand(c);
+    if ('error' in w) return w.error;
+    const r = await createTeacherClass(teacherDeps(c), {
+      authSubject: c.get('subject'),
+      idempotencyKey: w.key,
+      body: w.body,
+    });
+    return r.ok ? c.json(r.body, r.status) : fail(c, r.code, r.details);
   });
   app.post('/api/v1/classes/:id/join-credential/rotate', session, async (c) => {
     const w = await writeCommand(c);

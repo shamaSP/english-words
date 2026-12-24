@@ -258,6 +258,22 @@ describe('POST /api/v1/teacher/classes/{id}/word-list-check (E-29)', () => {
     expect((await send(auth)).status).toBe(400);
     expect((await send({ ...auth, 'idempotency-key': 'words-change-0001' })).status).toBe(403);
   });
+  it('POST /classes (E-38) is a command: Idempotency-Key required, a student is refused', async () => {
+    const send = (headers: Record<string, string>) =>
+      app.request(
+        '/api/v1/classes',
+        {
+          method: 'POST',
+          headers: { 'content-type': 'application/json', ...headers },
+          body: '{"name":"A"}',
+        },
+        env,
+      );
+    const auth = { authorization: 'Bearer good.token.x' };
+    expect((await send({})).status).toBe(401);
+    expect((await send(auth)).status).toBe(400);
+    expect((await send({ ...auth, 'idempotency-key': 'create-class-0001' })).status).toBe(403);
+  });
   it('no Idempotency-Key needed; a student is refused with 403', async () => {
     const res = await post('{"text":"cat"}');
     expect(res.status).toBe(403);

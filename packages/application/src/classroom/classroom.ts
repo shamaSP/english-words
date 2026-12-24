@@ -3,6 +3,7 @@
  * - joinClass — `POST /api/v1/class-joins` (student): автоматичний вступ за посиланням → класний контекст;
  * - listContexts — `GET /api/v1/contexts` (session): контексти учня з назвою класу й викладачем;
  * - listTeacherClasses — `GET /api/v1/teacher/classes` (active teacher, ERRATA E-20);
+ * - createTeacherClass — `POST /api/v1/classes` (active teacher, ERRATA E-38);
  * - rotateJoinCredential — `POST /api/v1/classes/{id}/join-credential/rotate` (class teacher);
  * - getTeacherClassAnalytics — `GET /api/v1/teacher/classes/{id}/analytics` (class teacher);
  * - getTeacherClassWords — `GET /api/v1/teacher/classes/{id}/words` (class teacher, ERRATA E-29);
@@ -18,6 +19,7 @@ import {
   type ClassWordsChange,
   ClassWordsChangeRequest,
   type ContextSummary,
+  CreateClassRequest,
   JoinClassRequest,
   type NewClassWord,
   type JoinCredentialDisplay,
@@ -30,6 +32,7 @@ import {
 } from '@ew/contracts/classes';
 import {
   changeClassWords,
+  createClass,
   joinClassActive,
   readClassContext,
   readClassStudents,
@@ -47,6 +50,7 @@ import { readUserProfileBySubject, type UserProfileRow } from '@ew/db/queries/us
 import type { SqlClient } from '@ew/db/sql';
 import { toLearningContext } from '../context/ensure-self-context';
 import { IDEMPOTENCY_RETENTION_DAYS, requestHash } from '../idempotency';
+import { stableId } from '../stable-id';
 import {
   decryptJoinToken,
   encryptJoinToken,
@@ -59,6 +63,7 @@ import { newOwnWord } from './own-word';
 import { type BaseWord, checkWordList, meaningMatches, normalizeEnglish } from './word-list';
 
 export const JOIN_CLASS_ROUTE = 'POST /api/v1/class-joins';
+export const CREATE_CLASS_ROUTE = 'POST /api/v1/classes';
 export const CHANGE_CLASS_WORDS_ROUTE = 'POST /api/v1/teacher/classes/{id}/word-changes';
 export const ROTATE_JOIN_CREDENTIAL_ROUTE = 'POST /api/v1/classes/{id}/join-credential/rotate';
 
@@ -302,6 +307,79 @@ export async function listTeacherClasses(
   if (!t.ok) return t;
   const rows = await readTeacherClasses(deps.sql, t.profile.user_id);
   return { ok: true, body: await Promise.all(rows.map((r) => toTeacherClass(deps, r))) };
+}
+
+export type CreateClassResult =
+  | { ok: true; status: 201; body: TeacherClass; replayed: boolean }
+  | Fail<'FORBIDDEN' | 'VALIDATION_ERROR' | 'IDEMPOTENCY_KEY_REUSED_WITH_DIFFERENT_PAYLOAD'>;
+
+/**
+ * Клас створює лише підтверджений викладач (ТЗ §4.3, E-38). Посилання для учнів тут не створюється: його робить
+ * наявна ротація, коли кабінет показує клас, тож токен не потрапляє в idempotency-запис (ТЗ §4.2).
+ */
+export async function createTeacherClass(
+  deps: TeacherDeps & ClassroomDeps,
+  input: { authSubject: string; idempotencyKey: string; body: unknown },
+): Promise<CreateClassResult> {
+  const t = await activeTeacher(deps.sql, input.authSubject);
+  if (!t.ok) return t;
+  const parsed = CreateClassRequest.safeParse(input.body);
+  if (!parsed.success) return validation(parsed.error.issues);
+
+  const nowMs = deps.now();
+  const now = new Date(nowMs).toISOString();
+  const route = CREATE_CLASS_ROUTE;
+  const hash = await requestHash(route, parsed.data);
+  const rec = await readIdempotency(deps.sql, input.authSubject, input.idempotencyKey, now);
+  if (rec) {
+    if (rec.route_fingerprint !== route || rec.request_hash !== hash)
+      return { ok: false, code: 'IDEMPOTENCY_KEY_REUSED_WITH_DIFFERENT_PAYLOAD' };
+    return { ok: true, status: 201, body: rec.response_body as TeacherClass, replayed: true };
+  }
+
+  // Id — від команди: два одночасні запити з тим самим ключем створюють один клас, а не два.
+  const classId = await stableId(
+    `class:${JSON.stringify([input.authSubject, input.idempotencyKey, hash])}`,
+  );
+  const body: TeacherClass = {
+    class_id: classId,
+    name: parsed.data.name,
+    description: null,
+    academic_year: parsed.data.academic_year,
+    status: 'active',
+    enrollment_open: true,
+    state_version: 1,
+    student_count: 0,
+    word_count: 0,
+    categories: [{ slug: `class-${classId}`, name_uk: 'Список викладача' }],
+    join_credential: null,
+  };
+  const created = await createClass(deps.sql, {
+    classId,
+    teacherId: t.profile.user_id,
+    name: parsed.data.name,
+    academicYear: parsed.data.academic_year,
+    now,
+    eventId: deps.newId(),
+    auditId: deps.newId(),
+    idempotency: {
+      actorSubject: input.authSubject,
+      key: input.idempotencyKey,
+      routeFingerprint: route,
+      requestHash: hash,
+      expiresAt: new Date(nowMs + IDEMPOTENCY_RETENTION_DAYS * 86_400_000).toISOString(),
+      responseBody: body,
+    },
+  });
+  if (created) return { ok: true, status: 201, body, replayed: false };
+  const [same] = await readTeacherClasses(deps.sql, t.profile.user_id, classId);
+  if (same)
+    return { ok: true, status: 201, body: await toTeacherClass(deps, same), replayed: true };
+  return {
+    ok: false,
+    code: 'VALIDATION_ERROR',
+    details: { fields: ['name'], reason: 'class_name_taken' },
+  };
 }
 
 export type RotateJoinCredentialResult =

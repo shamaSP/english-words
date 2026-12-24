@@ -252,6 +252,82 @@ export async function readTeacherClasses(
   );
 }
 
+export interface CreateClassCommand {
+  readonly classId: string;
+  readonly teacherId: string;
+  readonly name: string;
+  readonly academicYear: string | null;
+  readonly now: string;
+  readonly eventId: string;
+  readonly auditId: string;
+  readonly idempotency: IdempotencyWrite;
+}
+
+/**
+ * Новий клас викладача (ТЗ §4.1, §4.3; ERRATA E-38) одним оператором (ADR-0003): клас, налаштування, CLASS_CREATED,
+ * audit, idempotency. Власний порожній список слів вибирається одразу: клас без жодної категорії вчив би всю базу.
+ * false — клас із таким id уже є (одночасний повтор команди) або викладач має активний клас із такою назвою.
+ */
+export async function createClass(sql: SqlClient, c: CreateClassCommand): Promise<boolean> {
+  const rows = await sql.query<{ created: number }>(
+    `WITH k AS (
+       INSERT INTO classes (class_id, teacher_id, name, academic_year, class_timezone, enrollment_mode, status,
+         created_at, updated_at)
+       SELECT $1, t.user_id, $3, $4, t.profile_timezone, 'automatic', 'active', $5, $5 FROM user_profiles t
+        WHERE t.user_id = $2 AND t.role = 'teacher' AND t.teacher_status = 'active'
+          AND NOT EXISTS (SELECT 1 FROM classes o
+                           WHERE o.teacher_id = t.user_id AND o.status = 'active' AND o.deleted_at IS NULL
+                             AND lower(o.name) = lower($3))
+       ON CONFLICT (class_id) DO NOTHING
+       RETURNING class_id, teacher_id, ${CLASS_WORDS_CATEGORY_SQL('class_id')} AS category_id,
+         ${CLASS_WORDS_SLUG_SQL('class_id')} AS slug),
+     cat AS (
+       INSERT INTO categories (category_id, slug, name_uk) SELECT category_id, slug, 'Список викладача' FROM k RETURNING 1),
+     sel AS (
+       INSERT INTO class_category_selections (class_id, category_id) SELECT class_id, category_id FROM k RETURNING 1),
+     st AS (
+       INSERT INTO class_learning_settings (class_id, effective_at, updated_by)
+       SELECT class_id, $5, teacher_id FROM k RETURNING class_id, daily_target_new_items, maximum_stage),
+     ev AS (
+       INSERT INTO domain_events (event_id, event_type, schema_version, occurred_at, actor_kind, actor_user_id,
+         idempotency_key, aggregate_type, aggregate_id, state_version_after, payload)
+       SELECT $6, 'CLASS_CREATED', 1, $5, 'user', $2, $8, 'class', k.class_id, 1,
+         jsonb_build_object('class_id', k.class_id, 'teacher_id', k.teacher_id, 'config_snapshot',
+           jsonb_build_object('name', $3::text, 'enrollment_mode', 'automatic', 'categories', jsonb_build_array(k.slug),
+             'daily_target_new_items', st.daily_target_new_items, 'maximum_stage', st.maximum_stage))
+         FROM k JOIN st USING (class_id) RETURNING 1),
+     au AS (
+       INSERT INTO audit_events (audit_event_id, actor_user_id, action, target_type, target_id, occurred_at, metadata)
+       SELECT $7, $2, 'class.created', 'class', class_id, $5, jsonb_build_object('name', $3::text) FROM k RETURNING 1),
+     i AS (
+       INSERT INTO idempotency_records (actor_subject, idempotency_key, route_fingerprint, request_hash, response_status,
+         response_body, created_at, expires_at)
+       SELECT $9, $8, $10, $11, 201, $12::jsonb, $5, $13 FROM k
+       ON CONFLICT (actor_subject, idempotency_key) DO UPDATE SET route_fingerprint = EXCLUDED.route_fingerprint,
+         request_hash = EXCLUDED.request_hash, response_status = EXCLUDED.response_status,
+         response_body = EXCLUDED.response_body, created_at = EXCLUDED.created_at, expires_at = EXCLUDED.expires_at
+         WHERE idempotency_records.expires_at <= $5::timestamptz
+       RETURNING 1)
+     SELECT (SELECT count(*) FROM k)::int AS created`,
+    [
+      c.classId,
+      c.teacherId,
+      c.name,
+      c.academicYear,
+      c.now,
+      c.eventId,
+      c.auditId,
+      c.idempotency.key,
+      c.idempotency.actorSubject,
+      c.idempotency.routeFingerprint,
+      c.idempotency.requestHash,
+      JSON.stringify(c.idempotency.responseBody),
+      c.idempotency.expiresAt,
+    ],
+  );
+  return Number(rows[0]?.created ?? 0) === 1;
+}
+
 export interface RotateJoinCredentialCommand {
   readonly classId: string;
   readonly teacherId: string;
@@ -386,6 +462,9 @@ export async function readClassStudents(
  * тож зміна не зачіпає інші класи й спільні набори (напр. `design`). `id` — SQL-вираз id класу.
  */
 const CLASS_WORDS_SLUG_SQL = (id: string) => `('class-' || (${id})::uuid::text)`;
+/** Id цієї категорії — функція від id класу: дві одночасні команди створюють ту саму. */
+const CLASS_WORDS_CATEGORY_SQL = (classId: string) =>
+  `md5('class-words:' || ${classId}::text)::uuid`;
 
 /** Слово бази або власне слово саме цього класу (E-36); `v` — learning_item_versions, `id` — SQL-вираз id класу. */
 const OWN_OR_BASE_WORD_SQL = (id: string) =>
@@ -494,7 +573,7 @@ export async function changeClassWords(
 ): Promise<{ class_id: string; added: string[]; removed: string[]; created: string[] } | null> {
   const rows = await sql.query<{ body: unknown }>(
     `WITH k AS (
-       SELECT class_id, md5('class-words:' || class_id::text)::uuid AS category_id FROM classes
+       SELECT class_id, ${CLASS_WORDS_CATEGORY_SQL('class_id')} AS category_id FROM classes
         WHERE class_id = $1 AND teacher_id = $2 AND status = 'active' AND deleted_at IS NULL AND anonymized_at IS NULL
         FOR UPDATE),
      nw AS (
