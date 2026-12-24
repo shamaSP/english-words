@@ -67,6 +67,11 @@ try {
   await check(media('media/pictograms/'), 200, 'image/svg+xml', {}, 'immutable');
   await check(media('media/audio/'), 200, 'audio/mpeg', {}, 'max-age=86400');
   await check(bundle, 200, 'javascript', {}, 'immutable');
+  // Іконки сайту й установленого застосунку (маніфест vite-plugin-pwa) справді лежать у статиці.
+  const { icons } = JSON.parse(readFileSync(new URL('dist/manifest.webmanifest', dist), 'utf8'));
+  for (const { src } of icons) await check(src, 200, 'image/png');
+  await check('/apple-touch-icon.png', 200, 'image/png');
+  await check('/favicon.ico', 200, 'image/');
   // ADR-0005 / Spike C: промах файла — 404, жодної підміни на index.html.
   await check('/media/image/0123456789ab/missing.svg', 404, 'application/json', {
     'sec-fetch-mode': 'no-cors',
