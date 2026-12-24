@@ -183,6 +183,23 @@ describe('D-39 formats', () => {
     expect(misspellings('apple', 't1', isWord)).toEqual(m);
     expect(misspellings('ox', 't1', isWord)).toEqual([]);
   });
+  it('misspellings keep the letter case of the word, so a capital never gives the answer away', () => {
+    for (let i = 0; i < 20; i++) {
+      const lower = misspellings('monday', `t${i}`, isWord);
+      expect(lower).toHaveLength(3);
+      expect(misspellings('Monday', `t${i}`, isWord)).toEqual(
+        lower.map((x) => x[0]!.toUpperCase() + x.slice(1)),
+      );
+      for (const x of misspellings('JPEG', `t${i}`, isWord)) expect(x).toMatch(/^[A-Z]+$/);
+    }
+    // Регістр «iPhone» для помилки не відтворити — цей формат слову не дається.
+    expect(misspellings('iPhone', 't1', isWord)).toEqual([]);
+    const phone = { ...cat, english: 'iPhone' };
+    for (let i = 0; i < 20; i++)
+      expect(
+        exerciseForQuestion('UA_TO_EN', 'independent_reader', phone, `t${i}`, { isWord }),
+      ).toBe('LETTERS');
+  });
   it('letter tiles: all letters of the word plus 2 extra', () => {
     const t = letterTiles('apple', 's');
     expect(t).toHaveLength(7);
