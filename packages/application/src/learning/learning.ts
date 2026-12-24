@@ -84,12 +84,11 @@ export interface LearningDeps {
 
 type Fail<C extends string> = { ok: false; code: C; details?: Record<string, unknown> };
 
-/** ТЗ §8.4: Self Mode — платформне значення learning.default_daily_target (§20.14). Клас — пізніше (фаза 5). */
-function dailyTargetOf(ctx: OwnedContextRow): number {
-  return ctx.context_type === 'self'
-    ? SCHEDULER_V1.config.baseDailyTarget
-    : SCHEDULER_V1.config.baseDailyTarget; // ClassLearningSettings.daily_target_new_items — разом із класами
-}
+/**
+ * ТЗ §8.4: платформне значення learning.default_daily_target (§20.14) — однакове для Self Mode і класу.
+ * ClassLearningSettings.daily_target_new_items ще не підключено.
+ */
+const DAILY_TARGET = SCHEDULER_V1.config.baseDailyTarget;
 
 const ms = (v: string | Date | null) => (v == null ? null : new Date(v).getTime());
 
@@ -236,7 +235,7 @@ async function situation(
     retestItemIds: retest,
     newItemsToday: newToday.n,
     blockItemsToday,
-    dailyTarget: dailyTargetOf(ctx),
+    dailyTarget: DAILY_TARGET,
     // Тестів ще немає → шлюз +5 закритий (ТЗ §8.4, CONFLICTS N-17 п. 2).
     recentFirstTestMastery: null,
   };
@@ -347,7 +346,7 @@ export async function getContextProgress(
       state_version: Number(o.ctx.state_version),
       opened_stage: Number(o.ctx.opened_stage),
       learning_day: newToday.learning_day,
-      daily_target: dailyTargetOf(o.ctx),
+      daily_target: DAILY_TARGET,
       new_items_today: newToday.n,
       word_counts: counts,
       leaves,
