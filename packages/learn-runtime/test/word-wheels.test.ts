@@ -256,3 +256,131 @@ describe('geometry preflight підписів і пріоритет пулу (§
     ).toThrow(/word_wheels_label_geometry/);
   });
 });
+
+describe('підписи не вмістилися з випадкових спроб → слова перепризначаються, задовгі замінюються (§2, §6)', () => {
+  const item = ([en, ua]: readonly [string, string]): GameContentItem => ({
+    learning_item_id: `li-${en}`,
+    sense_id: `s-${en}`,
+    english_display_form: en,
+    ukrainian_display_form: ua,
+    accepted_forms: [],
+    pictogram_id: null,
+    audio_asset_id: null,
+  });
+  // Слова блоку з `game-input.stage1.json`, на яких гра іноді не запускалася в `live-games.test.tsx`, і ширина jsdom.
+  const stage1 = (
+    [
+      ['motorbike', 'мотоцикл'],
+      ['bear', 'ведмідь'],
+      ['drum', 'барабан'],
+      ['basketball', 'баскетбол'],
+      ['finger', 'палець'],
+      ['jeans', 'джинси'],
+      ['nose', 'ніс'],
+      ['hair', 'волосся'],
+      ['toilet', 'туалет'],
+      ['desk', 'парта'],
+      ['salad', 'салат'],
+      ['rice', 'рис'],
+      ['chocolate', 'шоколад'],
+      ['plane', 'літак'],
+      ['lemon', 'лимон'],
+    ] as const
+  ).map(item);
+  // Блок із п'яти найдовших термінів дизайну бази (E-32: у блоці може бути кілька термінів).
+  const design = (
+    [
+      ['usability', 'зручність використання'],
+      ['graphic designer', 'графічний дизайнер'],
+      ['resolution', 'роздільна здатність'],
+      ['minimal', 'мінімалістичний'],
+      ['horizontal', 'горизонтальний'],
+    ] as const
+  ).map(item);
+  const jsdomWidth = (t: string) => t.length * 7;
+  /** Блок термінів — виміряні ширини справжнього Inter 600, 11 px; решта слів — середні 6,2 LU на знак. */
+  const measured: Record<string, number> = {
+    usability: 46,
+    'зручність використання': 134,
+    'graphic designer': 90,
+    'графічний дизайнер': 112,
+    resolution: 54,
+    'роздільна здатність': 111,
+    minimal: 42,
+    мінімалістичний: 92,
+    horizontal: 54,
+    горизонтальний: 89,
+  };
+  const interWidth = (t: string) => measured[t] ?? Math.ceil(t.length * 6.2);
+  const start = (
+    seed: string,
+    pool: readonly GameContentItem[],
+    protectedCount?: number,
+    measureWordText = jsdomWidth,
+  ) =>
+    new WordWheelsAttempt({
+      attempt_id: `ww-r-${seed}`,
+      attempt_index: 1,
+      rng_seed: seed,
+      items: pool,
+      measureWordText,
+      ...(protectedCount === undefined ? {} : { protected_item_count: protectedCount }),
+    });
+  const check = (a: WordWheelsAttempt, block: readonly GameContentItem[]) => {
+    expect(labelGeometryProblem(a.wheels, a.statics, a.input.measureWordText!)).toBeNull();
+    const ids = a.pairs.map((p) => p.learning_item_id);
+    expect(new Set(ids).size).toBe(a.edges.length);
+    for (const b of block) expect(ids).toContain(b.learning_item_id);
+    expect(new Set(a.edges.map((e) => e.pair_index)).size).toBe(a.edges.length);
+    // Рівень розв'язний: за повороту 0 усі контакти правильні (UA ↔ EN тієї самої пари).
+    a.wheels.forEach((_, i) => a.setDragRotation(i, 0));
+    expect(a.isSolved()).toBe(true);
+  };
+
+  it.each([3, 8, 14, 15, 19, 30, 32, 39, 42, 43])(
+    'seed %i, що давав word_wheels_label_geometry, тепер запускається',
+    (n) => check(start(seedOf(n), stage1, 3), stage1.slice(0, 3)),
+  );
+
+  it('80 seed × слова Stage 1 і блок довгих термінів: жодної відмови, слова блоку завжди в рівні', () => {
+    for (let n = 1; n <= 80; n++) check(start(seedOf(n), stage1, 3), stage1.slice(0, 3));
+    for (let n = 1; n <= 25; n++)
+      check(start(seedOf(n), [...design, ...stage1], 5, interWidth), design);
+  }, 20_000);
+
+  it('той самий seed → той самий рівень і після перепризначення (AC-17)', () => {
+    expect(start(seedOf(3), stage1, 3).drainEvents()).toEqual(
+      start(seedOf(3), stage1, 3).drainEvents(),
+    );
+  });
+
+  it('ще не введене слово не замінює побачене: добору рівно стільки, скільки бракує до 10–11 пар', () => {
+    for (let n = 1; n <= 40; n++) {
+      const seen = 9;
+      const a = new WordWheelsAttempt({
+        attempt_id: `ww-i-${n}`,
+        attempt_index: 1,
+        rng_seed: seedOf(n),
+        items: stage1,
+        measureWordText: jsdomWidth,
+        protected_item_count: 5,
+        introduced_item_count: seen,
+      });
+      const fresh = new Set(stage1.slice(seen).map((i) => i.learning_item_id));
+      expect(a.pairs.filter((p) => fresh.has(p.learning_item_id))).toHaveLength(
+        a.edges.length - seen,
+      );
+    }
+  });
+
+  it('слово, що не вміщується ніде: з добору — замінюється; зі слів блоку — рівень не створюється', () => {
+    const huge = item(['extraordinarily long', 'надзвичайнийпредовгийпідпис']);
+    const pool = [...stage1.slice(0, 5), huge, ...stage1.slice(5)];
+    const a = start(seedOf(1), pool, 5);
+    check(a, stage1.slice(0, 5));
+    expect(a.pairs.map((p) => p.learning_item_id)).not.toContain(huge.learning_item_id);
+    expect(() => start(seedOf(1), pool, 6)).toThrow(/word_wheels_label_geometry/);
+    // Без `protected_item_count` жодне слово не замінюється мовчки.
+    expect(() => start(seedOf(1), pool)).toThrow(/word_wheels_label_geometry/);
+  });
+});

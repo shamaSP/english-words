@@ -21,7 +21,8 @@
  *   slots на колі, менша місткість); сторона мови — bounded(2) на `language_side` для кожного ребра в канонічному
  *   порядку. Geometry preflight підписів (§5, §6) — за кожного legal snap (не під час drag: горизонтальні підписи
  *   v14 на малих колах неминуче зближуються в проміжних кутах); при невдачі — нова сторона мов (≤ 4 на розкладку),
- *   потім нова розкладка (≤ 8); інакше LEARN_GAME_INPUT_NOT_READY. Кути — до 120 спроб uniform(0, 360) на `initial_rotations` для кожного кола, інакше середина
+ *   потім нова розкладка (≤ 8), потім перепризначення слів між контактами й заміна задовгих (`repairLabels`, §6
+ *   «reassign item or regenerate content/layout»); інакше LEARN_GAME_INPUT_NOT_READY. Кути — до 120 спроб uniform(0, 360) на `initial_rotations` для кожного кола, інакше середина
  *   найбільшого проміжку між legal snaps.
  * - Розв'язок перевіряється для будь-якої конфігурації (не лише поворот 0), як у §9.
  */
@@ -53,6 +54,9 @@ export const WORD_WHEELS_V1 = {
   /** Тлумачення агента (§6 «reassign/regenerate»): спроби сторін мов на розкладку і спроби розкладок. */
   maxSideAttempts: 4,
   maxLayoutAttempts: 8,
+  /** §6 reassign: скільки розкладок і скільки кроків перепризначення на кожній пробує `repairLabels`. */
+  maxRepairLayouts: 72,
+  maxRepairSteps: 120,
   /** Кути перевірки геометрії підписів під час обертання, градуси (плюс усі legal snaps). */
   labelCheckStep: 0,
 } as const;
@@ -179,6 +183,17 @@ export interface WordWheelsInput {
   /** Пул sense-пар (блок + review-eligible, §2). Потрібно ≥ кількості контактів розкладки (10–11). */
   readonly items: readonly GameContentItem[];
   /**
+   * Скільки перших item пулу — слова активного блоку: вони завжди лишаються в рівні. Решту (добір, §2) можна
+   * замінити іншими словами пулу, коли підпис не вміщується (§6). Без значення не замінюється жодне слово.
+   */
+  readonly protected_item_count?: number;
+  /**
+   * Скільки перших item пулу учень уже бачив; решта — добір ще не введених слів, коли побачених бракує. Задовге
+   * слово замінюється лише побаченим: добору в рівні ніколи не більше, ніж потрібно до 10–11 пар. Без значення —
+   * побачені всі.
+   */
+  readonly introduced_item_count?: number;
+  /**
    * Ширина слова в LU завантаженим production font (Semibold 600, 11 px; §6). Якщо задано — geometry preflight
    * підписів перед стартом (§5, §6); без неї (ядро в тестах) перевірка пропускається.
    */
@@ -267,6 +282,287 @@ function buildGeometry(layoutId: number, mirrorH: boolean, mirrorV: boolean) {
   return { geo, rawEdges, staticGeo };
 }
 
+type Geometry = ReturnType<typeof buildGeometry>;
+
+/** Найменша кількість контактів серед розкладок каталогу (§4: 10 або 11). */
+const MIN_EDGE_COUNT = Math.min(...LAYOUTS.map((l) => l.edges.length + l.statics.length));
+
+const other = (l: Lang): Lang => (l === 'UA' ? 'EN' : 'UA');
+
+function toPairs(items: readonly GameContentItem[]): WordPair[] {
+  return items.map((it, k) => ({
+    pair_index: k,
+    learning_item_id: it.learning_item_id,
+    sense_id: it.sense_id,
+    ua: it.ukrainian_display_form,
+    en: it.english_display_form,
+  }));
+}
+
+/**
+ * Readability-aware ranking ребер (§12 крок 5, як у v14): більше slots на колі A, потім менша місткість. Повертає
+ * для кожного ребра номер пари, коли пари впорядковано від найкоротшої.
+ */
+function rankEdges({ geo, rawEdges, staticGeo }: Geometry): number[] {
+  const slotsOf = (wi: number) =>
+    rawEdges.filter((e) => e.a === wi || (e.type === 'internal' && e.b === wi)).length;
+  const capacity = (e: (typeof rawEdges)[number]) =>
+    e.type === 'internal'
+      ? Math.min(geo[e.a]!.r, geo[e.b]!.r)
+      : Math.min(geo[e.a]!.r, staticGeo[e.b]!.r);
+  const pairOfEdge: number[] = new Array(rawEdges.length);
+  rawEdges
+    .map((e, i) => ({ e, i }))
+    .sort((p, q) => slotsOf(q.e.a) - slotsOf(p.e.a) || capacity(p.e) - capacity(q.e) || p.i - q.i)
+    .forEach(({ i }, k) => (pairOfEdge[i] = k));
+  return pairOfEdge;
+}
+
+/** Кола, статичні елементи й контакти за розкладкою, парами ребер і сторонами мов. */
+function buildBoard(
+  { geo, rawEdges, staticGeo }: Geometry,
+  pairOfEdge: readonly number[],
+  aLang: readonly Lang[],
+  pairs: readonly WordPair[],
+) {
+  const textOf = (k: number, l: Lang) => (l === 'UA' ? pairs[k]!.ua : pairs[k]!.en);
+  const edges: ContactEdge[] = rawEdges.map((e, i) => ({
+    edge_id: e.type === 'internal' ? `I${i}` : `SE${e.b}`,
+    type: e.type,
+    a: e.a,
+    b: e.b,
+    angleA: e.angleA,
+    angleB: e.angleB,
+    pair_index: pairOfEdge[i]!,
+  }));
+  const wheels: Wheel[] = geo.map((g, wi) => {
+    const slots: WheelSlot[] = [];
+    edges.forEach((e, i) => {
+      if (e.a === wi)
+        slots.push({
+          edge_id: e.edge_id,
+          baseAngle: e.angleA,
+          pair_index: e.pair_index,
+          lang: aLang[i]!,
+          text: textOf(e.pair_index, aLang[i]!),
+        });
+      else if (e.type === 'internal' && e.b === wi)
+        slots.push({
+          edge_id: e.edge_id,
+          baseAngle: e.angleB!,
+          pair_index: e.pair_index,
+          lang: other(aLang[i]!),
+          text: textOf(e.pair_index, other(aLang[i]!)),
+        });
+    });
+    return {
+      wheel_id: `W${wi}`,
+      ...g,
+      slots,
+      legal: legalRotations(slots.map((s) => s.baseAngle)),
+    };
+  });
+  const statics: StaticElement[] = staticGeo.map((s, i) => {
+    const ei = edges.findIndex((e) => e.type === 'static' && e.b === i);
+    const e = edges[ei]!;
+    const lang = other(aLang[ei]!);
+    return {
+      static_id: `S${i}`,
+      ...s,
+      pair_index: e.pair_index,
+      lang,
+      text: textOf(e.pair_index, lang),
+    };
+  });
+  return { edges, wheels, statics };
+}
+
+/**
+ * §6: якщо підписи не проходять geometry preflight, scheduler має перепризначити item або взяти інший контент чи
+ * розкладку. На одній розкладці:
+ * 1) кожному слову пулу в порядку оркестратора (§2: спершу активний блок) — контакт, де обидва його підписи вміщуються
+ *    самі по собі (паросполучення); слово, для якого такого контакту немає, пропускається, і місце бере наступне;
+ * 2) локальний пошук, доки підписи одного кола заважають один одному: інша сторона мов, обмін пар двох контактів або
+ *    (для слів поза блоком) інше слово пулу; погіршення приймається рідко — щоб вийти з глухого кута.
+ * Детерміновано від rng; null — на цій розкладці не вийшло.
+ */
+function repairLabels(
+  geometry: Geometry,
+  pool: readonly GameContentItem[],
+  keep: ReadonlySet<string>,
+  introduced: ReadonlySet<string>,
+  measure: (text: string) => number,
+  rngPairs: Pcg32,
+  rngSide: Pcg32,
+): { chosen: GameContentItem[]; pairOfEdge: number[]; aLang: Lang[] } | null {
+  const { geo, rawEdges, staticGeo } = geometry;
+  const n = rawEdges.length;
+  const widths = new Map(
+    pool.map((p) => [
+      p,
+      { UA: measure(p.ukrainian_display_form), EN: measure(p.english_display_form) },
+    ]),
+  );
+  const longest = (p: GameContentItem) => Math.max(widths.get(p)!.UA, widths.get(p)!.EN);
+
+  // Для кожного кола — кінці ребер, чиї слова на ньому стоять.
+  const wheelSlots = geo.map((_, wi) =>
+    rawEdges.flatMap((e, i) =>
+      e.a === wi
+        ? [{ i, isA: true, angle: e.angleA }]
+        : e.type === 'internal' && e.b === wi
+          ? [{ i, isA: false, angle: e.angleB! }]
+          : [],
+    ),
+  );
+  const legal = wheelSlots.map((sl) => checkAngles(legalRotations(sl.map((x) => x.angle))));
+  const wheelsOf = (i: number) => {
+    const e = rawEdges[i]!;
+    return e.type === 'internal' ? [e.a, e.b] : [e.a];
+  };
+
+  // Чи вміщується підпис на кінці ребра сам по собі (за всіх legal snaps); true — обидва кінці.
+  const aloneMemo = new Map<string, boolean>();
+  const fitsAlone = (i: number, isA: boolean, width: number): boolean => {
+    const key = `${i}:${isA}:${width}`;
+    let ok = aloneMemo.get(key);
+    if (ok === undefined) {
+      const e = rawEdges[i]!;
+      if (!isA && e.type === 'static') ok = !staticLabelProblem(staticGeo[e.b]!, width, geo);
+      else {
+        const wi = isA ? e.a : e.b;
+        const angle = isA ? e.angleA : e.angleB!;
+        ok = [...legal[wi]!].every(
+          (a) =>
+            placeGreedy(
+              geo[wi]!.r,
+              [{ angle: angle + a, width, height: WORD_WHEELS_V1.wordHeight }],
+              false,
+            )[0]!.ok,
+        );
+      }
+      aloneMemo.set(key, ok);
+    }
+    return ok;
+  };
+  const allowed = (i: number, p: GameContentItem, l: Lang): boolean =>
+    fitsAlone(i, true, widths.get(p)![l]) && fitsAlone(i, false, widths.get(p)![other(l)]);
+  const allowedAny = (i: number, p: GameContentItem) => allowed(i, p, 'UA') || allowed(i, p, 'EN');
+
+  // 1: паросполучення слів із контактами (пошук доповнювальних шляхів).
+  const edgeOrder = rawEdges.map((_, i) => i);
+  for (let i = n - 1; i > 0; i--) {
+    const j = rngPairs.boundedUint32(i + 1);
+    [edgeOrder[i], edgeOrder[j]] = [edgeOrder[j]!, edgeOrder[i]!];
+  }
+  const matched: (GameContentItem | undefined)[] = new Array(n).fill(undefined);
+  const assign = (p: GameContentItem, visited: Set<number>): boolean => {
+    for (const i of edgeOrder) {
+      if (visited.has(i) || !allowedAny(i, p)) continue;
+      visited.add(i);
+      const prev = matched[i];
+      if (!prev || assign(prev, visited)) {
+        matched[i] = p;
+        return true;
+      }
+    }
+    return false;
+  };
+  const spare: GameContentItem[] = [];
+  let used = 0;
+  let fillers = Math.max(0, n - pool.filter((p) => introduced.has(p.sense_id)).length);
+  for (const p of pool) {
+    const filler = !introduced.has(p.sense_id);
+    if (filler && fillers === 0) spare.push(p);
+    else if (used < n && assign(p, new Set())) {
+      used++;
+      if (filler) fillers--;
+    } else if (keep.has(p.sense_id) && (used < n || pool.indexOf(p) < n)) return null;
+    else spare.push(p);
+  }
+  if (used < n) return null;
+  /** Слово кожного ребра. */
+  const itemOf = matched as GameContentItem[];
+  const aLang: Lang[] = itemOf.map((p, i) => {
+    const l: Lang = rngSide.boundedUint32(2) === 0 ? 'UA' : 'EN';
+    return allowed(i, p, l) ? l : other(l);
+  });
+
+  // 2: локальний пошук.
+  const widthAt = (i: number, isA: boolean) =>
+    widths.get(itemOf[i]!)![isA ? aLang[i]! : other(aLang[i]!)];
+  const memo = new Map<string, number>();
+  /** Скільки підписів кола не вміщується (за всіх legal snaps); статичні вже перевірено в `allowed`. */
+  const cost = (wi: number): number => {
+    const slots = wheelSlots[wi]!;
+    const ws = slots.map((x) => widthAt(x.i, x.isA));
+    const key = `${wi}:${ws.join()}`;
+    let c = memo.get(key);
+    if (c === undefined) {
+      c = 0;
+      for (const a of legal[wi]!)
+        c += misfits(
+          geo[wi]!.r,
+          slots.map((x, k) => ({
+            angle: x.angle + a,
+            width: ws[k]!,
+            height: WORD_WHEELS_V1.wordHeight,
+          })),
+        );
+      memo.set(key, c);
+    }
+    return c;
+  };
+  const costs = geo.map((_, wi) => cost(wi));
+  for (let step = 0; step < WORD_WHEELS_V1.maxRepairSteps; step++) {
+    const bad = costs.flatMap((c, wi) => (c > 0 ? [wi] : []));
+    if (bad.length === 0) {
+      const chosen = [...itemOf].sort((p, q) => longest(p) - longest(q));
+      return { chosen, pairOfEdge: itemOf.map((it) => chosen.indexOf(it)), aLang };
+    }
+    const slots = wheelSlots[bad[rngPairs.boundedUint32(bad.length)]!]!;
+    const i = slots[rngPairs.boundedUint32(slots.length)]!.i;
+    const move = rngPairs.boundedUint32(3);
+    let j = i;
+    let k = -1;
+    const before = { pi: itemOf[i]!, li: aLang[i]!, pj: itemOf[i]!, lj: aLang[i]! };
+    if (move === 0) aLang[i] = other(aLang[i]!);
+    else if (move === 1 || spare.length === 0 || keep.has(itemOf[i]!.sense_id)) {
+      j = (i + 1 + rngPairs.boundedUint32(n - 1)) % n;
+      before.pj = itemOf[j]!;
+      before.lj = aLang[j]!;
+      itemOf[i] = before.pj;
+      itemOf[j] = before.pi;
+      if (!allowed(j, itemOf[j]!, aLang[j]!)) aLang[j] = other(aLang[j]!);
+      if (!allowed(i, itemOf[i]!, aLang[i]!)) aLang[i] = other(aLang[i]!);
+    } else {
+      k = rngPairs.boundedUint32(spare.length);
+      const next = spare[k]!;
+      // Ще не введене слово не стає на місце побаченого.
+      if (!introduced.has(next.sense_id) && introduced.has(before.pi.sense_id)) continue;
+      itemOf[i] = next;
+      if (!allowed(i, itemOf[i]!, aLang[i]!)) aLang[i] = other(aLang[i]!);
+    }
+    let accept = allowed(i, itemOf[i]!, aLang[i]!) && allowed(j, itemOf[j]!, aLang[j]!);
+    if (accept) {
+      const touched = [...new Set([...wheelsOf(i), ...wheelsOf(j)])];
+      const next = touched.map(cost);
+      const delta = next.reduce((sum, c, t) => sum + c - costs[touched[t]!]!, 0);
+      // Слово поза блоком замінюється, лише коли це допомагає: порядок пулу — пріоритет оркестратора (§2).
+      accept =
+        delta < 0 || (k < 0 && (delta === 0 || (delta <= 2 && rngPairs.boundedUint32(12) === 0)));
+      if (accept) touched.forEach((wi, t) => (costs[wi] = next[t]!));
+    }
+    if (!accept) {
+      itemOf[j] = before.pj;
+      aLang[j] = before.lj;
+      itemOf[i] = before.pi;
+      aLang[i] = before.li;
+    } else if (k >= 0) spare[k] = before.pi;
+  }
+  return null;
+}
+
 export class WordWheelsAttempt {
   readonly layoutId: number;
   readonly mirrorH: boolean;
@@ -309,12 +605,16 @@ export class WordWheelsAttempt {
     let layoutId = 0;
     let mirrorH = false;
     let mirrorV = false;
-    layouts: for (let li = 0; li < WORD_WHEELS_V1.maxLayoutAttempts; li++) {
-      // 1–3: layout і дзеркалення.
+    // 1–3: layout і дзеркалення.
+    const drawGeometry = () => {
       layoutId = rngLayout.boundedUint32(LAYOUTS.length);
       mirrorH = rngMirror.boundedUint32(2) === 1;
       mirrorV = rngMirror.boundedUint32(2) === 1;
-      const { geo, rawEdges, staticGeo } = buildGeometry(layoutId, mirrorH, mirrorV);
+      return buildGeometry(layoutId, mirrorH, mirrorV);
+    };
+    layouts: for (let li = 0; li < WORD_WHEELS_V1.maxLayoutAttempts; li++) {
+      const geometry = drawGeometry();
+      const { rawEdges } = geometry;
       if (pool.length < rawEdges.length) {
         // Розкладка з 11 контактами при пулі 10 — пробуємо іншу (§4: 10 або 11).
         problem = `pairs ${pool.length} < ${rawEdges.length}`;
@@ -330,87 +630,52 @@ export class WordWheelsAttempt {
       const longest = (p: GameContentItem) =>
         Math.max(measure(p.ukrainian_display_form), measure(p.english_display_form));
       const selected = shuffled.sort((p, q) => longest(p) - longest(q));
-      // 5: readability-aware ranking ребер (як у v14): більше slots на колі A, потім менша місткість.
-      const slotsOf = (wi: number) =>
-        rawEdges.filter((e) => e.a === wi || (e.type === 'internal' && e.b === wi)).length;
-      const capacity = (e: (typeof rawEdges)[number]) =>
-        e.type === 'internal'
-          ? Math.min(geo[e.a]!.r, geo[e.b]!.r)
-          : Math.min(geo[e.a]!.r, staticGeo[e.b]!.r);
-      const ranked = rawEdges
-        .map((e, i) => ({ e, i }))
-        .sort(
-          (p, q) => slotsOf(q.e.a) - slotsOf(p.e.a) || capacity(p.e) - capacity(q.e) || p.i - q.i,
-        );
-      const pairOfEdge = new Map<number, number>();
-      ranked.forEach(({ i }, k) => pairOfEdge.set(i, k));
-      pairs = selected.map((it, k) => ({
-        pair_index: k,
-        learning_item_id: it.learning_item_id,
-        sense_id: it.sense_id,
-        ua: it.ukrainian_display_form,
-        en: it.english_display_form,
-      }));
+      // 5: readability-aware ranking ребер.
+      const pairOfEdge = rankEdges(geometry);
+      pairs = toPairs(selected);
 
       // 6: сторона мови для кожного ребра в канонічному порядку.
       for (let si = 0; si < WORD_WHEELS_V1.maxSideAttempts; si++) {
         aLang = rawEdges.map(() => (rngSide.boundedUint32(2) === 0 ? 'UA' : 'EN'));
-        const other = (l: Lang): Lang => (l === 'UA' ? 'EN' : 'UA');
-        const textOf = (k: number, l: Lang) => (l === 'UA' ? pairs![k]!.ua : pairs![k]!.en);
-
-        edges = rawEdges.map((e, i) => ({
-          edge_id: e.type === 'internal' ? `I${i}` : `SE${e.b}`,
-          type: e.type,
-          a: e.a,
-          b: e.b,
-          angleA: e.angleA,
-          angleB: e.angleB,
-          pair_index: pairOfEdge.get(i)!,
-        }));
-        wheels = geo.map((g, wi) => {
-          const slots: WheelSlot[] = [];
-          edges.forEach((e, i) => {
-            if (e.a === wi)
-              slots.push({
-                edge_id: e.edge_id,
-                baseAngle: e.angleA,
-                pair_index: e.pair_index,
-                lang: aLang[i]!,
-                text: textOf(e.pair_index, aLang[i]!),
-              });
-            else if (e.type === 'internal' && e.b === wi)
-              slots.push({
-                edge_id: e.edge_id,
-                baseAngle: e.angleB!,
-                pair_index: e.pair_index,
-                lang: other(aLang[i]!),
-                text: textOf(e.pair_index, other(aLang[i]!)),
-              });
-          });
-          return {
-            wheel_id: `W${wi}`,
-            ...g,
-            slots,
-            legal: legalRotations(slots.map((s) => s.baseAngle)),
-          };
-        });
-        statics = staticGeo.map((s, i) => {
-          const ei = edges.findIndex((e) => e.type === 'static' && e.b === i);
-          const e = edges[ei]!;
-          const lang = other(aLang[ei]!);
-          return {
-            static_id: `S${i}`,
-            ...s,
-            pair_index: e.pair_index,
-            lang,
-            text: textOf(e.pair_index, lang),
-          };
-        });
+        ({ edges, wheels, statics } = buildBoard(geometry, pairOfEdge, aLang, pairs));
         attempts++;
         problem = input.measureWordText
           ? labelGeometryProblem(wheels, statics, input.measureWordText)
           : null;
         if (!problem) break layouts;
+      }
+    }
+    // §6: випадкові спроби не вмістили підписи — цілеспрямовано перепризначити слова, а задовгі з добору замінити.
+    // Draw-порядок рівнів, що вдалися вище, не змінюється: ці draw ідуть лише там, де раніше була відмова.
+    if (problem && input.measureWordText && pool.length >= MIN_EDGE_COUNT) {
+      const keep = new Set(
+        input.items
+          .slice(0, input.protected_item_count ?? input.items.length)
+          .map((i) => i.sense_id),
+      );
+      const introduced = new Set(
+        input.items
+          .slice(0, input.introduced_item_count ?? input.items.length)
+          .map((i) => i.sense_id),
+      );
+      for (let li = 0; li < WORD_WHEELS_V1.maxRepairLayouts && problem; li++) {
+        const geometry = drawGeometry();
+        if (pool.length < geometry.rawEdges.length) continue;
+        const fixed = repairLabels(
+          geometry,
+          pool,
+          keep,
+          introduced,
+          input.measureWordText,
+          rngPairs,
+          rngSide,
+        );
+        attempts++;
+        if (!fixed) continue;
+        aLang = fixed.aLang;
+        pairs = toPairs(fixed.chosen);
+        ({ edges, wheels, statics } = buildBoard(geometry, fixed.pairOfEdge, aLang, pairs));
+        problem = labelGeometryProblem(wheels, statics, input.measureWordText);
       }
     }
     if (problem)
@@ -725,33 +990,45 @@ export function labelGeometryProblem(
   statics: readonly StaticElement[],
   measure: (text: string) => number,
 ): string | null {
-  const step = WORD_WHEELS_V1.labelCheckStep;
   for (const w of wheels) {
-    const angles = new Set(w.legal.map((a) => Math.round(a * 10) / 10));
-    if (step > 0) for (let a = 0; a < 360; a += step) angles.add(a);
-    for (const a of angles)
+    for (const a of checkAngles(w.legal))
       if (placeWheelWords(w.r, slotBoxes(w, a, measure)).some((p) => !p.ok))
         return `${w.wheel_id}@${a}`;
   }
   for (const st of statics) {
-    const width = measure(st.text);
-    const c = staticLabelCenter(st, width);
-    const rect = {
-      l: c.cx - width / 2,
-      r: c.cx + width / 2,
-      t: c.cy - WORD_WHEELS_V1.wordHeight / 2,
-      b: c.cy + WORD_WHEELS_V1.wordHeight / 2,
-    };
-    if (rect.l < 0 || rect.t < 0 || rect.r > WORD_WHEELS_V1.boardWidth)
-      return `${st.static_id}:viewport`;
-    if (rect.b > WORD_WHEELS_V1.boardHeight) return `${st.static_id}:viewport`;
-    for (const w of wheels) {
-      const nx = Math.max(rect.l, Math.min(w.x, rect.r));
-      const ny = Math.max(rect.t, Math.min(w.y, rect.b));
-      if (Math.hypot(w.x - nx, w.y - ny) < w.r) return `${st.static_id}:covered_by_${w.wheel_id}`;
-    }
+    const p = staticLabelProblem(st, measure(st.text), wheels);
+    if (p) return `${st.static_id}:${p}`;
   }
   return null;
+}
+
+/** Кути, за яких перевіряються підписи кола: усі legal snaps і крок `labelCheckStep`, якщо заданий. */
+function checkAngles(legal: readonly number[]): Set<number> {
+  const step = WORD_WHEELS_V1.labelCheckStep;
+  const angles = new Set(legal.map((a) => Math.round(a * 10) / 10));
+  if (step > 0) for (let a = 0; a < 360; a += step) angles.add(a);
+  return angles;
+}
+
+/** Статичний підпис (§5): цілий у полі й не перекритий рухомим колом. Опис проблеми або null. */
+function staticLabelProblem(
+  st: Pick<StaticElement, 'x' | 'y' | 'r' | 'contact'>,
+  width: number,
+  wheels: readonly { readonly x: number; readonly y: number; readonly r: number }[],
+): string | null {
+  const c = staticLabelCenter(st, width);
+  const l = c.cx - width / 2;
+  const r = c.cx + width / 2;
+  const t = c.cy - WORD_WHEELS_V1.wordHeight / 2;
+  const b = c.cy + WORD_WHEELS_V1.wordHeight / 2;
+  if (l < 0 || t < 0 || r > WORD_WHEELS_V1.boardWidth || b > WORD_WHEELS_V1.boardHeight)
+    return 'viewport';
+  const wi = wheels.findIndex((w) => {
+    const nx = Math.max(l, Math.min(w.x, r));
+    const ny = Math.max(t, Math.min(w.y, b));
+    return Math.hypot(w.x - nx, w.y - ny) < w.r;
+  });
+  return wi < 0 ? null : `covered_by_W${wi}`;
 }
 
 /** Розміщення слів усередині кола вздовж радіальної осі (§5, §6): inset 7 LU, gap ≥ 5 LU; детерміновано. */
@@ -762,6 +1039,15 @@ export function placeWheelWords(
   // Спершу з перевагою «не на отворі»; якщо так слова не розходяться — без неї (як у v14).
   const withHoles = placeGreedy(r, entries, true);
   return withHoles.every((p) => p.ok) ? withHoles : placeGreedy(r, entries, false);
+}
+
+/** Скільки слів кола не вміщується; 0 — рівно тоді, коли `placeWheelWords` розміщує всі (швидший порядок перевірки). */
+function misfits(
+  r: number,
+  entries: readonly { angle: number; width: number; height: number }[],
+): number {
+  const bad = placeGreedy(r, entries, false).filter((p) => !p.ok).length;
+  return bad === 0 || placeGreedy(r, entries, true).every((p) => p.ok) ? 0 : bad;
 }
 
 function placeGreedy(
