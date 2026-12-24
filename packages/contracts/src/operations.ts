@@ -569,6 +569,16 @@ export const ERRATA_OPERATIONS = [
     writeContract: '—',
     success: '200 WordListCheck',
   },
+  // E-33 (власник 24.12): додати слова бази до класу або прибрати додані.
+  {
+    area: 'Teacher',
+    method: 'POST',
+    path: '/api/v1/teacher/classes/{id}/word-changes',
+    operationId: 'changeTeacherClassWords',
+    auth: 'class teacher',
+    writeContract: 'Idempotency-Key',
+    success: '200 ClassWordsChange',
+  },
 ] as const satisfies readonly OperationSpec[];
 
 export const ALL_OPERATIONS = [...OPERATIONS, ...ERRATA_OPERATIONS] as const;

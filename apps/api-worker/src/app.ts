@@ -4,6 +4,7 @@ import type { ContentfulStatusCode } from 'hono/utils/http-status';
 import {
   checkTeacherWordList,
   getTeacherClassAnalytics,
+  changeTeacherClassWords,
   getTeacherClassWords,
   joinClass,
   listContexts,
@@ -413,6 +414,19 @@ export function createApp(
       body,
     );
     return r.ok ? c.json(r.body) : fail(c, r.code, r.details);
+  });
+
+  // ERRATA E-33: зміна слів класу — команда з Idempotency-Key.
+  app.post('/api/v1/teacher/classes/:id/word-changes', session, async (c) => {
+    const w = await writeCommand(c);
+    if ('error' in w) return w.error;
+    const r = await changeTeacherClassWords(teacherDeps(c), {
+      authSubject: c.get('subject'),
+      classId: c.req.param('id'),
+      idempotencyKey: w.key,
+      body: w.body,
+    });
+    return r.ok ? c.json(r.body, r.status) : fail(c, r.code, r.details);
   });
 
   routes?.(app);

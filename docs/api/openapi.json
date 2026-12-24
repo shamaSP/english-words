@@ -3816,6 +3816,72 @@
           }
         }
       }
+    },
+    "/teacher/classes/{id}/word-changes": {
+      "post": {
+        "operationId": "changeTeacherClassWords",
+        "tags": [
+          "Teacher"
+        ],
+        "x-auth": "class teacher",
+        "x-write-contract": "Idempotency-Key",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 200
+            }
+          }
+        ],
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "x-schema-status": "pending",
+                "required": [],
+                "properties": {}
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "200 ClassWordsChange",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ClassWordsChange"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (ТЗ v1.2 §20.18 / Arch v1.4 F.3)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
     }
   },
   "components": {
@@ -3911,6 +3977,11 @@
         "type": "object",
         "x-schema-status": "pending",
         "description": "Arch v1.4 F.1/F.2: ClassWordList. Поля ще не специфіковані нормативно."
+      },
+      "ClassWordsChange": {
+        "type": "object",
+        "x-schema-status": "pending",
+        "description": "Arch v1.4 F.1/F.2: ClassWordsChange. Поля ще не специфіковані нормативно."
       },
       "ContentItem": {
         "type": "object",

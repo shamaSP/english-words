@@ -1,11 +1,13 @@
 /**
  * Слова класу в кабінеті викладача (ERRATA E-29, docs/CLASS_WORD_LISTS_PLAN.md PR-1): перелік бази класу з позначкою
- * «зі звуком / чекає озвучення» і звіряння власного списку з базою. Лише читання — нічого не додає й не змінює.
+ * «зі звуком / чекає озвучення», звіряння власного списку з базою і — E-33 — додавання знайдених слів до класу та
+ * вилучення доданих. Зміна діє на майбутні слова учнів; їхній прогрес не змінюється.
  * Атоми — з Design System (Text, Button, StatusMarker, Checkbox, PenFrame); нових кольорів немає.
  */
 import {
-  type ClassWord,
+  type ClassListWord,
   type ClassWordList,
+  type ClassWordsChange,
   WORD_LIST_MAX_LINES,
   type WordListCheck,
   type WordListLine,
@@ -20,8 +22,8 @@ import {
   color,
   useElementSize,
 } from '@ew/design-system';
-import { useEffect, useId, useState } from 'react';
-import type { ApiClient } from '../api/client';
+import { useCallback, useEffect, useId, useState } from 'react';
+import { type ApiClient, newIdempotencyKey } from '../api/client';
 import { apiMessage } from '../api/messages';
 
 type Load<T> =
@@ -29,7 +31,24 @@ type Load<T> =
 
 const nonEmptyLines = (text: string) => text.split(/\r\n|\r|\n/).filter((l) => l.trim()).length;
 
-function WordTable({ words }: { words: readonly ClassWord[] }) {
+/** 1 слово, 2 слова, 5 слів. */
+export function wordsUk(n: number): string {
+  const d = n % 10;
+  const h = n % 100;
+  if (d === 1 && h !== 11) return `${n} слово`;
+  return d >= 2 && d <= 4 && (h < 12 || h > 14) ? `${n} слова` : `${n} слів`;
+}
+
+function WordTable({
+  words,
+  pending,
+  onRemove,
+}: {
+  words: readonly ClassListWord[];
+  pending: boolean;
+  onRemove: (w: ClassListWord) => void;
+}) {
+  const editable = words.some((w) => w.removable);
   return (
     <div className="tc-table-wrap">
       <table className="tc-table tc-words">
@@ -38,6 +57,7 @@ function WordTable({ words }: { words: readonly ClassWord[] }) {
             <th scope="col">Слово</th>
             <th scope="col">Переклад</th>
             <th scope="col">Звук</th>
+            {editable && <th scope="col">Дія</th>}
           </tr>
         </thead>
         <tbody>
@@ -49,6 +69,20 @@ function WordTable({ words }: { words: readonly ClassWord[] }) {
               </th>
               <td>{w.ukrainian_meaning}</td>
               <td>{w.has_audio ? 'є' : <span className="tc-muted">чекає</span>}</td>
+              {editable && (
+                <td>
+                  {w.removable && (
+                    <Button
+                      variant="secondary"
+                      disabled={pending}
+                      aria-label={`Прибрати ${w.english_form} — ${w.ukrainian_meaning}`}
+                      onClick={() => onRemove(w)}
+                    >
+                      Прибрати
+                    </Button>
+                  )}
+                </td>
+              )}
             </tr>
           ))}
         </tbody>
@@ -61,12 +95,12 @@ const GROUPS: { status: WordListLineStatus; title: string; hint?: string }[] = [
   {
     status: 'found',
     title: 'Є в базі, ще не в класі',
-    hint: 'Ці слова можна буде додати до класу.',
+    hint: 'Зніміть позначку, якщо слово не потрібне.',
   },
   {
     status: 'choose',
     title: 'Кілька значень',
-    hint: 'Допишіть переклад після тире, щоб вибрати значення: save — зберігати.',
+    hint: 'Позначте потрібні значення.',
   },
   {
     status: 'not_found',
@@ -99,7 +133,7 @@ function LineText({ line }: { line: WordListLine }) {
     case 'choose':
       return (
         <>
-          <strong>{m[0].english_form}</strong> — {m.map((x) => x.ukrainian_meaning).join(' / ')}
+          <strong>{m[0].english_form}</strong>
           {line.translation_differs && (
             <span className="tc-muted"> · «{line.translation}» не збігся з жодним</span>
           )}
@@ -125,8 +159,36 @@ function LineText({ line }: { line: WordListLine }) {
   }
 }
 
-function CheckResult({ result }: { result: WordListCheck }) {
+/** Одразу позначено слова, знайдені однозначно; якщо переклад викладача інший — вирішує він сам. */
+function preselected(result: WordListCheck): ReadonlySet<string> {
+  return new Set(
+    result.lines
+      .filter((l) => l.status === 'found' && !l.translation_differs)
+      .map((l) => l.matches[0].learning_item_id),
+  );
+}
+
+function CheckResult({
+  result,
+  wholeBase,
+  pending,
+  onAdd,
+}: {
+  result: WordListCheck;
+  wholeBase: boolean;
+  pending: boolean;
+  onAdd: (ids: string[]) => void;
+}) {
+  const [picked, setPicked] = useState(() => preselected(result));
+  const toggle = (id: string, on: boolean) =>
+    setPicked((p) => {
+      const next = new Set(p);
+      if (on) next.add(id);
+      else next.delete(id);
+      return next;
+    });
   const s = result.summary;
+  const canAdd = s.found_with_audio + s.found_without_audio + s.choose > 0;
   const facts = [
     s.in_class && `уже в класі — ${s.in_class}`,
     s.found_with_audio && `є в базі зі звуком — ${s.found_with_audio}`,
@@ -153,23 +215,75 @@ function CheckResult({ result }: { result: WordListCheck }) {
             <ul className="tc-check__list">
               {lines.map((l) => (
                 <li key={l.line_no}>
-                  <LineText line={l} />
+                  {l.status === 'found' ? (
+                    <Checkbox
+                      label={<LineText line={l} />}
+                      checked={picked.has(l.matches[0].learning_item_id)}
+                      onChange={(e) => toggle(l.matches[0].learning_item_id, e.target.checked)}
+                    />
+                  ) : (
+                    <LineText line={l} />
+                  )}
+                  {l.status === 'choose' &&
+                    l.matches.map((m) => (
+                      <Checkbox
+                        key={m.learning_item_id}
+                        label={`${m.ukrainian_meaning}${m.in_class ? ' · уже в класі' : m.has_audio ? '' : ' · без звуку'}`}
+                        checked={m.in_class || picked.has(m.learning_item_id)}
+                        disabled={m.in_class}
+                        onChange={(e) => toggle(m.learning_item_id, e.target.checked)}
+                      />
+                    ))}
                 </li>
               ))}
             </ul>
           </section>
         );
       })}
+      {canAdd && (
+        <>
+          {wholeBase && (
+            <StatusMarker status="warning">
+              Зараз учні цього класу вчать слова з усієї бази. Після додавання нові слова
+              братимуться лише зі списку класу.
+            </StatusMarker>
+          )}
+          <div className="tc-actions">
+            <Button onClick={() => onAdd([...picked])} disabled={pending || picked.size === 0}>
+              {pending
+                ? 'Зберігаємо…'
+                : picked.size === 0
+                  ? 'Позначте слова'
+                  : `Додати до класу: ${wordsUk(picked.size)}`}
+            </Button>
+          </div>
+        </>
+      )}
     </div>
   );
 }
 
-function ListCheck({ api, classId }: { api: ApiClient; classId: string }) {
+type Change = { add?: string[]; remove?: string[] };
+
+function ListCheck({
+  api,
+  classId,
+  wholeBase,
+  pending: saving,
+  onChange,
+}: {
+  api: ApiClient;
+  classId: string;
+  wholeBase: boolean;
+  pending: boolean;
+  onChange: (c: Change) => Promise<ClassWordsChange | null>;
+}) {
   const id = useId();
   const [text, setText] = useState('');
   const [pending, setPending] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [result, setResult] = useState<WordListCheck | null>(null);
+  const [checks, setChecks] = useState(0);
   const [box, size] = useElementSize<HTMLDivElement>();
   const lines = nonEmptyLines(text);
   const tooMany = lines > WORD_LIST_MAX_LINES;
@@ -181,18 +295,20 @@ function ListCheck({ api, classId }: { api: ApiClient; classId: string }) {
       text,
     });
     setPending(false);
-    if (r.ok) setResult(r.data);
-    else setError(apiMessage(r.code));
+    if (r.ok) {
+      setResult(r.data);
+      setChecks((n) => n + 1);
+    } else setError(apiMessage(r.code));
   }
 
   return (
-    <section className="tc-words-check" aria-label="Перевірити свій список">
+    <section className="tc-words-check" aria-label="Додати слова зі свого списку">
       <Text as="h3" variant="h3">
-        Перевірити свій список
+        Додати слова зі свого списку
       </Text>
       <label className="ew-text ew-text--body ew-tone--muted" htmlFor={id}>
-        Вставте слова, по одному в рядку. Можна з перекладом: poster — плакат. Перевірка нічого не
-        змінює: до класу слова поки не додаються.
+        Вставте слова, по одному в рядку. Можна з перекладом: poster — плакат. Спершу перевірте
+        список, потім додайте знайдені слова до класу.
       </label>
       <div ref={box} className="tc-textarea">
         <PenFrame size={size} seed={917} color={color.ink} weight={1.4} focusRing />
@@ -217,15 +333,77 @@ function ListCheck({ api, classId }: { api: ApiClient; classId: string }) {
           {pending ? 'Перевіряємо…' : 'Перевірити'}
         </Button>
       </div>
-      {result && <CheckResult result={result} />}
+      {result && (
+        <CheckResult
+          key={checks}
+          result={result}
+          wholeBase={wholeBase}
+          pending={saving}
+          onAdd={(add) =>
+            void onChange({ add }).then((done) => {
+              if (done) {
+                setResult(null);
+                setText('');
+              }
+            })
+          }
+        />
+      )}
     </section>
   );
 }
 
-export function ClassWords({ api, classId }: { api: ApiClient; classId: string }) {
+export function ClassWords({
+  api,
+  classId,
+  onChanged,
+}: {
+  api: ApiClient;
+  classId: string;
+  onChanged?: () => void;
+}) {
   const [state, setState] = useState<Load<ClassWordList>>({ status: 'loading' });
   const [open, setOpen] = useState(false);
   const [silentOnly, setSilentOnly] = useState(false);
+  const [version, setVersion] = useState(0);
+  const [pending, setPending] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  const [notice, setNotice] = useState<{ text: string; undo?: string } | null>(null);
+  /** Ключ невдалої команди: повтор тієї самої зміни йде з тим самим ключем (ТЗ §22.2). */
+  const [retry, setRetry] = useState<{ body: string; key: string } | null>(null);
+
+  const change = useCallback(
+    async (c: Change, text?: { done: string; undo?: string }) => {
+      const body = { add: c.add ?? [], remove: c.remove ?? [] };
+      const signature = JSON.stringify(body);
+      const key = retry?.body === signature ? retry.key : newIdempotencyKey();
+      setPending(true);
+      setError(null);
+      setNotice(null);
+      const r = await api.command<ClassWordsChange>(
+        `/api/v1/teacher/classes/${classId}/word-changes`,
+        body,
+        key,
+      );
+      setPending(false);
+      if (!r.ok) {
+        setRetry({ body: signature, key });
+        setError(apiMessage(r.code));
+        return null;
+      }
+      setRetry(null);
+      setNotice(
+        text
+          ? { text: text.done, undo: text.undo }
+          : { text: `Додано до класу: ${wordsUk(r.data.added.length)}.` },
+      );
+      setVersion((v) => v + 1);
+      onChanged?.();
+      return r.data;
+    },
+    [api, classId, onChanged, retry],
+  );
+
   useEffect(() => {
     let cancelled = false;
     void api.get<ClassWordList>(`/api/v1/teacher/classes/${classId}/words`).then((r) => {
@@ -237,7 +415,7 @@ export function ClassWords({ api, classId }: { api: ApiClient; classId: string }
     return () => {
       cancelled = true;
     };
-  }, [api, classId]);
+  }, [api, classId, version]);
 
   return (
     <section className="tc-words-section" aria-label="Слова класу">
@@ -255,7 +433,9 @@ export function ClassWords({ api, classId }: { api: ApiClient; classId: string }
               </Text>
               <Text tone="muted">
                 {words.length === 0
-                  ? 'У класі поки немає слів.'
+                  ? state.data.uses_whole_base
+                    ? 'Списку ще немає: учні вчать слова з усієї бази.'
+                    : 'У списку поки немає слів, тож нових слів учні не отримають.'
                   : silent.length === 0
                     ? 'Усі слова озвучено.'
                     : `Зі звуком — ${words.length - silent.length}, чекають озвучення — ${silent.length}. Без звуку слово все одно можна вчити: картки, ігри й перевірка працюють текстом.`}
@@ -274,11 +454,46 @@ export function ClassWords({ api, classId }: { api: ApiClient; classId: string }
                   onChange={(e) => setSilentOnly(e.target.checked)}
                 />
               )}
-              {open && <WordTable words={shown} />}
+              {open && (
+                <WordTable
+                  words={shown}
+                  pending={pending}
+                  onRemove={(w) =>
+                    void change(
+                      { remove: [w.learning_item_id] },
+                      {
+                        done: `Прибрано «${w.english_form}». Хто вже почав це слово, довчить його.`,
+                        undo: w.learning_item_id,
+                      },
+                    )
+                  }
+                />
+              )}
             </>
           );
         })()}
-      <ListCheck api={api} classId={classId} />
+      {error && <StatusMarker status="error">{error}</StatusMarker>}
+      {notice && (
+        <div className="tc-actions">
+          <StatusMarker status="success">{notice.text}</StatusMarker>
+          {notice.undo && (
+            <Button
+              variant="secondary"
+              disabled={pending}
+              onClick={() => void change({ add: [notice.undo!] })}
+            >
+              Повернути
+            </Button>
+          )}
+        </div>
+      )}
+      <ListCheck
+        api={api}
+        classId={classId}
+        wholeBase={state.status === 'ok' && state.data.uses_whole_base}
+        pending={pending}
+        onChange={change}
+      />
     </section>
   );
 }

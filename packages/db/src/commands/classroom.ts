@@ -378,7 +378,13 @@ export async function readClassStudents(
   );
 }
 
-// ---------------------------------------------------------------- teacher: слова класу (ERRATA E-29, лише читання)
+// ---------------------------------------------------------------- teacher: слова класу (ERRATA E-29, E-33)
+
+/**
+ * Власний набір слів класу — категорія зі slug `class-<class_id>` (ADR-0014 п. 6, E-33). Вибирає її лише цей клас,
+ * тож зміна не зачіпає інші класи й спільні набори (напр. `design`). `id` — SQL-вираз id класу.
+ */
+const CLASS_WORDS_SLUG_SQL = (id: string) => `('class-' || (${id})::uuid::text)`;
 
 /** Слово опублікованої бази з ознаками медіа (ролі — content-tools media-seed, як ITEM_MEDIA_SQL). */
 export interface TeacherWordRow {
@@ -390,6 +396,8 @@ export interface TeacherWordRow {
   has_audio: boolean;
   has_image: boolean;
   in_class: boolean;
+  /** Лише у власному наборі класу — викладач може прибрати (E-33). */
+  removable: boolean;
   accepted_answers: { lang?: string; value?: string }[] | string;
 }
 
@@ -399,11 +407,13 @@ export interface TeacherWordRow {
  */
 const TEACHER_WORDS_SQL = /* sql */ `
   WITH class_items AS (
-    SELECT DISTINCT v.learning_item_id
+    SELECT v.learning_item_id, bool_and(c.slug = ${CLASS_WORDS_SLUG_SQL('$1')}) AS removable
       FROM class_category_selections cs
+      JOIN categories c ON c.category_id = cs.category_id
       JOIN learning_item_categories lc ON lc.category_id = cs.category_id
       JOIN learning_item_versions v ON v.content_version_id = lc.content_version_id AND v.content_status = 'published'
-     WHERE cs.class_id = $1 AND cs.active)
+     WHERE cs.class_id = $1 AND cs.active
+     GROUP BY v.learning_item_id)
   SELECT v.learning_item_id, v.english_form, v.ukrainian_meaning, se.part_of_speech,
          v.source_metadata->>'transcription' AS transcription,
          EXISTS (SELECT 1 FROM learning_item_version_assets la JOIN content_assets ca ON ca.asset_id = la.asset_id
@@ -411,6 +421,7 @@ const TEACHER_WORDS_SQL = /* sql */ `
          EXISTS (SELECT 1 FROM learning_item_version_assets la
                   WHERE la.content_version_id = v.content_version_id AND la.role = 'image_primary') AS has_image,
          (ci.learning_item_id IS NOT NULL) AS in_class,
+         COALESCE(ci.removable, false) AS removable,
          v.accepted_answers
     FROM learning_item_versions v
     JOIN learning_items i ON i.learning_item_id = v.learning_item_id AND i.active
@@ -425,4 +436,117 @@ export async function readTeacherWords(
   onlyClass: boolean,
 ): Promise<TeacherWordRow[]> {
   return sql.query<TeacherWordRow>(TEACHER_WORDS_SQL, [classId, onlyClass]);
+}
+
+export interface ChangeClassWordsCommand {
+  readonly classId: string;
+  readonly teacherId: string;
+  readonly add: readonly string[];
+  readonly remove: readonly string[];
+  readonly now: string;
+  readonly eventId: string;
+  readonly auditId: string;
+  readonly idempotency: Omit<IdempotencyWrite, 'responseBody'>;
+}
+
+/**
+ * Зміна слів класу (E-33; ТЗ §4.1, EC-CLASS-015, EC-WORD-015) одним оператором (ADR-0003): власна категорія класу і її
+ * вибір (за першого додавання), прив'язки опублікованих слів, CLASS_LEARNING_SETTINGS_CHANGED, audit, idempotency.
+ * - додається лише опубліковане активне слово, якого в класі ще немає;
+ * - прибирається лише прив'язка власного набору. Стани, історія й відкриті блоки учнів не змінюються: зміна діє на
+ *   майбутній підбір (ТЗ §20: snapshot активного блоку не перебудовується).
+ * Id категорії — функція від id класу: два одночасні перші додавання створюють ту саму категорію.
+ * null — клас не цього викладача або не активний.
+ */
+export async function changeClassWords(
+  sql: SqlClient,
+  c: ChangeClassWordsCommand,
+): Promise<{ class_id: string; added: string[]; removed: string[] } | null> {
+  const rows = await sql.query<{ body: unknown }>(
+    `WITH k AS (
+       SELECT class_id, md5('class-words:' || class_id::text)::uuid AS category_id FROM classes
+        WHERE class_id = $1 AND teacher_id = $2 AND status = 'active' AND deleted_at IS NULL AND anonymized_at IS NULL
+        FOR UPDATE),
+     want AS (
+       SELECT v.content_version_id, v.learning_item_id
+         FROM k JOIN learning_item_versions v ON v.learning_item_id = ANY($3::uuid[]) AND v.content_status = 'published'
+         JOIN learning_items i ON i.learning_item_id = v.learning_item_id AND i.active
+        WHERE NOT EXISTS (SELECT 1 FROM class_category_selections cs
+                            JOIN learning_item_categories lc ON lc.category_id = cs.category_id
+                           WHERE cs.class_id = k.class_id AND cs.active AND lc.content_version_id = v.content_version_id)),
+     cat AS (
+       INSERT INTO categories (category_id, slug, name_uk)
+       SELECT k.category_id, ${CLASS_WORDS_SLUG_SQL('k.class_id')}, 'Список викладача' FROM k
+        WHERE EXISTS (SELECT 1 FROM want)
+       ON CONFLICT DO NOTHING RETURNING 1),
+     sel AS (
+       INSERT INTO class_category_selections (class_id, category_id)
+       SELECT k.class_id, k.category_id FROM k WHERE EXISTS (SELECT 1 FROM want)
+       ON CONFLICT (class_id, category_id) DO UPDATE SET active = true RETURNING 1),
+     ins AS (
+       INSERT INTO learning_item_categories (content_version_id, category_id)
+       SELECT want.content_version_id, k.category_id FROM want CROSS JOIN k
+       ON CONFLICT DO NOTHING RETURNING content_version_id),
+     del AS (
+       DELETE FROM learning_item_categories lc USING k, learning_item_versions v
+        WHERE lc.category_id = k.category_id AND v.content_version_id = lc.content_version_id
+          AND v.learning_item_id = ANY($4::uuid[])
+       RETURNING v.learning_item_id),
+     res AS (
+       SELECT k.class_id,
+              COALESCE((SELECT jsonb_agg(w.learning_item_id ORDER BY w.learning_item_id)
+                          FROM ins JOIN want w USING (content_version_id)), '[]'::jsonb) AS added,
+              COALESCE((SELECT jsonb_agg(DISTINCT d.learning_item_id) FROM del d), '[]'::jsonb) AS removed
+         FROM k),
+     st AS (
+       INSERT INTO class_learning_settings (class_id, effective_at, updated_by)
+       SELECT class_id, $5, $2 FROM res WHERE added <> '[]'::jsonb OR removed <> '[]'::jsonb
+       ON CONFLICT (class_id) DO UPDATE SET state_version = class_learning_settings.state_version + 1,
+         effective_at = EXCLUDED.effective_at, updated_by = EXCLUDED.updated_by
+       RETURNING state_version),
+     ev AS (
+       INSERT INTO domain_events (event_id, event_type, schema_version, occurred_at, actor_kind, actor_user_id,
+         idempotency_key, aggregate_type, aggregate_id, state_version_before, state_version_after, payload)
+       SELECT $6, 'CLASS_LEARNING_SETTINGS_CHANGED', 1, $5, 'user', $2, $8, 'class', res.class_id,
+         st.state_version - 1, st.state_version,
+         jsonb_build_object('class_id', res.class_id, 'old_settings_version', st.state_version - 1,
+           'new_settings_version', st.state_version, 'changed_fields', jsonb_build_array('words'), 'actor_id', $2::uuid)
+       FROM res CROSS JOIN st RETURNING 1),
+     au AS (
+       INSERT INTO audit_events (audit_event_id, actor_user_id, action, target_type, target_id, occurred_at, metadata)
+       SELECT $7, $2, 'class.words_changed', 'class', res.class_id, $5,
+         jsonb_build_object('added', res.added, 'removed', res.removed)
+       FROM res CROSS JOIN st RETURNING 1),
+     i AS (
+       INSERT INTO idempotency_records (actor_subject, idempotency_key, route_fingerprint, request_hash, response_status,
+         response_body, created_at, expires_at)
+       SELECT $9, $8, $10, $11, 200, to_jsonb(res), $5, $12 FROM res
+       ON CONFLICT (actor_subject, idempotency_key) DO UPDATE SET route_fingerprint = EXCLUDED.route_fingerprint,
+         request_hash = EXCLUDED.request_hash, response_status = EXCLUDED.response_status,
+         response_body = EXCLUDED.response_body, created_at = EXCLUDED.created_at, expires_at = EXCLUDED.expires_at
+         WHERE idempotency_records.expires_at <= $5::timestamptz
+       RETURNING 1)
+     SELECT to_jsonb(res) AS body FROM res`,
+    [
+      c.classId,
+      c.teacherId,
+      [...c.add],
+      [...c.remove],
+      c.now,
+      c.eventId,
+      c.auditId,
+      c.idempotency.key,
+      c.idempotency.actorSubject,
+      c.idempotency.routeFingerprint,
+      c.idempotency.requestHash,
+      c.idempotency.expiresAt,
+    ],
+  );
+  const body = rows[0]?.body;
+  if (body == null) return null;
+  return (typeof body === 'string' ? JSON.parse(body) : body) as {
+    class_id: string;
+    added: string[];
+    removed: string[];
+  };
 }

@@ -142,14 +142,44 @@ export const ClassWord = z
   .strict();
 export type ClassWord = z.infer<typeof ClassWord>;
 
+/** `removable` — слово додав викладач (власний набір класу); слова спільних наборів у кабінеті не прибираються (E-33). */
+export const ClassListWord = ClassWord.extend({ removable: z.boolean() }).strict();
+export type ClassListWord = z.infer<typeof ClassListWord>;
+
 export const ClassWordList = z
   .object({
     class_id: ClassId,
     name: z.string(),
-    words: z.array(ClassWord),
+    /** Клас без вибраного списку вчить усю базу; перше додане слово звужує його до списку (ADR-0014 п. 6). */
+    uses_whole_base: z.boolean(),
+    words: z.array(ClassListWord),
   })
   .strict();
 export type ClassWordList = z.infer<typeof ClassWordList>;
+
+/** Скільки слів можна змінити однією командою (стільки ж, скільки рядків у списку). */
+export const CLASS_WORDS_MAX_CHANGE = 300;
+
+/** `POST /api/v1/teacher/classes/{id}/word-changes` (E-33): додати слова бази до класу і/або прибрати додані. */
+export const ClassWordsChangeRequest = z
+  .object({
+    add: z.array(ContentId).max(CLASS_WORDS_MAX_CHANGE).default([]),
+    remove: z.array(ContentId).max(CLASS_WORDS_MAX_CHANGE).default([]),
+  })
+  .strict()
+  .refine((r) => r.add.length + r.remove.length > 0, { path: ['add'] })
+  .refine((r) => !r.add.some((id) => r.remove.includes(id)), { path: ['remove'] });
+export type ClassWordsChangeRequest = z.infer<typeof ClassWordsChangeRequest>;
+
+/** Що справді змінилося: слово, яке вже було в класі (чи не є доданим), до переліку не потрапляє. */
+export const ClassWordsChange = z
+  .object({
+    class_id: ClassId,
+    added: z.array(ContentId),
+    removed: z.array(ContentId),
+  })
+  .strict();
+export type ClassWordsChange = z.infer<typeof ClassWordsChange>;
 
 /** Межі перевірки списку: до 300 рядків, до 20 000 символів (захист Worker'а; звичайний список — 10–50 слів). */
 export const WORD_LIST_MAX_LINES = 300;

@@ -7,12 +7,15 @@
  * - getTeacherClassAnalytics — `GET /api/v1/teacher/classes/{id}/analytics` (class teacher);
  * - getTeacherClassWords — `GET /api/v1/teacher/classes/{id}/words` (class teacher, ERRATA E-29);
  * - checkTeacherWordList — `POST /api/v1/teacher/classes/{id}/word-list-check` (class teacher, E-29, лише читання).
+ * - changeTeacherClassWords — `POST /api/v1/teacher/classes/{id}/word-changes` (class teacher, ERRATA E-33).
  * Хто питає й з якою роллю — лише з БД (Arch §11.2).
  */
 import {
   type ClassAnalytics,
   type ClassWord,
   type ClassWordList,
+  type ClassWordsChange,
+  ClassWordsChangeRequest,
   type ContextSummary,
   JoinClassRequest,
   type JoinCredentialDisplay,
@@ -24,6 +27,7 @@ import {
   WordListCheckRequest,
 } from '@ew/contracts/classes';
 import {
+  changeClassWords,
   joinClassActive,
   readClassContext,
   readClassStudents,
@@ -52,6 +56,7 @@ import {
 import { type BaseWord, checkWordList } from './word-list';
 
 export const JOIN_CLASS_ROUTE = 'POST /api/v1/class-joins';
+export const CHANGE_CLASS_WORDS_ROUTE = 'POST /api/v1/teacher/classes/{id}/word-changes';
 export const ROTATE_JOIN_CREDENTIAL_ROUTE = 'POST /api/v1/classes/{id}/join-credential/rotate';
 
 /**
@@ -241,6 +246,10 @@ async function activeTeacher(sql: SqlClient, subject: string) {
   return { ok: true as const, profile: p };
 }
 
+function categoriesOf(r: TeacherClassRow): { slug: string; name_uk: string }[] {
+  return typeof r.categories === 'string' ? JSON.parse(r.categories) : r.categories;
+}
+
 export interface TeacherDeps {
   readonly sql: SqlClient;
   /** Ключі шифрування токенів за версією; null — секрет не задано (показ посилання недоступний). */
@@ -275,7 +284,7 @@ async function toTeacherClass(deps: TeacherDeps, r: TeacherClassRow): Promise<Te
     state_version: Number(r.state_version),
     student_count: Number(r.student_count),
     word_count: Number(r.word_count),
-    categories: typeof r.categories === 'string' ? JSON.parse(r.categories) : r.categories,
+    categories: categoriesOf(r),
     join_credential: join,
   };
 }
@@ -484,7 +493,12 @@ export async function getTeacherClassWords(
   const rows = await readTeacherWords(deps.sql, c.cls.class_id, true);
   return {
     ok: true,
-    body: { class_id: c.cls.class_id, name: c.cls.name, words: rows.map(toClassWord) },
+    body: {
+      class_id: c.cls.class_id,
+      name: c.cls.name,
+      uses_whole_base: categoriesOf(c.cls).length === 0,
+      words: rows.map((r) => ({ ...toClassWord(r), removable: Boolean(r.removable) })),
+    },
   };
 }
 
@@ -509,4 +523,68 @@ export async function checkTeacherWordList(
   if (!c.ok) return c;
   const rows = await readTeacherWords(deps.sql, c.cls.class_id, false);
   return { ok: true, body: checkWordList(c.cls.class_id, req.data.text, rows.map(toBaseWord)) };
+}
+
+export type ChangeClassWordsResult =
+  | { ok: true; status: 200; body: ClassWordsChange; replayed: boolean }
+  | Fail<
+      | 'FORBIDDEN'
+      | 'RESOURCE_NOT_FOUND'
+      | 'VALIDATION_ERROR'
+      | 'STATE_TRANSITION_NOT_ALLOWED'
+      | 'IDEMPOTENCY_KEY_REUSED_WITH_DIFFERENT_PAYLOAD'
+    >;
+
+/**
+ * Додає слова бази до класу і/або прибирає додані (E-33). Команда описує зміну, а не весь список, тож порядок двох
+ * команд не затирає чужих змін — expected_state_version не потрібен; повтор тієї самої команди безпечний.
+ */
+export async function changeTeacherClassWords(
+  deps: ClassroomDeps,
+  input: { authSubject: string; classId: string; idempotencyKey: string; body: unknown },
+): Promise<ChangeClassWordsResult> {
+  const t = await activeTeacher(deps.sql, input.authSubject);
+  if (!t.ok) return t;
+  const parsed = ClassWordsChangeRequest.safeParse(input.body);
+  if (!parsed.success) return validation(parsed.error.issues);
+
+  const nowMs = deps.now();
+  const now = new Date(nowMs).toISOString();
+  const route = CHANGE_CLASS_WORDS_ROUTE;
+  const hash = await requestHash(route, { class_id: input.classId, ...parsed.data });
+  const rec = await readIdempotency(deps.sql, input.authSubject, input.idempotencyKey, now);
+  if (rec) {
+    if (rec.route_fingerprint !== route || rec.request_hash !== hash)
+      return { ok: false, code: 'IDEMPOTENCY_KEY_REUSED_WITH_DIFFERENT_PAYLOAD' };
+    return { ok: true, status: 200, body: rec.response_body as ClassWordsChange, replayed: true };
+  }
+
+  const c = await teacherClass(deps.sql, input.authSubject, input.classId);
+  if (!c.ok) return c;
+  const body =
+    c.cls.status === 'active'
+      ? await changeClassWords(deps.sql, {
+          classId: c.cls.class_id,
+          teacherId: t.profile.user_id,
+          add: parsed.data.add,
+          remove: parsed.data.remove,
+          now,
+          eventId: deps.newId(),
+          auditId: deps.newId(),
+          idempotency: {
+            actorSubject: input.authSubject,
+            key: input.idempotencyKey,
+            routeFingerprint: route,
+            requestHash: hash,
+            expiresAt: new Date(nowMs + IDEMPOTENCY_RETENTION_DAYS * 86_400_000).toISOString(),
+          },
+        })
+      : null;
+  if (!body)
+    return {
+      ok: false,
+      code: 'STATE_TRANSITION_NOT_ALLOWED',
+      details: { reason: 'class_archived' },
+    };
+  return { ok: true, status: 200, body, replayed: false };
 }
