@@ -108,8 +108,17 @@ export default defineConfig({
         start_url: '/',
         background_color: '#ffffff',
         theme_color: '#1733c6', // --ink-primary (виміряно з PNG 11.11.2026)
-        // TODO: додати іконки 192x192 та 512x512 у /public
-        icons: [],
+        // Листок «Вчити» — той самий, що на значку Android (scripts/site-icons.mjs).
+        icons: [
+          { src: '/icon-192.png', sizes: '192x192', type: 'image/png' },
+          { src: '/icon-512.png', sizes: '512x512', type: 'image/png' },
+          {
+            src: '/icon-maskable-512.png',
+            sizes: '512x512',
+            type: 'image/png',
+            purpose: 'maskable',
+          },
+        ],
       },
       // Прототип /demo (PGlite, кілька МБ) не кешується наперед: лише за запитом.
       workbox: {
