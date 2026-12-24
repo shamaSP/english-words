@@ -2,12 +2,14 @@
 // Перевіряє маршрутизацію Arch v1.6 §1 / gate V16-01 і ADR-0005: статичні файли без Worker, /api/* — Worker,
 // JSON 404; промах статики — оболонка лише для навігації, інакше 404.
 // Потрібен зібраний apps/student-web/dist.
+import { readFileSync } from 'node:fs';
 import http from 'node:http';
+import { fileURLToPath } from 'node:url';
 import { unstable_startWorker } from 'wrangler';
 
 process.env.WRANGLER_SEND_METRICS = 'false';
 const worker = await unstable_startWorker({
-  config: new URL('../wrangler.jsonc', import.meta.url).pathname,
+  config: fileURLToPath(new URL('../wrangler.jsonc', import.meta.url)),
   dev: {
     server: { hostname: '127.0.0.1', port: 0 },
     inspector: false,
@@ -24,17 +26,29 @@ function request(url, headers) {
       .get(url, { headers }, (res) => {
         res.resume();
         res.on('end', () =>
-          resolve({ status: res.statusCode, type: res.headers['content-type'] ?? '' }),
+          resolve({
+            status: res.statusCode,
+            type: res.headers['content-type'] ?? '',
+            headers: res.headers,
+          }),
         );
       })
       .on('error', reject);
   });
 }
 
-async function check(path, expectStatus, expectType, headers = {}) {
+async function check(path, expectStatus, expectType, headers = {}, expectCache = '') {
   const res = await request(new URL(path, await worker.url), headers);
-  const ok = res.status === expectStatus && res.type.includes(expectType);
-  console.log(`${ok ? 'PASS' : 'FAIL'} ${path} → ${res.status} ${res.type}`);
+  const ok =
+    res.status === expectStatus &&
+    res.type.includes(expectType) &&
+    // Заголовки безпеки — і в статики (`_headers`), і у відповідей Worker'а.
+    res.headers['x-content-type-options'] === 'nosniff' &&
+    res.headers['x-frame-options'] === 'DENY' &&
+    (res.headers['cache-control'] ?? '').includes(expectCache);
+  console.log(
+    `${ok ? 'PASS' : 'FAIL'} ${path} → ${res.status} ${res.type} · ${res.headers['cache-control']}`,
+  );
   if (!ok) failures.push(path);
 }
 
@@ -43,6 +57,16 @@ try {
   await check('/', 200, 'text/html'); // SPA shell зі Static Assets
   const NAV = { 'sec-fetch-mode': 'navigate', accept: 'text/html' };
   await check('/learn/some/deep/route', 200, 'text/html', NAV); // deep link → оболонка (ADR-0005)
+  // ADR-0005 п. 3: піктограми й бандли (хеш вмісту в назві) кешуються назавжди; озвучка — на добу; оболонка — ні.
+  const dist = new URL('../../student-web/', import.meta.url);
+  const { assets } = JSON.parse(readFileSync(new URL('media-manifest.json', dist), 'utf8'));
+  const media = (dir) => `/${assets.find((a) => a.path.startsWith(dir)).path}`;
+  const bundle = /\/assets\/[^"]+\.js/.exec(
+    readFileSync(new URL('dist/index.html', dist), 'utf8'),
+  )[0];
+  await check(media('media/pictograms/'), 200, 'image/svg+xml', {}, 'immutable');
+  await check(media('media/audio/'), 200, 'audio/mpeg', {}, 'max-age=86400');
+  await check(bundle, 200, 'javascript', {}, 'immutable');
   // ADR-0005 / Spike C: промах файла — 404, жодної підміни на index.html.
   await check('/media/image/0123456789ab/missing.svg', 404, 'application/json', {
     'sec-fetch-mode': 'no-cors',

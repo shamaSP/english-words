@@ -40,6 +40,14 @@ import { shouldServeShell } from './static-fallback';
 
 export type { Env } from './services';
 
+/** Ті самі заголовки безпеки, що й у статики (apps/student-web/public/_headers): `_headers` на Worker не діє. */
+export const SECURITY_HEADERS = {
+  'X-Content-Type-Options': 'nosniff',
+  'X-Frame-Options': 'DENY',
+  'Referrer-Policy': 'strict-origin-when-cross-origin',
+  'Permissions-Policy': 'camera=(), microphone=(), geolocation=()',
+} as const;
+
 export type AppEnv = { Bindings: Env; Variables: { requestId: string; subject: string } };
 
 /** Єдиний формат помилки — ТЗ v1.2 §20.18 ({request_id, code, message_key, retryable, details?}). */
@@ -86,6 +94,7 @@ export function createApp(
     c.set('requestId', requestId);
     await next();
     c.header('X-Request-Id', requestId);
+    for (const [name, value] of Object.entries(SECURITY_HEADERS)) c.header(name, value);
     // API-відповіді персональні; кешуються лише статичні ассети (Arch v1.6 §1).
     // SPA-оболонка (ADR-0005) ставить свій `no-cache` — не перезаписуємо.
     if (!c.res.headers.has('Cache-Control')) c.header('Cache-Control', 'no-store');
@@ -100,7 +109,6 @@ export function createApp(
     return r.ok ? c.json(r.profile) : fail(c, r.code);
   });
 
-  // ERRATA E-09 / ADR-0007: створення продуктового профілю (CONFLICTS N-16).
   /** Write-команда (ТЗ §20.15, Arch F.2 IdempotentWrite): обов'язковий Idempotency-Key + JSON-тіло. */
   async function writeCommand(c: Context<AppEnv>) {
     const key = c.req.header('idempotency-key');

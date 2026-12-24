@@ -1,7 +1,8 @@
+import { readFileSync } from 'node:fs';
 import { ErrorResponse, UserProfile } from '@ew/contracts';
 import { describe, expect, it } from 'vitest';
 import { generateRecoveryCode, hashRecoveryCode } from '@ew/auth';
-import { createApp } from '../src/app';
+import { createApp, SECURITY_HEADERS } from '../src/app';
 
 const env = { ASSETS: { fetch: () => new Response('asset') } };
 
@@ -11,6 +12,17 @@ describe('api-worker routing (Arch v1.6 §1, ТЗ v1.2 §20.18)', () => {
     expect(res.status).toBe(200);
     expect(await res.json()).toMatchObject({ status: 'ok' });
     expect(res.headers.get('cache-control')).toBe('no-store');
+    expect(res.headers.get('x-content-type-options')).toBe('nosniff');
+    expect(res.headers.get('x-frame-options')).toBe('DENY');
+  });
+
+  it('keeps the Worker security headers in step with the static ones (_headers)', () => {
+    const file = readFileSync(
+      new URL('../../student-web/public/_headers', import.meta.url),
+      'utf8',
+    );
+    for (const [name, value] of Object.entries(SECURITY_HEADERS))
+      expect(file).toContain(`${name}: ${value}`);
   });
 
   it.each(['/api/v1/does-not-exist', '/api/v1/contexts/x/nope', '/api/nope'])(
