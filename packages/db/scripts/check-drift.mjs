@@ -14,11 +14,11 @@ rmSync(tmp, { recursive: true, force: true });
 try {
   cpSync(join(root, 'drizzle'), tmp, { recursive: true });
   const before = readdirSync(tmp).length;
+  // Через node, а не `pnpm exec`: у Windows pnpm — це .cmd, і execFileSync його не знаходить (ENOENT).
   execFileSync(
-    'pnpm',
+    process.execPath,
     [
-      'exec',
-      'drizzle-kit',
+      join(root, 'node_modules/drizzle-kit/bin.cjs'),
       'generate',
       '--dialect',
       'postgresql',

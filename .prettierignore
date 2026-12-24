@@ -24,3 +24,6 @@ content/enrichment/stage1/tts-gemini.request.json
 
 # Нативний Android-проєкт (ADR-0016): згенеровано Capacitor, форматує Android Studio / Gradle
 apps/android/android/
+
+# Робочі копії паралельних сесій
+.claude/worktrees/

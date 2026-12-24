@@ -24,6 +24,6 @@
     "@ew/auth": "workspace:*",
     "@ew/contracts": "workspace:*",
     "@ew/db": "workspace:*",
-    "hono": "^4.13.16"
+    "hono": "^4.13.28"
   }
 }

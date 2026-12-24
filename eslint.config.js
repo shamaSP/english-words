@@ -12,6 +12,8 @@ export default defineConfig([
     'docs/sources/**',
     '**/dev-dist',
     '**/.wrangler',
+    // Робочі копії паралельних сесій
+    '.claude/worktrees/**',
     // ADR-0016: нативний Android-проєкт (Capacitor копіює туди свій JS-міст під час sync)
     'apps/android/android/**',
   ]),
