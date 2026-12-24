@@ -199,6 +199,11 @@ export const GameInputPackage = z
      * recall «поза поточною сесією»). Цілями в іграх не бувають.
      */
     extra_items: z.array(GameInputItem),
+    /**
+     * ERRATA E-35: слова бази поза списком класу — ЛИШЕ неправильні варіанти, коли своїх (`extra_items`) бракує.
+     * Учень їх не вчить: цілями вони не бувають у жодній грі.
+     */
+    filler_items: z.array(GameInputItem),
   })
   .strict();
 export type GameInputPackage = z.infer<typeof GameInputPackage>;

@@ -210,7 +210,12 @@ async function recordGameExposure(
   if (!f.visible_throughout) return rejected('not_visible');
   if (!f.assets_loaded) return rejected('assets_not_loaded');
   if (f.completion !== 'completed') return rejected('motor_fail');
-  if (t.last_exposure_at) {
+  // ERRATA E-35: у блоці з 1–2 слів, що вчаться, «2 інших item» не буває, і швидка гра не зараховувалась зовсім —
+  // учень ходив по колу. Тому перший показ у грі такого блоку зараховується; наступні — за §8.5.
+  const firstInShortBlock =
+    Number(t.learning_in_block) <= EXPOSURE_SPACING.otherItems &&
+    !(t.shown_in_block === true || String(t.shown_in_block) === 't');
+  if (t.last_exposure_at && !firstInShortBlock) {
     const sinceS = (input.nowMs - new Date(t.last_exposure_at).getTime()) / 1000;
     if (
       Number(t.other_items_since) < EXPOSURE_SPACING.otherItems &&

@@ -128,12 +128,12 @@ describe('chooseBlockGame (D-41: дві гри підряд не однаков�
 });
 
 describe('blockMarks: неповна п’ятірка', () => {
-  it('блок із 3 слів ніколи не отримує Catch чи Pop Rush; блок із 5 — без змін', () => {
+  it('блок із 3 слів отримує лише Platform Jump, навіть після незарахованої спроби (E-35); блок із 5 — без змін', () => {
     window.localStorage.clear();
     for (let i = 0; i < 40; i++)
-      expect(['GAME-01', 'GAME-02']).not.toContain(
-        chooseBlockGame('ctx-short', `short-${i}`, blockMarks({}, 3)),
-      );
+      expect(
+        chooseBlockGame('ctx-short', `short-${i}`, blockMarks({}, 3), ['GAME-04'], ['GAME-04']),
+      ).toBe('GAME-04');
     const marks = { 'GAME-03': 'done' } as const;
     expect(blockMarks(marks, 5)).toBe(marks);
   });

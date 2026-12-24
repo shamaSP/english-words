@@ -290,6 +290,7 @@ describe('game input (ADR-0009 §5, draft game-input-v1, CONFLICTS N-26)', () =>
       known_items: [],
     });
     expect(p0.extra_items).toHaveLength(40);
+    expect(p0.filler_items).toEqual([]); // E-35: лише клас із коротким списком
     // Без зв'язків медіа канали IMAGE / AUDIO недоступні (ТЗ §6.6).
     expect(p0.extra_items[0]?.media).toEqual(NO_MEDIA);
     // Детермінований порядок: повторний запит — той самий пакет.

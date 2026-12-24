@@ -433,6 +433,28 @@ describe('PlatformJumpAttempt — гра ботом (§8, AC-05…AC-09)', () =>
     expect(presented(make('00000000deadbeef'))).toEqual(presented(make('00000000deadbeef')));
   });
 
+  it('E-35: слова для неправильних відповідей ніколи не стають ціллю; без жодного слова учня гри немає', () => {
+    const jump = (own: number) =>
+      new PlatformJumpAttempt({
+        finishCorrect: 12,
+        forceThreeAnswers: true,
+        attempt_id: 'pj-short',
+        attempt_index: 1,
+        rng_seed: '0123456789abcdef',
+        items: items.slice(0, own),
+        distractorItems: items.slice(own),
+        measureAnswerText: (t) => t.length * 9,
+        fitsTargetCard: () => true,
+      });
+    for (const own of [1, 3]) {
+      const shown = play(jump(own)).filter((e) => e.type === 'platform_jump_stage_presented');
+      expect(shown.length).toBeGreaterThanOrEqual(12);
+      const targets = new Set(shown.map((e) => e.target_learning_item_id));
+      expect([...targets].sort()).toEqual(items.slice(0, own).map((i) => i.learning_item_id));
+    }
+    expect(() => jump(0)).toThrow(/LEARN_GAME_INPUT_NOT_READY/);
+  });
+
   it('менше 3 eligible item → attempt не створюється (ADR-0009 §5, D-30)', () => {
     expect(
       () =>

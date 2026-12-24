@@ -759,6 +759,28 @@ describe('teacher adds and removes class words (ERRATA E-33)', () => {
     });
     expect(JSON.stringify(game)).toContain(started.id);
 
+    // E-35: у списку лишилося 2 слова — неправильні варіанти добираються поза ним, але вчити їх учень не буде.
+    const fill = async (fillTo: number) =>
+      (
+        await readGameInput(sql, {
+          contextId: ctx,
+          blockId: null,
+          openedStage: 1,
+          knownLimit: 40,
+          extraLimit: 40,
+          fillTo,
+          timezone: 'Europe/Kyiv',
+          now: new Date(T0).toISOString(),
+        })
+      ).filter((g) => g.bucket !== 'known' && g.bucket !== 'new_today');
+    const filled = await fill(20);
+    expect(filled.filter((g) => g.bucket === 'extra')).toHaveLength(2);
+    const filler = filled.filter((g) => g.bucket === 'filler').map((g) => g.learning_item_id);
+    expect(filler).toHaveLength(18);
+    expect(filler).not.toContain(started.id);
+    expect((await candidates(ctx)).some((c) => filler.includes(c))).toBe(false);
+    expect((await fill(2)).some((g) => g.bucket === 'filler')).toBe(false);
+
     // Повернути й прибрати все: порожній список — це не «вся база».
     expect(await change({ add: [untouched.id] }, 'words-back-1')).toMatchObject({
       ok: true,

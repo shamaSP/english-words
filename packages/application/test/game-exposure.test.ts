@@ -168,6 +168,49 @@ describe('recordExposure (game-evidence-v1)', () => {
     expect(ev.rows[0]!.payload).toMatchObject({ source_type: 'game', game_id: 'GAME-01' });
   });
 
+  it('E-35: вчиться лише 1 слово блоку — перший показ у грі зараховано й одразу після картки, другий — за §8.5; гру зараховано', async () => {
+    const u = await student();
+    const [own, ...known] = u.block.items;
+    await pg.query(
+      `UPDATE student_word_states SET current_state = 'green' WHERE context_id = $1 AND learning_item_id = ANY($2)`,
+      [u.contextId, known.map((i) => i.learning_item_id)],
+    );
+    const card = await recordExposure(deps, {
+      authSubject: u.subject,
+      blockId: u.block.block_id,
+      idempotencyKey: `card-short-${seq}`,
+      body: {
+        source: 'card',
+        learning_item_id: own!.learning_item_id,
+        interaction_token: await cardInteractionToken(u.block.block_id, own!.learning_item_id),
+        representation: ['text'],
+        assets_loaded: true,
+        visible_throughout: true,
+      },
+    });
+    expect(card).toMatchObject({ ok: true, body: { qualified: true } });
+    expect(await ok(u, fact(u, 0, { source_index: 1 }))).toMatchObject({ qualified: true });
+    expect(await ok(u, fact(u, 0, { source_index: 2 }))).toMatchObject({
+      qualified: false,
+      rejection_reason: 'too_soon',
+    });
+    const r = await recordBlockRecall(deps, {
+      authSubject: u.subject,
+      blockId: u.block.block_id,
+      idempotencyKey: `recall-short-${seq}`,
+      body: {
+        game_id: 'GAME-01',
+        selected_learning_item_ids: u.block.items.map((i) => i.learning_item_id),
+      },
+    });
+    expect(r).toMatchObject({ ok: true, body: { passed: true } });
+    const st = await pg.query(
+      'SELECT current_state FROM student_word_states WHERE context_id = $1 AND learning_item_id = $2',
+      [u.contextId, own!.learning_item_id],
+    );
+    expect(st.rows).toEqual([{ current_state: 'ready_for_test' }]);
+  });
+
   it('ТЗ §8.5 інтервал: гра одразу після картки того самого слова — too_soon; після 2 інших item або 20 с — зараховано', async () => {
     const u = await student();
     const card = async (i: number) => {

@@ -201,6 +201,28 @@ describe('adding and removing class words (E-33)', () => {
     expect(screen.getByText(/лише зі списку класу/)).toBeTruthy();
   });
 
+  it('warns about a list shorter than one block; an emptied list leaves no empty table', async () => {
+    setup(CHECK);
+    expect(await screen.findByText(/менше 5 слів/)).toBeTruthy();
+    cleanup();
+    const five = [1, 2, 3, 4, 5].map((n) => ({
+      ...w(n, `word${n}`, `слово${n}`, true),
+      removable: true,
+    }));
+    setup(CHECK, { ...WORDS, words: five });
+    fireEvent.click(await screen.findByRole('button', { name: 'Показати слова' }));
+    expect(screen.queryByText(/менше 5 слів/)).toBeNull();
+    expect(screen.getByRole('table')).toBeTruthy();
+    cleanup();
+    const { get, command } = setup(CHECK);
+    fireEvent.click(await screen.findByRole('button', { name: 'Показати слова' }));
+    get.mockResolvedValue({ ok: true, status: 200, data: { ...WORDS, words: [] } });
+    fireEvent.click(screen.getByRole('button', { name: 'Прибрати paragraph — абзац' }));
+    await waitFor(() => expect(command).toHaveBeenCalled());
+    await waitFor(() => expect(screen.queryByRole('table')).toBeNull());
+    expect(screen.queryByText(/менше 5 слів/)).toBeNull();
+  });
+
   it('removes only own words and offers to put the word back', async () => {
     const { command } = setup(CHECK);
     fireEvent.click(await screen.findByRole('button', { name: 'Показати слова' }));
