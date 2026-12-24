@@ -418,6 +418,11 @@ export interface PlatformJumpInput {
   readonly rng_seed: string;
   /** Пул за ADR-0009 §5 (відомі + нові за сьогодні). */
   readonly items: readonly GameContentItem[];
+  /**
+   * ERRATA E-35: слова лише для неправильних відповідей, коли пул учня замалий (короткий список класу). Ціллю не
+   * стають. Без них вибір і послідовність RNG — як раніше.
+   */
+  readonly distractorItems?: readonly GameContentItem[];
   /** Ширина EN-тексту Inter Regular 16 LU. */
   readonly measureAnswerText: (text: string) => number;
   /** Чи вміщується UA target у card одним рядком. */
@@ -456,6 +461,9 @@ interface Player {
   grounded: boolean;
 }
 
+const byItemId = (a: GameContentItem, b: GameContentItem) =>
+  a.learning_item_id < b.learning_item_id ? -1 : a.learning_item_id > b.learning_item_id ? 1 : 0;
+
 const SCENE_PHASES: ReadonlySet<PlatformJumpPhase> = new Set(['ACTIVE', 'DEAD_FALL']);
 
 export class PlatformJumpAttempt {
@@ -463,6 +471,8 @@ export class PlatformJumpAttempt {
   private readonly rngContent: Pcg32;
   private readonly rngSide: Pcg32;
   private readonly pool: readonly GameContentItem[];
+  /** Звідки беруться неправильні відповіді: пул і `distractorItems` (E-35). */
+  private readonly wrongPool: readonly GameContentItem[];
   private phaseValue: PlatformJumpPhase = 'ACTIVE';
   private suspensionValue: 'PAUSED' | 'VIEWPORT_BLOCKED' | null = null;
   private viewportOk = true;
@@ -488,15 +498,11 @@ export class PlatformJumpAttempt {
   constructor(readonly input: PlatformJumpInput) {
     this.livesLeft = Math.max(1, input.lives ?? PLATFORM_JUMP_V1.lives);
     const eligible = platformJumpEligible(input);
-    if (eligible.length < PLATFORM_JUMP_V1.minPool)
+    const extra = platformJumpEligible({ ...input, items: input.distractorItems ?? [] });
+    if (eligible.length === 0 || eligible.length + extra.length < PLATFORM_JUMP_V1.minPool)
       throw new Error(`LEARN_GAME_INPUT_NOT_READY: platform_jump_min_pool (${eligible.length})`);
-    this.pool = [...eligible].sort((a, b) =>
-      a.learning_item_id < b.learning_item_id
-        ? -1
-        : a.learning_item_id > b.learning_item_id
-          ? 1
-          : 0,
-    );
+    this.pool = [...eligible].sort(byItemId);
+    this.wrongPool = [...this.pool, ...[...extra].sort(byItemId)];
     this.rngContent = createDomainRng('platform_jump', input.rng_seed, 'content_order');
     this.rngSide = createDomainRng('platform_jump', input.rng_seed, 'side_assignment');
     this.supportP = {
@@ -714,7 +720,7 @@ export class PlatformJumpAttempt {
     );
     const cands = notPrev.length > 0 ? notPrev : [...this.pool];
     const target = cands[this.rngContent.boundedUint32(cands.length)]!;
-    const wrongs = this.pool.filter(
+    const wrongs = this.wrongPool.filter(
       (c) =>
         c.learning_item_id !== target.learning_item_id &&
         isEligibleDistractor(target, c, 'text_en'),

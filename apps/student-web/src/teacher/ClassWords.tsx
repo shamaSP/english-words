@@ -31,6 +31,9 @@ type Load<T> =
 
 const nonEmptyLines = (text: string) => text.split(/\r\n|\r|\n/).filter((l) => l.trim()).length;
 
+/** Навчальний блок — 5 слів; з коротшого списку решту ігор не скласти (ERRATA E-35). */
+const FULL_BLOCK = 5;
+
 /** 1 слово, 2 слова, 5 слів. */
 export function wordsUk(n: number): string {
   const d = n % 10;
@@ -440,6 +443,13 @@ export function ClassWords({
                     ? 'Усі слова озвучено.'
                     : `Зі звуком — ${words.length - silent.length}, чекають озвучення — ${silent.length}. Без звуку слово все одно можна вчити: картки, ігри й перевірка працюють текстом.`}
               </Text>
+              {words.length > 0 && words.length < FULL_BLOCK && (
+                <StatusMarker status="warning">
+                  У списку менше {FULL_BLOCK} слів. Учні зможуть їх вивчити, але в навчанні буде
+                  лише одна гра — «Стрибки по платформах». Щоб були всі ігри, додайте щонайменше{' '}
+                  {FULL_BLOCK} слів.
+                </StatusMarker>
+              )}
               {words.length > 0 && (
                 <div className="tc-actions">
                   <Button variant="secondary" onClick={() => setOpen((o) => !o)}>
@@ -454,7 +464,7 @@ export function ClassWords({
                   onChange={(e) => setSilentOnly(e.target.checked)}
                 />
               )}
-              {open && (
+              {open && words.length > 0 && (
                 <WordTable
                   words={shown}
                   pending={pending}

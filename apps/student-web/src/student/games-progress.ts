@@ -130,10 +130,19 @@ export function chooseBlockGame(
 /**
  * Catch і Pop Rush будуються рівно на 5 словах (Catch §2, GAME-02 §2). У блоці з меншою кількістю слів (нових у
  * черзі лишилося < 5) їх не обираємо — інакше учень ходив по колу між картками й «спершу познайомся з новими
- * словами». Решта ігор добирають пул з інших слів.
+ * словами». ERRATA E-35: сервер доповнює блок знайомими словами, тож менше п'яти буває, лише коли знайомих немає
+ * (короткий список класу). Тоді «Доріжкам» (≥ 5) і Word Wheels (≥ 11) теж бракує слів — лишається Platform Jump:
+ * йому досить слів блоку, а неправильні відповіді добираються.
  */
 export function blockMarks(progress: GameProgress, blockSize: number): GameProgress {
-  return blockSize === 5 ? progress : { ...progress, 'GAME-01': 'skipped', 'GAME-02': 'skipped' };
+  if (blockSize === 5) return progress;
+  return {
+    ...progress,
+    'GAME-01': 'skipped',
+    'GAME-02': 'skipped',
+    'GAME-03': 'skipped',
+    'GAME-05': 'skipped',
+  };
 }
 
 /** Учень переглянув усі картки блоку (ТЗ §9.2: спершу 5 карток, потім ігри; D-37). */

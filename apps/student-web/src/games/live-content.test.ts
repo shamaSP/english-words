@@ -10,9 +10,11 @@ import {
   catchContent,
   laneRunnerContent,
   liveProblem,
+  platformJumpDistractors,
   platformJumpItems,
   rotatePools,
   seenWordCount,
+  withTestTopUp,
   wordWheelsItems,
 } from './live-content';
 
@@ -113,5 +115,25 @@ describe('live game content from game-input', () => {
     expect(seenWordCount(pkg)).toBeGreaterThanOrEqual(LIVE_POOL_MIN.platformJump);
     expect(seenWordCount(pkg)).toBeLessThan(LIVE_POOL_MIN.wordWheels);
     expect(seenWordCount(veteran)).toBe(14);
+  });
+
+  it('E-35: короткий список класу — слова поза ним лише неправильні варіанти, не цілі', () => {
+    const short = {
+      ...pkg,
+      block_items: pkg.block_items.slice(0, 2),
+      extra_items: [],
+      filler_items: pkg.extra_items.slice(0, 20),
+    };
+    const block = short.block_items.map((i) => i.learning_item_id);
+    const filler = short.filler_items.map((i) => i.learning_item_id);
+    expect(platformJumpItems(short).map((i) => i.learning_item_id)).toEqual(block);
+    expect(laneRunnerContent(short).items.map((i) => i.learning_item_id)).toEqual(block);
+    expect(wordWheelsItems(withTestTopUp(short, 13)).map((i) => i.learning_item_id)).toEqual(block);
+    expect(platformJumpDistractors(short).map((i) => i.learning_item_id)).toEqual(filler);
+    // Слів досить — гра як раніше, без добору.
+    expect(platformJumpDistractors({ ...pkg, filler_items: short.filler_items })).toEqual([]);
+    // Catch / Pop Rush на списку рівно з 5 слів: неправильні варіанти й «які слова ти вчив?» — є.
+    const c = catchContent({ ...pkg, extra_items: [], filler_items: short.filler_items });
+    expect([c.gameplayDistractors.length, c.recallDistractors.length]).toEqual([8, 12]);
   });
 });

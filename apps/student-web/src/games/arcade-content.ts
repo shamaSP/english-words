@@ -103,6 +103,7 @@ export function arcadePackage(
     new_today_items: [],
     known_items: plain(pool),
     extra_items: plain(distractors),
+    filler_items: [],
   };
 }
 

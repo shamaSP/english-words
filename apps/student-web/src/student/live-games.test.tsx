@@ -9,7 +9,13 @@ import { LiveGame } from './live-games';
 import { WordRecall } from './word-recall';
 
 const full = GameInputPackage.parse(fixture);
-const short = { ...full, block_items: full.block_items.slice(0, 3) };
+/** Короткий список класу (E-35): своїх слів — лише блок, решту варіантів сервер добрав поза списком. */
+const short = {
+  ...full,
+  block_items: full.block_items.slice(0, 3),
+  extra_items: [],
+  filler_items: full.extra_items,
+};
 const blockId = full.block_id!;
 
 beforeEach(() => window.localStorage.clear());

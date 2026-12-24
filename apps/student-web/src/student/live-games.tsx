@@ -40,6 +40,7 @@ import {
   catchContent,
   laneRunnerContent,
   liveProblem,
+  platformJumpDistractors,
   seenWordCount,
   platformJumpItems,
   platformJumpMisspellings,
@@ -47,6 +48,7 @@ import {
   wordWheelsItems,
   rotatePools,
   withTestTopUp,
+  wrongOptions,
   WORD_WHEELS_POOL_TARGET,
 } from '../games/live-content';
 import { playFeedback, useGameSound } from '../games/game-audio';
@@ -440,8 +442,11 @@ function LiveGameInner({
   // Власник 24.11 («на даний момент відкрий всі ігри»): гру можна відкрити завжди — бракуючі слова добираються
   // з іще не введених (раніше лише в тестовому режимі; відступ від ADR-0009 §5 — у DELTA_design_home_tree.md).
   const introduced = seenWordCount(pkg);
-  pkg = withTestTopUp(pkg, gameId === 'GAME-05' ? WORD_WHEELS_POOL_TARGET : need);
-  const have = seenWordCount(pkg);
+  // E-35: Platform Jump питає лише про слова учня — бракує тільки неправильних відповідей.
+  if (gameId !== 'GAME-04')
+    pkg = withTestTopUp(pkg, gameId === 'GAME-05' ? WORD_WHEELS_POOL_TARGET : need);
+  const jumpDistractors = gameId === 'GAME-04' ? platformJumpDistractors(pkg) : [];
+  const have = seenWordCount(pkg) + jumpDistractors.length;
   if (have < need)
     return notOffered(
       `Для неї потрібно щонайменше ${need} слів, які ти вже вчив. Зараз їх ${have} — переходь до наступної гри.`,
@@ -472,7 +477,7 @@ function LiveGameInner({
           missed={pkg.block_items
             .filter((i) => !notCounted.picked.includes(i.learning_item_id))
             .map((i) => i.english_form)}
-          extra={pkg.extra_items
+          extra={wrongOptions(pkg)
             .filter((i) => notCounted.picked.includes(i.learning_item_id))
             .map((i) => i.english_form)}
           onOther={playOther}
@@ -486,12 +491,12 @@ function LiveGameInner({
       <div className="st-livegame st-livegame--recall">
         <WordRecall
           targets={pkg.block_items.map((i) => i.english_form)}
-          distractors={pkg.extra_items.map((i) => i.english_form)}
+          distractors={wrongOptions(pkg).map((i) => i.english_form)}
           seed={`${blockId}:${gameId}:${failed.length}`}
           onDone={(_right, _need, picked) => {
             // Англійська форма → id слова (блоку чи дистрактора); рішення — на сервері.
             const byForm = new Map(
-              [...pkg.extra_items, ...pkg.block_items].map((i) => [
+              [...wrongOptions(pkg), ...pkg.block_items].map((i) => [
                 i.english_form,
                 i.learning_item_id,
               ]),
@@ -539,6 +544,7 @@ function LiveGameInner({
       game = (
         <PlatformJump
           items={platformJumpItems(pkg)}
+          distractorItems={jumpDistractors}
           misspellings={platformJumpMisspellings(pkg)}
           onOtherGame={onOtherGame}
           onExit={requestExit}

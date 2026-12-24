@@ -174,6 +174,10 @@ export interface GameExposureTarget {
   last_exposure_at: string | null;
   /** Скільки інших item мали qualified exposure після нього. */
   other_items_since: number;
+  /** Скільки слів блоку зараз вчаться (LEARNING); знайомі слова-доповнення сюди не входять (ERRATA E-35). */
+  learning_in_block: number;
+  /** Чи вже зараховано ігровий показ цього item у цьому блоці. */
+  shown_in_block: boolean;
   /** Різні LEARN-ігри, що вже дали qualified exposure цьому item (§8.5 «щонайменше у 2 різних іграх»). */
   games: string[] | string | null;
 }
@@ -210,6 +214,12 @@ export async function readGameExposureTarget(
             (SELECT count(DISTINCT e.learning_item_id) FROM exposure_events e
               WHERE e.context_id = b.context_id AND e.qualified AND e.learning_item_id <> s.learning_item_id
                 AND e.server_occurred_at > (SELECT at FROM last)) AS other_items_since,
+            (SELECT count(*) FROM learning_block_items bi
+               JOIN student_word_states bs ON bs.context_id = b.context_id AND bs.learning_item_id = bi.learning_item_id
+              WHERE bi.block_id = b.block_id AND bs.current_state = 'learning') AS learning_in_block,
+            EXISTS (SELECT 1 FROM exposure_events e
+                     WHERE e.block_id = b.block_id AND e.learning_item_id = s.learning_item_id
+                       AND e.source_type = 'game' AND e.qualified) AS shown_in_block,
             (SELECT array_agg(DISTINCT e.source_id) FROM exposure_events e
               WHERE e.context_id = b.context_id AND e.learning_item_id = s.learning_item_id
                 AND e.source_type = 'game' AND e.qualified) AS games

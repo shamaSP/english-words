@@ -428,7 +428,7 @@ export async function readRecentNewCategoryCounts(
 }
 
 export interface GameInputRow {
-  bucket: 'block' | 'new_today' | 'known' | 'extra';
+  bucket: 'block' | 'new_today' | 'known' | 'extra' | 'filler';
   learning_item_id: string;
   sense_id: string | null;
   content_version_id: string;
@@ -443,7 +443,9 @@ export interface GameInputRow {
  *  - block — версії зі snapshot активного блоку (TV-13), у порядку position;
  *  - new_today — інші item, введені сьогодні (learning day у profile_timezone, ТЗ §8.4), поза активним блоком;
  *  - known — item, введені до сьогодні (GAME-03 §2.1 (A) «відомі слова»), найновіші першими (≤ knownLimit);
- *  - extra — опубліковані item до opened_stage, яких учень не вводив; порядок детермінований від context_id (≤ extraLimit).
+ *  - extra — опубліковані item до opened_stage, яких учень не вводив; порядок детермінований від context_id (≤ extraLimit);
+ *  - filler — ERRATA E-35: слова бази ПОЗА списком класу, коли extra менше за `fillTo` (короткий або майже вивчений
+ *    список); лише неправильні варіанти. Поза класом зі списком порожньо: extra вже бере з усієї бази.
  */
 export async function readGameInput(
   sql: SqlClient,
@@ -453,6 +455,8 @@ export async function readGameInput(
     openedStage: number;
     knownLimit: number;
     extraLimit: number;
+    /** До скількох неправильних варіантів (extra + filler) добирати словами поза списком класу (E-35). */
+    fillTo?: number;
     timezone: string;
     now: string;
   },
@@ -487,12 +491,28 @@ export async function readGameInput(
           AND ${contextWordFilterSql('$1::uuid')}
           AND NOT EXISTS (SELECT 1 FROM student_word_states s
                            WHERE s.context_id = $1::uuid AND s.learning_item_id = i.learning_item_id)
-          AND i.learning_item_id NOT IN (SELECT learning_item_id FROM blk))
+          AND i.learning_item_id NOT IN (SELECT learning_item_id FROM blk)),
+     filler AS (
+       SELECT 'filler'::text AS bucket,
+              row_number() OVER (ORDER BY md5($1::uuid::text || i.learning_item_id::text)) AS ord,
+              i.learning_item_id, i.sense_id, v.content_version_id, v.english_form, v.ukrainian_meaning, v.accepted_answers,
+              ${ITEM_MEDIA_SQL} AS media
+         FROM learning_items i
+         JOIN learning_item_versions v ON v.learning_item_id = i.learning_item_id AND v.content_status = 'published'
+        WHERE (SELECT count(*) FROM extra) < $8::int
+          AND i.active AND v.learning_stage_required <= $3::int
+          AND NOT ${contextWordFilterSql('$1::uuid')}
+          AND NOT EXISTS (SELECT 1 FROM student_word_states s
+                           WHERE s.context_id = $1::uuid AND s.learning_item_id = i.learning_item_id)
+          -- Омограф слова блоку (bear — ведмідь / нести) не може бути «неправильною» відповіддю.
+          AND lower(v.english_form) NOT IN (SELECT lower(english_form) FROM blk))
      SELECT bucket, learning_item_id, sense_id, content_version_id, english_form, ukrainian_meaning, accepted_answers, media
        FROM (SELECT * FROM blk
              UNION ALL SELECT * FROM known WHERE ord <= $4::int
-             UNION ALL SELECT * FROM extra WHERE ord <= $5::int) x
-      ORDER BY CASE bucket WHEN 'block' THEN 0 WHEN 'new_today' THEN 1 WHEN 'known' THEN 2 ELSE 3 END, ord`,
+             UNION ALL SELECT * FROM extra WHERE ord <= $5::int
+             UNION ALL SELECT * FROM filler WHERE ord <= $8::int - (SELECT count(*) FROM extra)) x
+      ORDER BY CASE bucket WHEN 'block' THEN 0 WHEN 'new_today' THEN 1 WHEN 'known' THEN 2 WHEN 'extra' THEN 3 ELSE 4 END,
+               ord`,
     [
       input.contextId,
       input.blockId,
@@ -501,6 +521,7 @@ export async function readGameInput(
       input.extraLimit,
       input.timezone,
       input.now,
+      input.fillTo ?? 0,
     ],
   );
 }

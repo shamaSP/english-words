@@ -9,6 +9,7 @@
  *   (`known_items`). Ще не введені слова (`extra_items`) бувають тільки дистракторами (Shared §4).
  * - Catch / Pop Rush: цілі — рівно 5 слів активного блоку (Catch §2, GAME-02 §2); дистрактори й recall — `extra_items`
  *   (Catch §10.1: recall-дистрактори «поза поточною сесією»).
+ * - Короткий список класу (ERRATA E-35): `filler_items` — слова бази поза списком, теж лише неправильні варіанти.
  * - Lane Runner: new_today (блок + інші введені сьогодні) + known (GAME-03 §2.1); пул ≥ 5 (ADR-0009 §5), без добору.
  * - Platform Jump: те саме (GAME-04 §2: eligible items від оркестратора); wrong-відповідь — інше справжнє слово пулу.
  * - Word Wheels: блок + введені сьогодні + review-eligible (known) (GAME-05 §2); потрібно 10–11 пар. Якщо введених
@@ -110,6 +111,7 @@ export function rotatePools(pkg: GameInputPackage, seed: string): GameInputPacka
     ...pkg,
     known_items: shuffled(pkg.known_items, next),
     extra_items: shuffled(pkg.extra_items, next),
+    filler_items: shuffled(pkg.filler_items, next),
   };
 }
 
@@ -118,8 +120,13 @@ export function seenWordCount(pkg: GameInputPackage): number {
   return seenWords(pkg).length;
 }
 
+/** Усі неправильні варіанти: спершу ще не введені слова списку, далі — добрані поза ним (E-35). */
+export function wrongOptions(pkg: GameInputPackage): GameInputItem[] {
+  return [...pkg.extra_items, ...pkg.filler_items];
+}
+
 export function catchContent(pkg: GameInputPackage): CatchContent {
-  const extra = pkg.extra_items.map(toContentItem);
+  const extra = wrongOptions(pkg).map(toContentItem);
   return {
     targets: pkg.block_items.map(toContentItem),
     gameplayDistractors: extra.slice(0, 8),
@@ -152,6 +159,16 @@ export function laneRunnerContent(pkg: GameInputPackage): LaneRunnerContent {
 
 export function platformJumpItems(pkg: GameInputPackage): GameContentItem[] {
   return seenWords(pkg).map(({ item }) => toContentItem(item));
+}
+
+/**
+ * E-35: коли слів учня менше за мінімум гри, неправильні відповіді добираються з `wrongOptions`; питають і далі лише
+ * про слова учня. Якщо слів досить — порожньо, гра як раніше.
+ */
+export function platformJumpDistractors(pkg: GameInputPackage): GameContentItem[] {
+  return seenWords(pkg).length < LIVE_POOL_MIN.platformJump
+    ? wrongOptions(pkg).map(toContentItem)
+    : [];
 }
 
 /**

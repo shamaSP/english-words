@@ -82,6 +82,8 @@ export function newPlatformJumpAttempt(
   misspellings?: (item: GameContentItem) => readonly string[],
   /** D-49: безкінечний підйом розділу «Ігри». */
   endless = false,
+  /** E-35: слова лише для неправильних відповідей. */
+  distractorItems: readonly GameContentItem[] = [],
 ): PlatformJumpAttempt {
   const card = measurer(`800 24px ${FONT}`, 15);
   return new PlatformJumpAttempt({
@@ -91,6 +93,7 @@ export function newPlatformJumpAttempt(
       crypto.getRandomValues(b as Uint8Array<ArrayBuffer>);
     }),
     items,
+    distractorItems,
     measureAnswerText: measurer(ANSWER_FONT, 9),
     fitsTargetCard: (t) => card(t) <= CARD.width - 32,
     ...(misspellings ? { misspellings } : {}),
@@ -637,6 +640,7 @@ function Platform({ p, y, active }: { p: Readonly<JumpPlatform>; y: number; acti
 /** Гра на заданих словах (LEARN на словах учня, `src/student/live-games.tsx`). */
 export function PlatformJumpWithItems({
   items,
+  distractorItems,
   misspellings,
   onExit,
   onCompleted,
@@ -646,6 +650,8 @@ export function PlatformJumpWithItems({
   endless,
 }: {
   items: readonly GameContentItem[];
+  /** E-35: слова лише для неправильних відповідей (короткий список класу). */
+  distractorItems?: readonly GameContentItem[] | undefined;
   /** D-49: безкінечний підйом на рекорд (розділ «Ігри»). */
   endless?: EndlessRun;
   /** D-35: безпечні слова з помилкою для item. */
@@ -664,8 +670,8 @@ export function PlatformJumpWithItems({
     [items, misspellings],
   );
   const make = useCallback(
-    (i: number) => newPlatformJumpAttempt(i, items, misspellings, isEndless),
-    [items, misspellings, isEndless],
+    (i: number) => newPlatformJumpAttempt(i, items, misspellings, isEndless, distractorItems),
+    [items, misspellings, isEndless, distractorItems],
   );
   // Власник 18.11: правильне слово озвучується англійською.
   const { say } = useCorrectWordAudio(items);

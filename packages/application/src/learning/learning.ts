@@ -885,7 +885,8 @@ function laneRunnerTypos(i: Omit<GameInputItem, 'lane_runner_typos'>): string[] 
   return [...c.oneLetter, ...c.twoLetter];
 }
 /** ADR-0009 §5: стартові межі пакета; змінюються версіонованою конфігурацією. */
-export const GAME_INPUT_LIMITS = { known: 30, extra: 40 } as const;
+/** `fillTo`: Catch і Pop Rush беруть 8 + 12 неправильних варіантів (`catchContent`), більше добирати не треба (E-35). */
+export const GAME_INPUT_LIMITS = { known: 30, extra: 40, fillTo: 20 } as const;
 
 function acceptedOf(raw: unknown): GameInputItem['accepted_answers'] {
   const list = typeof raw === 'string' ? (JSON.parse(raw) as unknown) : raw;
@@ -915,6 +916,7 @@ export async function getGameInput(
     openedStage: Number(o.ctx.opened_stage),
     knownLimit: GAME_INPUT_LIMITS.known,
     extraLimit: GAME_INPUT_LIMITS.extra,
+    fillTo: GAME_INPUT_LIMITS.fillTo,
     timezone: o.ctx.profile_timezone,
     now: new Date(deps.now()).toISOString(),
   });
@@ -927,6 +929,7 @@ export async function getGameInput(
     new_today_items: [],
     known_items: [],
     extra_items: [],
+    filler_items: [],
   };
   for (const r of rows) {
     const base = {
