@@ -95,6 +95,32 @@ export const TeacherClass = z
 export type TeacherClass = z.infer<typeof TeacherClass>;
 export const TeacherClassList = z.array(TeacherClass);
 
+/** Назву бачать учні на вивісці класу; межа — щоб вона читалася на телефоні. */
+export const CLASS_NAME_MAX = 40;
+
+/**
+ * `POST /api/v1/classes` (createClass, F.1; поля — ТЗ §4.1, ERRATA E-38). Решту задає сервер: викладач — із сесії,
+ * часовий пояс — із його профілю, вступ автоматичний, список слів порожній. Відповідь — TeacherClass.
+ */
+export const CreateClassRequest = z
+  .object({
+    name: z
+      .string()
+      .trim()
+      .min(1)
+      .max(CLASS_NAME_MAX)
+      .regex(/^[^\p{C}]+$/u)
+      .transform((s) => s.replace(/\s+/g, ' ')),
+    academic_year: z
+      .string()
+      .regex(/^20\d{2}\/20\d{2}$/)
+      .refine((y) => Number(y.slice(5)) === Number(y.slice(0, 4)) + 1)
+      .nullable()
+      .default(null),
+  })
+  .strict();
+export type CreateClassRequest = z.infer<typeof CreateClassRequest>;
+
 /** Рядок учня в `200 ClassAnalytics` (ТЗ §12–13: викладач бачить прогрес свого класу, без Self-контексту). */
 export const ClassStudentProgress = z
   .object({

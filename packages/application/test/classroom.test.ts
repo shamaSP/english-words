@@ -36,6 +36,7 @@ import type { SqlClient } from '@ew/db/sql';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import {
   createProfile,
+  createTeacherClass,
   ensureSelfContext,
   generateJoinToken,
   getMe,
@@ -1175,5 +1176,147 @@ describe('own words of a class (ERRATA E-36)', () => {
         ok: false,
         code: 'VALIDATION_ERROR',
       });
+  });
+});
+
+describe('teacher creates a class (ERRATA E-38)', () => {
+  const create = (body: unknown, key: string, who = teacher) =>
+    createTeacherClass(deps, { authSubject: who, idempotencyKey: key, body });
+  const mine = async (who = teacher) => {
+    const r = await listTeacherClasses(deps, who);
+    if (!r.ok) throw new Error(r.code);
+    return TeacherClassList.parse(r.body);
+  };
+  const count = async (q: string, id: string) =>
+    (await pg.query<{ n: number }>(`SELECT count(*)::int AS n FROM ${q}`, [id])).rows[0].n;
+  let id = '';
+
+  it('creates an active class with the profile timezone, events and an empty list of its own', async () => {
+    const before = await mine();
+    const r = await create({ name: '  Група   А-1 ', academic_year: '2026/2027' }, 'cc-1');
+    if (!r.ok) throw new Error(r.code);
+    expect(r).toMatchObject({ status: 201, replayed: false });
+    id = r.body.class_id;
+    const after = await mine();
+    expect(after).toHaveLength(before.length + 1);
+    // Відповідь команди — те саме, що потім показує кабінет.
+    expect(after.find((c) => c.class_id === id)).toEqual(r.body);
+    expect(r.body).toMatchObject({ name: 'Група А-1', academic_year: '2026/2027', word_count: 0 });
+    const words = await getTeacherClassWords({ sql }, teacher, id);
+    // Порожній список, а не вся база.
+    expect(words.ok && words.body).toMatchObject({ uses_whole_base: false, words: [] });
+    const row = await pg.query(
+      `SELECT class_timezone, enrollment_mode, enrollment_open FROM classes WHERE class_id = $1`,
+      [id],
+    );
+    expect(row.rows[0]).toEqual({
+      class_timezone: 'Europe/Kyiv',
+      enrollment_mode: 'automatic',
+      enrollment_open: true,
+    });
+    const ev = await pg.query<{ payload: { config_snapshot: unknown } }>(
+      `SELECT payload FROM domain_events WHERE event_type = 'CLASS_CREATED' AND aggregate_id = $1`,
+      [id],
+    );
+    expect(ev.rows.map((e) => e.payload.config_snapshot)).toEqual([
+      {
+        name: 'Група А-1',
+        enrollment_mode: 'automatic',
+        categories: [`class-${id}`],
+        daily_target_new_items: 10,
+        maximum_stage: 6,
+      },
+    ]);
+    expect(await count(`audit_events WHERE action = 'class.created' AND target_id = $1`, id)).toBe(
+      1,
+    );
+  });
+
+  it('a repeat, also a simultaneous one, never makes a second class', async () => {
+    const again = await create({ name: 'Група А-1', academic_year: '2026/2027' }, 'cc-1');
+    expect(again).toMatchObject({ ok: true, replayed: true, body: { class_id: id } });
+    expect(await create({ name: 'Інша' }, 'cc-1')).toMatchObject({
+      code: 'IDEMPOTENCY_KEY_REUSED_WITH_DIFFERENT_PAYLOAD',
+    });
+    const n = (await mine()).length;
+    const [a, b] = await Promise.all([
+      create({ name: 'Разом' }, 'cc-2'),
+      create({ name: 'Разом' }, 'cc-2'),
+    ]);
+    if (!a.ok || !b.ok) throw new Error('both must succeed');
+    expect(a.body.class_id).toBe(b.body.class_id);
+    // Запис idempotency зник за строком: повтор усе одно знаходить свій клас.
+    await pg.query(`DELETE FROM idempotency_records WHERE idempotency_key = 'cc-2'`);
+    expect(await create({ name: 'Разом' }, 'cc-2')).toMatchObject({
+      ok: true,
+      replayed: true,
+      body: { class_id: a.body.class_id },
+    });
+    expect(await mine()).toHaveLength(n + 1);
+  });
+
+  it('the same name is refused for this teacher only; bad input is refused', async () => {
+    const n = (await mine()).length;
+    expect(await create({ name: 'група а-1' }, 'cc-3')).toEqual({
+      ok: false,
+      code: 'VALIDATION_ERROR',
+      details: { fields: ['name'], reason: 'class_name_taken' },
+    });
+    for (const [i, body] of [
+      {},
+      { name: '   ' },
+      { name: 'а'.repeat(41) },
+      { name: 'а\nб' },
+      { name: 'Ок', academic_year: '2026/2028' },
+      { name: 'Ок', teacher_id: id },
+    ].entries())
+      expect(await create(body, `cc-bad-${i}`)).toMatchObject({ code: 'VALIDATION_ERROR' });
+    expect(await mine()).toHaveLength(n);
+  });
+
+  it('only an active teacher creates classes; nobody else can open them', async () => {
+    const student = await profile('student', 'cc_student');
+    const other = await profile('teacher', 'cc_teacher', 'Інший Викладач');
+    expect(await create({ name: 'Х' }, 'cc-4', student)).toEqual({ ok: false, code: 'FORBIDDEN' });
+    expect(await create({ name: 'Х' }, 'cc-5', other)).toEqual({ ok: false, code: 'FORBIDDEN' });
+    await pg.exec(
+      `UPDATE user_profiles SET teacher_status = 'active' WHERE username_norm = 'cc_teacher'`,
+    );
+    expect(await create({ name: 'Група А-1' }, 'cc-6', other)).toMatchObject({ ok: true });
+    expect(await mine(other)).toHaveLength(1);
+    expect(await getTeacherClassWords({ sql }, other, id)).toEqual({
+      ok: false,
+      code: 'RESOURCE_NOT_FOUND',
+    });
+  });
+
+  it('link → student joins → learns only the words the teacher added', async () => {
+    const link = await rotateClassJoinCredential(deps, {
+      authSubject: teacher,
+      classId: id,
+      idempotencyKey: 'cc-link',
+      body: { expected_state_version: 1 },
+    });
+    if (!link.ok) throw new Error(link.code);
+    const student = await profile('student', 'cc_joiner');
+    const joined = await joinClass(deps, {
+      authSubject: student,
+      idempotencyKey: 'cc-join',
+      body: { join_token: link.body.join_token },
+    });
+    if (!joined.ok) throw new Error(joined.code);
+    expect(joined.body.class).toMatchObject({ class_id: id, name: 'Група А-1' });
+    const ctx = joined.body.context!.context_id;
+    expect(await readQueueCandidates(sql, 1, ctx)).toEqual([]);
+    const added = await changeTeacherClassWords(deps, {
+      authSubject: teacher,
+      classId: id,
+      idempotencyKey: 'cc-words',
+      body: { create: [{ english_form: 'zzword', ukrainian_meaning: 'слово' }] },
+    });
+    if (!added.ok) throw new Error(added.code);
+    expect((await readQueueCandidates(sql, 1, ctx)).map((w) => w.learning_item_id)).toEqual(
+      added.body.created,
+    );
   });
 });

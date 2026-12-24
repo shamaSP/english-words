@@ -74,6 +74,12 @@
     padding-right: var(--page-margin-desktop, var(--space-7));
   }
 }
+/* Новий клас (E-38). */
+.tc-create {
+  display: grid;
+  gap: var(--space-4);
+  min-width: 0;
+}
 /* Слова класу й перевірка списку (E-29). */
 .tc-words-section,
 .tc-words-check,
