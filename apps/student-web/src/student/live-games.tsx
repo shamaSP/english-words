@@ -439,6 +439,7 @@ function LiveGameInner({
           : 0;
   // Власник 24.11 («на даний момент відкрий всі ігри»): гру можна відкрити завжди — бракуючі слова добираються
   // з іще не введених (раніше лише в тестовому режимі; відступ від ADR-0009 §5 — у DELTA_design_home_tree.md).
+  const introduced = seenWordCount(pkg);
   pkg = withTestTopUp(pkg, gameId === 'GAME-05' ? WORD_WHEELS_POOL_TARGET : need);
   const have = seenWordCount(pkg);
   if (have < need)
@@ -551,6 +552,8 @@ function LiveGameInner({
       game = (
         <WordWheels
           items={wordWheelsItems(pkg)}
+          blockCount={pkg.block_items.length}
+          introducedCount={introduced}
           onExit={requestExit}
           onCompleted={completed}
           onAttemptEvents={onAttemptEvents}

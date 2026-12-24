@@ -226,6 +226,7 @@ export function ArcadeGame({
       game = (
         <WordWheels
           items={wordWheelsItems(pkg)}
+          blockCount={0}
           onExit={onExit}
           onAttemptEvents={onAttemptEvents}
           onNextGame={toNext}

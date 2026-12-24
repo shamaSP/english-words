@@ -19,6 +19,7 @@ import {
   type WordWheelsEvent,
 } from '@ew/learn-runtime';
 import { useCallback, useEffect, useId, useReducer, useRef, useState } from 'react';
+import { isInputNotReady } from '../../student/games-progress';
 import { useCorrectWordAudio } from '../game-audio';
 import '../lane-runner/lane-runner-demo.css';
 
@@ -66,16 +67,57 @@ function measureWord(t: string): number {
 export function newWordWheelsAttempt(
   index: number,
   items: readonly GameContentItem[] = DEMO_ITEMS,
+  blockCount = items.length,
+  introducedCount = items.length,
 ): WordWheelsAttempt {
   return new WordWheelsAttempt({
     attempt_id: crypto.randomUUID(),
     attempt_index: index,
-    rng_seed: createRngSeedHex((b) => {
-      crypto.getRandomValues(b as Uint8Array<ArrayBuffer>);
-    }),
+    rng_seed: newSeed(),
     items,
+    protected_item_count: blockCount,
+    introduced_item_count: introducedCount,
     measureWordText: measureWord,
   });
+}
+
+function newSeed(): string {
+  return createRngSeedHex((b) => {
+    crypto.getRandomValues(b as Uint8Array<ArrayBuffer>);
+  });
+}
+
+/** Скільки нових seed пробує `nextWordWheelsAttempt`, перш ніж повторити розкладку попереднього рівня. */
+const NEXT_LEVEL_SEEDS = 5;
+
+/**
+ * Наступний рівень. Чи підходять слова, вирішується до рівня 1 (`GameBoundary` пропонує іншу гру); посеред гри відмови
+ * немає (власник 24.12.2026): якщо слова не вмістилися, беремо слова попереднього рівня з новим seed, а востаннє —
+ * і з його seed, який уже дав рівень.
+ */
+export function nextWordWheelsAttempt(
+  prev: WordWheelsAttempt,
+  makeAttempt: (index: number) => WordWheelsAttempt,
+): WordWheelsAttempt {
+  const index = prev.input.attempt_index + 1;
+  const again = (rng_seed: string) =>
+    new WordWheelsAttempt({
+      ...prev.input,
+      attempt_id: crypto.randomUUID(),
+      attempt_index: index,
+      rng_seed,
+    });
+  const tries = [
+    () => makeAttempt(index),
+    ...Array.from({ length: NEXT_LEVEL_SEEDS }, () => () => again(newSeed())),
+  ];
+  for (const t of tries)
+    try {
+      return t();
+    } catch (e) {
+      if (!isInputNotReady(e instanceof Error ? e.message : String(e))) throw e;
+    }
+  return again(prev.input.rng_seed);
 }
 
 /**
@@ -187,7 +229,7 @@ export function WordWheelsGame({
     setAttempt((prev) => {
       prev.abandon('new_level');
       emit(prev.drainEvents(), prev.input.attempt_id);
-      return makeAttempt(prev.input.attempt_index + 1);
+      return nextWordWheelsAttempt(prev, makeAttempt);
     });
   }, [makeAttempt, emit]);
   /** D-36: усі рівні пройдено — почати гру знову з рівня 1. */
@@ -585,6 +627,8 @@ export function WordWheelsGame({
 /** Гра на заданих словах (LEARN на словах учня, `src/student/live-games.tsx`). */
 export function WordWheelsWithItems({
   items,
+  blockCount,
+  introducedCount,
   onExit,
   onCompleted,
   onNextGame,
@@ -592,6 +636,10 @@ export function WordWheelsWithItems({
   endless,
 }: {
   items: readonly GameContentItem[];
+  /** Скільки перших слів — активний блок: вони завжди в рівні; задовге слово з решти гра замінює іншим (GAME-05 §6). */
+  blockCount: number;
+  /** Скільки перших слів учень уже бачив (решта — добір); без значення — усі. Замінюють задовге слово лише побачені. */
+  introducedCount?: number;
   /** D-49: безкінечні рівні з годинником на рекорд (розділ «Ігри»). */
   endless?: EndlessRun;
   onExit?: () => void;
@@ -604,8 +652,14 @@ export function WordWheelsWithItems({
   const isEndless = endless !== undefined;
   // D-49: у безкінечній грі кожен рівень бере наступні слова пулу (GAME-05 §2: пріоритетний префікс пулу).
   const make = useCallback(
-    (i: number) => newWordWheelsAttempt(i, isEndless ? rotate(items, (i - 1) * 11) : items),
-    [items, isEndless],
+    (i: number) =>
+      newWordWheelsAttempt(
+        i,
+        isEndless ? rotate(items, (i - 1) * 11) : items,
+        isEndless ? 0 : blockCount,
+        introducedCount,
+      ),
+    [items, isEndless, blockCount, introducedCount],
   );
   // Власник 18.11: правильні слова озвучуються англійською. GAME-05 §10 забороняє проміжний фідбек (інакше
   // звук підказував би окремі пари), тож слова звучать по черзі лише після SOLVED, коли правильні всі.
