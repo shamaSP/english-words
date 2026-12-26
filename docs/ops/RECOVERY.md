@@ -24,7 +24,8 @@
    Альтернатива без ризику для `main`: створити **нову гілку з моменту в минулому**, переглянути дані, потім вирішити.
 4. Після restore: роль `ew_runtime` і її пароль відновлюються разом із гілкою. Якщо пароль після restore не підходить —
    запустити workflow **Worker secret: database** (дає новий пароль і записує секрет Worker'а).
-5. Запустити **Prod health** вручну; перевірити, що реєстрація й вхід працюють.
+5. Повторити видалення акаунтів, зроблені після моменту restore: `delete-account.sh --replay` (`docs/ops/ACCOUNT_DELETION.md` §4).
+   Потім запустити **Prod health** вручну; перевірити, що реєстрація й вхід працюють.
 6. Записати інцидент: що сталося, момент restore, скільки даних втрачено.
 
 Хто виконує: власник (дії в Neon Console змінюють production). Агент готує момент restore і перевіряє результат.
@@ -35,7 +36,8 @@
 1. Створити **порожню** базу (Neon: новий проєкт або нова гілка з порожньою базою; роль `ew_runtime` — як у `docs/SETUP.md`).
 2. `bash ops/backup/restore-local.sh ~/english-words-backups/<найновіша>.dump.enc` — розшифровує в pipe й відновлює;
    у непорожню базу відмовляється.
-3. Звірити кількість рядків ключових таблиць (`user_profiles`, `learning_contexts`, `student_word_states`) з останнім звітом
+3. Повторити видалення акаунтів на новій базі: `delete-account.sh --replay` (`docs/ops/ACCOUNT_DELETION.md` §4).
+   Звірити кількість рядків ключових таблиць (`user_profiles`, `learning_contexts`, `student_word_states`) з останнім звітом
    Restore drill; переключити Worker на нову базу workflow **Worker secret: database**; запустити **Prod health**.
 4. Записати інцидент: копія від якої дати, скільки даних втрачено.
 
